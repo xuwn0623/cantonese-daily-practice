@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>热点雷达 · 每日科技溯源台</title>
+  <script>
+    const next = new URL('./index.html', location.href);
+    next.search = location.search;
+    next.searchParams.set('view', 'radar');
+    next.hash = location.hash;
+    location.replace(next);
+  </script>
+</head>
+<body><p><a href="./index.html?view=radar">打开 AI 前沿的热点雷达</a></p></body>
+</html>

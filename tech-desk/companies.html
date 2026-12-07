@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>公司大事 · 每日科技溯源台</title>
+  <script>
+    const next = new URL('./index.html', location.href);
+    next.search = location.search;
+    next.searchParams.set('topic', 'companies');
+    next.hash = location.hash;
+    location.replace(next);
+  </script>
+</head>
+<body><p><a href="./index.html?topic=companies">打开公司大事</a></p></body>
+</html>

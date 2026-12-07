@@ -1,0 +1,202 @@
+(() => {
+  const collector = globalThis.radarCollector;
+  const time = document.querySelector('#radar-time');
+  const result = document.querySelector('#radar-result');
+  const cards = document.querySelector('#radar-cards');
+  const coverage = document.querySelector('#radar-coverage');
+  const sourceLinks = document.querySelector('#radar-source-links');
+  const panel = document.querySelector('#radar-panel');
+  const refresh = document.querySelector('#refresh-radar');
+  const buttons = document.querySelectorAll('[data-lane]');
+  const view = document.querySelector('#radar-view');
+  const format = new Intl.DateTimeFormat('zh-CN', {
+    timeZone: 'Asia/Shanghai', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  });
+  const cacheKey = 'tech-source-desk-radar-v1';
+  const briefs = window.RADAR_BRIEFS ?? {};
+  const hasChinese = (value) => /\p{Script=Han}/u.test(value ?? '');
+  let lane = 24;
+  let batches = window.RADAR_BATCHES ?? [];
+  let channel = document.body.dataset.channel || 'ai';
+  const sidebarSources = {
+    ai: ['GitHub Trending', 'Show HN', 'XHunt · 全球 AI 热榜', 'Simon Willison'],
+    hardware: ['宇树科技 Unitree', 'Boston Dynamics 视频库', 'Waymo 官方博客', '小鹏汽车资讯中心'],
+    companies: ['港交所披露易', 'SEC EDGAR', '字节跳动新闻中心', '晚点 LatePost'],
+  };
+  const scopedFeeds = {
+    ai: new Set(['hn-hot', 'hn-new', 'github-ai', 'releases', 'simon', 'xhunt-global', 'xhunt-cn', 'openai-rss', 'x-list', 'aihot']),
+    hardware: new Set(['hn-hot', 'hn-new', 'github-ai', 'github-robotics', 'releases', 'xhunt-global', 'xhunt-cn', 'x-list', 'aihot']),
+    companies: new Set(['hn-hot', 'xhunt-global', 'xhunt-cn', 'openai-rss', 'x-list', 'aihot']),
+  };
+
+  function element(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  function link(label, url, className) {
+    const address = collector.publicUrl(url);
+    const node = element(address ? 'a' : 'span', label, className);
+    if (address) {
+      node.href = address.href;
+      node.target = '_blank';
+      node.rel = 'noopener noreferrer';
+    }
+    return node;
+  }
+
+  function buildRadarCard(item, area, fromSaved = false) {
+    const brief = briefs[item.key] ?? item.brief;
+    const title = brief?.title ?? (hasChinese(item.title) ? item.title : '新线索，待整理中文标题');
+    const description = hasChinese(item.description) && item.description !== item.title ? item.description : '';
+    const card = element('article', '', 'card radar-card');
+    card.id = 'radar-' + encodeURIComponent(item.key);
+    const header = element('div', '', 'card-top');
+    const head = element('div', '', 'card-head');
+    const actions = element('div', '', 'card-actions');
+    if (fromSaved) head.append(element('span', channels[area].label, 'bookmark-channel'), element('span', '雷达线索', 'tag'));
+    const timeLabel = item.source === 'Hacker News' || item.source === 'Show HN' ? 'HN 收录 ' : '';
+    head.append(element('span', item.source, fromSaved ? 'meta' : 'tag'),
+      element('time', timeLabel + format.format(new Date(item.publishedAt)), 'meta'));
+    head.lastChild.dateTime = item.publishedAt;
+    if (item.metric) head.append(element('span', item.metric, 'meta'));
+    const change = collector.changeFor(item);
+    if (change) head.append(element('span', change.label + ' +' + change.amount + ' · ' +
+      format.format(new Date(change.from)) + ' 至 ' + format.format(new Date(change.to)), 'tag'));
+    header.append(head, bookmarkButton(brief ? { ...item, brief } : item, area, 'radar'));
+    card.append(header, element('h2', title));
+    card.append(element('p', brief?.summary || description || '这条线索刚收录，中文摘要待补。', 'radar-summary'));
+    if (brief?.check) {
+      const check = element('p', '', 'radar-check');
+      check.append(element('strong', '选题判断'), brief.check);
+      card.append(check);
+    }
+    if (brief?.media?.length) card.append(buildMediaGallery(brief.media));
+    if (brief?.demo) actions.append(link(brief.demo.label, brief.demo.url, 'action-link radar-demo'));
+    if (brief?.source && brief.source.url !== item.url) actions.append(link(brief.source.label, brief.source.url, 'action-link'));
+    actions.append(link(item.sourceLabel, item.url, 'action-link'));
+    if (item.project && item.project !== brief?.demo?.url) actions.append(link('原帖附的项目或演示', item.project, 'action-link'));
+    if (item.discussion) actions.append(link('看 HN 讨论', item.discussion, 'action-link'));
+    if (item.via) actions.append(link(item.discovery ? 'AIHOT 发现页' : 'XHunt 榜单', item.via, 'action-link'));
+    card.append(actions);
+    const notes = element('details', '', 'radar-original');
+    notes.append(element('summary', brief?.basis === 'source' ? '摘要依据 · 已读出处' :
+      brief ? '摘要依据 · 信源标题或简介' : '查看信源原始文字'));
+    if (item.title !== title) notes.append(element('p', item.title));
+    if (item.description && item.description !== description && item.description !== brief?.summary) {
+      notes.append(element('p', item.description));
+    }
+    if (notes.childElementCount === 1) {
+      const caption = element('p');
+      caption.append(link(item.sourceLabel, item.url));
+      notes.append(caption);
+    }
+    card.append(notes);
+    return card;
+  }
+  globalThis.buildRadarCard = buildRadarCard;
+
+  function render() {
+    if (panel.hidden) return;
+    const feeds = batches.filter(({ id }) => scopedFeeds[channel].has(id));
+    const last = feeds.map(({ attemptedAt }) => attemptedAt).sort().at(-1);
+    time.textContent = last ? '最近扫描 ' + format.format(new Date(last)) : '';
+    const items = collector.shortlist(batches, lane, Date.now(), view.value, channel);
+    const summarized = items.filter((item) => briefs[item.key]?.summary).length;
+    result.textContent = refresh.disabled ? '正在扫描公开信源…' : items.length + ' 条候选' +
+      (items.length ? ' · ' + summarized + ' 条有中文摘要' : '');
+    cards.replaceChildren(...items.map((item) => buildRadarCard(item, channel)));
+    coverage.replaceChildren();
+    sourceLinks.replaceChildren();
+
+    if (items.length === 0) {
+      const message = view.value === 'change' ? '需要两次间隔至少 10 分钟的有效快照，才会显示同一条线索的互动增量。' :
+        '当前时段没有符合条件的线索。可以切换时间范围，或打开本频道信源。';
+      cards.append(element('p', message, 'empty'));
+    }
+    for (const name of sidebarSources[channel]) {
+      const source = window.SOURCES?.find((item) => item.name === name);
+      if (!source) continue;
+      const entry = element('li');
+      entry.append(link(source.name, source.url));
+      sourceLinks.append(entry);
+    }
+    for (const batch of feeds) {
+      let status = batch.state === 'ok' ? '本轮读取 ' + batch.scanned + ' 条' + (batch.capped ? '，抽样' : '') : batch.detail;
+      if (batch.state === 'ok' && batch.detail) status += ' · ' + batch.detail;
+      if (batch.state === 'ok') status += ' · ' + format.format(new Date(batch.observedAt));
+      if (batch.state === 'error' && batch.observedAt) status += ' · 暂显示 ' + format.format(new Date(batch.observedAt)) + ' 的缓存';
+      const entry = element('li');
+      entry.append(element('strong', batch.label), element('small', status));
+      coverage.append(entry);
+    }
+    for (const [id, title, status, url] of [
+      ['x-list', '自选 X List', '等待读取授权与公开 List', 'https://x.com/i/lists'],
+      ['aihot', 'AIHOT 中文线索', '编辑端扫描，点此查看最新公开精选', 'https://aihot.news/'],
+      ['wechat', '公众号 / 语鲸', '语鲸订阅与原文核查', 'https://lingowhale.com/help'],
+      ['domestic', '微博 / B 站 / 小红书', '按主题人工补查'],
+    ]) {
+      if (channel !== 'ai') continue;
+      if (batches.some((batch) => batch.id === id)) continue;
+      const entry = element('li');
+      entry.append(url ? link(title, url) : element('strong', title), element('small', status));
+      coverage.append(entry);
+    }
+  }
+
+  async function refreshPublic() {
+    if (refresh.disabled || refresh.hidden) return;
+    refresh.disabled = true;
+    render();
+    try {
+      const freshest = new Map(batches.map((batch) => [batch.id, batch]));
+      try {
+        const cached = JSON.parse(localStorage.getItem(cacheKey));
+        for (const batch of Array.isArray(cached) ? cached : []) {
+          if (!freshest.has(batch.id) || batch.attemptedAt > freshest.get(batch.id).attemptedAt) freshest.set(batch.id, batch);
+        }
+      } catch { /* Optional. */ }
+      const live = await collector.collect([...freshest.values()]);
+      const refreshed = new Set(live.map((batch) => batch.id));
+      batches = [...live, ...batches.filter((batch) => !refreshed.has(batch.id))];
+      try {
+        localStorage.setItem(cacheKey, JSON.stringify(batches.filter((batch) => collector.publicIds.includes(batch.id))));
+      } catch { /* Optional. */ }
+    } finally {
+      refresh.disabled = false;
+      render();
+    }
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      lane = Number(button.dataset.lane);
+      for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
+      render();
+    });
+  }
+  refresh.addEventListener('click', refreshPublic);
+  view.addEventListener('change', render);
+  if (location.protocol === 'file:') {
+    const editorial = document.createElement('script');
+    editorial.src = './radar-editorial.js';
+    editorial.addEventListener('load', () => {
+      batches = [...batches, ...(window.RADAR_EDITORIAL ?? [])];
+      view.add(new Option('AIHOT 与公众号', 'editorial'));
+      render();
+    });
+    document.head.append(editorial);
+  }
+
+  document.addEventListener('desknavigate', (event) => {
+    const next = event.detail.channel;
+    if (next !== channel) {
+      view.value = 'all';
+      channel = next;
+    }
+    render();
+  });
+  render();
+})();

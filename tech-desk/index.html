@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日科技溯源台</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="editions.js"></script>
+  <script defer src="companies.js"></script>
+  <script defer src="sources.js"></script>
+  <script defer src="radar-data.js"></script>
+  <script defer src="radar-briefs.js"></script>
+  <script defer src="radar-collector.js"></script>
+  <script defer src="radar-page.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="top"><div class="shell top-inner">
+    <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"></span>每日科技溯源台</a>
+    <nav class="desk-nav" aria-label="工作台导航">
+      <a data-channel="ai" href="./index.html" aria-current="page">AI 前沿</a>
+      <a data-channel="hardware" href="./index.html?topic=hardware">硬科技</a>
+      <a data-channel="companies" href="./index.html?topic=companies">公司大事</a>
+    </nav>
+    <div class="top-controls">
+      <a id="open-saved" class="quiet saved-link" href="./index.html?view=saved" data-view="saved">我的收藏<span id="saved-badge" class="saved-badge" hidden></span></a>
+      <button id="open-sources" class="quiet" type="button">信源清单</button>
+    </div>
+  </div></header>
+  <main class="shell">
+    <section class="heading desk-heading">
+      <div>
+        <h1 id="desk-heading">AI 前沿</h1>
+        <p id="edition-summary" class="subtitle"></p>
+      </div>
+    </section>
+    <nav id="channel-views" class="channel-views" aria-label="频道视图">
+      <a data-view="picks" href="./index.html" aria-current="page">编辑精选</a>
+      <a data-view="radar" href="./index.html?view=radar">热点雷达</a>
+    </nav>
+    <p id="view-description" class="view-description"></p>
+    <section id="picks-panel" aria-label="编辑精选">
+      <div class="toolbar pick-toolbar">
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索当前频道" aria-label="搜索当前频道"></label>
+        <div class="toolbar-controls">
+          <label class="compact-control" id="topic-control"><span id="topic-label">题材</span><select id="categories"></select></label>
+          <label class="compact-control"><span>归档</span><select id="edition"></select></label>
+        </div>
+      </div>
+      <div class="results"><p id="count" aria-live="polite"></p></div>
+      <div id="cards"></div>
+    </section>
+    <section id="radar-panel" aria-label="热点雷达" hidden>
+      <div class="toolbar radar-toolbar">
+        <div class="filters" aria-label="雷达时间范围">
+          <button class="filter" type="button" data-lane="24" aria-pressed="true">近 24 小时</button>
+          <button class="filter" type="button" data-lane="6" aria-pressed="false">近 6 小时</button>
+        </div>
+        <div class="toolbar-controls">
+          <label class="compact-control">线索
+            <select id="radar-view">
+              <option value="all">全部线索</option>
+              <option value="direct">作者与项目方发布</option>
+              <option value="x">X 热榜与名单</option>
+              <option value="change">有互动增量</option>
+            </select>
+          </label>
+          <button class="quiet" id="refresh-radar" type="button">即时扫描</button>
+        </div>
+      </div>
+      <div class="results"><p id="radar-result" role="status"></p><p id="radar-time" class="meta"></p></div>
+      <div class="radar-layout">
+        <div id="radar-cards" aria-label="选题线索"></div>
+        <aside class="card radar-sidebar">
+          <h2>关注的信源</h2>
+          <ul id="radar-source-links"></ul>
+          <details>
+            <summary>查看扫描覆盖</summary>
+            <ul id="radar-coverage"></ul>
+          </details>
+        </aside>
+      </div>
+    </section>
+    <section id="saved-panel" aria-label="我的收藏" hidden>
+      <div class="toolbar" id="saved-toolbar">
+        <label class="compact-control">频道
+          <select id="saved-channel">
+            <option value="">全部频道</option>
+            <option value="ai">AI 前沿</option>
+            <option value="hardware">硬科技</option>
+            <option value="companies">公司大事</option>
+          </select>
+        </label>
+      </div>
+      <div class="results"><p id="saved-count" aria-live="polite"></p></div>
+      <div id="saved-cards"></div>
+    </section>
+    <footer>编辑时区为北京时间。收藏保存在当前浏览器。</footer>
+  </main>
+  <dialog id="sources">
+    <div class="dialog-head"><h2>关注的信源</h2><form method="dialog"><button class="quiet" aria-label="关闭">关闭</button></form></div>
+    <div class="filters source-filters" id="source-filters" aria-label="信源方向"></div>
+    <label class="search source-search"><span aria-hidden="true">⌕</span><input id="source-search" type="search" placeholder="搜作者、公司、演示或公告" aria-label="搜索信源"></label>
+    <p id="source-count" class="meta" aria-live="polite"></p>
+    <div id="source-list"></div>
+  </dialog>
+  <p id="toast" class="toast" role="status" hidden></p>
+</body>
+</html>

@@ -1,0 +1,486 @@
+const byId = (id) => document.getElementById(id);
+const channels = {
+  ai: {
+    label: 'AI 前沿', summary: '新模型、新工具、创作演示和真实上手。', field: 'category', filter: '题材',
+    placeholder: '搜模型、工具或创作场景', includes: (item) => item.category !== '硬科技',
+  },
+  hardware: {
+    label: '硬科技', summary: '看机器人、无人驾驶、未来座舱和新硬件走到哪一步。', field: 'topic', filter: '方向',
+    placeholder: '搜机器人、汽车或硬件', includes: (item) => item.category === '硬科技',
+  },
+  companies: {
+    label: '公司大事', summary: '看科技公司的人事、经营和监管变化，找到值得讲的角度。', field: 'region', filter: '地区',
+    placeholder: '搜公司、人物或事件', includes: () => true,
+  },
+};
+
+for (const [key, channel] of Object.entries(channels)) {
+  const collection = key === 'companies' ? window.COMPANY_EDITIONS : window.EDITIONS;
+  channel.editions = (collection ?? []).map(({ date, items }) => ({ date, items: items.filter(channel.includes) }))
+    .filter(({ items }) => items.length > 0).sort((left, right) => right.date.localeCompare(left.date));
+}
+
+const storageKey = 'daily-ai-source-bookmarks-v2';
+const legacyStorageKey = 'daily-ai-source-bookmarks-v1';
+const pickIndex = new Map();
+for (const [channel, { editions }] of Object.entries(channels)) {
+  for (const { items } of editions) {
+    for (const item of items) {
+      const key = 'pick:' + item.id;
+      if (!pickIndex.has(key)) pickIndex.set(key, { channel, item });
+    }
+  }
+}
+let saved = loadBookmarks();
+
+const preferences = Object.fromEntries(Object.entries(channels).map(([key, { editions }]) =>
+  [key, { date: editions[0]?.date, category: '', query: '' }]));
+let channelId = 'ai';
+let activeView = 'picks';
+const dateSelect = byId('edition');
+const search = byId('search');
+const sourceDialog = byId('sources');
+const categoryList = byId('categories');
+const cardList = byId('cards');
+const savedFilter = byId('saved-channel');
+let toastTimer;
+
+function element(tag, value, className) {
+  const node = document.createElement(tag);
+  if (value) node.textContent = value;
+  if (className) node.className = className;
+  return node;
+}
+
+function safeHttps(url) {
+  return typeof url === 'string' && /^https:\/\//i.test(url);
+}
+
+function canEmbed(url) {
+  return typeof url === 'string' && /^https:\/\/www\.youtube-nocookie\.com\/embed\/[\w-]{11}$/.test(url);
+}
+
+function externalLink(label, url, className) {
+  const link = element('a', label, className);
+  if (safeHttps(url)) {
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+  }
+  return link;
+}
+
+function formatDate(date) {
+  if (!date) return '';
+  const [year, month, day] = date.split('-').map(Number);
+  return `${year} 年 ${month} 月 ${day} 日`;
+}
+
+function announce(message) {
+  const toast = byId('toast');
+  toast.textContent = message;
+  toast.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
+}
+
+async function copyMaterial(item) {
+  const lines = [
+    item.title,
+    `发生或发布 ${item.eventDate}　发现 ${item.foundDate}（北京时间）`,
+    item.fact,
+    ...(item.analysis ? [`解读假设　${item.analysis}`, `与国内从业者的关系　${item.impact}`, `下一步看什么　${item.watch}`] : []),
+    ...(item.stage ? [`进展阶段　${item.stage}`] : []),
+    `可拍角度　${item.angle}`,
+    `核实状态　${item.limit}`,
+    `热度　${item.heat}`,
+    ...item.links.map(({ label, url }) => `${label} ${url}`),
+    ...(item.media || []).map(({ label, source }) => `${label}出处 ${source}`)
+  ];
+  const value = lines.join('\n');
+  try {
+    await navigator.clipboard.writeText(value);
+    announce('已复制素材与出处');
+  } catch {
+    const field = element('textarea');
+    field.value = value;
+    field.style.position = 'fixed';
+    field.style.opacity = '0';
+    document.body.append(field);
+    field.select();
+    try {
+      announce(document.execCommand('copy') ? '已复制素材与出处' : '浏览器限制复制，请直接打开原文链接');
+    } catch {
+      announce('浏览器限制复制，请直接打开原文链接');
+    } finally {
+      field.remove();
+    }
+  }
+}
+
+function loadBookmarks() {
+  try {
+    const current = JSON.parse(localStorage.getItem(storageKey));
+    if (Array.isArray(current)) {
+      return new Map(current.filter((record) => Array.isArray(record) && typeof record[0] === 'string'));
+    }
+    const legacy = JSON.parse(localStorage.getItem(legacyStorageKey));
+    if (Array.isArray(legacy)) {
+      return new Map(legacy.filter((id) => typeof id === 'string').map((id) => ['pick:' + id, null]));
+    }
+  } catch {
+    // Keep the desk usable when local storage is unavailable.
+  }
+  return new Map();
+}
+
+function setSaveButton(button, key) {
+  const active = saved.has(key);
+  button.textContent = active ? '★ 已收藏' : '☆ 收藏';
+  button.setAttribute('aria-pressed', String(active));
+  button.title = active ? '从我的收藏移除' : '保存到我的收藏';
+}
+
+function bookmarkButton(item, channel, kind = 'pick') {
+  const key = kind + ':' + (kind === 'radar' ? item.key : item.id);
+  const button = element('button', '', 'quiet save');
+  button.type = 'button';
+  button.dataset.bookmark = key;
+  setSaveButton(button, key);
+  button.addEventListener('click', () => {
+    const removing = saved.has(key);
+    if (removing) saved.delete(key);
+    else saved.set(key, kind === 'radar' ? { channel, item } : null);
+    try {
+      localStorage.setItem(storageKey, JSON.stringify([...saved]));
+      announce(removing ? '已取消收藏' : '已保存到我的收藏');
+    } catch {
+      announce('浏览器限制存储，本次收藏仅在页面打开时有效');
+    }
+    if (activeView === 'saved') {
+      const index = [...byId('saved-cards').querySelectorAll('[data-bookmark]')].indexOf(button);
+      updateSaved();
+      const remaining = byId('saved-cards').querySelectorAll('[data-bookmark]');
+      (remaining[Math.min(index, remaining.length - 1)] ?? byId('open-saved')).focus();
+    } else {
+      setSaveButton(button, key);
+      updateSaved();
+    }
+  });
+  return button;
+}
+
+function bookmarkEntries() {
+  return [...saved].reverse().flatMap(([key, snapshot]) => {
+    if (key.startsWith('pick:')) {
+      const pick = pickIndex.get(key);
+      return pick ? [{ ...pick, kind: 'pick' }] : [];
+    }
+    if (key.startsWith('radar:') && snapshot?.item?.key && snapshot.item.title &&
+        Object.hasOwn(channels, snapshot.channel) && Number.isFinite(Date.parse(snapshot.item.publishedAt)) &&
+        globalThis.radarCollector.publicUrl(snapshot.item.url)) {
+      return [{ ...snapshot, kind: 'radar' }];
+    }
+    return [];
+  });
+}
+
+function updateSaved() {
+  const entries = bookmarkEntries();
+  const badge = byId('saved-badge');
+  badge.hidden = entries.length === 0;
+  badge.textContent = String(entries.length);
+  if (activeView !== 'saved') return;
+  const matches = entries.filter(({ channel }) => !savedFilter.value || savedFilter.value === channel);
+  byId('saved-toolbar').hidden = entries.length === 0;
+  byId('saved-count').textContent = matches.length + ' 条收藏';
+  const list = byId('saved-cards');
+  list.replaceChildren(...matches.map(({ channel, item, kind }) => kind === 'pick'
+    ? buildCard(item, channel, true)
+    : globalThis.buildRadarCard(item, channel, true)));
+  if (!matches.length) {
+    list.append(element('p', entries.length
+      ? '这个频道还没有收藏，可切回全部频道。'
+      : '还没有收藏。遇到想拍的选题或想继续核查的线索，点卡片右上角的星标。', 'empty'));
+  }
+}
+
+function buildMediaGallery(media) {
+  const gallery = element('div', '', 'media-gallery');
+  for (const preview of media) {
+    if (!safeHttps(preview.url) || !safeHttps(preview.source)) continue;
+    const isVideo = preview.kind === 'video';
+    const figure = element('figure', '', 'preview');
+    const frame = element('div', '', 'preview-frame');
+    const asset = element(isVideo ? 'video' : 'img');
+    if (isVideo) {
+      asset.controls = true;
+      asset.playsInline = true;
+      asset.preload = 'metadata';
+      asset.setAttribute('aria-label', preview.alt);
+      if (safeHttps(preview.poster)) asset.poster = preview.poster;
+    } else {
+      asset.alt = preview.alt;
+      asset.loading = 'lazy';
+      asset.decoding = 'async';
+    }
+    asset.addEventListener('error', () => {
+      const showSource = () => {
+        frame.replaceChildren(externalLink('预览暂不可用，打开原素材 ↗', preview.source, 'preview-fallback'));
+      };
+      if (isVideo && safeHttps(preview.poster)) {
+        const posterLink = externalLink('', preview.source, 'preview-poster');
+        const poster = element('img');
+        poster.alt = '打开视频原帖';
+        poster.addEventListener('error', showSource, { once: true });
+        posterLink.append(poster);
+        frame.replaceChildren(posterLink);
+        poster.src = preview.poster;
+      } else {
+        showSource();
+      }
+    }, { once: true });
+    frame.append(asset);
+    asset.src = preview.url;
+    const caption = element('figcaption');
+    if (location.protocol === 'https:' && canEmbed(preview.embed)) {
+      const play = element('button', '卡内播放', 'quiet preview-play');
+      play.type = 'button';
+      play.addEventListener('click', () => {
+        const player = element('iframe');
+        player.title = preview.alt;
+        player.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
+        player.referrerPolicy = 'strict-origin-when-cross-origin';
+        player.allowFullscreen = true;
+        player.src = `${preview.embed}?autoplay=1`;
+        frame.replaceChildren(player);
+        player.focus();
+        play.remove();
+      });
+      caption.append(play);
+    }
+    caption.append(externalLink(`${preview.label} ↗`, preview.source));
+    figure.append(frame, caption);
+    gallery.append(figure);
+  }
+  return gallery;
+}
+
+function buildCard(item, channel, fromSaved = false) {
+  const card = element('article', '', 'card');
+  const header = element('div', '', 'card-top');
+  const meta = element('div', '', 'card-head');
+  if (fromSaved) meta.append(element('span', channels[channel].label, 'bookmark-channel'));
+  meta.append(element('span', item.topic || item.category, 'tag'));
+  if (item.stage) meta.append(element('span', item.stage, 'stage'));
+  if (item.company) meta.append(element('span', item.company, 'company-name'), element('span', item.region, 'meta'));
+  meta.append(element('span', item.evidence, 'meta'), element('span', item.eventDate, 'meta'));
+  header.append(meta, bookmarkButton(item, channel));
+  const angle = element('p', '', 'angle');
+  angle.append(element('strong', '可拍角度　'), document.createTextNode(item.angle));
+
+  const actions = element('div', '', 'card-actions');
+  item.links.slice(0, 2).forEach(({ label, url }) => actions.append(externalLink(`${label} ↗`, url, 'action-link')));
+  const copy = element('button', '复制素材', 'quiet copy');
+  copy.type = 'button';
+  copy.addEventListener('click', () => copyMaterial(item));
+  actions.append(copy);
+
+  const details = element('details');
+  const fields = element('dl');
+  const sources = element('dd');
+  item.links.forEach(({ label, url }) => sources.append(externalLink(label, url)));
+  fields.append(
+    element('dt', '核实到哪一步'), element('dd', item.limit),
+    element('dt', '热度依据'), element('dd', item.heat),
+    element('dt', '首次发现'), element('dd', `${formatDate(item.foundDate)}（北京时间）`),
+    element('dt', '全部链接'), sources
+  );
+  details.append(element('summary', '展开核实记录和全部出处'), fields);
+  const body = element('div', '', 'card-body');
+  body.append(element('p', item.fact, 'fact'));
+  if (Array.isArray(item.media) && item.media.length) {
+    const gallery = buildMediaGallery(item.media);
+    if (gallery.childElementCount) {
+      body.classList.add('with-media');
+      body.append(gallery);
+    }
+  }
+  if (item.analysis) {
+    const analysis = element('dl', '', 'company-analysis');
+    analysis.append(
+      element('dt', '解读假设'), element('dd', item.analysis),
+      element('dt', '与国内从业者的关系'), element('dd', item.impact),
+      element('dt', '下一步看什么'), element('dd', item.watch)
+    );
+    body.append(analysis);
+  }
+  body.append(angle, actions);
+  card.append(header, element('h2', item.title), body, details);
+  return card;
+}
+
+function buildFilters(container, labels, selected, onChange) {
+  container.replaceChildren(...labels.map(([value, label]) => {
+    const button = element('button', label, 'filter');
+    button.type = 'button';
+    button.setAttribute('aria-pressed', String(selected === value));
+    button.addEventListener('click', () => {
+      onChange(value);
+      container.querySelector('[aria-pressed="true"]')?.focus();
+    });
+    return button;
+  }));
+}
+
+function render() {
+  const channel = channels[channelId];
+  const state = preferences[channelId];
+  const { editions, field } = channel;
+  const edition = editions.find(({ date }) => date === state.date);
+  const base = edition?.items ?? [];
+  const categories = ['', ...new Set(base.map((item) => item[field]).filter(Boolean))];
+  if (!categories.includes(state.category)) state.category = '';
+  byId('topic-label').textContent = channel.filter;
+  byId('topic-control').hidden = categories.length < 3;
+  categoryList.replaceChildren(...categories.map((category) => new Option(category || '全部', category)));
+  categoryList.value = state.category;
+
+  const query = state.query.trim().toLowerCase();
+  const matches = base.filter((item) => (
+    (!state.category || item[field] === state.category) &&
+    [item.title, item.category, item.fact, item.angle, item.company, item.region, item.topic, item.stage, item.analysis, item.impact, ...item.links.map(({ label }) => label)]
+      .some((value) => typeof value === 'string' && value.toLowerCase().includes(query))
+  ));
+  byId('count').textContent = `${matches.length} 条${channelId === 'companies' ? '事件' : '选题'}`;
+  cardList.replaceChildren(...matches.map((item) => buildCard(item, channelId)));
+  if (!matches.length) {
+    const message = query || state.category ? '没有符合筛选条件的选题。'
+      : '这个频道暂时没有精选。';
+    cardList.append(element('p', message, 'empty'));
+  }
+}
+
+function routeHref(key, view) {
+  if (view === 'saved') return './index.html?view=saved';
+  const params = new URLSearchParams();
+  if (key !== 'ai') params.set('topic', key);
+  if (view === 'radar') params.set('view', 'radar');
+  return './index.html' + (params.size ? '?' + params : '');
+}
+
+function renderRoute() {
+  const params = new URLSearchParams(location.search);
+  const requested = params.get('topic');
+  channelId = Object.hasOwn(channels, requested) ? requested : 'ai';
+  const requestedView = params.get('view');
+  activeView = ['radar', 'saved'].includes(requestedView) ? requestedView : 'picks';
+  const viewingSaved = activeView === 'saved';
+  const channel = channels[channelId];
+  const state = preferences[channelId];
+  document.body.dataset.channel = channelId;
+  const title = viewingSaved ? '我的收藏' : channel.label;
+  document.title = title + (activeView === 'radar' ? ' · 热点雷达' : '') + ' · 每日科技溯源台';
+  byId('desk-heading').textContent = title;
+  byId('edition-summary').textContent = viewingSaved ? '把想拍的选题和待核的线索留在这里。收藏保存在当前浏览器。' : channel.summary;
+  byId('channel-views').hidden = viewingSaved;
+  const description = byId('view-description');
+  description.hidden = viewingSaved;
+  description.textContent = activeView === 'radar'
+    ? '先看中文摘要、演示入口和选题判断。即时扫描找到的新线索会在下一轮整理补上摘要。'
+    : '已核查出处，附可拍角度、素材和已知限制。';
+  for (const link of document.querySelectorAll('a[data-channel], a[data-view]')) {
+    const selected = link.dataset.channel ? !viewingSaved && link.dataset.channel === channelId : link.dataset.view === activeView;
+    link.href = routeHref(link.dataset.channel ?? channelId, link.dataset.view ?? (viewingSaved ? 'picks' : activeView));
+    if (selected) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+  byId('picks-panel').hidden = activeView !== 'picks';
+  byId('radar-panel').hidden = activeView !== 'radar';
+  byId('saved-panel').hidden = !viewingSaved;
+  dateSelect.replaceChildren(...channel.editions.map(({ date }) => new Option(formatDate(date), date)));
+  if (!channel.editions.length) dateSelect.append(new Option('暂无归档', ''));
+  dateSelect.disabled = channel.editions.length === 0;
+  dateSelect.value = state.date ?? '';
+  search.value = state.query;
+  search.placeholder = channel.placeholder;
+  search.setAttribute('aria-label', channel.placeholder);
+  if (activeView === 'picks') render();
+  updateSaved();
+  document.dispatchEvent(new CustomEvent('desknavigate', { detail: { channel: channelId, view: activeView } }));
+}
+
+for (const link of document.querySelectorAll('a[data-channel], a[data-view]')) {
+  link.addEventListener('click', (event) => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (link.getAttribute('aria-current') === 'page') return;
+    history.pushState(null, '', link.href);
+    renderRoute();
+  });
+}
+window.addEventListener('popstate', renderRoute);
+dateSelect.addEventListener('change', () => {
+  const state = preferences[channelId];
+  state.date = dateSelect.value;
+  state.category = '';
+  render();
+});
+categoryList.addEventListener('change', () => {
+  preferences[channelId].category = categoryList.value;
+  render();
+});
+search.addEventListener('input', () => {
+  preferences[channelId].query = search.value;
+  render();
+});
+savedFilter.addEventListener('change', updateSaved);
+window.addEventListener('storage', (event) => {
+  if (event.key !== null && event.key !== storageKey && event.key !== legacyStorageKey) return;
+  saved = loadBookmarks();
+  for (const button of document.querySelectorAll('[data-bookmark]')) setSaveButton(button, button.dataset.bookmark);
+  updateSaved();
+});
+const sourceSearch = byId('source-search');
+const sourceList = byId('source-list');
+const sourceFilters = byId('source-filters');
+const sourceAreas = [['', '全部'], ...Object.entries(channels).map(([key, { label }]) => [key, label])];
+let sourceArea = 'ai';
+function renderSourceFilters() {
+  buildFilters(sourceFilters, sourceAreas, sourceArea, (area) => {
+    sourceArea = area;
+    renderSourceFilters();
+    renderSources();
+  });
+}
+byId('open-sources').addEventListener('click', () => {
+  sourceArea = activeView === 'saved' ? '' : channelId;
+  sourceSearch.value = '';
+  renderSourceFilters();
+  renderSources();
+  sourceDialog.showModal();
+});
+function renderSources() {
+  const query = sourceSearch.value.trim().toLowerCase();
+  const sources = (window.SOURCES || []).filter(({ name, group, purpose, area }) =>
+    (!sourceArea || (area || 'ai') === sourceArea) &&
+    [name, group, purpose].some((value) => value.toLowerCase().includes(query))
+  );
+  byId('source-count').textContent = `${sources.length} 个入口`;
+  const groups = new Map();
+  for (const source of sources) {
+    let section = groups.get(source.group);
+    if (!section) {
+      section = element('section', '', 'source-group');
+      section.append(element('h3', source.group));
+      groups.set(source.group, section);
+    }
+    const row = element('div', '', 'feed');
+    row.append(externalLink(source.name, source.url), element('p', source.purpose));
+    section.append(row);
+  }
+  sourceList.replaceChildren(...groups.values());
+  if (!sources.length) sourceList.append(element('p', '没有符合条件的信源。', 'empty'));
+}
+sourceSearch.addEventListener('input', renderSources);
+renderRoute();

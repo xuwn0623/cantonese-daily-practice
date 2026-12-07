@@ -1,0 +1,473 @@
+window.RADAR_BRIEFS = {
+  "x.com/status/2129876283471614249": {
+    "title": "深圳华强北 12 月 13 日 AI 硬件调研招募",
+    "summary": "一则公开帖子招募参与者到华强北做 AI 硬件田野调查。",
+    "check": "可追访柜台卖什么、谁在买、退货原因是什么。当前是招募，实际观察还要等走访。",
+    "basis": "listing"
+  },
+  "github.com/matu6968/open-mt7601u-fw": {
+    "title": "联发科一款 USB 无线网卡有了开源固件",
+    "summary": "开发者公开了 MT7601U 网卡固件。Linux 驱动加载后，固件负责设备启动、数据传输和无线校准。",
+    "check": "适合手头有同款网卡的人做原版与开源版的连接对照。稳定性和兼容设备以项目实测范围为准。",
+    "basis": "source"
+  },
+  "japannews.yomiuri.co.jp/science-nature/technology/20261018-354306": {
+    "title": "日本秋田展示了一只会低吼的驱熊机器狗",
+    "summary": "秋田县立大学在 10 月展示了四足样机。机器狗用摄像头和红外传感器识别目标，再通过扬声器发出低吼。旧报道近日在 HN 重新被讨论。",
+    "check": "展会画面可用来讲原理。实际能否把熊赶回山里，要看野外测试结果。",
+    "basis": "source",
+    "source": {
+      "label": "秋田县立大学展示记录",
+      "url": "https://www.akita-pu.ac.jp/kenkyuseika/kenkyuseika2026/9543"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://www.akita-pu.ac.jp/up/images/www/kenkyuseika/kenkyuseika2026/DSC02748.JPG",
+        "source": "https://www.akita-pu.ac.jp/kenkyuseika/kenkyuseika2026/9543",
+        "label": "秋田县立大学 · 展会实拍",
+        "alt": "秋田县立大学展示披着秋田犬外装的四足机器人样机"
+      }
+    ]
+  },
+  "github.com/matu6968/open-rtl8821cu-rtw88-fw": {
+    "title": "瑞昱两款 USB 网卡的 Wi‑Fi 和蓝牙固件开源",
+    "summary": "同一位开发者为 RTL8811CU、RTL8821CU 系列提供开源固件，项目分别构建无线网络和蓝牙固件。",
+    "check": "看同型号在 Linux 下的连接和稳定性。作者台架记录覆盖的型号有限。",
+    "basis": "source"
+  },
+  "github.com/assistant-core/awesome-voice-agents": {
+    "title": "从电话助手到机器人，一份开源语音工具清单",
+    "summary": "仓库整理了语音智能体框架、模型和工具，覆盖电话机器人、ESP32 设备和机器人，还收录了越南语语音资源。",
+    "check": "适合找下一条实测素材。要拍硬件，先挑提供接线和演示的具体项目。",
+    "basis": "listing"
+  },
+  "github.com/jayavisaag/ai-rover": {
+    "title": "一台能离线运行的巡检小车",
+    "summary": "项目自述用 ESP32 做小车控制，结合视觉识别和测距建图，支持自主巡检与遥控。",
+    "check": "先找实机连续走一段路的录像，再看断网时哪些功能还工作。",
+    "basis": "listing"
+  },
+  "github.com/denizkarya1999/xagent-cv": {
+    "title": "用 Pixel 8a 手机上的摄像头做机器人视觉",
+    "summary": "项目介绍在 Pixel 8a 本地运行目标识别和小型视觉模型，支持读取实时相机和本地文件。",
+    "check": "先核对手机上是否能实时跑，再区分画面识别和机器人实际行动。",
+    "basis": "listing"
+  },
+  "github.com/gaetanoimprota/twip-embedded-mpc-esp32": {
+    "title": "两轮平衡车在 ESP32 上实时算怎么保持直立",
+    "summary": "作者简介称项目在实机上运行模型预测控制，并和另一种常见控制算法做对照。",
+    "check": "推一下车看哪种更快站稳。先找两组同条件下的视频或曲线。",
+    "basis": "listing"
+  },
+  "github.com/sergiudanstan/praline-box-cell": {
+    "title": "两台机器臂装巧克力盒的浏览器演示",
+    "summary": "项目介绍用浏览器演示两台 Epson 工业机械臂和气动装置分工，从传送、定位到压盖。",
+    "check": "可以用动画解释工厂怎么分工。这里展示的是仿真，实际产线节拍待核。",
+    "basis": "listing"
+  },
+  "github.com/kabilankb/rebot-one-compose": {
+    "title": "用浏览器操作机械臂，还能看相机画面",
+    "summary": "仓库简介介绍了 Seeed reBot B601 的部署配置，目标是在浏览器里提供远程操作和实时相机。",
+    "check": "适合找手柄操作、相机视角与夹爪动作的对应画面。训练和数据采集仍在路线图中。",
+    "basis": "listing"
+  },
+  "github.com/guma-robots/unitree-sonic-quest3-teleop": {
+    "title": "用 Quest 3 做宇树人形机器人遥操前的模拟检查",
+    "summary": "项目简介描述了 Quest 3 遥操数据模拟与运行前校验，面向 G1 EDU 和 H2‑X。",
+    "check": "有机会解释遥操数据怎么传。先分清模拟器输出和实机遥控录像。",
+    "basis": "listing"
+  },
+  "github.com/maneetchatterjee/dex5-tactile-hand": {
+    "title": "给机器人手指加虚拟触觉，看看抓取时怎么用力",
+    "summary": "仓库简介列出手指动作视频、模拟触觉和控制方案。作者说明未分发专有结构图和模型几何文件。",
+    "check": "指尖接触和动作画面最直观。先核实示例属于仿真还是实物。",
+    "basis": "listing"
+  },
+  "github.com/anandaabila/manipulator-control": {
+    "title": "一只用摄像头找物体的四轴机械臂",
+    "summary": "仓库介绍用相机和 OpenCV 定位物体，配合 ROS 2 和 STM32 控制机械臂抓取、放置。",
+    "check": "一镜看识别、一镜看抓放。先找可复现的标定和实物运行记录。",
+    "basis": "listing"
+  },
+  "github.com/matbckh22/awesome-agentic-robotics": {
+    "title": "一份机器人智能体论文和评测清单",
+    "summary": "项目汇总机器人智能体的会议、论文、评测和公开视频，也收录用代码表达控制策略的资料。",
+    "check": "适合找实机和论文原始出处。单条内容优先追到作者。",
+    "basis": "listing"
+  },
+  "github.com/hassan-hameed-786/autonomous-medical-robot-routing": {
+    "title": "医院送取机器人怎么绕路？一个路径规划练习",
+    "summary": "项目用 Python 和 Colab 比较几种搜索算法，在带障碍的图里算取件和送件路线。",
+    "check": "可以把同一张地图的路线画在一起。材料是算法练习，医院落地待核。",
+    "basis": "listing"
+  },
+  "github.com/sergiudanstan/din-panel-cell": {
+    "title": "在浏览器看机器人装配配电箱",
+    "summary": "仓库简介给出工业机械臂装配导轨器件的仿真流程，包括传送带停位、压装检查和视觉确认。",
+    "check": "适合演示一件器件从上料到装到位。实际产线运行需要另找实拍。",
+    "basis": "listing"
+  },
+  "github.com/miraenk/fmr-vantage-adapter": {
+    "title": "一个让不同机器人接入同一调度系统的开发套件",
+    "summary": "项目简介称可接入使用 ROS 2、Modbus TCP 或 REST 的机器人，再协调它们在共享空间里的路线。",
+    "check": "最值得看的是两台不同机器在狭窄路口如何让路。真实接入规模待核。",
+    "basis": "listing"
+  },
+  "github.com/hyunjoonkang/microduck-ufad-inspection": {
+    "title": "一台面向数据中心架空地板的巡检小机器人",
+    "summary": "仓库介绍用 ROS 2、导航和仿真做地板下巡检，项目还提到用彩色摄像头辅助观察。",
+    "check": "画面可以从地板上切到地板下。先确认项目有实体样机还是只跑了仿真。",
+    "basis": "listing"
+  },
+  "x.com/status/2129813875638100084": {
+    "title": "Anthropic CEO 回应外界对其 AI 监管立场的质疑",
+    "summary": "榜单转引的是外界对 Anthropic 监管立场的质疑，以及达里奥·阿莫迪的回应。",
+    "check": "值得比的是公司公开支持的规则是否同样约束自己。先找完整原话和适用条件。",
+    "basis": "listing"
+  },
+  "x.com/status/2128911006709457268": {
+    "title": "OpenAI 广告的 30 亿美元年化数字，从一天推算而来",
+    "summary": "在 Axios 峰会上，OpenAI 财务负责人 Sarah Friar 以美国网购星期一的单日广告收入折算全年，并说明稳定达到这个水平还需要时间。",
+    "check": "把大促当天的速度摊到全年，会怎样改变外界对生意的判断？可用平日、整月和大促三种口径对照。",
+    "basis": "source",
+    "source": {
+      "label": "现场访谈片段与出处",
+      "url": "https://ournews.live/sources/sarah-friar-axios-chatgpt-ads-cyber-monday"
+    }
+  },
+  "x.com/status/2129601701812592963": {
+    "title": "微软 CEO 谈 AI 的经济价值该怎么看",
+    "summary": "榜单收录了萨提亚·纳德拉关于 AI 如何产生经济效用的表态。",
+    "check": "先回原帖看他用了什么指标，再问指标对应的是实际产出、成本，还是使用量。",
+    "basis": "listing"
+  },
+  "x.com/status/2129724343496433991": {
+    "title": "美国议员质问政府是否掌握加密后门",
+    "summary": "榜单记录了美国众议员托马斯·马西在 X 上对加密安全的说法。",
+    "check": "这是议员表态。先找其引用的证据，再区分具体技术结论和政策争议。",
+    "basis": "listing"
+  },
+  "x.com/status/2129655604784275677": {
+    "title": "一则转发称奥特曼谈到了「技术奇点」",
+    "summary": "传播帖把奥特曼的表态解读为人类已进入技术快速跃迁的阶段。",
+    "check": "先回到完整发言，确认这是比喻、趋势判断还是被剪掉了条件。",
+    "basis": "listing"
+  },
+  "x.com/status/2129742690116149433": {
+    "title": "马斯克谈 AI 替代人力与比特币",
+    "summary": "榜单收录的是马斯克对 AI 替代人力、比特币影响的观点。",
+    "check": "两件事如何被他连起来，需要读原帖。单条预测不适合作为选题事实。",
+    "basis": "listing"
+  },
+  "x.com/status/2129644484980085159": {
+    "title": "奥特曼说 ChatGPT Plus 能帮用户省回订阅费",
+    "summary": "榜单记录了奥特曼对 ChatGPT Plus 使用价值的说法：订阅者可能靠它节省开支。",
+    "check": "选两种日常账单做实测，记录花了多久、实际少付多少。",
+    "basis": "listing"
+  },
+  "x.com/status/2129805681176051802": {
+    "title": "Vitalik 质疑如何定义 AI 的数学突破",
+    "summary": "榜单把这条线索概括为 Vitalik 对 AI 数学成果的讨论。",
+    "check": "先对照他的长文，区分复现已有思路、给出新算法和真正推进数学结果。",
+    "basis": "listing"
+  },
+  "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+    "title": "AI 写出来的网页，有哪些一眼看得出的毛病？",
+    "summary": "一份开发者笔记整理了大模型生成界面时的常见问题，并讨论如何规避。",
+    "check": "可选同一页面改动前后对照，具体指出哪处信息更好找。",
+    "basis": "listing"
+  },
+  "hy.tencent.ai/research/hymath?langVersion=en": {
+    "title": "腾讯混元研究如何让开源模型协助数学研究",
+    "summary": "线索指向腾讯混元研究页，主题是让开放模型成为更可靠的数学研究助手。",
+    "check": "先确认模型公开范围、评测题型和人类复核方式。研究页面标题只能说明研究方向。",
+    "basis": "listing"
+  },
+  "reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
+    "title": "媒体称美国国安局讨论限制 AI 加密研究",
+    "summary": "线索是关于美国国安局考虑限制 AI 参与部分密码学研究的报道。",
+    "check": "先找正式文件。讲清讨论中的限制会约束谁、是否影响正常研究。",
+    "basis": "listing"
+  },
+  "chetaslua.github.io/pelican-ride": {
+    "title": "用网页里的纯字符画出一只骑车的 3D 鹈鹕",
+    "summary": "开发者投稿称画面由字符组成，渲染在网页的一个预格式文本区域里。",
+    "check": "优先打开原演示录屏，拉近展示字符，再缩回去看立体运动。",
+    "basis": "listing",
+    "demo": {
+      "label": "打开作者演示",
+      "url": "https://chetaslua.github.io/pelican-ride/"
+    }
+  },
+  "x.com/status/2129709935953076495": {
+    "title": "用户称 Claude 提交问题报告也会计入用量",
+    "summary": "一条用户帖子称，Claude 为 Anthropic 整理问题报告时会消耗用户的额度。",
+    "check": "拿同一账户提交前后的用量记录对照，核清是哪种客户端、什么套餐。",
+    "basis": "listing"
+  },
+  "vectoral.com/blog/llm-honeypot-network": {
+    "title": "有人架了假的大模型服务，观察谁会来碰",
+    "summary": "线索来自一篇复盘，作者记录了运行大模型诱捕服务时观察到的访问。",
+    "check": "适合讲运营者看到了什么行为以及样本边界。用统计和来源归因支撑判断。",
+    "basis": "listing"
+  },
+  "studybolt.ai": {
+    "title": "StudyBolt 试图把 AI 学习工具放到一起",
+    "summary": "产品标题称把多种 AI 学习工具整合到同一平台。",
+    "check": "直接拿同一份讲义操作一次，看看能少切几个工具，顺便算处理一份材料的成本。",
+    "basis": "listing"
+  },
+  "vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html": {
+    "title": "Vitalik 用一个快乘法案例拆解 AI 做数学",
+    "summary": "作者以亚 n log n 乘法算法为例，讨论 AI 在数学工作里的表现。",
+    "check": "读正文追算法从哪来、AI 做了哪一步，再用动手实验或算例解释。",
+    "basis": "listing"
+  },
+  "x.com/status/2129694722918900210": {
+    "title": "有人转述美国拟限制部分 AI 密码学研究",
+    "summary": "热榜线索是对限制 AI 密码学研究的转引。",
+    "check": "可与媒体报道并看。政策讨论、正式规则和已生效措施要分别核对。",
+    "basis": "listing"
+  },
+  "opsh.dev": {
+    "title": "Opsh 把 AI 助手放进 Linux 服务器终端",
+    "summary": "作者投稿称可以通过 SSH 使用终端 AI 助手协助服务器运维。",
+    "check": "有对照价值的是从读日志到执行命令之间，哪些动作需要人确认。",
+    "basis": "listing"
+  },
+  "x.com/status/2129610622551638385": {
+    "title": "奥特曼谈 AI 开发需要哪些限制",
+    "summary": "榜单记录了奥特曼对 AI 开发边界的表态。",
+    "check": "先看他说的限制是针对算力、部署还是审批，再和公司实际倡议对照。",
+    "basis": "listing"
+  },
+  "x.com/status/2129574797591867442": {
+    "title": "一则帖子比较 SpaceX 和欧洲的算力",
+    "summary": "热榜转述了 SpaceX 与欧洲算力规模的对比说法。",
+    "check": "核对用的是峰值、投入还是实际在线规模，以及双方统计范围。",
+    "basis": "listing"
+  },
+  "github.com/remotion-dev/remotion/releases/tag/v4.0.549": {
+    "title": "Remotion 更新了双色条纹效果，也修了播放器音频问题",
+    "summary": "v4.0.549 的发布记录列出双色重复渐变、播放器音频配置调整和若干修复，包括播放恢复时可能出现的音频重叠。",
+    "check": "可以用同一段视频做旧版和新版的恢复播放对照。",
+    "basis": "source"
+  },
+  "github.com/velocityzen/plays": {
+    "title": "Plays 想让 macOS 和 Linux 的 HDR 视频播对颜色",
+    "summary": "作者称这款播放器面向 macOS 和 Linux，重点是高动态范围视频的播放表现。",
+    "check": "用同一素材、同一显示器对比暗部、高光和肤色，先核支持设备。",
+    "basis": "listing"
+  },
+  "github.com/ameencfw/noryxgui": {
+    "title": "NoryxGUI 给 OpenCode 加了轻量桌面界面",
+    "summary": "项目简介把它定位为易入门的 OpenCode 桌面客户端。",
+    "check": "录一段从选目录到改文件的完整流程，看看哪几步比终端更顺。",
+    "basis": "listing"
+  },
+  "qiyi.si": {
+    "title": "奇易把图片、PDF、音视频工具放进网页",
+    "summary": "作者投稿说文件在浏览器内处理，可以转换或编辑多种媒体，无需上传文件。",
+    "check": "用断网后是否还能处理素材验证本地能力，再看大文件性能。",
+    "basis": "listing"
+  },
+  "github.com/impizulu/rayclay": {
+    "title": "RayClay 用 C 语言做跨端应用框架",
+    "summary": "作者投稿介绍一个开源框架，目标是用 C 开发桌面端、移动端与网页应用。",
+    "check": "先找同一示例在三种平台的实际运行效果。",
+    "basis": "listing"
+  },
+  "contextwaise.com": {
+    "title": "一款开发者工具尝试降低 AI 智能体调用成本",
+    "summary": "作者投稿称其方案能降低智能体成本，并希望维持原有表现。",
+    "check": "先要任务、模型、成本口径和失败率，再判断是否真省钱。",
+    "basis": "listing"
+  },
+  "opami.ai": {
+    "title": "Opami 想让 AI 在读数据前先遮住隐私字段",
+    "summary": "投稿者称 Opami Protect 会在把内容交给其他 AI 前隐藏敏感信息。",
+    "check": "可用虚构表格试漏遮和误遮，同时核对隐藏后 AI 还能不能完成原任务。",
+    "basis": "listing"
+  },
+  "github.com/m1dwix/opencode-gamedev-studio": {
+    "title": "一键给 OpenCode 装上游戏开发工具",
+    "summary": "仓库简介列出游戏开发代理、工作技能和工具连接，覆盖 Roblox Studio、Unreal、Unity、Godot 等引擎。",
+    "check": "任选一个引擎做小关卡，核对能直接操作编辑器的步骤以及仍需人完成的部分。",
+    "basis": "listing"
+  },
+  "github.com/a220man/lumen-observatory-145": {
+    "title": "Lumen Observatory 新仓库仍在开发",
+    "summary": "仓库简介只说明项目名称和开发状态，未交代具体功能。",
+    "check": "等 README、截图或样片出现，再决定值不值得跟。",
+    "basis": "listing"
+  },
+  "plumes.dev": {
+    "title": "Plumes 同时做 AI 文本检测和改写",
+    "summary": "作者投稿介绍文本检测与改写两个功能。",
+    "check": "用自己写的中文和模型写的中文盲测，记录误报、漏报和改写后语义是否改变。",
+    "basis": "listing"
+  },
+  "github.com/bhanuj-ai/context-coherence": {
+    "title": "CO2 尝试让 AI 智能体只重算变化的部分",
+    "summary": "开发者投稿用「增量计算」描述其目标，让工作流在输入变化时复用已有结果。",
+    "check": "适合用一处输入变化做测试，对比时间、调用成本和输出一致性。",
+    "basis": "listing"
+  },
+  "bayang.adhikasp.id": {
+    "title": "Bayang 尝试让 AI 智能体在浏览器内跑完即清理",
+    "summary": "开发者将它描述为可丢弃的浏览器内智能体运行环境。",
+    "check": "用一次任务看关闭后留下什么本地数据，并核对它是否还需调用远端模型。",
+    "basis": "listing"
+  },
+  "github.com/digbijoylabs/double-charge-bench": {
+    "title": "评测智能体会不会在付款超时后重复打款",
+    "summary": "投稿称项目用支付重试场景检验智能体，关注服务端报错后会不会重复汇款。",
+    "check": "这是评测设定。拍时可用模拟交易讲清超时、重试及人工审批。",
+    "basis": "listing"
+  },
+  "github.com/seunggabi/jetbrains-agent-tabs": {
+    "title": "IDE 标签页直接告诉你哪个 AI 助手在等你",
+    "summary": "开发者做了 IntelliJ 插件，想在标签页提示正在运行或需要人回复的编程智能体。",
+    "check": "录两个助手并行时的切换过程，看是否真的少漏掉确认请求。",
+    "basis": "listing"
+  },
+  "cheyx.net?from=fable": {
+    "title": "让六个 AI 回答同一道题，再互相打分",
+    "summary": "CheyX 的投稿称产品把同一道题发给六个模型，并让模型互评。",
+    "check": "先用有标准答案的题看互评能否选对，再试一题没有标准答案的中文写作。",
+    "basis": "listing"
+  },
+  "github.com/mahmoud-k-tech/handwritten-ad-detection-ocr": {
+    "title": "从店招照片里找出并读取手写广告",
+    "summary": "项目介绍用目标检测找广告区域，再用文字识别提取手写内容。",
+    "check": "有画面就试歪斜、遮挡和反光三种情况。是否支持中文待核。",
+    "basis": "listing"
+  },
+  "github.com/szivkovicx/byte-llm": {
+    "title": "一个直接读取字节的小型实验语言模型",
+    "summary": "作者用 PyTorch 做了实验模型，跳过常见的分词步骤，直接处理字节并尝试一次预测多个字节。",
+    "check": "可以演示同一句话怎样喂给两个模型。项目自述为研究草案。",
+    "basis": "listing"
+  },
+  "x.com/status/2129860558287757683": {
+    "title": "开发者转述：统计 AI 对单元测试的贡献",
+    "summary": "榜单转引了有关统计单元测试贡献率的讨论。",
+    "check": "先确认统计的是提交、代码行、覆盖率还是发现的缺陷，几种指标讲的是不同变化。",
+    "basis": "listing"
+  },
+  "x.com/status/2129860276115952010": {
+    "title": "有人试着把 Qwen4 35B 跑在本地",
+    "summary": "热榜将一条帖子列为本地部署实测线索。",
+    "check": "先核机型、显存、量化版本和中文任务速度，再判断别人能否复现。",
+    "basis": "listing"
+  },
+  "x.com/status/2129859529278128352": {
+    "title": "有人转述 Anthropic CEO 对监管争议的回应",
+    "summary": "榜单引述达里奥·阿莫迪回应外界对规则适用是否一致的质疑。",
+    "check": "先找完整发言和所指政策，再比较国内外公司的实际义务。",
+    "basis": "listing"
+  },
+  "x.com/status/2129876269894635904": {
+    "title": "一则帖子整理了半年使用 Hermes 的体验",
+    "summary": "热榜摘要把 Hermes 长期使用体验和一次与 Grok 有关的修复列在同一条线索里。",
+    "check": "要拍就找到修复前后的具体表现，并核对使用的版本。",
+    "basis": "listing"
+  },
+  "x.com/status/2129864806299738576": {
+    "title": "一则 MiniMax「11 天翻倍」说法在传播",
+    "summary": "榜单标题只给出 11 天翻倍，暂欠可核对的指标、起止值和出处。",
+    "check": "先查究竟说的是价格、用量还是其他数字。口径齐全后再判断题材。",
+    "basis": "listing"
+  },
+  "x.com/status/2129872230679212268": {
+    "title": "开发者讨论 Multica 在团队里做什么",
+    "summary": "榜单收录了 JY Zhang 对 Multica 产品定位的解读。",
+    "check": "找产品画面，看看一个任务如何分配给人和智能体。",
+    "basis": "listing"
+  },
+  "x.com/status/2129872019135324315": {
+    "title": "热榜出现 GLM‑5.2 发布时间的说法",
+    "summary": "榜单标题提到 GLM‑5.2 和 2026 年，仍需回帖与官方公告确认它描述的是计划还是已经上线。",
+    "check": "优先看可用入口、开放用户范围和正式版本说明。",
+    "basis": "listing"
+  },
+  "x.com/status/2129878592364687754": {
+    "title": "有人分享谷歌 Antigravity 的操作教程",
+    "summary": "榜单收录了一条关于谷歌 Antigravity 的教程线索，具体演示步骤待核。",
+    "check": "对照官方功能，从教程里找一个可以用自己项目重复的步骤。",
+    "basis": "listing"
+  },
+  "x.com/status/2129859183864697304": {
+    "title": "一则转引讨论 Anthropic CEO 提出的有条件暂停 AI 开发",
+    "summary": "榜单转述称，达里奥·阿莫迪的表态涉及中国是否接受同样条件，也收录了博主的评论。",
+    "check": "先核完整上下文，看看约束的是新模型训练、部署还是另一项活动。",
+    "basis": "listing"
+  },
+  "reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07": {
+    "title": "路透把比特币跌势和市场加密安全担忧放在一起观察",
+    "summary": "报道题目提到，比特币在接近三年低点徘徊，并指出市场担心 AI 研究可能影响加密安全。",
+    "check": "看行情和报道是选题入口，若讲跌势成因，需要其他数据和受访者证据。",
+    "basis": "listing"
+  },
+  "github.com/maxingaussian/all-in-1-swarm": {
+    "title": "一个插件想在 Antigravity 里调用 12 家模型服务",
+    "summary": "投稿者称在 Antigravity 的一条命令内接入多个模型提供商。",
+    "check": "可以用同一代码任务对照模型切换、配置成本和实际支持清单。",
+    "basis": "listing"
+  },
+  "github.com/sqlitelantern29/fooocus-local-studio-ai-comfyui": {
+    "title": "面向 Windows 的 Fooocus 便携整合包",
+    "summary": "仓库自述把本地 SDXL 图像生成、界面与插件管理做成 Windows 10 和 11 的便携包。",
+    "check": "先核包的维护者和上游项目关系，再看新手装完到出第一张图要几步。",
+    "basis": "listing"
+  },
+  "github.com/estuary73/gfpgan-1-4-portable": {
+    "title": "面向 Windows 的 GFPGAN 人脸修复便携包",
+    "summary": "仓库简介提供 GFPGAN 1.4 的 Windows 桌面封装，面向本地人脸图像修复。",
+    "check": "可拿同一张旧照片对比细节是修回来的还是模型补出来的。先核包来源。",
+    "basis": "listing"
+  },
+  "github.com/ixchio/nakedeye": {
+    "title": "Nakedeye 想让 AI 浏览器只读屏幕上看得见的东西",
+    "summary": "作者称浏览器体积约 1.9 MB，定位是限制智能体只读用户能看见的页面内容。",
+    "check": "用同一网页放可见段落和隐藏字段，比较输出和实际覆盖的页面类型。",
+    "basis": "listing"
+  },
+  "github.com/lumenscarlet/vit-base-patch16-portable": {
+    "title": "把基础视觉模型封装成 Windows 便携工具",
+    "summary": "仓库简介描述了 ViT Base Patch16 的独立 Windows 运行环境及配置工具。",
+    "check": "先核封装是否提供可用模型和可信来源，再判断它比官方配置少做几步。",
+    "basis": "listing"
+  },
+  "github.com/d4n-larsson/volang": {
+    "title": "Volang 想让 AI 编写后端服务时更省力",
+    "summary": "作者投稿介绍了一门面向 AI 编写后端服务的编程语言。",
+    "check": "同一个小接口用两种工具实现，比较代码可读性、错误处理和维护成本。",
+    "basis": "listing"
+  },
+  "github.com/lockfile42/llama-cpp-cuda-portable": {
+    "title": "在 Windows 上用 NVIDIA 显卡本地跑语言模型",
+    "summary": "仓库简介称提供带 CUDA 的 llama.cpp 便携运行包和配置界面。",
+    "check": "先查封装和驱动要求，再用同一模型测安装时间、显存占用和生成速度。",
+    "basis": "listing"
+  },
+  "github.com/gaanahg-dot/trustgi": {
+    "title": "一个辅助消化道内镜图像分析的研究仓库",
+    "summary": "仓库简介提到内镜图像分析、盲区识别及专家反馈等研究模块。",
+    "check": "适合作为研究线索。要讲效果，需要看临床验证和适用范围。",
+    "basis": "listing"
+  },
+  "github.com/ishikasaxena55/learnwise-ai": {
+    "title": "LearnWise 用大模型做个性化学习辅助",
+    "summary": "仓库简介显示这是一个用 Python、Streamlit 等搭建的学习平台。",
+    "check": "同一份教材分别给零基础和进阶读者，比较给出的练习和学习路径。",
+    "basis": "listing"
+  },
+  "klaviero.com": {
+    "title": "在浏览器连 MIDI 键盘，看音符下落练钢琴",
+    "summary": "开发者投稿介绍了一个浏览器里的钢琴练习工具，用下落音符配合 MIDI 设备输入。",
+    "check": "可以拍键盘输入与屏幕反馈同步的画面，再试延迟和设备兼容性。",
+    "basis": "listing"
+  }
+};
