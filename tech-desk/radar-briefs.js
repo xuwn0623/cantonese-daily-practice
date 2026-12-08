@@ -957,5 +957,221 @@ window.RADAR_BRIEFS = {
     "summary": "作者称在特定车速和计算模型下，规划能降低晕动相关指标。",
     "check": "把路径形状和加速度曲线并排展示，作者自测不代表乘客试验。",
     "basis": "listing"
+  },
+  "carol-lyh.github.io/Jeveration": {
+    "title": "研究者用冻结的视觉语言模型生成 512 像素图像",
+    "summary": "项目标题将图像生成描述为一次决策，具体输出尺寸和生成流程需要结合作者材料看。",
+    "check": "先找同一输入的连续样图，并核对生成阶段是否真的只有一步。",
+    "basis": "listing"
+  },
+  "x.com/status/2129962053582381482": {
+    "title": "有人转引菲尔兹奖得主对 AI 独立推理的看法",
+    "summary": "榜单标题涉及 AI 是否能独立解决数学问题。",
+    "check": "找本人原话和具体例题，区分模型辅助搜寻与独立完成证明。",
+    "basis": "listing"
+  },
+  "modeloop.app": {
+    "title": "有人把类似 Simulink 的框图仿真做进浏览器",
+    "summary": "作者在 HN 投稿介绍一个网页版系统建模工具。",
+    "check": "用简单反馈系统连几个方块，看看修改参数后曲线怎样变。",
+    "basis": "listing"
+  },
+  "github.com/a220man/prism-observatory-144": {
+    "title": "Prism Observatory 新仓库仍在开发",
+    "summary": "作者简介只列出名称和开发状态。",
+    "check": "等出现具体功能或演示再判断。",
+    "basis": "listing"
+  },
+  "github.com/harvatechs/noble": {
+    "title": "Noble 尝试给安卓做一个面向 Ladybird 引擎的浏览器",
+    "summary": "投稿提到安卓、减少对谷歌组件的依赖及计划采用的引擎。",
+    "check": "先核当前可安装版本实际运行什么引擎，有没有可打开网页的构建。",
+    "basis": "listing"
+  },
+  "github.com/dhanushkumarsivaji/kerf-cli": {
+    "title": "开发者尝试给运行中的编程智能体加费用上限",
+    "summary": "帖子称工具面向 Claude Code 和 Codex，可运行时控制开支。",
+    "check": "用相同任务比较预算耗尽时是否提示、暂停及保留进度。",
+    "basis": "listing"
+  },
+  "github.com/shan3003/ellipse-study-releases": {
+    "title": "Ellipse Study 给 Zotero 用户做了个论文阅读工作区",
+    "summary": "仓库提供面向 Zotero 9 和 10 的安装、更新与反馈入口。",
+    "check": "选一篇论文录从检索到标注，核对具体兼容版本。",
+    "basis": "listing"
+  },
+  "github.com/dellarb/tiller-router": {
+    "title": "Tiller 试图让应用切换模型供应商时少改配置",
+    "summary": "作者投稿称工具在应用和模型供应商间提供路由。",
+    "check": "用同一请求比较切换前后可用的功能、数据流向与报错。",
+    "basis": "listing"
+  },
+  "clipping-ai.com": {
+    "title": "一款长视频切片工具想避免把句子剪断",
+    "summary": "开发者称产品能从长片段里生成短片并保留句子边界。",
+    "check": "挑有停顿、抢话和改口的一段，对照切片完整度。",
+    "basis": "listing"
+  },
+  "github.com/nisarg1212/stackx": {
+    "title": "StackX 想帮开发者整理多个 AI 编程工具的配置",
+    "summary": "HN 投稿称命令行工具能检查、修正和同步配置。",
+    "check": "用无密钥的示例工程看它会建议改什么，以及能否先预览。",
+    "basis": "listing"
+  },
+  "shotnamer.com": {
+    "title": "Mac 截图可以用设备端模型自动命名",
+    "summary": "开发者称 Shotnamer 调用苹果设备端模型给截图起文件名。",
+    "check": "对照连续五张中文截图，核对系统版本、支持设备和离线表现。",
+    "basis": "listing"
+  },
+  "github.com/grfdsasdvef/awesome-ai-agent-infrastructure": {
+    "title": "一份智能体基础设施和记忆压缩资料集",
+    "summary": "帖子题目指向智能体运行底座及如何处理过长上下文。",
+    "check": "先挑有代码或完整示例的资料，再决定是否实测。",
+    "basis": "listing"
+  },
+  "invntr.dev": {
+    "title": "Invntr 尝试做一个带匿名 AI 评阅的实验区",
+    "summary": "HN 投稿把它描述为基于 Rust 的隔离工程实验环境和匿名评阅工具。",
+    "check": "看看作者是否有可执行样例，以及评分能否追溯到清楚的规则。",
+    "basis": "listing"
+  },
+  "github.com/varshakannan3100-cloud/ai-lead-management-qualification-system": {
+    "title": "一个本地模型辅助销售筛选的项目原型",
+    "summary": "简介列出本地推理、固定规则评分、人工复核和工作流连接。",
+    "check": "用虚构名单比较模型和固定规则的排序，把人工复核画面拍出来。",
+    "basis": "listing"
+  },
+  "governance.bhanuj.ai": {
+    "title": "开发者展示了一个开源 AI 治理平台",
+    "summary": "投稿将项目定位为帮助团队处理 AI 治理。",
+    "check": "先核它能记录模型清单、谁审批和如何追踪变更中的哪些环节。",
+    "basis": "listing"
+  },
+  "x.com/status/2130233423671492789": {
+    "title": "有人提出用 zkTLS 给链上 AI 数据提供可验证来源",
+    "summary": "热榜把 zkTLS 和数据证据联系起来，具体应用方案与限制还要核对。",
+    "check": "用一个示例拆开数据来自哪里、数据内容由谁担保。",
+    "basis": "listing"
+  },
+  "x.com/status/2130244376970604712": {
+    "title": "赵亮分享生成 80 种均匀多面体的脚本线索",
+    "summary": "热榜称作者展示了自动生成多面体的做法。",
+    "check": "找到作者代码，看看能否生成同一个形体的不同角度和动画。",
+    "basis": "listing"
+  },
+  "x.com/status/2130236695287361556": {
+    "title": "TermiX 线索谈到争议处理中的数据隐私",
+    "summary": "榜单标题涉及发生争议后怎样核查，具体是否已落地还需要看产品文档。",
+    "check": "重点问参与方各能看到哪些数据，记录是否可审计。",
+    "basis": "listing"
+  },
+  "x.com/status/2130222117006565851": {
+    "title": "有人用 AI 制作 3D 赛车，称省去了手工建模",
+    "summary": "榜单转引一段 3D 赛车制作线索。",
+    "check": "原作者若有可玩的版本，核车辆、碰撞和赛道哪些由 AI 生成。",
+    "basis": "listing"
+  },
+  "x.com/status/2130229266923028944": {
+    "title": "有人预测 AI 情感服务可能变成大众产品",
+    "summary": "这条热榜收录的是对市场方向的判断。",
+    "check": "实际覆盖人群、复用率和用户预期需要独立数据。",
+    "basis": "listing"
+  },
+  "x.com/status/2130217450956558448": {
+    "title": "TermiX 讨论智能体自动结算的费用透明度",
+    "summary": "榜单记录平台对结算成本的说法。",
+    "check": "核账单能否看出谁调用、谁收钱、失败后如何退费。",
+    "basis": "listing"
+  },
+  "x.com/status/2130269788509536685": {
+    "title": "帖子把 AI 云开支和三星内存涨价放在一起谈",
+    "summary": "热榜给出不同指标的变化，样本和时间段待核。",
+    "check": "回公司财报或供应链报告，分别看云采购量、内存档位和合同价格。",
+    "basis": "listing"
+  },
+  "x.com/status/2130255361420779910": {
+    "title": "一份榜单显示部分 Claude 模型名次靠前",
+    "summary": "榜单线索涉及模型排名，还需原表确认具体任务和版本。",
+    "check": "用同一组中文任务还原分数，再看表现是否适合日常使用。",
+    "basis": "listing"
+  },
+  "x.com/status/2130237559058112549": {
+    "title": "博主分享在 Mac 上运行千问模型的教程",
+    "summary": "榜单记录了本地运行方法，芯片、内存和模型大小还需复核。",
+    "check": "录同一段长提示，测首字等待和实际内存占用。",
+    "basis": "listing"
+  },
+  "nltimes.nl/2026/12/07/eur15-million-us-computer-chips-stolen-schiphol-airport-truck-heist-report": {
+    "title": "荷兰媒体称阿姆斯特丹机场附近一批芯片遭窃",
+    "summary": "报道题目给出货值估算约 1500 万欧元，具体货物和警方信息待核。",
+    "check": "讲物流保障前先确定失窃和报案时间、货物口径及谁负责保管。",
+    "basis": "listing"
+  },
+  "github.com/adarsharyamaan15/autonomous-clipping-bot": {
+    "title": "一个本地优先的视频制作工作室原型",
+    "summary": "仓库介绍自动剪片、旁白和图形功能，并提到不同模型服务。",
+    "check": "从长片到短片计时，区分哪些环节在本地完成以及哪些依赖外部接口。",
+    "basis": "listing"
+  },
+  "github.com/chadsellers-24-7-365/ms-ai-ml-coursework": {
+    "title": "一份 AI 与机器学习硕士课程作品集",
+    "summary": "简介明确为学术课程材料，涵盖 2023 至 2025 年。",
+    "check": "挑有公开数据、指标和复现记录的项目再做案例。",
+    "basis": "listing"
+  },
+  "github.com/raven-vitos/edulens-ai": {
+    "title": "EduLens 用固定规则评估知识并推荐学习内容",
+    "summary": "仓库简介描述可解释的教育分析和个性化建议。",
+    "check": "换一个答题结果看推荐如何变，先核规则是否对学生可见。",
+    "basis": "listing"
+  },
+  "github.com/moeinmavini/siasatname": {
+    "title": "有人给古代政治著作做了一个问答助手",
+    "summary": "作者简介称工具基于《治国策》这部作品。",
+    "check": "用同一问题对照原文与回答，检查能否追到章节和译本。",
+    "basis": "listing"
+  },
+  "x.com/status/2130249935199297794": {
+    "title": "一则帖子称美国新增七家实体限制，涉及算力供应",
+    "summary": "榜单标题把限制消息与算力企业联系起来，涉及实体名单与影响仍要核实。",
+    "check": "以官方清单为准，分别讲交易限制、适用范围和实际交付。",
+    "basis": "listing"
+  },
+  "github.com/thetrybe-bit/mk6-robot-arm": {
+    "title": "一台 3D 打印桌面机械臂把数字模型也放进了浏览器",
+    "summary": "项目简介列出六轴机械结构、打印设计和 WebGL2 仿真。",
+    "check": "可以先录浏览器操作，再核真实样机运行的连续画面。",
+    "basis": "listing"
+  },
+  "github.com/luohaoyu07/industrial-sandbox-local-deploy": {
+    "title": "开发者记录把工业沙盘搬到自有服务器的过程",
+    "summary": "仓库说明涵盖前后台运行、验收和数据链断点。",
+    "check": "拿一条传感数据跟到页面，看问题出在采集、接口还是显示。",
+    "basis": "listing"
+  },
+  "github.com/sagileo/mobridge": {
+    "title": "MoBridge 研究怎样在不同机器人之间迁移动作",
+    "summary": "仓库题目聚焦共享潜在动作表示和跨硬件的世界模型。",
+    "check": "看同一任务在不同硬件上的演示，并确认是否需要重新训练。",
+    "basis": "listing"
+  },
+  "github.com/rdpujari/sushruta-hcc": {
+    "title": "学生团队在软件里模拟医院机器人任务",
+    "summary": "仓库说明用 ROS 2 在软件中完成挑战任务，并由程序判定是否合规。",
+    "check": "选一个配送任务录路线与裁判判分，场景为仿真项目。",
+    "basis": "listing"
+  },
+  "techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up": {
+    "title": "媒体报道英伟达与中国监管方的沟通及算力供应影响",
+    "summary": "报道将特定商业安排与中国 AI 实验室获得算力的条件联系起来。",
+    "check": "核对记者原采、企业披露和监管记录，模型进展还受人才、数据和算法影响。",
+    "basis": "listing"
+  },
+  "blog.klabbet.com/2026/12/07/local-llm-development-is-here": {
+    "title": "作者讨论本地大模型开发能走到哪一步",
+    "summary": "博客标题提出本地运行语言模型是否已能支撑日常开发，正文还需确认。",
+    "check": "用同一项工作计硬件、加载时间和结果质量，再分清在哪台设备测试。",
+    "basis": "listing"
   }
 };
