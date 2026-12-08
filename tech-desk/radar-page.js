@@ -192,6 +192,7 @@
 
   document.addEventListener('desknavigate', (event) => {
     const next = event.detail.channel;
+    if (!Object.hasOwn(scopedFeeds, next)) return;
     if (next !== channel) {
       view.value = 'all';
       channel = next;

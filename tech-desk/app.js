@@ -2,21 +2,25 @@ const byId = (id) => document.getElementById(id);
 const channels = {
   ai: {
     label: 'AI 前沿', summary: '新模型、新工具、创作演示和真实上手。', field: 'category', filter: '题材',
-    placeholder: '搜模型、工具或创作场景', includes: (item) => item.category !== '硬科技',
+    placeholder: '搜模型、工具或创作场景', includes: (item) => item.category !== '硬科技', collection: window.EDITIONS,
   },
   hardware: {
     label: '硬科技', summary: '看机器人、无人驾驶、未来座舱和新硬件走到哪一步。', field: 'topic', filter: '方向',
-    placeholder: '搜机器人、汽车或硬件', includes: (item) => item.category === '硬科技',
+    placeholder: '搜机器人、汽车或硬件', includes: (item) => item.category === '硬科技', collection: window.EDITIONS,
   },
   companies: {
     label: '公司大事', summary: '看科技公司的人事、经营和监管变化，找到值得讲的角度。', field: 'region', filter: '地区',
-    placeholder: '搜公司、人物或事件', includes: () => true,
+    placeholder: '搜公司、人物或事件', includes: () => true, collection: window.COMPANY_EDITIONS,
+  },
+  ideas: {
+    label: '观点选题', summary: '从一手材料提炼能讲清楚的主张，附开场、依据和判断边界。',
+    field: 'category', filter: '题材', placeholder: '搜问题、观点、公司或出处', includes: () => true,
+    collection: window.VIEWPOINT_EDITIONS, radar: false,
   },
 };
 
-for (const [key, channel] of Object.entries(channels)) {
-  const collection = key === 'companies' ? window.COMPANY_EDITIONS : window.EDITIONS;
-  channel.editions = (collection ?? []).map(({ date, items }) => ({ date, items: items.filter(channel.includes) }))
+for (const channel of Object.values(channels)) {
+  channel.editions = (channel.collection ?? []).map(({ date, items }) => ({ date, items: items.filter(channel.includes) }))
     .filter(({ items }) => items.length > 0).sort((left, right) => right.date.localeCompare(left.date));
 }
 
@@ -85,7 +89,14 @@ function announce(message) {
 }
 
 async function copyMaterial(item) {
-  const lines = [
+  const lines = item.claim ? [
+    item.title,
+    `观点　${item.claim}`,
+    `依据　${item.fact}`,
+    `开场与拍法　${item.angle}`,
+    `判断边界　${item.limit}`,
+    ...item.links.map(({ label, url }) => `${label} ${url}`),
+  ] : [
     item.title,
     `发生或发布 ${item.eventDate}　发现 ${item.foundDate}（北京时间）`,
     item.fact,
@@ -267,6 +278,7 @@ function buildMediaGallery(media) {
 }
 
 function buildCard(item, channel, fromSaved = false) {
+  if (channel === 'ideas') return buildViewpointCard(item, fromSaved);
   const card = element('article', '', 'card');
   const header = element('div', '', 'card-top');
   const meta = element('div', '', 'card-head');
@@ -320,6 +332,28 @@ function buildCard(item, channel, fromSaved = false) {
   return card;
 }
 
+function buildViewpointCard(item, fromSaved) {
+  const card = element('article', '', 'card viewpoint-card');
+  const header = element('div', '', 'card-top');
+  const meta = element('div', '', 'card-head');
+  if (fromSaved) meta.append(element('span', channels.ideas.label, 'bookmark-channel'));
+  meta.append(element('span', item.category, 'tag'), element('span', item.evidence, 'meta'));
+  header.append(meta, bookmarkButton(item, 'ideas'));
+
+  const fields = element('dl', '', 'viewpoint-fields');
+  for (const [label, value] of [['观点', item.claim], ['依据', item.fact], ['开场与拍法', item.angle], ['判断边界', item.limit]]) {
+    fields.append(element('dt', label), element('dd', value));
+  }
+  const actions = element('div', '', 'card-actions');
+  for (const { label, url } of item.links) actions.append(externalLink(label, url, 'action-link'));
+  const copy = element('button', '复制选题', 'quiet copy');
+  copy.type = 'button';
+  copy.addEventListener('click', () => copyMaterial(item));
+  actions.append(copy);
+  card.append(header, element('h2', item.title), fields, actions);
+  return card;
+}
+
 function buildFilters(container, labels, selected, onChange) {
   container.replaceChildren(...labels.map(([value, label]) => {
     const button = element('button', label, 'filter');
@@ -349,14 +383,13 @@ function render() {
   const query = state.query.trim().toLowerCase();
   const matches = base.filter((item) => (
     (!state.category || item[field] === state.category) &&
-    [item.title, item.category, item.fact, item.angle, item.company, item.region, item.topic, item.stage, item.analysis, item.impact, ...item.links.map(({ label }) => label)]
+    [item.title, item.category, item.claim, item.fact, item.angle, item.company, item.region, item.topic, item.stage, item.analysis, item.impact, ...item.links.map(({ label }) => label)]
       .some((value) => typeof value === 'string' && value.toLowerCase().includes(query))
   ));
   byId('count').textContent = `${matches.length} 条${channelId === 'companies' ? '事件' : '选题'}`;
   cardList.replaceChildren(...matches.map((item) => buildCard(item, channelId)));
   if (!matches.length) {
-    const message = query || state.category ? '没有符合筛选条件的选题。'
-      : '这个频道暂时没有精选。';
+    const message = query || state.category ? '没有符合筛选条件的选题。' : '这个频道暂时没有选题。';
     cardList.append(element('p', message, 'empty'));
   }
 }
@@ -365,7 +398,7 @@ function routeHref(key, view) {
   if (view === 'saved') return './index.html?view=saved';
   const params = new URLSearchParams();
   if (key !== 'ai') params.set('topic', key);
-  if (view === 'radar') params.set('view', 'radar');
+  if (view === 'radar' && channels[key].radar !== false) params.set('view', 'radar');
   return './index.html' + (params.size ? '?' + params : '');
 }
 
@@ -374,18 +407,19 @@ function renderRoute() {
   const requested = params.get('topic');
   channelId = Object.hasOwn(channels, requested) ? requested : 'ai';
   const requestedView = params.get('view');
-  activeView = ['radar', 'saved'].includes(requestedView) ? requestedView : 'picks';
-  const viewingSaved = activeView === 'saved';
   const channel = channels[channelId];
+  activeView = requestedView === 'saved' || (requestedView === 'radar' && channel.radar !== false)
+    ? requestedView : 'picks';
+  const viewingSaved = activeView === 'saved';
   const state = preferences[channelId];
   document.body.dataset.channel = channelId;
   const title = viewingSaved ? '我的收藏' : channel.label;
   document.title = title + (activeView === 'radar' ? ' · 热点雷达' : '') + ' · 每日科技溯源台';
   byId('desk-heading').textContent = title;
   byId('edition-summary').textContent = viewingSaved ? '把想拍的选题和待核的线索留在这里。收藏保存在当前浏览器。' : channel.summary;
-  byId('channel-views').hidden = viewingSaved;
+  byId('channel-views').hidden = viewingSaved || channel.radar === false;
   const description = byId('view-description');
-  description.hidden = viewingSaved;
+  description.hidden = viewingSaved || channel.radar === false;
   description.textContent = activeView === 'radar'
     ? '先看中文摘要、演示入口和选题判断。即时扫描找到的新线索会在下一轮整理补上摘要。'
     : '已核查出处，附可拍角度、素材和已知限制。';
@@ -445,7 +479,8 @@ const sourceSearch = byId('source-search');
 const sourceCreators = byId('source-creators');
 const sourceList = byId('source-list');
 const sourceFilters = byId('source-filters');
-const sourceAreas = [['', '全部'], ...Object.entries(channels).map(([key, { label }]) => [key, label])];
+const sourceAreas = [['', '全部'], ...Object.entries(channels).filter(([, channel]) => channel.radar !== false)
+  .map(([key, { label }]) => [key, label])];
 let sourceArea = 'ai';
 function renderSourceFilters() {
   buildFilters(sourceFilters, sourceAreas, sourceArea, (area) => {
@@ -455,7 +490,7 @@ function renderSourceFilters() {
   });
 }
 byId('open-sources').addEventListener('click', () => {
-  sourceArea = activeView === 'saved' ? '' : channelId;
+  sourceArea = activeView === 'saved' || channels[channelId].radar === false ? '' : channelId;
   sourceSearch.value = '';
   sourceCreators.checked = false;
   renderSourceFilters();
