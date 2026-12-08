@@ -721,5 +721,241 @@ window.RADAR_BRIEFS = {
     "summary": "榜单关注的是外界估算或报道中的收入变化。",
     "check": "核对是年度实际收入、近期收入折算全年，还是公司内部预测。",
     "basis": "listing"
+  },
+  "x.com/status/2130080183470411888": {
+    "title": "热榜转述 Claude 参与数论难题研究",
+    "summary": "帖子把某项数论进展归于 Claude，模型版本、题目及验证状态仍待核。",
+    "check": "先找作者、证明原文和同行反馈，再判断 AI 贡献在哪一步。",
+    "basis": "listing"
+  },
+  "x.com/status/2130085889732727064": {
+    "title": "有关 AI 参与椭圆曲线研究的消息继续传播",
+    "summary": "热榜摘要称有新发现，实际结论须看研究者和机构的公开材料。",
+    "check": "区分研究结果、对现有系统的影响和网络传言。",
+    "basis": "listing"
+  },
+  "ai-circular-economy.com": {
+    "title": "一张图梳理 AI 公司之间的钱和订单怎么走",
+    "summary": "页面标题将 AI 产业的循环融资关系做成图，讨论投资与算力采购的联系。",
+    "check": "挑一条边区分入股、贷款和购买服务，再对照双方公开文件。",
+    "basis": "listing"
+  },
+  "zhoujingyu.com/nedo": {
+    "title": "电脑里的衣服怎么拽才像真的？NeDO 把布料仿真做成了网页",
+    "summary": "大连理工大学与英伟达研究者的 NeDO 用学习到的迭代方法模拟布料形变，作者网页可以直接拉扯衣服或软球。今天的时间是社区收录时间。",
+    "check": "开场直接拖拽同一块布，切换迭代次数，看褶皱、接触和速度怎样变。网页需要 WebGPU，厂商数据和作者设定的场景要分别看。",
+    "basis": "source",
+    "source": {
+      "label": "原始代码与论文入口",
+      "url": "https://github.com/zhojyu/nedo"
+    },
+    "demo": {
+      "label": "试作者的交互演示",
+      "url": "https://zhoujingyu.com/nedo/"
+    }
+  },
+  "x.com/status/2130012733269475511": {
+    "title": "一则帖子称美国多名参议员收到与 Anthropic 有关的捐款",
+    "summary": "榜单给出 19 人的说法，捐助主体、日期和统计口径未核。",
+    "check": "用公开竞选申报区分个人捐助与组织捐助，政策态度要另找证据。",
+    "basis": "listing"
+  },
+  "x.com/status/2130131316016554356": {
+    "title": "有人报告压缩了 Swift 项目的代码量",
+    "summary": "热榜标题给出约 40% 至 48% 的缩减区间，缺少代码库与测量方法。",
+    "check": "先看删的是业务逻辑、生成产物还是重复代码，再对比测试覆盖和维护成本。",
+    "basis": "listing"
+  },
+  "x.com/status/2130102253901980115": {
+    "title": "有人转述 Claude 参与解决多道数学题",
+    "summary": "榜单给出九道难题的说法，题目、原答案和验证程度仍待确认。",
+    "check": "按题找原论文与复核记录，区分解答、形式化验证和新定理。",
+    "basis": "listing"
+  },
+  "mouthfle.hahamoment.dev": {
+    "title": "听 AI 念一个不存在的单词，猜它该怎么拼",
+    "summary": "作者投稿介绍一个从合成发音猜拼写的网页小游戏。",
+    "check": "录自己听到声音再提交答案的过程，看看哪些音最容易误判。",
+    "basis": "listing"
+  },
+  "github.com/kernel-hunter/vesper": {
+    "title": "Vesper 同时推出终端和桌面的开源编程助手",
+    "summary": "HN 投稿称可在命令行或桌面使用这一编程助手。",
+    "check": "同一项目走两种入口，比较任务确认和改动审阅步骤。",
+    "basis": "listing"
+  },
+  "github.com/jb41/ooz": {
+    "title": "Ooz 试着给智能体运行过程加入分支和回退",
+    "summary": "作者以容器运行与 Git 式分支作为项目比喻。",
+    "check": "先核它能分叉的是文件环境、对话状态还是工具执行记录。",
+    "basis": "listing"
+  },
+  "quantized.uk/tools/vram-calc": {
+    "title": "给本地大模型算显存的网页计算器",
+    "summary": "作者称计算器使用实测数据校准估算结果。",
+    "check": "拿同一型号显卡测长短上下文，对照估算值和实际峰值。",
+    "basis": "listing"
+  },
+  "nbtcarplay.com": {
+    "title": "作者称旧款宝马可用软件启用无线 CarPlay",
+    "summary": "HN 投稿写的是 2013 至 2016 年车型方案。",
+    "check": "先核主机版本、适配范围和实际演示，保留车辆保修及日常可用性的条件。",
+    "basis": "listing"
+  },
+  "hookandcliff.com": {
+    "title": "一个网站尝试追踪 AI 短剧哪些题材在增长",
+    "summary": "投稿称产品按周观察 AI 短剧题材趋势。",
+    "check": "查看指标落在播放、创作者数量还是互动，优先找可复核的样本。",
+    "basis": "listing"
+  },
+  "ledgerdove.pages.dev": {
+    "title": "在浏览器里记录美国个人经营报税账目",
+    "summary": "开发者介绍一款面向 Schedule C 的浏览器记账工具。",
+    "check": "可以用虚构账目看记录如何汇总，地区和税表适用范围以原说明为准。",
+    "basis": "listing"
+  },
+  "github.com/agentcapsule/agent-capsule": {
+    "title": "Agent Capsule 想把智能体上下文带到另一个工具",
+    "summary": "作者投稿称项目支持保存上下文，并在不同智能体工具间迁移。",
+    "check": "同一任务转移一次，对照有哪些文件、指令和历史被带过去。",
+    "basis": "listing"
+  },
+  "github.com/mohamid-1/growfinix-ml-internship-portfolio": {
+    "title": "一份机器学习实习的五项目作品集",
+    "summary": "仓库简介称收录五个完整数据项目。",
+    "check": "优先选有数据、指标和可重复入口的项目做案例。",
+    "basis": "listing"
+  },
+  "github.com/glzbcrt/tensor-scope": {
+    "title": "Windows 上直接查看 Safetensors 模型文件",
+    "summary": "项目简介称可在本机读取张量、数值与格式，并可导出 NumPy 数据。",
+    "check": "打开两份公开模型，展示肉眼看得见的形状和数据差别。",
+    "basis": "listing"
+  },
+  "github.com/kinjalsavaliya263/querygenie": {
+    "title": "QueryGenie 让用户用自然语言查 SQLite 数据",
+    "summary": "仓库使用 Gemini、Python 与 Streamlit 生成 SQL 查询。",
+    "check": "用虚构数据对比简单问题和带多个条件的问题，再检查生成的查询。",
+    "basis": "listing"
+  },
+  "x.com/status/2129959710019526757": {
+    "title": "热榜转引马斯克对 Grok 的评价",
+    "summary": "榜单只反映当事人或转引者对产品的表态。",
+    "check": "先明确谈的是哪个版本和任务，再用可重复用例检验。",
+    "basis": "listing"
+  },
+  "x.com/status/2130141008360779854": {
+    "title": "有人用 MiniMax 的案例讨论中国工程师的创造力",
+    "summary": "榜单收录对 MiniMax 的观点，具体产品与成果须回原帖确认。",
+    "check": "挑一个可见成果，核作者、对照物和上线范围。",
+    "basis": "listing"
+  },
+  "x.com/status/2130133265893949736": {
+    "title": "开发者分享 Gemini 在大代码库里尝试精简的经历",
+    "summary": "榜单称 Git 项目量级约百万行，只有少部分代码被识别为可优化。",
+    "check": "看看它如何决定哪些文件该保留，并核对测试和作者原始记录。",
+    "basis": "listing"
+  },
+  "x.com/status/2130135230602436904": {
+    "title": "有作者整理模型账号管理工具和 Antigravity 界面",
+    "summary": "热榜称帖子列举数款开源工具，具体仓库和权限说明待核。",
+    "check": "从权限、凭证存放和产品官方支持范围判断，避免录出账号信息。",
+    "basis": "listing"
+  },
+  "x.com/status/2130134587733160040": {
+    "title": "有人用 AI 把滑板视频做成可交互的 3D 游戏",
+    "summary": "热榜转引了名为 Video to Game 的开源线索，称演示涉及 Fable 与 Astra。",
+    "check": "找作者仓库和运行入口，对照原视频和可玩的部分，确认是否已有公开代码。",
+    "basis": "listing"
+  },
+  "x.com/status/2130143002178044154": {
+    "title": "市场讨论密码学研究会不会改变机构风险管理",
+    "summary": "榜单记录了对机构是否提前调整风险敞口的提问。",
+    "check": "把技术风险、机构公告和市场波动分开，避免从价格倒推原因。",
+    "basis": "listing"
+  },
+  "x.com/status/2130149016868466930": {
+    "title": "开发者提醒 Gemini API 的部分限流按项目计算",
+    "summary": "榜单转述开发者对限流单位的说法，具体随服务版本和额度而变。",
+    "check": "查官方配额页，做两把密钥同一项目的对照时使用低负载。",
+    "basis": "listing"
+  },
+  "x.com/status/2130140827519520850": {
+    "title": "一位用户说 Claude 对身份称呼理解有误",
+    "summary": "榜单记录一个对话称呼错误的案例。",
+    "check": "可用虚构对话复测，先看这个称呼来自历史记忆还是本轮上下文。",
+    "basis": "listing"
+  },
+  "x.com/status/2130138974832500999": {
+    "title": "开发者分享千问生图项目的部署线索",
+    "summary": "榜单转述名为 anionex 的作者分享，具体模型与入口待核。",
+    "check": "先查模型版本、显存要求和一张图从输入到输出的连续演示。",
+    "basis": "listing"
+  },
+  "blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai": {
+    "title": "开发者媒体追问 AI 是否改变了亚马逊的写作文化",
+    "summary": "文章标题把生成式 AI 和亚马逊长期使用书面材料做决策的习惯联系起来。",
+    "check": "采访读者例会前实际读什么，区分快速生成材料和决策质量。",
+    "basis": "listing"
+  },
+  "x.com/status/2129780817027379486": {
+    "title": "有人称 Anthropic 负责人调整了关于 AI 开发节奏的表述",
+    "summary": "热榜标题涉及达里奥·阿莫迪的立场变化。",
+    "check": "拿发言前后原文对照，重点看等待期、训练与部署的适用条件。",
+    "basis": "listing"
+  },
+  "github.com/r-behera/production-ai-observability-20261208": {
+    "title": "一个工具尝试把 AI 请求失败自动归类",
+    "summary": "项目简介介绍从请求追踪里发现失败类型并生成可靠性报告。",
+    "check": "选几条虚构失败链路，核对归因能否让开发者找到瓶颈。",
+    "basis": "listing"
+  },
+  "x.com/status/2130130000724869257": {
+    "title": "创作者晒出自己的 AI 订阅支出变化",
+    "summary": "榜单记录 Taresky 分享的个人费用账单变化。",
+    "check": "看他取消了什么套餐、实际使用是否下降，样本限于个人。",
+    "basis": "listing"
+  },
+  "github.com/rkparikh77/rwrl-gym": {
+    "title": "在仿真里测试传感器不准时机器人还能不能行动",
+    "summary": "项目为强化学习环境加入延迟、噪声和读数中断，目的是比较控制策略的稳健性。",
+    "check": "拿同一任务做干净和加噪两次，验证仅适用于仿真。",
+    "basis": "listing"
+  },
+  "github.com/rkparikh77/agent-runs": {
+    "title": "开发者公开 AI 智能体跑机器人仿真的一批记录",
+    "summary": "项目简介提供整理过的运行轨迹和报告，结果属于初步研究。",
+    "check": "先找一条完整回放，用同一场景对比成功与失败。",
+    "basis": "listing"
+  },
+  "github.com/rkparikh77/humanoid-zoo": {
+    "title": "一个仿真计分板比较不同人形机器人行走策略",
+    "summary": "项目在 CPU 上的 MuJoCo 环境里比较速度跟踪、抗推和能耗等指标。",
+    "check": "看同样一推不同策略如何恢复，实验范围限于模拟环境。",
+    "basis": "listing"
+  },
+  "github.com/rkparikh77/wm-bench": {
+    "title": "用真实行车日志测试世界模型能预测多远",
+    "summary": "作者介绍一个在笔记本可运行的基准，比较模型随时间的预测偏差和简单基线。",
+    "check": "把预测画面与真实日志排在一起，看第几秒开始明显偏离。",
+    "basis": "listing"
+  },
+  "github.com/rkparikh77/mujoco-agent-bench": {
+    "title": "用一套固定任务测 AI 智能体控制仿真机器人的能力",
+    "summary": "项目以可打分任务、权限分级和执行日志比较智能体表现。",
+    "check": "可以录相同初始条件下的尝试，标仿真环境和成功判据。",
+    "basis": "listing"
+  },
+  "github.com/jackfeng-code/mech-cad-skill": {
+    "title": "一个 CAD 工具想在加工前发现装配碰撞和壁厚问题",
+    "summary": "仓库说明可检查装配干涉、三维模型壁厚与可制造性，并附电路板装配示例。",
+    "check": "用同一个外壳看修改前后的干涉位置，再对照真实加工容差。",
+    "basis": "listing"
+  },
+  "github.com/victorliu0725/anti-carsickness-lattice-planner": {
+    "title": "有人用路径规划仿真测试怎样减少乘客晕车",
+    "summary": "作者称在特定车速和计算模型下，规划能降低晕动相关指标。",
+    "check": "把路径形状和加速度曲线并排展示，作者自测不代表乘客试验。",
+    "basis": "listing"
   }
 };
