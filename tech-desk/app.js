@@ -13,7 +13,7 @@ const channels = {
     placeholder: '搜公司、人物或事件', includes: () => true, collection: window.COMPANY_EDITIONS,
   },
   ideas: {
-    label: '观点选题', summary: '从一手材料提炼能讲清楚的主张，附开场、依据和判断边界。',
+    label: '观点选题', summary: '从跑出过成绩的旧视频找角度，用今天的证据重新讲。',
     field: 'category', filter: '题材', placeholder: '搜问题、观点、公司或出处', includes: () => true,
     collection: window.VIEWPOINT_EDITIONS, radar: false,
   },
@@ -43,6 +43,7 @@ let channelId = 'ai';
 let activeView = 'picks';
 const dateSelect = byId('edition');
 const search = byId('search');
+const precedentOnly = byId('precedent-only');
 const sourceDialog = byId('sources');
 const categoryList = byId('categories');
 const cardList = byId('cards');
@@ -80,6 +81,11 @@ function formatDate(date) {
   return `${year} 年 ${month} 月 ${day} 日`;
 }
 
+function precedentMeta({ platform, creator, published, observed, count, metric, duration }) {
+  const length = duration >= 60 ? `${Math.floor(duration / 60)} 分 ${duration % 60} 秒` : `${duration} 秒`;
+  return `${platform} · ${creator} · ${published} 发布 · ${length} · ${count.toLocaleString('zh-CN')} ${metric}（${observed} 核对）`;
+}
+
 function announce(message) {
   const toast = byId('toast');
   toast.textContent = message;
@@ -91,6 +97,13 @@ function announce(message) {
 async function copyMaterial(item) {
   const lines = item.claim ? [
     item.title,
+    ...(item.precedent ? [
+      `旧爆款　${item.precedent.title} · ${precedentMeta(item.precedent)}`,
+      `原视频　${item.precedent.url}`,
+      `数据出处　${item.precedent.metricsUrl}`,
+      `可借鉴　${item.precedent.pattern}`,
+      `为什么现在讲　${item.precedent.whyNow}`,
+    ] : []),
     `观点　${item.claim}`,
     `依据　${item.fact}`,
     `开场与拍法　${item.angle}`,
@@ -350,7 +363,21 @@ function buildViewpointCard(item, fromSaved) {
   copy.type = 'button';
   copy.addEventListener('click', () => copyMaterial(item));
   actions.append(copy);
-  card.append(header, element('h2', item.title), fields, actions);
+  card.append(header, element('h2', item.title));
+  if (item.precedent) {
+    const reference = item.precedent;
+    const panel = element('section', '', 'viewpoint-precedent');
+    const title = element('p', '', 'precedent-title');
+    title.append(element('strong', '旧爆款参照　'), externalLink(reference.title, reference.url));
+    const meta = element('p', precedentMeta(reference), 'meta');
+    meta.append(document.createTextNode(' · '), externalLink('数据出处', reference.metricsUrl));
+    const notes = element('dl', '', 'viewpoint-fields');
+    notes.append(element('dt', '可借鉴'), element('dd', reference.pattern),
+      element('dt', '为什么现在讲'), element('dd', reference.whyNow));
+    panel.append(title, meta, notes);
+    card.append(panel);
+  }
+  card.append(fields, actions);
   return card;
 }
 
@@ -373,6 +400,9 @@ function render() {
   const { editions, field } = channel;
   const edition = editions.find(({ date }) => date === state.date);
   const base = edition?.items ?? [];
+  const isIdeas = channelId === 'ideas';
+  byId('precedent-control').hidden = !isIdeas;
+  const onlyPrecedents = isIdeas && precedentOnly.checked;
   const categories = ['', ...new Set(base.map((item) => item[field]).filter(Boolean))];
   if (!categories.includes(state.category)) state.category = '';
   byId('topic-label').textContent = channel.filter;
@@ -383,13 +413,17 @@ function render() {
   const query = state.query.trim().toLowerCase();
   const matches = base.filter((item) => (
     (!state.category || item[field] === state.category) &&
-    [item.title, item.category, item.claim, item.fact, item.angle, item.company, item.region, item.topic, item.stage, item.analysis, item.impact, ...item.links.map(({ label }) => label)]
+    (!onlyPrecedents || item.precedent) &&
+    [item.title, item.category, item.claim, item.fact, item.angle, item.company, item.region, item.topic, item.stage, item.analysis, item.impact,
+      item.precedent?.title, item.precedent?.creator, item.precedent?.whyNow, ...item.links.map(({ label }) => label)]
       .some((value) => typeof value === 'string' && value.toLowerCase().includes(query))
   ));
-  byId('count').textContent = `${matches.length} 条${channelId === 'companies' ? '事件' : '选题'}`;
+  const totalLabel = `${matches.length} 条${channelId === 'companies' ? '事件' : '选题'}`;
+  byId('count').textContent = isIdeas && !onlyPrecedents
+    ? `${totalLabel} · ${matches.filter(({ precedent }) => precedent).length} 条有爆款参照` : totalLabel;
   cardList.replaceChildren(...matches.map((item) => buildCard(item, channelId)));
   if (!matches.length) {
-    const message = query || state.category ? '没有符合筛选条件的选题。' : '这个频道暂时没有选题。';
+    const message = query || state.category || onlyPrecedents ? '没有符合筛选条件的选题。' : '这个频道暂时没有选题。';
     cardList.append(element('p', message, 'empty'));
   }
 }
@@ -464,6 +498,7 @@ categoryList.addEventListener('change', () => {
   preferences[channelId].category = categoryList.value;
   render();
 });
+precedentOnly.addEventListener('change', render);
 search.addEventListener('input', () => {
   preferences[channelId].query = search.value;
   render();

@@ -96,6 +96,10 @@ dd a { color: var(--accent); margin-right: 9px; }
 .viewpoint-fields dt { font-weight: 700; color: var(--accent); }
 .viewpoint-fields dd:first-of-type { font-weight: 650; }
 .viewpoint-fields dd:last-of-type { color: var(--muted); }
+.viewpoint-precedent { margin-top: 12px; padding: 12px 14px; border-radius: 7px; background: #f4f7ef; overflow-wrap: anywhere; }
+.viewpoint-precedent .precedent-title { color: var(--accent); margin-bottom: 4px; }
+.viewpoint-precedent .viewpoint-fields { grid-template-columns: 7em minmax(0, 1fr); margin-top: 9px; }
+.viewpoint-precedent .viewpoint-fields dd:first-of-type { font-weight: 400; }
 .empty { border: 1px dashed #aab7a3; padding: 22px; border-radius: 8px; color: var(--muted); }
 footer { font-size: .82rem; padding: 18px 0 28px; }
 dialog { width: min(690px, calc(100% - 30px)); max-height: 82vh; border: 1px solid var(--rule); border-radius: 10px; color: var(--ink); padding: 22px; }

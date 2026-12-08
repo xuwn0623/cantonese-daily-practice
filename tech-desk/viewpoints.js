@@ -1,18 +1,22 @@
 window.VIEWPOINT_EDITIONS = [
   {
     "date": "2026-12-09",
-    "summary": "首期从公开研究、产品文档、公司披露与实机材料提炼 30 条观点。",
+    "summary": "观点选题首期 30 条，10 条补有旧视频原帖、公开热度和重讲理由。",
     "items": [
       {
         "id": "viewpoint-github-for-everyone",
         "category": "学习与生活",
         "evidence": "官方文档 · 可上手",
-        "title": "不会写代码，也该学会逛 GitHub",
+        "title": "AI 都会写代码了，普通人为什么还该学会逛 GitHub？",
         "claim": "把 GitHub 当成软件和 AI 工具的说明书、版本日志与问题记录。",
-        "fact": "GitHub 的 README 用来说明项目和用法，Releases 可以附版本说明及下载文件，Issues 用来追踪问题。",
-        "angle": "开场「你在短视频里刷到的 AI 神器，怎么知道现在真能用？」任选一个开源工具，录屏找安装说明、最新版本和一个同类问题。",
+        "fact": "GitHub 的 README、Releases 和 Issues 分别能查用法、版本和反馈。12 月 1 日正式上线的新版命令面板可快速搜索项目和问题。",
+        "angle": "开场「短视频推荐的 AI 神器，谁发布的？是新版吗？真有人跑起来了吗？」用自己找到的一个公开项目跑一遍这三问。",
         "limit": "有些项目不发安装包，Issue 和版本日期也无法单独证明安全或好用。",
         "links": [
+          {
+            "label": "GitHub 12 月 1 日更新",
+            "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/"
+          },
           {
             "label": "GitHub README 说明",
             "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
@@ -21,18 +25,36 @@ window.VIEWPOINT_EDITIONS = [
             "label": "GitHub Releases 说明",
             "url": "https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases"
           }
-        ]
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "AI能写代码，为什么普通人反而更要懂编程？",
+          "published": "2026-09-01",
+          "creator": "IT咖啡馆",
+          "count": 111351,
+          "duration": 297,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV1sWtg6yEBR/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sWtg6yEBR",
+          "pattern": "借它面向普通人的反问，从工作变化讲为什么值得懂一点技术。把技能缩到打开 GitHub 就能做的一件事。",
+          "whyNow": "12 月 1 日，GitHub 正式上线重做的命令面板，可以搜索仓库、文件和 Issues。正好重拍一版查项目的实际操作。"
+        }
       },
       {
         "id": "viewpoint-homework-without-ai",
         "category": "学习与生活",
         "evidence": "随机实验 · 高中数学",
-        "title": "AI 时代，作业做对了，可能还没学会",
+        "title": "AI 能把作业写得更好，期末把它关掉，孩子还能答出来吗？",
         "claim": "学校和家长值得多看一次关掉 AI 后的独立作答。",
-        "fact": "一项高中数学随机现场实验里，直接给答案的 AI 提高了练习表现，但撤掉工具后这组考得更差；只给教师设计提示的版本大体减轻了这个影响。",
-        "angle": "开场「这道题，你和 AI 一起做对了。明天把 AI 收走，你还会吗？」用相邻两道题对照直接要答案、只问提示和独立复述。",
+        "fact": "高中数学随机实验把有 AI 的练习与无 AI 的考试区分开。OECD 对调查的解读也强调，要观察学生怎样使用 AI；调查相关性无法回答因果。",
+        "angle": "开场先拍作业上的对勾，再拍一道同类新题。画面只对照三组：直接给答案、只给提示、关掉 AI 后自己讲步骤。",
         "limit": "实验来自一所高中的数学场景。只给提示的版本在独立考试中也没有显示明确提升。",
         "links": [
+          {
+            "label": "OECD 对学生使用 AI 的解读",
+            "url": "https://www.oecd.org/en/blogs/2026/09/pisa-findings-on-artificial-intelligence-use-reading-skills-and-learning.html"
+          },
           {
             "label": "PNAS 原始实验",
             "url": "https://doi.org/10.1073/pnas.2422633122"
@@ -41,7 +63,297 @@ window.VIEWPOINT_EDITIONS = [
             "label": "OpenAI 学习模式说明",
             "url": "https://openai.com/index/chatgpt-study-mode/"
           }
-        ]
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "AI的副作用，把学生变成末人",
+          "published": "2026-09-11",
+          "creator": "内部看美国",
+          "count": 305762,
+          "duration": 1085,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV1z1YV6REDU/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1z1YV6REDU",
+          "pattern": "原片把教育影响拉回到会不会独立思考。保留这个家长关心的矛盾，用更小的可验证画面讲清自己会做和交对作业的差别。",
+          "whyNow": "学期末，一个可做的检查是关掉工具再做一道同类题。公开研究提供了独立作答和使用方式两个维度，足以做一期题目对照。"
+        }
+      },
+      {
+        "id": "viewpoint-new-hire-coaching",
+        "category": "职场与创作",
+        "evidence": "现场研究 · 客服",
+        "title": "AI 把最简单的活做完了，新人拿什么练成老手？",
+        "claim": "把 AI 当作练习和即时反馈的工具，同时给新人处理疑难问题的机会。",
+        "fact": "客服现场研究观察到，较不熟练的客服接入 AI 后效率改善较大；斯坦福对劳动力趋势的跟踪提供了另一种观察维度。",
+        "angle": "开场给两份应聘简历和一张工单：现在人人都能用 AI 答出来。用一道疑难工单追问，公司还给新人什么练习和复核机会？",
+        "limit": "这是一家企业的客服工作，研究结果无法直接推出所有行业的培养方式。",
+        "links": [
+          {
+            "label": "斯坦福 11 月 AI 经济指标",
+            "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf"
+          },
+          {
+            "label": "NBER 原始研究",
+            "url": "https://www.nber.org/papers/w31161"
+          }
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "AI没裁掉老员工，却堵死了年轻人的路？| 2026年Anthropic AI就业报告全解读",
+          "published": "2026-03-28",
+          "creator": "复旦赵斌",
+          "count": 108502,
+          "duration": 1022,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV1zBX5BMEDL/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zBX5BMEDL",
+          "pattern": "原片从老员工和新人受到的差别切入。借它的代际比较，把问题落到企业拿掉初级任务后，怎样继续练出熟手。",
+          "whyNow": "斯坦福数字经济实验室 11 月更新了 AI 经济指标。把岗位趋势和客服新人研究并排，能把「上手更快」与「有没有实践机会」拆开。"
+        }
+      },
+      {
+        "id": "viewpoint-critical-thinking-review",
+        "category": "职场与创作",
+        "evidence": "知识工作者调查",
+        "title": "AI 可以自己每天干活后，最该学的是怎么验收",
+        "claim": "把更多精力移到找证据、处理反例和承担发布判断。",
+        "fact": "OpenAI 公布持续工作型助手 dots 的扩展安排。知识工作者研究也记录了生成式 AI 使用中核查、整合与监督等工作的变化。",
+        "angle": "开场并排放两份同样通顺的稿。一份来源标错，一份核过。现场计时生成、回查和改错，最后展示自己日更流程里哪一步值得交给 AI。",
+        "limit": "研究含自报感受。它无法直接测定长时间使用 AI 后的能力变化。",
+        "links": [
+          {
+            "label": "OpenAI 12 月 2 日产品说明",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+          },
+          {
+            "label": "微软研究院 CHI 论文",
+            "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/"
+          }
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "AI真的好用吗？影视飓风全新工作流分享！",
+          "published": "2026-04-26",
+          "creator": "影视飓风",
+          "count": 3419358,
+          "duration": 996,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV16woRBfEsH/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16woRBfEsH",
+          "pattern": "影视飓风从自己真的怎么工作讲 AI。可借它用实际流程交代技术变化的办法，换成自己的编辑流程和返工记录。",
+          "whyNow": "12 月 2 日 OpenAI 公布了持续工作的 dots 扩展安排。一段工作可以交给助手反复做时，最有意思的是谁写验收标准、谁来核错。"
+        }
+      },
+      {
+        "id": "viewpoint-waymo-safety-denominator",
+        "category": "硬科技与社会",
+        "evidence": "运营方数据 · 实际道路",
+        "title": "最早天天和你打交道的机器人，可能已经在马路上了",
+        "claim": "看无人车普及，值得盯住在哪些路上能长期运营，以及出问题时由谁处理。",
+        "fact": "百度三季报分别披露了多地的试验或运营进度，Waymo 则单列实际运行范围、里程和与人类驾驶对照的方法。",
+        "angle": "开场打开叫车地图。把深圳、迪拜、伦敦的运营和测试分别贴在地图上，再问观众「能上路」和「每天能叫到」中间差哪几步？",
+        "limit": "数据来自运营方，覆盖其实际运行条件。换城市、天气或车辆系统需要另有证据。",
+        "links": [
+          {
+            "label": "百度三季报 Apollo Go 段",
+            "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results/"
+          },
+          {
+            "label": "Waymo 安全数据与方法",
+            "url": "https://waymo.com/safety/impact/"
+          }
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "【硬核拆解】汽车人到底离我们有多远？",
+          "published": "2026-06-26",
+          "creator": "GenJi是真想教会你",
+          "count": 3024279,
+          "duration": 962,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV1vD756jE4v/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vD756jE4v",
+          "pattern": "原片把熟悉的汽车解释成有感知和执行能力的机器。借这个类比展开，换成两地真实出行服务的证据和运营边界。",
+          "whyNow": "百度三季报分列深圳无人化订单变化、迪拜商业运营和伦敦道路测试。同一个词「上路」，背后是不同阶段。"
+        }
+      },
+      {
+        "id": "viewpoint-model-card-interview",
+        "category": "职场与创作",
+        "evidence": "平台文档 · 模型评估",
+        "title": "AI 又更新了，普通人到底值不值得升级？",
+        "claim": "选工具用自己的三道题出题，模型卡用来发现需要补测的场景。",
+        "fact": "OpenAI 11 月 23 日发布了新的 GPT-6.2 聊天版本；模型卡与发布说明可以帮助明确版本和能力范围，实际好不好用还要看自己的任务。",
+        "angle": "开场「它宣传了五个进步，我只需要它干对三件事。」拿自己常用的表格、中文口播和有来源的问答，盲比手里已有版本和新版本。",
+        "limit": "把地区、账号范围、模型版本和题目记录下来。三条自用任务只适合给出个人选择。",
+        "links": [
+          {
+            "label": "GPT-6.2 11 月 23 日官方说明",
+            "url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt"
+          },
+          {
+            "label": "Hugging Face 模型卡文档",
+            "url": "https://huggingface.co/docs/hub/model-cards"
+          }
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "两分钟帮你决定使用Codex还是WorkBuddy",
+          "published": "2026-08-10",
+          "creator": "难辣挪",
+          "count": 232714,
+          "duration": 117,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV1PRuX6UEku/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PRuX6UEku",
+          "pattern": "参照这条不到两分钟的工具二选一，把开头变成一个观众现在就面对的选择，再用同一份任务当场交卷。",
+          "whyNow": "11 月 23 日有面向部分付费用户的 GPT-6.2 聊天版本更新。版本在变，用固定的任务复测能看出值不值得为自己升级。"
+        }
+      },
+      {
+        "id": "viewpoint-open-weights-ai",
+        "category": "职场与创作",
+        "evidence": "作者仓库 · 开源定义",
+        "title": "DeepSeek 把更多能力开放了，你买到的是服务，还是能带走的模型？",
+        "claim": "读模型发布时，把权重、许可、复现资料和使用成本逐项看清。",
+        "fact": "DeepSeek 的 R1 仓库公布权重和许可；11 月更新的 API 说明则提供联网搜索、文件输入和网页阅读等服务能力。这是不同的开放层级。",
+        "angle": "开场三张卡片依次出现：能联网、能下载模型、能自己修改。现场在服务文档、模型仓库和许可证上分别找证据。",
+        "limit": "不同模型、蒸馏版本和许可存在差异。评价时按具体版本和采用的定义逐项检查。",
+        "links": [
+          {
+            "label": "DeepSeek 11 月 API 更新",
+            "url": "https://api-docs.deepseek.com/updates/"
+          },
+          {
+            "label": "DeepSeek-R1 作者仓库",
+            "url": "https://github.com/deepseek-ai/DeepSeek-R1"
+          },
+          {
+            "label": "OSI 开源 AI 定义",
+            "url": "https://opensource.org/ai/open-source-ai-definition"
+          }
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "开源vs闭源",
+          "published": "2026-09-12",
+          "creator": "Byron爱睡觉",
+          "count": 1256352,
+          "duration": 61,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV1TVYU6eEQV/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1TVYU6eEQV",
+          "pattern": "原片用一分钟呈现开源与闭源的对比，能借的是把抽象词放在同一画面里对照。这次用真实发布页和许可证做三栏。",
+          "whyNow": "DeepSeek 11 月开放联网和文件读取等服务 API。把这个新入口和作者放出模型权重的旧入口并排，可以讲清楚两种「开放」的区别。"
+        }
+      },
+      {
+        "id": "viewpoint-same-ai-stories",
+        "category": "职场与创作",
+        "evidence": "随机实验 · 短故事",
+        "title": "AI 视频更容易拍顺了，为什么大家拍出来还是像同一个人？",
+        "claim": "先把自己的经历和反常观察写下来，再让 AI 帮忙扩写。",
+        "fact": "短故事写作实验里，参与者借助 AI 后个体评分可改善，但故事整体更相似。可灵新版本披露了更细的镜头控制，实际能否拉开创意差异可以另外测试。",
+        "angle": "用自己拍的同一组素材做两个 15 秒开头。一个让 AI 自己选动作，另一个加入作者在意的物件、动作和亲历。盲给三个人看，问记住了什么。",
+        "limit": "写作实验衡量的是短故事，不能直接推出视频效果。可灵开放范围和对照样本都要标清。",
+        "links": [
+          {
+            "label": "快手三季度披露可灵新能力",
+            "url": "https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-technology-announces-third-quarter-2026-unaudited/"
+          },
+          {
+            "label": "Science Advances 原文",
+            "url": "https://doi.org/10.1126/sciadv.adn5290"
+          }
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "震撼首发！！AI视频不翻车，全靠这这四步，立省99%！！",
+          "published": "2026-06-15",
+          "creator": "GenJi是真想教会你AI",
+          "count": 865116,
+          "duration": 201,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV1UEJV6KETj/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UEJV6KETj",
+          "pattern": "原片把 AI 视频的痛点变成观众能自己试的步骤。借它从具体失败画面切入的方式，用统一素材检验变化。",
+          "whyNow": "快手三季报披露了可灵 4.0 的多关键帧与参考输入，并标明 Flash 有限开放。现在可以把「画面像不像」往下追到「观众能不能看出是不同的人在讲」。"
+        }
+      },
+      {
+        "id": "viewpoint-robot-boring-work",
+        "category": "硬科技与社会",
+        "evidence": "厂商披露 · 部署进度",
+        "title": "变形机甲看着最酷，工厂最想买的动作可能最无聊",
+        "claim": "判断能不能进工厂，要看同一项任务的成功率、节拍和异常恢复。",
+        "fact": "宇树原片展示可载人的变形机甲；波士顿动力的制造任务训练中心面向具体工序和应用测试。",
+        "angle": "开场先画一台机器变形，再计时比较同一搬运动作连续完成十次。把每次失败后要人介入多久写到画面上。",
+        "limit": "机甲展示和训练中心披露分别说明项目进度。是否达到产线稳定运行，要看实际部署数据。",
+        "links": [
+          {
+            "label": "波士顿动力制造任务训练中心",
+            "url": "https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks"
+          },
+          {
+            "label": "Boston Dynamics Atlas 工业应用说明",
+            "url": "https://bostondynamics.com/blog/atlas-evolution-from-research-robot-to-industrial-humanoid/"
+          }
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "宇树发布: GD01 载人变形机甲 390万元起",
+          "published": "2026-05-12",
+          "creator": "Unitree宇树科技",
+          "count": 6852329,
+          "duration": 75,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV12M5K6wEdp/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12M5K6wEdp",
+          "pattern": "宇树原片用七十多秒展示变形这个可立即看懂的动作。借它先给看得见的画面，再用制造现场的简单重复动作做对照。",
+          "whyNow": "波士顿动力公开了面向制造任务的机器人工艺训练中心。与早前火起来的变形机甲放在一起，可以问工厂到底为哪一种表现付钱。"
+        }
+      },
+      {
+        "id": "viewpoint-private-ai-two-locations",
+        "category": "学习与生活",
+        "evidence": "官方技术文档 · 隐私",
+        "title": "本地 AI 又能跑新模型了，普通人值得加钱买硬件吗？",
+        "claim": "要等常用任务确实需要离线或较少上传、速度和质量也够用时，再把硬件成本算进去。",
+        "fact": "Ollama 12 月 4 日发布记录加入 Qwen4-35B-A3B。苹果的公开技术文档也展示了同一类产品可能在设备端和云端采用不同处理路径。",
+        "angle": "用一份自己写的带表格文档，在已有电脑本地和云端各做一次摘要。录下首个可用结果耗时、关键数字正确率和请求去了哪里。",
+        "limit": "先查模型和设备要求。一次对照仅覆盖该配置和样本，不能替代同类硬件的购买测试。",
+        "links": [
+          {
+            "label": "Ollama 12 月 4 日发布记录",
+            "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21"
+          },
+          {
+            "label": "苹果 Private Cloud Compute 技术说明",
+            "url": "https://security.apple.com/blog/private-cloud-compute/"
+          }
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "Windows 用户的本地 AI 方案！雷神水冷迷你AI工作站实测体验",
+          "published": "2026-06-03",
+          "creator": "虽然但是张黑黑",
+          "count": 124414,
+          "duration": 569,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV1e2V66gE9N/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1e2V66gE9N",
+          "pattern": "原片用具体 Windows 硬件跑本地模型。借真实设备测试的做法，问题缩到一个普通人反复处理的文档场景。",
+          "whyNow": "Ollama 12 月 4 日版本加入新的 Qwen4 模型，给本地与云端同题比较提供了一个当前样本。"
+        }
       },
       {
         "id": "viewpoint-start-a-task",
@@ -56,22 +368,6 @@ window.VIEWPOINT_EDITIONS = [
           {
             "label": "康斯坦茨大学列载的原始综述",
             "url": "https://www.socmot.uni-konstanz.de/publications/implementation-intentions-and-goal-achievement-meta-analysis-effects-and-processes"
-          }
-        ]
-      },
-      {
-        "id": "viewpoint-new-hire-coaching",
-        "category": "职场与创作",
-        "evidence": "现场研究 · 客服",
-        "title": "AI 让新人上手更快，公司还要不要培养新人？",
-        "claim": "把 AI 当作练习和即时反馈的工具，同时给新人处理疑难问题的机会。",
-        "fact": "一项针对企业客服的现场研究发现，接入 AI 后，经验较少、熟练度较低的客服获得的效率提升较大。",
-        "angle": "开场「新人第一周碰到客诉，是让 AI 直接回，还是让他学会为什么这么回？」用上手速度和独立接手复杂工单两个指标画出培训路径。",
-        "limit": "这是一家企业的客服工作，研究结果无法直接推出所有行业的培养方式。",
-        "links": [
-          {
-            "label": "NBER 原始研究",
-            "url": "https://www.nber.org/papers/w31161"
           }
         ]
       },
@@ -96,22 +392,6 @@ window.VIEWPOINT_EDITIONS = [
         ]
       },
       {
-        "id": "viewpoint-same-ai-stories",
-        "category": "职场与创作",
-        "evidence": "随机实验 · 短故事",
-        "title": "AI 让每个人更会写，为什么大家的开头反而更像？",
-        "claim": "先把自己的经历和反常观察写下来，再让 AI 帮忙扩写。",
-        "fact": "一项短故事写作实验发现，使用 AI 提示的作者个体作品评分可提高，但多篇作品之间也更相似。",
-        "angle": "开场连续播放三个差不多的 AI 开头。再用同一个科技产品对照空白提问和加入亲历、具体画面的提问。",
-        "limit": "研究任务是写短故事。科技口播的相似性需要用自己的样本检验。",
-        "links": [
-          {
-            "label": "Science Advances 原文",
-            "url": "https://doi.org/10.1126/sciadv.adn5290"
-          }
-        ]
-      },
-      {
         "id": "viewpoint-alibaba-cloud-repeat",
         "category": "公司与组织",
         "evidence": "阿里季度披露 · 2026 年 11 月",
@@ -128,22 +408,6 @@ window.VIEWPOINT_EDITIONS = [
         ]
       },
       {
-        "id": "viewpoint-waymo-safety-denominator",
-        "category": "硬科技与社会",
-        "evidence": "运营方数据 · 实际道路",
-        "title": "无人车更安全吗？先看车到底在哪些路上跑",
-        "claim": "比较无人驾驶安全，需要对齐道路、事故口径与暴露里程。",
-        "fact": "Waymo 在安全页面公开无人驾驶里程，对地面道路的事故指标使用对应的人类驾驶基准，并说明方法。",
-        "angle": "开场「一百次出事两次，和出事两次，这两句话值同样多吗？」再把地点、里程和严重程度逐格填上。",
-        "limit": "数据来自运营方，覆盖其实际运行条件。换城市、天气或车辆系统需要另有证据。",
-        "links": [
-          {
-            "label": "Waymo 安全数据与方法",
-            "url": "https://waymo.com/safety/impact/"
-          }
-        ]
-      },
-      {
         "id": "viewpoint-source-chat-check",
         "category": "学习与生活",
         "evidence": "产品文档 · 可上手",
@@ -156,22 +420,6 @@ window.VIEWPOINT_EDITIONS = [
           {
             "label": "Google Notebook 引用说明",
             "url": "https://support.google.com/gemininotebook/answer/16179559"
-          }
-        ]
-      },
-      {
-        "id": "viewpoint-critical-thinking-review",
-        "category": "职场与创作",
-        "evidence": "知识工作者调查",
-        "title": "AI 接手写初稿后，你的脑子应该花在哪儿？",
-        "claim": "把更多精力移到找证据、处理反例和承担发布判断。",
-        "fact": "一项知识工作者调查收集了使用生成式 AI 的实例，描述了核查、整合与监督等环节的变化。",
-        "angle": "开场把一篇通顺稿子划出三种颜色：数字、归因、个人判断。演示逐一找证据，把最难验的句子留到最后。",
-        "limit": "研究含自报感受。它无法直接测定长时间使用 AI 后的能力变化。",
-        "links": [
-          {
-            "label": "微软研究院 CHI 论文",
-            "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/"
           }
         ]
       },
@@ -208,42 +456,6 @@ window.VIEWPOINT_EDITIONS = [
           {
             "label": "哈佛商学院研究项目",
             "url": "https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/"
-          }
-        ]
-      },
-      {
-        "id": "viewpoint-open-weights-ai",
-        "category": "职场与创作",
-        "evidence": "作者仓库 · 开源定义",
-        "title": "AI 模型说自己开源，你实际拿到了什么？",
-        "claim": "读模型发布时，把权重、许可、复现资料和使用成本逐项看清。",
-        "fact": "DeepSeek-R1 的作者仓库列出权重和许可。开放源代码促进会的定义另外区分修改、共享与复现所需资料。",
-        "angle": "开场「能把模型下载下来，和能照原样训练出来，是两种体验。」用一张表现场勾出发布页公开了哪些东西。",
-        "limit": "不同模型、蒸馏版本和许可存在差异。评价时按具体版本和采用的定义逐项检查。",
-        "links": [
-          {
-            "label": "DeepSeek-R1 作者仓库",
-            "url": "https://github.com/deepseek-ai/DeepSeek-R1"
-          },
-          {
-            "label": "OSI 开源 AI 定义",
-            "url": "https://opensource.org/ai/open-source-ai-definition"
-          }
-        ]
-      },
-      {
-        "id": "viewpoint-model-card-interview",
-        "category": "职场与创作",
-        "evidence": "平台文档 · 模型评估",
-        "title": "模型排行榜第一，为什么还得先看说明书？",
-        "claim": "选工具用自己的三道题出题，模型卡用来发现需要补测的场景。",
-        "fact": "Hugging Face 模型卡文档鼓励交代预期用途、局限、训练及评估信息。",
-        "angle": "开场给同一个模型出三道普通人会遇到的题：表格、中文口语和含陷阱的资料核对。先比答错在哪，再看跑分。",
-        "limit": "模型卡由各发布者维护，完整度各不相同。三道样题只能帮助初筛。",
-        "links": [
-          {
-            "label": "Hugging Face 模型卡文档",
-            "url": "https://huggingface.co/docs/hub/model-cards"
           }
         ]
       },
@@ -376,22 +588,6 @@ window.VIEWPOINT_EDITIONS = [
         ]
       },
       {
-        "id": "viewpoint-robot-boring-work",
-        "category": "硬科技与社会",
-        "evidence": "厂商披露 · 部署进度",
-        "title": "看人形机器人，为什么该盯它重复做一小时？",
-        "claim": "判断能不能进工厂，要看同一项任务的成功率、节拍和异常恢复。",
-        "fact": "Boston Dynamics 介绍了 Atlas 从研发到工业应用的路线，涉及重复搬运等实际工作。",
-        "angle": "开场一个动作放一次，再把同动作平铺十格。追问第九次做砸了要谁来恢复，工序有没有因此停下来。",
-        "limit": "厂商展示和拟部署场景不能证明现有工厂已经稳定跑了同样时长。",
-        "links": [
-          {
-            "label": "Boston Dynamics Atlas 工业应用说明",
-            "url": "https://bostondynamics.com/blog/atlas-evolution-from-research-robot-to-industrial-humanoid/"
-          }
-        ]
-      },
-      {
         "id": "viewpoint-tasks-versus-jobs",
         "category": "公司与组织",
         "evidence": "研究机构数据 · 就业",
@@ -472,22 +668,6 @@ window.VIEWPOINT_EDITIONS = [
           {
             "label": "Google Cloud AP2 原始提案",
             "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol"
-          }
-        ]
-      },
-      {
-        "id": "viewpoint-private-ai-two-locations",
-        "category": "学习与生活",
-        "evidence": "官方技术文档 · 隐私",
-        "title": "手机上的 AI，到底是在手机算，还是在云上算？",
-        "claim": "遇到涉及个人文档的功能，先查这个请求的处理位置和数据规则。",
-        "fact": "苹果解释了设备端处理和将部分请求送往 Private Cloud Compute 的设计，并公开相关安全说明。",
-        "angle": "开场拿一份虚构家庭账单，画出文件留在手机与请求发往服务器两条路径。带观众点开手机功能的隐私说明。",
-        "limit": "以具体功能、版本和地区的说明为准。设备端与厂商云端是不同路径。",
-        "links": [
-          {
-            "label": "苹果 Private Cloud Compute 技术说明",
-            "url": "https://security.apple.com/blog/private-cloud-compute/"
           }
         ]
       },
