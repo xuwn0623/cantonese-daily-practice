@@ -442,6 +442,7 @@ window.addEventListener('storage', (event) => {
   updateSaved();
 });
 const sourceSearch = byId('source-search');
+const sourceCreators = byId('source-creators');
 const sourceList = byId('source-list');
 const sourceFilters = byId('source-filters');
 const sourceAreas = [['', '全部'], ...Object.entries(channels).map(([key, { label }]) => [key, label])];
@@ -456,17 +457,20 @@ function renderSourceFilters() {
 byId('open-sources').addEventListener('click', () => {
   sourceArea = activeView === 'saved' ? '' : channelId;
   sourceSearch.value = '';
+  sourceCreators.checked = false;
   renderSourceFilters();
   renderSources();
   sourceDialog.showModal();
 });
 function renderSources() {
   const query = sourceSearch.value.trim().toLowerCase();
-  const sources = (window.SOURCES || []).filter(({ name, group, purpose, area }) =>
+  const sources = (window.SOURCES || []).filter(({ name, group, purpose, area, kind, aliases = [] }) =>
     (!sourceArea || (area || 'ai') === sourceArea) &&
-    [name, group, purpose].some((value) => value.toLowerCase().includes(query))
+    (!sourceCreators.checked || kind === 'creator') &&
+    [name, group, purpose, ...aliases].some((value) => value.toLowerCase().includes(query))
   );
-  byId('source-count').textContent = `${sources.length} 个入口`;
+  const references = sources.filter((source) => source.watch === 'reference').length;
+  byId('source-count').textContent = `${sources.length - references} 个信源` + (references ? ` · ${references} 份参考资料` : '');
   const groups = new Map();
   for (const source of sources) {
     let section = groups.get(source.group);
@@ -476,11 +480,19 @@ function renderSources() {
       groups.set(source.group, section);
     }
     const row = element('div', '', 'feed');
-    row.append(externalLink(source.name, source.url), element('p', source.purpose));
+    const mode = source.feed || source.watch === 'automatic' ? '自动订阅' :
+      source.watch === 'priority' ? '每轮核查' : source.watch === 'reference' ? '溯源资料' : '轮查';
+    row.append(externalLink(source.name, source.url), element('span', mode, 'source-mode'), element('p', source.purpose));
+    if (source.links?.length) {
+      const links = element('div', '', 'source-links');
+      for (const { label, url } of source.links) links.append(externalLink(label, url));
+      row.append(links);
+    }
     section.append(row);
   }
   sourceList.replaceChildren(...groups.values());
   if (!sources.length) sourceList.append(element('p', '没有符合条件的信源。', 'empty'));
 }
 sourceSearch.addEventListener('input', renderSources);
+sourceCreators.addEventListener('change', renderSources);
 renderRoute();
