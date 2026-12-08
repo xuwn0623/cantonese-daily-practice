@@ -1,5 +1,131 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-08",
+    "summary": "从 45 秒 AI 样片、中文字幕和科研产出三个场景看 AI 能做什么，再跟进 Tensor 量产车下线。",
+    "items": [
+      {
+        "id": "alibaba-happywan-45s",
+        "category": "创意演示",
+        "evidence": "阿里云上架记录 · 平台发布 · 作者样片",
+        "eventDate": "2026-12-07 上架",
+        "title": "AI 一口气能生成 45 秒，人物能撑过几次切镜？",
+        "fact": "阿里云百炼上架 HappyWan。官方文档列出文生、图生、参考素材生成及延长，最长 45 秒，最高支持 1080P。fal 同日开放调用，其发布稿列出的端点最高为 720p。",
+        "angle": "用同一张人物参考图分别生成 15 秒和 45 秒，分段暂停，盯衣服、道具和切镜后的脸。把成片长度和真正能剪进视频的秒数都记下来。",
+        "limit": "分辨率、功能和费用随服务端点变化。公开样片展示效果上限，不能说明一次生成的成功率。",
+        "heat": "官方上架与接入方发布已核对。未取得同一作品两次互动记录。",
+        "links": [
+          {
+            "label": "阿里云上架记录",
+            "url": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models?cb=3"
+          },
+          {
+            "label": "fal 接入公告",
+            "url": "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html"
+          },
+          {
+            "label": "看创作者样片与对照",
+            "url": "https://www.youtube.com/watch?v=B2e6hsOx9Yc"
+          }
+        ],
+        "foundDate": "2026-12-08"
+      },
+      {
+        "id": "anthropic-social-science-coding-rct",
+        "category": "前沿观察",
+        "evidence": "研究团队公告 · 随机试验工作论文",
+        "eventDate": "2026-12-07 发布",
+        "title": "AI 让学者多开了 14% 的课题，论文进度呢？",
+        "fact": "一项针对北美社会科学研究者的随机试验给其中 400 人提供 Claude Code 使用权限。六个月后，获得权限的一组启动的实证课题比对照组多约 14%，论文提交或公开发布的差异未达统计显著。",
+        "angle": "用两列进度条，一列是立项，一列是论文提交。用同一项工作分别算开始速度和最后交付，追问数据获取、协作与审稿哪些环节还会卡住。",
+        "limit": "课题数据来自参与者报告，研究仅观察六个月，不能推断长期效果。Anthropic 提供账户和资源，也有研究人员参与署名。",
+        "heat": "依据研究原文和预注册结果，无两次传播快照。",
+        "links": [
+          {
+            "label": "研究团队解读",
+            "url": "https://www.anthropic.com/research/social-science-rct"
+          },
+          {
+            "label": "原始工作论文",
+            "url": "https://www.anthropic.com/research/working-papers/2026-03"
+          }
+        ],
+        "foundDate": "2026-12-08",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://assets.claude.com/64b27b2087a485a0ef54655ff12224c0a5d83c5e.png?fit=max&fm=webp&q=70&w=2560",
+            "source": "https://www.anthropic.com/research/social-science-rct",
+            "label": "试验图 5 · 研究团队",
+            "alt": "试验组启动新课题的估计差异为正，论文提交和公开发布的估计区间跨过零"
+          }
+        ]
+      },
+      {
+        "id": "cohere-transcribe-2-mandarin",
+        "category": "工作实测",
+        "evidence": "Cohere 公告 · 开放权重 · 演示",
+        "eventDate": "2026-12-07 发布",
+        "title": "同一句中文夹几个英文词，转录还对得上口型吗？",
+        "fact": "Cohere 发布 Transcribe 2 和较小的 Nano 版本，开放模型权重。模型卡列出普通话在内的 14 种语言，并支持逐词时间戳、保留口头停顿词或输出整理稿。",
+        "angle": "录一句中英夹杂、再自我改口的口播。同一音频分别跑两个版本，把漏词和字幕时间偏差标在时间线上。",
+        "limit": "已核对语言清单和可访问的官方演示。粤语未列在公开训练语言清单中，本轮没有实测粤语或厂商跑分。",
+        "heat": "官方模型与演示均已列出，无两次互动快照。",
+        "links": [
+          {
+            "label": "Cohere 官方发布",
+            "url": "https://cohere.com/blog/transcribe-2"
+          },
+          {
+            "label": "原始模型卡",
+            "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+          },
+          {
+            "label": "打开作者演示",
+            "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
+          }
+        ],
+        "foundDate": "2026-12-08"
+      },
+      {
+        "id": "tensor-robocar-vinfast-sop-2026-12",
+        "category": "硬科技",
+        "topic": "无人驾驶",
+        "stage": "首批量产车下线 · 交付待确认",
+        "evidence": "Tensor 联合产线材料 · 下线现场图",
+        "eventDate": "2026-11-28 下线，2026-12-07 公布",
+        "title": "方向盘能收起来的 Tensor，首批量产车下线了",
+        "fact": "Tensor 宣布首批 Robocar 在越南海防 VinFast 工厂下线。按厂商设计，获批的 L4 区域里可收起方向盘和踏板，在区域外由人驾驶或使用 L2 辅助。",
+        "angle": "用工厂照开场，再画获批区内外两段路线。观众坐在车里时，什么时候可以不管方向盘，什么时候得重新担任司机？",
+        "limit": "厂商预计 2027 年初先在阿联酋交付，运营仍依赖各地审批。厂商所称逾 8,000 辆包含预订与意向书，实际交付量未披露。",
+        "heat": "一手公告及产线画面已确认，无两次互动快照。",
+        "links": [
+          {
+            "label": "Tensor 原始公告",
+            "url": "https://www.tensor.auto/press/tensor-robocar-sop"
+          },
+          {
+            "label": "产线现场照片及厂方说明",
+            "url": "https://www.tensor.auto/blog-events/tensor-robocar-sop"
+          },
+          {
+            "label": "核对交付与意向口径",
+            "url": "https://servospace.io/news/tensor-robocar-start-of-production-vinfast-8000-reservations"
+          }
+        ],
+        "foundDate": "2026-12-08",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://cdn.prod.website-files.com/687da7157e1edd9508fd17e1/6b16e36849589190f8e07712_Tensor_SOP_group.jpg",
+            "source": "https://www.tensor.auto/press/tensor-robocar-sop",
+            "label": "量产下线现场 · Tensor",
+            "alt": "Tensor 和 VinFast 的团队在 Robocar 量产下线现场合影"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "summary": "看 AI 像素角色怎么从一张图变成游戏动作，也看看机器狗进冰川、无人出租车和能收起方向盘的概念座舱。",
     "items": [
@@ -312,13 +438,31 @@ window.EDITIONS = [
         "limit": "作者样片做过动效和背景手调。Sulat 在一台 4 vCPU 机器上的单次完整渲染用了 30 分 41 秒。8 秒指目标片长。",
         "heat": "可核到作者发布和一篇独立复现，尚缺传播增速记录。",
         "media": [
-          {"kind": "video", "url": "https://raw.githubusercontent.com/willdphan/willphan-skills/refs/heads/main/media/analog-chat-panel.mp4", "source": "https://github.com/willdphan/willphan-skills/blob/main/media/analog-chat-panel.mp4", "label": "作者样片 · Will Phan", "alt": "聊天界面从线框绘制过渡到玻璃质感的成品界面"}
+          {
+            "kind": "video",
+            "url": "https://raw.githubusercontent.com/willdphan/willphan-skills/refs/heads/main/media/analog-chat-panel.mp4",
+            "source": "https://github.com/willdphan/willphan-skills/blob/main/media/analog-chat-panel.mp4",
+            "label": "作者样片 · Will Phan",
+            "alt": "聊天界面从线框绘制过渡到玻璃质感的成品界面"
+          }
         ],
         "links": [
-          {"label": "看作者样片", "url": "https://github.com/willdphan/willphan-skills/blob/main/media/analog-chat-panel.mp4"},
-          {"label": "看独立复现", "url": "https://news.sulat.com/2026/12/04/ui-wireframe-reveal/"},
-          {"label": "作者原帖", "url": "https://x.com/willdphan/status/2128564598034825353"},
-          {"label": "作者项目", "url": "https://github.com/willdphan/willphan-skills"}
+          {
+            "label": "看作者样片",
+            "url": "https://github.com/willdphan/willphan-skills/blob/main/media/analog-chat-panel.mp4"
+          },
+          {
+            "label": "看独立复现",
+            "url": "https://news.sulat.com/2026/12/04/ui-wireframe-reveal/"
+          },
+          {
+            "label": "作者原帖",
+            "url": "https://x.com/willdphan/status/2128564598034825353"
+          },
+          {
+            "label": "作者项目",
+            "url": "https://github.com/willdphan/willphan-skills"
+          }
         ]
       },
       {
@@ -333,13 +477,31 @@ window.EDITIONS = [
         "limit": "官方称先向美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾的 18 岁以上用户推出。其他地区为候补，本工作台未实测账号访问条件。",
         "heat": "12 月 6 日检索时，YouTube 官方样片索引显示约 7.2 万观看。这是单次快照，暂无增速。",
         "media": [
-          {"kind": "image", "url": "https://i.ytimg.com/vi/3Jp1vckrxhs/hqdefault.jpg", "source": "https://www.youtube.com/watch?v=3Jp1vckrxhs", "label": "官方演示封面 · Google Labs", "alt": "Google Labs Pillowfort 产品演示的封面"}
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/3Jp1vckrxhs/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=3Jp1vckrxhs",
+            "label": "官方演示封面 · Google Labs",
+            "alt": "Google Labs Pillowfort 产品演示的封面"
+          }
         ],
         "links": [
-          {"label": "Google Labs 发布原文", "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"},
-          {"label": "看官方样片", "url": "https://www.youtube.com/watch?v=3Jp1vckrxhs"},
-          {"label": "看官方展厅", "url": "https://labs.google.com/pillowfort/about"},
-          {"label": "看第三方做成 3D 游戏的试用记录", "url": "https://pro.alcuesto.jp/blog/google-pillowfort-gokimakuru"}
+          {
+            "label": "Google Labs 发布原文",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+          },
+          {
+            "label": "看官方样片",
+            "url": "https://www.youtube.com/watch?v=3Jp1vckrxhs"
+          },
+          {
+            "label": "看官方展厅",
+            "url": "https://labs.google.com/pillowfort/about"
+          },
+          {
+            "label": "看第三方做成 3D 游戏的试用记录",
+            "url": "https://pro.alcuesto.jp/blog/google-pillowfort-gokimakuru"
+          }
         ]
       },
       {
@@ -354,12 +516,27 @@ window.EDITIONS = [
         "limit": "厂商说明预览版质量和稳定性会波动。中文样片来自开发团队，公开实聊入口本轮未操作。",
         "heat": "记录到官方发布和样片，尚无平台增速依据。",
         "media": [
-          {"kind": "video", "url": "https://www.higurashi.ai/haru122b/zh-hotpot.mp4", "source": "https://www.higurashi.ai/haru122b/#demos", "label": "中文对话样片 · higurashi", "alt": "Haru 用中文和用户商量周末去吃火锅"}
+          {
+            "kind": "video",
+            "url": "https://www.higurashi.ai/haru122b/zh-hotpot.mp4",
+            "source": "https://www.higurashi.ai/haru122b/#demos",
+            "label": "中文对话样片 · higurashi",
+            "alt": "Haru 用中文和用户商量周末去吃火锅"
+          }
         ],
         "links": [
-          {"label": "官方发布与中文样片", "url": "https://www.higurashi.ai/haru122b/"},
-          {"label": "官方网页实聊入口", "url": "https://haru.higurashi.ai/"},
-          {"label": "开发者版本记录", "url": "https://github.com/higurashi-ai/haru"}
+          {
+            "label": "官方发布与中文样片",
+            "url": "https://www.higurashi.ai/haru122b/"
+          },
+          {
+            "label": "官方网页实聊入口",
+            "url": "https://haru.higurashi.ai/"
+          },
+          {
+            "label": "开发者版本记录",
+            "url": "https://github.com/higurashi-ai/haru"
+          }
         ]
       },
       {
@@ -374,12 +551,30 @@ window.EDITIONS = [
         "limit": "样张来自厂商。原文提及约 3 秒对应 1 MP 生成，不能直接套到你这次图片编辑的端到端耗时。",
         "heat": "已找到官方示例，尚无可用的互动增量。",
         "media": [
-          {"kind": "image", "url": "https://bfl.ai/_next/image?q=75&url=%2Fblog%2Fflux-3-1%2Fmask-seat-in.webp&w=828", "source": "https://bfl.ai/blog/flux-3-1", "label": "输入图 · Black Forest Labs", "alt": "一排排同色的蓝椅子"},
-          {"kind": "image", "url": "https://bfl.ai/_next/image?q=75&url=%2Fblog%2Fflux-3-1%2Fmask-seat-out.webp&w=828", "source": "https://bfl.ai/blog/flux-3-1", "label": "编辑结果 · Black Forest Labs", "alt": "同一排蓝椅子中的一把被改成明黄色"}
+          {
+            "kind": "image",
+            "url": "https://bfl.ai/_next/image?q=75&url=%2Fblog%2Fflux-3-1%2Fmask-seat-in.webp&w=828",
+            "source": "https://bfl.ai/blog/flux-3-1",
+            "label": "输入图 · Black Forest Labs",
+            "alt": "一排排同色的蓝椅子"
+          },
+          {
+            "kind": "image",
+            "url": "https://bfl.ai/_next/image?q=75&url=%2Fblog%2Fflux-3-1%2Fmask-seat-out.webp&w=828",
+            "source": "https://bfl.ai/blog/flux-3-1",
+            "label": "编辑结果 · Black Forest Labs",
+            "alt": "同一排蓝椅子中的一把被改成明黄色"
+          }
         ],
         "links": [
-          {"label": "厂商原文与蒙版样张", "url": "https://bfl.ai/blog/flux-3-1"},
-          {"label": "官方 Image Studio 入口", "url": "https://flux-tools.bfl.ai/image-studio"}
+          {
+            "label": "厂商原文与蒙版样张",
+            "url": "https://bfl.ai/blog/flux-3-1"
+          },
+          {
+            "label": "官方 Image Studio 入口",
+            "url": "https://flux-tools.bfl.ai/image-studio"
+          }
         ]
       },
       {
@@ -394,12 +589,27 @@ window.EDITIONS = [
         "limit": "这是 12 月的演示更新。产品页面将首次公告标为 5 月 21 日。公开预览需要 GitHub 登录，演示里的图表功能用到了插件。",
         "heat": "一段制作者演示，可做复测。暂未记录社区互动增量。",
         "media": [
-          {"kind": "image", "url": "https://i.ytimg.com/vi/K3cf-0cBg9A/hqdefault.jpg", "source": "https://www.youtube.com/watch?v=K3cf-0cBg9A", "label": "操作实录封面 · Simon Willison", "alt": "Datasette Agent 操作实录的封面"}
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/K3cf-0cBg9A/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=K3cf-0cBg9A",
+            "label": "操作实录封面 · Simon Willison",
+            "alt": "Datasette Agent 操作实录的封面"
+          }
         ],
         "links": [
-          {"label": "作者当天记录", "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"},
-          {"label": "看操作实录", "url": "https://www.youtube.com/watch?v=K3cf-0cBg9A"},
-          {"label": "项目与在线预览入口", "url": "https://agent.datasette.io/"}
+          {
+            "label": "作者当天记录",
+            "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+          },
+          {
+            "label": "看操作实录",
+            "url": "https://www.youtube.com/watch?v=K3cf-0cBg9A"
+          },
+          {
+            "label": "项目与在线预览入口",
+            "url": "https://agent.datasette.io/"
+          }
         ]
       },
       {
@@ -414,11 +624,23 @@ window.EDITIONS = [
         "limit": "这是艺术装置提出的问题。展方介绍不能直接用来判断某款业务天气模型的准确率。图表如为自制示意，画面上标明。",
         "heat": "展方与合作方各有公开说明。未取得社交热度数据。",
         "media": [
-          {"kind": "image", "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_Lucia_Slide1_Artwork_Mean_Pro.width-1200.format-webp.webp", "source": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/", "label": "展览画面 · Lucia Rebolino", "alt": "《Mean Prognosticator》里的卫星图像风格云团与气候数据"}
+          {
+            "kind": "image",
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/02_Lucia_Slide1_Artwork_Mean_Pro.width-1200.format-webp.webp",
+            "source": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+            "label": "展览画面 · Lucia Rebolino",
+            "alt": "《Mean Prognosticator》里的卫星图像风格云团与气候数据"
+          }
         ],
         "links": [
-          {"label": "展方原文", "url": "https://www.dataland.art/blog/announcing-plus-ultra-datalands-ai-artist-residency-exhibition"},
-          {"label": "看合作方发布的作品画面", "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/"}
+          {
+            "label": "展方原文",
+            "url": "https://www.dataland.art/blog/announcing-plus-ultra-datalands-ai-artist-residency-exhibition"
+          },
+          {
+            "label": "看合作方发布的作品画面",
+            "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/"
+          }
         ]
       }
     ]

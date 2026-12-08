@@ -469,5 +469,257 @@ window.RADAR_BRIEFS = {
     "summary": "开发者投稿介绍了一个浏览器里的钢琴练习工具，用下落音符配合 MIDI 设备输入。",
     "check": "可以拍键盘输入与屏幕反馈同步的画面，再试延迟和设备兼容性。",
     "basis": "listing"
+  },
+  "x.com/status/2129943414489686409": {
+    "title": "AI 创业者 Nathan Lands 转向美国政府工作",
+    "summary": "热榜收录了 Nathan Lands 职业去向的说法。",
+    "check": "先查本人公告和所任职位，区分任命、顾问关系和个别项目合作。",
+    "basis": "listing"
+  },
+  "x.com/status/2129950623114129728": {
+    "title": "X 上有人质疑 AI 实验室披露密码学研究的方式",
+    "summary": "热榜转述一位发帖者对披露时机和沟通方式的质疑。",
+    "check": "可用厂商原声明对照，区分研究结果、已知影响和建议措施。",
+    "basis": "listing"
+  },
+  "x.com/status/2129955245694365777": {
+    "title": "热榜称 Meta 发布名为 Muse Charm 的 AI 设备",
+    "summary": "榜单摘要提到 Meta 和 Muse Charm，暂未核实发售与可用地区。",
+    "check": "先找官方产品页、实际佩戴画面和开售日期。",
+    "basis": "listing"
+  },
+  "x.com/status/2129908027738251270": {
+    "title": "ChatGPT 广告的 30 亿美元年化数字来自大促单日",
+    "summary": "Axios 峰会上的转引指向财务负责人 Sarah Friar 对单日广告收入的年化换算。",
+    "check": "看大促日、整月和全年实际收入会给出怎样不同的结论。",
+    "basis": "listing"
+  },
+  "wasmdroid.dev": {
+    "title": "有人把 Android 17 放进浏览器标签页运行",
+    "summary": "HN 投稿称，该项目把 Linux 移植到 WebAssembly，在浏览器里跑 Android 17。",
+    "check": "实际打开演示，看从启动到点开应用需要多长时间，哪些硬件能力缺失。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50796504": {
+    "title": "HN 用户讨论会用 AI 算不算一项能积累的技能",
+    "summary": "开发者论坛发起了关于 AI 使用能力的讨论。",
+    "check": "拿同一项任务比较审题、查证和交付三个环节，避免把论坛意见当调查结果。",
+    "basis": "listing"
+  },
+  "arxiv.org/abs/2612.07426": {
+    "title": "新论文研究住宅代理背后的网络基础设施",
+    "summary": "论文标题指向住宅代理中不易被看见的网络转发结构。",
+    "check": "可从用户为何需要关心联网设备和流量归属讲起，先核论文样本。",
+    "basis": "listing"
+  },
+  "thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology": {
+    "title": "有报道称纽约市公立学校关闭了谷歌搜索的一些 AI 功能",
+    "summary": "媒体标题称校方调整了搜索中 AI 功能的可用设置。",
+    "check": "先核关闭的是搜索功能还是课堂工具、哪些学生受影响，再看误答由谁纠正。",
+    "basis": "listing"
+  },
+  "youtube.com/watch?v=DZTgLBZ9Zuc": {
+    "title": "社区转发了名为《NAZA》的完整纪录片",
+    "summary": "HN 分享的是视频链接，标题仅能确认片名。",
+    "check": "先看影片简介和出品人，核实是否有可用于科技选题的内容。",
+    "basis": "listing"
+  },
+  "x.com/status/2129814834409594952": {
+    "title": "开发者 Alexey Fateev 对 Anthropic 提出质疑",
+    "summary": "热榜转引了开发者对 Anthropic 的批评。",
+    "check": "找到完整发言并核对批评所指事件。",
+    "basis": "listing"
+  },
+  "x.com/status/2129760529937846775": {
+    "title": "有人担心 SAFE AI 法案影响开源",
+    "summary": "榜单收录的帖子讨论某 AI 法案可能给开源开发者增加义务。",
+    "check": "对照法案原文，核适用门槛和开源豁免。",
+    "basis": "listing"
+  },
+  "x.com/status/2130085902051672213": {
+    "title": "热榜出现 AI 发现椭圆曲线密码学弱点的说法",
+    "summary": "榜单标题指向尚需核对范围的密码学研究。",
+    "check": "先找研究机构公告，分清实验结果和实际系统风险。",
+    "basis": "listing"
+  },
+  "oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs": {
+    "title": "作者讨论美国国安机构如何与 AI 实验室沟通",
+    "summary": "博客题目聚焦监管机构与实验室近期的沟通。",
+    "check": "查文中哪些来自公开声明，哪些是作者推测。",
+    "basis": "listing"
+  },
+  "x.com/status/2130083057994551633": {
+    "title": "Epic CEO 回应有关 AI 的争议",
+    "summary": "热榜转引了 Epic 负责人围绕 AI 的公开回应。",
+    "check": "重点核对争议是哪项政策，受影响的是玩家、平台还是创作者。",
+    "basis": "listing"
+  },
+  "simonwillison.net/2026/Dec/7/transcribe-2": {
+    "title": "Simon Willison 做了一个 Cohere 实时转录网页",
+    "summary": "作者文章标题介绍用 Cohere Transcribe 2 实时把说话转成文字的网页。",
+    "check": "用同一段中文口播测初次出字、延迟和改口，先确认模型语言列表与数据去向。",
+    "basis": "listing"
+  },
+  "word-of-model.com": {
+    "title": "有人做了一个供智能体使用的点评网站",
+    "summary": "开发者在 HN 投稿中将 Word of Model 描述为面向智能体的点评站。",
+    "check": "先看看点评是谁写的、评价对象是什么，以及用户能否核验。",
+    "basis": "listing"
+  },
+  "github.com/jvstokes/catan": {
+    "title": "开发者称在 MacBook 上训练了一个卡坦岛模型",
+    "summary": "作者投稿介绍了在 MacBook 上训练的卡坦岛模型。",
+    "check": "拿一盘有完整回放的棋局讲它如何交易与选路线，‘最好’还要看赛事和比较口径。",
+    "basis": "listing"
+  },
+  "github.com/sophia-thickums/gfxcheck": {
+    "title": "小工具想解释旧 AMD 显卡为什么跑 ROCm 会报错",
+    "summary": "开发者称 GfxCheck 会解读 ROCm 7 下旧 AMD 显卡的报错原因。",
+    "check": "选同一款卡对照它给出的解释和官方兼容清单。",
+    "basis": "listing"
+  },
+  "agenticweb.tools": {
+    "title": "一套供 AI 智能体用的投票和密封报价工具",
+    "summary": "作者投稿列出投票、密封报价和时间胶囊等工具。",
+    "check": "用一个两人投票演示智能体能提交什么、操作会留下什么记录。",
+    "basis": "listing"
+  },
+  "github.com/a220man/signal-foundry-144": {
+    "title": "Signal Foundry 新仓库仍在开发",
+    "summary": "目前仓库简介仅提供项目名称和开发状态。",
+    "check": "等具体功能、README 或运行截图再跟进。",
+    "basis": "listing"
+  },
+  "hachyderm.io/@ashafq/117731264761915277": {
+    "title": "开发者发布基于 RP2350 的开源音乐踏板",
+    "summary": "HN 投稿称项目面向乐手和数字音频处理学习者。",
+    "check": "先找电路、接线后的实机和音色样例，再比较踩下前后的声音。",
+    "basis": "listing"
+  },
+  "tidyuse.com": {
+    "title": "网页里的木工计算器会即时画出示意图",
+    "summary": "开发者称 TidyUse 在浏览器内提供 DIY 和木工计算工具，并随输入更新 SVG。",
+    "check": "现场改一组尺寸，看切割图怎样变，再拿尺验证单位。",
+    "basis": "listing"
+  },
+  "github.com/jacobt2006/my-local-ai": {
+    "title": "一个适合在 Obsidian 阅读的本地 AI 仓库",
+    "summary": "仓库简介只说明作者用 Obsidian 查看其中资料。",
+    "check": "资料主题与用途仍需读 README 核实。",
+    "basis": "listing"
+  },
+  "github.com/gesposito/agent-librarian": {
+    "title": "一个工具想找出 Claude Code 记忆中的过时笔记",
+    "summary": "作者投稿称 Agent Librarian 用于找出旧笔记。",
+    "check": "用一个改过文件名和启动命令的示例项目，查看它会提醒核对哪些记录。",
+    "basis": "listing"
+  },
+  "kavanah.ai": {
+    "title": "一套能让 AI 智能体操作的项目管理工具",
+    "summary": "作者投稿称 Kavanah 面向可由智能体操作的项目管理流程。",
+    "check": "演示从开任务到改状态，并看谁能批准重要变动。",
+    "basis": "listing"
+  },
+  "github.com/hexaquarks/texo": {
+    "title": "Texo 在终端管理 LaTeX 简历",
+    "summary": "作者投稿称 Texo 在终端中辅助编辑和管理 LaTeX 格式简历。",
+    "check": "用虚构简历看版面差异，并检查生成项是否要求事实确认。",
+    "basis": "listing"
+  },
+  "sparktowheels.com": {
+    "title": "用可互动的 3D 教程拆解汽车工作原理",
+    "summary": "投稿称 Spark to Wheels 用浏览器内的三维演示讲汽车部件。",
+    "check": "找一个可旋转或操作的部件，录下从动作到结构反馈的全过程。",
+    "basis": "listing"
+  },
+  "github.com/jimmytherat33/doomseek": {
+    "title": "有人拿浏览器里的《毁灭战士》给 AI 做游戏实验",
+    "summary": "DoomSeek 的仓库简介描述了一个浏览器运行的早期版本，主题是让 AI 尝试通过游戏关卡。",
+    "check": "先看能否找到完整一局，区分游戏逻辑、AI 操作与试玩录像。",
+    "basis": "listing"
+  },
+  "github.com/sunny-stare/ai-ml-knowledge-ladder": {
+    "title": "一份从入门到 AI 前沿研究的学习路线",
+    "summary": "作者整理了一套循序渐进的机器学习和工程资料。",
+    "check": "适合按学习任务挑素材，先核链接是否齐全和维护时间。",
+    "basis": "listing"
+  },
+  "github.com/annitech-br/etnoclima": {
+    "title": "用科学计算研究气候与社区议题的跨学科项目",
+    "summary": "仓库简介列出气候公正、地域研究和科学计算主题。",
+    "check": "优先找公开数据或交互地图，确认项目有没有呈现给公众的结果。",
+    "basis": "listing"
+  },
+  "github.com/kostasmariostheodoridis/salespilot-ai": {
+    "title": "SalesPilot 试图用 AI 协助销售跟进",
+    "summary": "仓库简介列出销售线索排序、自动跟进和业务分析功能。",
+    "check": "选一条虚构客户线索，看自动打分依据和沟通审批流程。",
+    "basis": "listing"
+  },
+  "github.com/felipe19-py/mindai": {
+    "title": "一个基于 Java 的企业 AI 课程项目",
+    "summary": "项目说明提到可复用工具、文档分析、IT 和财务管理，定位为课程设计。",
+    "check": "适合找架构示意，企业实际部署待核。",
+    "basis": "listing"
+  },
+  "github.com/summer-exe/deskbot": {
+    "title": "一台带 AMOLED 屏的开源桌面机器人",
+    "summary": "作者简介介绍 ESP32-S3、AMOLED 小屏和 Grok 语音，并提供构建线索。",
+    "check": "选开机、听指令和做出反应三个镜头，核哪些功能依赖外部服务。",
+    "basis": "listing"
+  },
+  "drone.42loop.com": {
+    "title": "开发者称用手机让 AI 生成了一个无人机模拟游戏",
+    "summary": "该 HN 投稿指向浏览器里的模拟游戏。",
+    "check": "开一局就能判断物理感和控制性，有制作记录再核一次生成的具体含义。",
+    "basis": "listing"
+  },
+  "github.com/luban-agents/luban": {
+    "title": "Luban 想让具身智能体的动作过程可观察",
+    "summary": "仓库简介称它提供可组合的具身智能体框架，强调闭环执行。",
+    "check": "先找动作失败后如何修正的连续演示，核对它使用的是仿真还是实体设备。",
+    "basis": "listing"
+  },
+  "github.com/jayavisaag/ai-drone": {
+    "title": "一套结合 ESP32 和本地视觉的实验无人机项目",
+    "summary": "仓库简介描述自制飞控、本地视觉和网页控制站。",
+    "check": "先找经许可场地的实机测试，确认自主控制和遥控各占哪些环节。",
+    "basis": "listing"
+  },
+  "github.com/makephysical-netizen/sr18-studio": {
+    "title": "在 macOS 上把激光雷达的数据变成三维点云",
+    "summary": "作者简介提供 Benewake SR18 数据的三维查看、回放和样本。",
+    "check": "可录屏对照原始点云与房间轮廓，先试作者提供的样本。",
+    "basis": "listing"
+  },
+  "github.com/physicalfleet/jetson_monitor": {
+    "title": "一块实时查看 Jetson 芯片温度和功耗的仪表板",
+    "summary": "仓库简介列出 GPU 使用率、温度、功耗及降频信息。",
+    "check": "用同一块开发板跑同一个任务，对照启动前后的温度和功耗曲线。",
+    "basis": "listing"
+  },
+  "github.com/profesor47/ppo-robot-navigation": {
+    "title": "仿真里让轮式机器人学会绕障碍",
+    "summary": "仓库介绍用强化学习和激光雷达模拟导航，给出与势场法的作者自测。",
+    "check": "画面对照要用同一地图与起终点，作者自测数字限于仿真条件。",
+    "basis": "listing"
+  },
+  "github.com/wujiajunhahah/aurora-x-rescue-rover": {
+    "title": "学生项目让小车隔着模糊薄膜寻找假人",
+    "summary": "项目介绍用图像增强和识别模型，让低成本小车发现假人后停在它前面。",
+    "check": "可拍透明、模糊两组画面，区分课堂演示和实际搜救能力。",
+    "basis": "listing"
+  },
+  "x.com/status/2129941016354709886": {
+    "title": "美国众议员指责 Anthropic 影响监管制定",
+    "summary": "榜单转述 Thomas Massie 对 Anthropic 的公开批评。",
+    "check": "先找到发言和涉及的法律文本，判断规则会给不同规模公司带来什么成本。",
+    "basis": "listing"
+  },
+  "x.com/status/2130049243985621054": {
+    "title": "热榜转述 OpenAI 收入增长放缓的说法",
+    "summary": "榜单关注的是外界估算或报道中的收入变化。",
+    "check": "核对是年度实际收入、近期收入折算全年，还是公司内部预测。",
+    "basis": "listing"
   }
 };

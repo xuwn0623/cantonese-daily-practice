@@ -1,5 +1,69 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-08",
+    "summary": "AI 建站平台停运引出网站归属问题，算力供应商的新融资交代谁在为机器先垫钱。",
+    "items": [
+      {
+        "id": "anything-app-hosting-shutdown-2026-12",
+        "category": "商业模式",
+        "company": "Anything",
+        "region": "海外",
+        "evidence": "平台停运公告 · 迁移说明 · 记者报道",
+        "eventDate": "2026-12-07 报道，12-11 编辑器关闭，2027-01-04 停止托管",
+        "title": "AI 一晚帮你做完网站，平台停运时你能带走什么？",
+        "fact": "AI 建站平台 Anything 公告将关闭编辑器与托管。现有用户可导出或迁移项目，未迁走或未导出的项目、数据库等在 2027 年 3 月 4 日删除。",
+        "analysis": "一键上线省去了托管、数据库和域名接线，也把这些决定集中到平台。停运时用户要自己接走代码和数据，再重建服务。可以对比只靠平台子域名和自持域名的用户，分别要换哪些东西，更新一条 DNS 是否足以恢复访问。",
+        "impact": "做网站或小工具的人需要关心三件事：原网址还能用多久、用户数据能否带走、迁移后登录、数据库和付款能否接上。",
+        "angle": "第一句：“你的网站是你做的，还是平台借给你的？”画出网址、代码、数据库三层，逐一说明关哪一层，朋友点原网址时会看到什么。",
+        "watch": "看迁出的真实项目能否在新托管恢复访问，逐项核对域名切换、数据库迁移、登录和支付。",
+        "limit": "日期来自平台公告，尚未实操其导出。平台写明子域名可能停用，各项目迁移工作量取决于原有依赖。",
+        "heat": "已核对平台说明及 Axios 同日报道。无传播增量证据。",
+        "links": [
+          {
+            "label": "Anything 停运与导出公告",
+            "url": "https://www.anything.com/docs/closure"
+          },
+          {
+            "label": "Anything 迁移入口",
+            "url": "https://www.anything.com/migrate"
+          },
+          {
+            "label": "Axios 同日报道",
+            "url": "https://www.axios.com/newsletters/axios-pro-rata-c1e8e40b-1579-4d03-bf91-31681f16d5bf"
+          }
+        ],
+        "foundDate": "2026-12-08"
+      },
+      {
+        "id": "coreweave-jane-street-prepayment-2026-12",
+        "category": "融资与经营",
+        "company": "CoreWeave",
+        "region": "海外",
+        "evidence": "公司投资者公告 · 记者独立报道",
+        "eventDate": "2026-12-07 定价，预期 12-09 交割",
+        "title": "算力先买、租金后收，AI 云厂商怎么让客户一起出钱？",
+        "fact": "CoreWeave 宣布面向 Jane Street 的 30 亿美元股权类发行已定价，同时披露预期再收超过 15 亿美元客户预付款，以及一项 43 亿美元延迟提款年期贷款安排。",
+        "analysis": "租服务器的人通常希望先用后付，买芯片的一方却要提前准备资本。客户预付款能减轻供应商垫资，但也让买家提早承担交付风险。股东、贷款方和客户分别承担什么，取决于是否按期供货以及合同权利。",
+        "impact": "对买算力的公司，预付可能换来交货优先，也锁定部分预算。对算力供应商，设备利用率和按合同收款仍决定这门生意怎么运转。",
+        "angle": "用‘先买机器再收月租’解释三条资金线，把入股、预付和借款分别画给观众看。",
+        "watch": "跟踪公告预定交割、后续财报里预付款和债务，以及机器实际交付给客户的时间。",
+        "limit": "公司公告中的预期资金和已交割资金需分别看。金额不能作为未来盈利或股价的依据。",
+        "heat": "公司公告与 The Information 报道已核对，无两次热度快照。",
+        "links": [
+          {
+            "label": "CoreWeave 投资者公告",
+            "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Advances-Financing-Strategy-to-Fund-Existing-Backlog-Through-2027/default.aspx"
+          },
+          {
+            "label": "记者报道",
+            "url": "https://www.theinformation.com/briefings/coreweave-sells-3-7-billion-equity-collects-1-5-billion-added-customer-prepayments-lock-2027-funding-needs"
+          }
+        ],
+        "foundDate": "2026-12-08"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "summary": "今天的公司议题：做成爆款后谁说了算、明星创始人由谁监督、平台拿了广告费该负什么责，以及出海为什么要买本地零售网。",
     "items": [
