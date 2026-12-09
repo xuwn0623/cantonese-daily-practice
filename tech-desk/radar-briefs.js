@@ -1800,5 +1800,239 @@ window.RADAR_BRIEFS = {
       "label": "John Gruber 原文",
       "url": "https://daringfireball.net/2026/12/britches_resizing"
     }
+  },
+  "news.ycombinator.com/item?id=50819142": {
+    "title": "老款 Intel 8087 芯片怎样算对数",
+    "summary": "Hacker News 讨论的是 Intel 早期浮点协处理器内部的对数算法。",
+    "check": "可以拍一个常用计算如何变成芯片里的近似步骤。先核对讨论引用的技术资料。",
+    "basis": "listing"
+  },
+  "essenceia.github.io/projects/expresso": {
+    "title": "一位工程师公开四天设计交换机芯片的经历",
+    "summary": "Julia Desmazes 在 11 月的文章里复盘自行设计百兆以太网交换机芯片和提交制造的经过。这一轮是讨论重新出现。",
+    "check": "从布局图开场，讲清设计提交、流片和拿到可工作的样品各是什么阶段。",
+    "basis": "source",
+    "source": {
+      "label": "作者复盘与布局图",
+      "url": "https://essenceia.github.io/projects/expresso/"
+    }
+  },
+  "latent.space/p/ainews-nano-banana-3-editability-is-all-you-need": {
+    "title": "Google Flow 更新图片编辑工具，可分离文字和背景",
+    "summary": "Google 把 Nano Banana 3 加入 Flow，并推出网页图片编辑器及分层工具，可以把文字、主体、背景分开。",
+    "check": "同一张海报只改一处价格，放大检查字体和背景。高级功能的可用范围取决于账户和地区。",
+    "basis": "source",
+    "source": {
+      "label": "Google 发布与操作示例",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+    }
+  },
+  "mikeayles.com/geforce2llm": {
+    "title": "有人用 GeForce 2 展示语言模型运行时的显存变化",
+    "summary": "Show HN 帖子的重点是一张旧显卡上的显存画面。标题无法判断模型推理由哪台设备承担。",
+    "check": "先查项目的分工，分清旧显卡在做运算还是在显示过程。",
+    "basis": "listing"
+  },
+  "github.com/a220man/tensor-lens-144": {
+    "title": "Tensor Lens 144 公布在建仓库",
+    "summary": "作者将项目标为建设中。简短介绍目前未交代可用功能。",
+    "check": "等出现用途说明和样例再做选题。",
+    "basis": "listing"
+  },
+  "astartech.ai/quickstart": {
+    "title": "Vibe 提供强化学习训练任务的托管入口",
+    "summary": "作者在 Show HN 介绍上传训练环境、在 GPU 上训练和调用结果的流程。",
+    "check": "先确认演示环境、等待时间与部署条件。",
+    "basis": "listing"
+  },
+  "atlara.ai/developers": {
+    "title": "Atlara 尝试优先用你的设备运行兼容接口",
+    "summary": "Show HN 的作者把 Atlara 描述为兼容 OpenAI API、优先走自有设备的访问层。",
+    "check": "演示前弄清设备离线时会回退到哪里，以及哪些数据会离开本机。",
+    "basis": "listing"
+  },
+  "github.com/dunctk/obvious-in-retrospect": {
+    "title": "一套让 AI 复盘「事后看来很显然」的技能",
+    "summary": "Show HN 发布作者自制的 AI 技能仓库，主题是从已知结果回看当初可以做对的判断。",
+    "check": "核对说明后，用同一份项目复盘比较产出是否有具体、可执行的改动。",
+    "basis": "listing"
+  },
+  "living-paris.fr": {
+    "title": "有人把公开地图数据做成 3D 巴黎",
+    "summary": "作者在 Show HN 展示 Living Paris，一个由公开数据重建的巴黎及近郊三维地图。",
+    "check": "用俯瞰和街道视角对照，并标明数字重建的边界和数据来源。",
+    "basis": "listing"
+  },
+  "indexcyborg.com": {
+    "title": "IndexCyborg 推广网页索引自动化",
+    "summary": "作者在 Show HN 讨论自动提交网页索引，希望提高网页被搜索和 AI 发现的机会。",
+    "check": "可先测页面被收录的时间。AI 选择引用还取决于系统和查询。",
+    "basis": "listing"
+  },
+  "github.com/discipulab/litematte": {
+    "title": "LiteMatte 尝试实时去掉视频通话背景",
+    "summary": "Show HN 的作者展示用于视频通话的轻量背景抠像工具。",
+    "check": "用发丝、手指和逆光对照边缘抖动，记录机器和帧率。",
+    "basis": "listing"
+  },
+  "x.com/status/2130589507376628120": {
+    "title": "一位用户分享 Claude Code Max 的使用感受",
+    "summary": "XHunt 收录罗磊关于 Claude Code Max 的个人文字。",
+    "check": "回原帖核对是什么场景，有具体频率、时段或版本才可做实用技巧。",
+    "basis": "listing"
+  },
+  "x.com/status/2130580712126652489": {
+    "title": "有人讨论 AI 给现有加密带来的风险",
+    "summary": "中文 X 引用帖将新近的 AI 安全讨论和量子计算威胁放在一起比较。",
+    "check": "讲清两类风险牵涉的假设和时间尺度，技术风险回官方声明核对。",
+    "basis": "listing"
+  },
+  "x.com/status/2130595037750890875": {
+    "title": "一条 X 引用帖讨论如何靠定义问题减少错误",
+    "summary": "榜单将帖子概括为先定义问题、再处理程序错误的建议。",
+    "check": "可以挑一个可复现的小需求，对照含糊描述和可验证的验收条件。",
+    "basis": "listing"
+  },
+  "x.com/status/2130594486153838902": {
+    "title": "作者分享 Stitch Loop 的指标观察方式",
+    "summary": "XHunt 介绍的帖子围绕工具循环中的指标能否被记录和查看。",
+    "check": "先回作者演示核对记录的是什么数据，再决定能否用小项目试。",
+    "basis": "listing"
+  },
+  "x.com/status/2130589697596645647": {
+    "title": "一条 X 帖提到积分和分配活动",
+    "summary": "榜单记录含有积分和分配比例的活动说法，主体、规则与兑现条件尚待核实。",
+    "check": "以项目规则与公告为准，暂作观察。",
+    "basis": "listing"
+  },
+  "x.com/status/2130587528277164470": {
+    "title": "字节让 CEO 直接管大模型，事业部还能决定什么？",
+    "summary": "12 月 8 日，人民财讯记者从公司获悉，梁汝波兼任大模型部门负责人，抖音、TikTok 等业务的产品战略、研发和算法分别归口整合。把这一变化解释为算力和人才向总部集中，是可继续验证的判断。",
+    "check": "拿三张牌做开场：算力、招人、产品方向。用汇报线说明已知变化，用预算和招聘权检验实际权力有没有一起移动。",
+    "basis": "source",
+    "source": {
+      "label": "人民财讯向公司核实",
+      "url": "https://www.stcn.com/article/detail/4372201.html"
+    }
+  },
+  "x.com/status/2130592079239921840": {
+    "title": "TermiX 被指调整代币发行时间",
+    "summary": "X 引用帖把延后与一次理赔争议联系起来。",
+    "check": "查项目公告、具体时间和影响范围再引用。",
+    "basis": "listing"
+  },
+  "x.com/status/2130585504999719191": {
+    "title": "GPUI Kit 作者分享新的后台驱动",
+    "summary": "XHunt 收录工具更新，标题指向新增后台能力。",
+    "check": "等正式版本说明或作者录屏，再判断省了哪一步操作。",
+    "basis": "listing"
+  },
+  "x.com/status/2130578759245779164": {
+    "title": "有帖子声称可通过退款获得 Google AI 订阅",
+    "summary": "榜单转述一则有关付款与退款的说法。",
+    "check": "发布前必须核对官方计费规则、地区与账号资格。",
+    "basis": "listing"
+  },
+  "shopify.engineering/rust": {
+    "title": "Shopify 复盘黑五前用 AI 协助改写店铺渲染",
+    "summary": "Shopify 工程团队用 Rust 改写渲染器，用旧系统的实际行为做自动验收，并分批切换生产流量。黑五期间的性能数据来自团队自报。",
+    "check": "第一镜给同一笔跨币种订单，看新旧页面是否输出同一价格。再讲工程师如何定义验收和回退。",
+    "basis": "source",
+    "source": {
+      "label": "Shopify 工程团队原文",
+      "url": "https://shopify.engineering/rust"
+    }
+  },
+  "washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say": {
+    "title": "《华盛顿邮报》称 CIA 向部分 AI 公司分享经济情报",
+    "summary": "报道引述知情者。当前线索应按媒体报道归属，分享范围和参与企业仍应以可核验原文为准。",
+    "check": "看谁决定资料范围、公司承担什么保密责任，以及有哪些公开证据。",
+    "basis": "listing"
+  },
+  "theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": {
+    "title": "微软总裁提出应让监管机构有权暂停高风险模型发布",
+    "summary": "Brad Smith 在微软官方博客呼吁给最危险的 AI 能力设法律限制，并建议授权监管机构推迟某些模型发布。",
+    "check": "从汽车召回类比，具体问谁有权踩刹车、什么证据足以启动。",
+    "basis": "source",
+    "source": {
+      "label": "Brad Smith 原文",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    }
+  },
+  "github.com/belalzz20/ai-search-algorithms-visualizer": {
+    "title": "用可编辑的图演示搜索算法",
+    "summary": "GitHub 项目简介显示，它能自建一张图，并可视化广度优先、A 星等搜索算法。",
+    "check": "给同一张小地图，让观众看不同策略先找哪些节点。",
+    "basis": "listing"
+  },
+  "github.com/skyportalai/skyportalai": {
+    "title": "Skyportal 用命令行辅助定位 GPU 服务器故障",
+    "summary": "Show HN 的作者把项目定位为开源故障解释工具。",
+    "check": "看它拾取哪些日志，能否把解释指回原记录。",
+    "basis": "listing"
+  },
+  "github.com/vaibh37/yoru": {
+    "title": "Yoru 仓库尝试给代理增加持久记忆",
+    "summary": "作者简介列出结构化推理、持久记忆、规划和工具执行检查。",
+    "check": "等有可运行示例后，再查记忆能否查回、更正和删除。",
+    "basis": "listing"
+  },
+  "github.com/hffgzktbcc-blip/agent-war-room": {
+    "title": "Agent War Room 尝试在 Mac 管理多个编程代理",
+    "summary": "Show HN 的项目把 Claude 与 Gemini 等代理放进一个有上限的工作组。",
+    "check": "试一个有明确验收条件的小任务，量等待时间与返工。",
+    "basis": "listing"
+  },
+  "github.com/apoorvsingh090/ai-tutor-bharat": {
+    "title": "一个面向印度小学年级的离线学习工具设想",
+    "summary": "仓库简介声称面向低成本手机和多种印度语言，覆盖识字、算数等基础技能。",
+    "check": "先判断有没有实际可装的样本和课堂效果数据。",
+    "basis": "listing"
+  },
+  "x.com/status/2130612532452974758": {
+    "title": "一则 X 帖把独立推导比作认知训练",
+    "summary": "作者围绕 AI 压缩信息之后，人是否还需要自己推导发表观点。",
+    "check": "同一问题先只读摘要，隔一会儿再让人重做关键步骤，简单对照能否复述理由。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/09/raspberry-pi-5-suspend-to-ram-support-lowers-power-consumption-to-230mw": {
+    "title": "树莓派 5 预览休眠到内存功能",
+    "summary": "树莓派官方报告休眠功耗约 230 至 370 毫瓦。在内存保持供电时，唤醒可以接续当前程序。",
+    "check": "拍功率计和唤醒计时，标清固件、外设，以及哪一项是作者实测。",
+    "basis": "source",
+    "source": {
+      "label": "树莓派官方说明",
+      "url": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/"
+    }
+  },
+  "github.com/tankfnmb-droid/coregold-usdt-vcc-samsung-ai-ran-6g-physical-ai-robotics-billing-guide": {
+    "title": "一份仓库介绍把虚拟卡采购与机器人话题放在一起",
+    "summary": "GitHub 项目简介提及虚拟卡和硬件采购，未提供机器人研发或部署的原始材料。",
+    "check": "按第三方推广线索看待。若公司有实地部署，回公司公告核对。",
+    "basis": "listing"
+  },
+  "github.com/subinpy/robot-learning-notes": {
+    "title": "有人整理机器人学习课程笔记",
+    "summary": "仓库简介称内容涉及抓取、触觉、强化学习和从仿真到真机。",
+    "check": "引用某一课前核对原始课程与实际材料。",
+    "basis": "listing"
+  },
+  "github.com/casparroederattum/so101-jenga-gripper": {
+    "title": "有人给 SO-101 机械臂设计夹积木的 3D 打印夹爪",
+    "summary": "作者简介称滑动夹爪适合抓取叠叠乐木块。实物效果待核。",
+    "check": "找到真机片段再拍，优先对照普通夹爪和新夹爪。",
+    "basis": "listing"
+  },
+  "github.com/loneranger-dai/control-ai-lab": {
+    "title": "Control AI Lab 把机器人控制实验搬到 Windows",
+    "summary": "仓库简介列出 MuJoCo、本地模型和视觉避障等工具。",
+    "check": "先找能复现的仿真项目，画面注明运行环境。",
+    "basis": "listing"
+  },
+  "github.com/yahyagazizuly/hangar": {
+    "title": "Hangar 尝试做无人机的桌面仿真开发环境",
+    "summary": "仓库简介称它提供 3D 仿真、飞行日志与部分硬件联调能力。",
+    "check": "先看能否重放一条飞行日志。仿真与实际试飞需分别标注。",
+    "basis": "listing"
   }
 };
