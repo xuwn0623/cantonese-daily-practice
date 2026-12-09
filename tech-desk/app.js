@@ -13,7 +13,7 @@ const channels = {
     placeholder: '搜公司、人物或事件', includes: () => true, collection: window.COMPANY_EDITIONS,
   },
   ideas: {
-    label: '观点选题', summary: '从跑出过成绩的旧视频找角度，用今天的证据重新讲。',
+    label: '观点选题', summary: '从小红书图文、公众号文章和微博文字观点里找跑出过成绩的题，用今天的证据重新讲。',
     field: 'category', filter: '题材', placeholder: '搜问题、观点、公司或出处', includes: () => true,
     collection: window.VIEWPOINT_EDITIONS, radar: false,
   },
@@ -81,9 +81,11 @@ function formatDate(date) {
   return `${year} 年 ${month} 月 ${day} 日`;
 }
 
-function precedentMeta({ platform, creator, published, observed, count, metric, duration }) {
-  const length = duration >= 60 ? `${Math.floor(duration / 60)} 分 ${duration % 60} 秒` : `${duration} 秒`;
-  return `${platform} · ${creator} · ${published} 发布 · ${length} · ${count.toLocaleString('zh-CN')} ${metric}（${observed} 核对）`;
+function precedentMeta({ platform, creator, published, observed, count, metric, qualifier }) {
+  const value = count.toLocaleString('zh-CN');
+  const display = qualifier === 'lower-bound' ? (count % 10000 === 0 ? count / 10000 + ' 万+' : value + '+')
+    : qualifier === 'approximate' ? '约 ' + value : value;
+  return `${platform} · ${creator} · ${published} 发布 · ${display} ${metric}（${observed} 快照）`;
 }
 
 function announce(message) {
@@ -98,9 +100,10 @@ async function copyMaterial(item) {
   const lines = item.claim ? [
     item.title,
     ...(item.precedent ? [
-      `旧爆款　${item.precedent.title} · ${precedentMeta(item.precedent)}`,
-      `原视频　${item.precedent.url}`,
+      `历史图文　${item.precedent.title} · ${precedentMeta(item.precedent)}`,
+      `图文出处　${item.precedent.url}`,
       `数据出处　${item.precedent.metricsUrl}`,
+      ...(item.precedent.readingUrl ? [`可读备份　${item.precedent.readingUrl}`] : []),
       `可借鉴　${item.precedent.pattern}`,
       `为什么现在讲　${item.precedent.whyNow}`,
     ] : []),
@@ -368,9 +371,10 @@ function buildViewpointCard(item, fromSaved) {
     const reference = item.precedent;
     const panel = element('section', '', 'viewpoint-precedent');
     const title = element('p', '', 'precedent-title');
-    title.append(element('strong', '旧爆款参照　'), externalLink(reference.title, reference.url));
+    title.append(element('strong', '爆款图文参照　'), externalLink(reference.title, reference.url));
     const meta = element('p', precedentMeta(reference), 'meta');
     meta.append(document.createTextNode(' · '), externalLink('数据出处', reference.metricsUrl));
+    if (reference.readingUrl) meta.append(document.createTextNode(' · '), externalLink('可读备份', reference.readingUrl));
     const notes = element('dl', '', 'viewpoint-fields');
     notes.append(element('dt', '可借鉴'), element('dd', reference.pattern),
       element('dt', '为什么现在讲'), element('dd', reference.whyNow));
@@ -420,7 +424,7 @@ function render() {
   ));
   const totalLabel = `${matches.length} 条${channelId === 'companies' ? '事件' : '选题'}`;
   byId('count').textContent = isIdeas && !onlyPrecedents
-    ? `${totalLabel} · ${matches.filter(({ precedent }) => precedent).length} 条有爆款参照` : totalLabel;
+    ? `${totalLabel} · ${matches.filter(({ precedent }) => precedent).length} 条有爆款图文参照` : totalLabel;
   cardList.replaceChildren(...matches.map((item) => buildCard(item, channelId)));
   if (!matches.length) {
     const message = query || state.category || onlyPrecedents ? '没有符合筛选条件的选题。' : '这个频道暂时没有选题。';
