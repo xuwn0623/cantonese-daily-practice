@@ -1584,5 +1584,221 @@ window.RADAR_BRIEFS = {
     "summary": "HN 链接标题称该模型更新的重点是能力与运行效率。",
     "basis": "listing",
     "check": "等待可访问的原始说明，核性能口径、硬件、版本和开放范围。"
+  },
+  "x.com/status/2130380794904317956": {
+    "title": "Claude 帮天文学博士找到一颗矮行星候选体",
+    "summary": "多伦多大学博士生 Nolan Koblischke 用 Claude 筛查 TESS 的公开影像，定位到一个海王星以外的矮行星候选体。MIT 团队在并行研究中也发现了它。",
+    "check": "用几张相隔多天的影像解释为什么远处天体会移动，报道阶段仍是候选。",
+    "basis": "source",
+    "source": {
+      "label": "发布方原始材料",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    }
+  },
+  "x.com/status/2130364067005251907": {
+    "title": "约翰·卡马克问大家为什么反感 AI",
+    "summary": "卡马克在 X 发问，Hacker News 转贴讨论反对 AI 的理由。",
+    "check": "先按原讨论区分就业、作品授权和使用体验，再选一个能用案例说明的争点。",
+    "basis": "listing"
+  },
+  "isellsoap.net/articles/ai-made-me-quit-my-developer-career": {
+    "title": "一位前端开发者写下自己为什么离开这行",
+    "summary": "Francesco Schwarz 在个人文章里说，他做了 13 年前端开发，并将离开与 AI 带来的变化联系起来。",
+    "check": "可以讲这份工作的日常变了什么。作者的个人决定不能代表其他程序员。",
+    "basis": "source",
+    "source": {
+      "label": "原文转载与讨论",
+      "url": "https://yavchn.com/story/hn/50816789"
+    }
+  },
+  "simonwillison.net/2026/Dec/9/dbshare-town": {
+    "title": "用 Bluesky 账号分享整个 SQLite 数据库",
+    "summary": "Alex Garcia 的 dbshare.town 把数据库文件存进用户的 AT Protocol 数据服务器。Simon Willison 演示了将公开的纽约松鼠普查数据直接放到浏览器里查询。",
+    "check": "打开同一张表，先看数据托管的位置，再演示不用下载也能查。",
+    "basis": "source",
+    "source": {
+      "label": "作者体验与演示",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+    }
+  },
+  "github.com/a220man/beacon-console-145": {
+    "title": "Beacon Console 145 公布在建仓库",
+    "summary": "仓库简介将 Beacon Console 145 标为建设中。",
+    "check": "等 README 交代用途和可运行示例后再评估。",
+    "basis": "listing"
+  },
+  "github.com/victorqribeiro/headless-anywhere": {
+    "title": "出门后怎么接着用家里的 AI 服务器",
+    "summary": "作者在 Show HN 分享把家中的无屏 AI 服务器用于移动场景的项目。",
+    "check": "先核对连接方式、权限管理和断线后的体验。",
+    "basis": "listing"
+  },
+  "github.com/lifan-builds/perks-reminder": {
+    "title": "给 AI 一份可查询的信用卡权益清单",
+    "summary": "作者在 Show HN 发布 Perks Reminder，提供 MCP 和命令行入口，供 AI 查询信用卡权益。",
+    "check": "只演示如何录入和查找权益，有效期与资格回发卡行核对。",
+    "basis": "listing"
+  },
+  "github.com/shivavinodkumar/awesome-helloaihub": {
+    "title": "HelloAIHub 汇总开发工具和学习资料",
+    "summary": "仓库简介称它整理开发工具、系统设计、面试资料和路线图等逾千个免费入口。",
+    "check": "挑几项核查内容、出处和是否仍可访问。",
+    "basis": "listing"
+  },
+  "github.com/codewitharjun-del/ai-health-assistant-rag": {
+    "title": "一个用资料检索回答健康问题的代码样例",
+    "summary": "作者简介把这个项目描述为用 Python、向量检索和生成模型构建的问答演示。",
+    "check": "可以讨论来源可追溯性。结果适合按软件演示看待。",
+    "basis": "listing"
+  },
+  "github.com/agr-sameer/openexplainer": {
+    "title": "OpenExplainer 把选题变成带配音的讲解视频",
+    "summary": "仓库简介称，工具把脚本、配音、音效和浏览器动效串在同一条流程里。",
+    "check": "先找完整输出样片，手动计时并看哪些环节还要编辑。",
+    "basis": "listing"
+  },
+  "github.com/techshiftdigital/techshift-ai-learning": {
+    "title": "为办公室场景整理的 Copilot 学习示例",
+    "summary": "作者称仓库收录提示词、Copilot 教程与可参考的工作场景。",
+    "check": "挑一个有原始样例的流程，查适用产品和版本。",
+    "basis": "listing"
+  },
+  "x.com/status/2130525552809484740": {
+    "title": "博主声称用 AI 经营账号能日赚数十万",
+    "summary": "XHunt 转述了一则关于自动化内容账号收益的说法，榜单目前未给可核查的收入证据。",
+    "check": "有账期、收入来源与成本才能做收入案例。",
+    "basis": "listing"
+  },
+  "x.com/status/2130494057298468867": {
+    "title": "MindoAI 获得 360 万融资的帖子进入榜单",
+    "summary": "榜单收录的 X 引用帖提到 MindoAI 和 360 万金额，币种、轮次和领投方待核。",
+    "check": "先查公司及投资方披露。",
+    "basis": "listing"
+  },
+  "x.com/status/2130534627404030273": {
+    "title": "AI 转型的收益和裁员成本怎么分",
+    "summary": "中文 X 帖子讨论管理层、投资者和一线员工在 AI 转型中的不同处境。",
+    "check": "选一家有公开财报或人事披露的公司，查决策者、奖励和裁员口径。",
+    "basis": "listing"
+  },
+  "x.com/status/2130515279398539283": {
+    "title": "PancakeSwap 更名说法进入中文榜单",
+    "summary": "榜单收录一则更名相关的 X 帖，待核对官方公告和改名范围。",
+    "check": "要拍先辨认是品牌、产品还是活动名。",
+    "basis": "listing"
+  },
+  "x.com/status/2130518226824245433": {
+    "title": "一则 X 引用帖汇总 ADE 相关开源项目",
+    "summary": "榜单概括称数量超过 167 个。",
+    "check": "核对清单统计了哪些项目、是否有重复，再选一个有实际演示的。",
+    "basis": "listing"
+  },
+  "x.com/status/2130495711930409026": {
+    "title": "有人质疑国内计算机本科课程落后",
+    "summary": "一则中文 X 帖质疑课程与当前工具实践脱节。",
+    "check": "拿实际课表和公开作业对照，同时区分基础知识与工具迭代。",
+    "basis": "listing"
+  },
+  "x.com/status/2130511073354899734": {
+    "title": "一则 X 帖讨论 Claude 会不会改变会计工作",
+    "summary": "作者表达支持 AI 承接会计、财务和审计任务。",
+    "check": "各找一项录入、判断和签字任务，讲清出错后由谁负责。",
+    "basis": "listing"
+  },
+  "x.com/status/2130495012219883561": {
+    "title": "中文 X 帖讨论 AI 热潮里的营销套路",
+    "summary": "榜单收录对部分 AI 项目宣传的批评。",
+    "check": "找能核查的合同、交付或退款事实再做具体案例。",
+    "basis": "listing"
+  },
+  "x.com/status/2130510977146015922": {
+    "title": "PopAgent CLI 进入中文 X 榜",
+    "summary": "这条引用帖指向 PopAgent 的命令行工具。",
+    "check": "找正式文档和运行录屏，确认当前开放的能力。",
+    "basis": "listing"
+  },
+  "github.com/sachin-3004/storypulse-ai": {
+    "title": "StoryPulse AI 尝试分析短剧观众流失",
+    "summary": "仓库称项目面向短剧工作室，分析分集表现、流失点和互动。",
+    "check": "要拍先找真实样本，核对平台数据入口和能否复现。",
+    "basis": "listing"
+  },
+  "github.com/bryancarrera37/claude-skills": {
+    "title": "一个面向日常开发的 Claude Code 技能合集",
+    "summary": "仓库简介称它整理常见开发任务的 Claude Code 技能。",
+    "check": "挑一个实际可装可试的条目，比较省了哪一步。",
+    "basis": "listing"
+  },
+  "github.com/bommalimallesu/risklens-ai-model-risk-monitoring": {
+    "title": "RiskLens 尝试监控 AI 模型运行风险",
+    "summary": "仓库简介将项目定义为模型风险和合规监控工具。",
+    "check": "查看演示里收集了什么指标，提示出现后由谁处理。",
+    "basis": "listing"
+  },
+  "x.com/status/2130491458298028211": {
+    "title": "枯白分享 Vibe Design 官网改版",
+    "summary": "XHunt 收录个人作者的产品改版帖。",
+    "check": "点回站点找新旧界面对照，再决定是否值得拍。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/09/seco-som-smarc-dragonwing-iq8-a-smarc-2-2-compliant-qualcomm-qcs8275-system-on-module": {
+    "title": "SECO 展示基于高通 QCS8275 的嵌入式模块",
+    "summary": "行业媒体报道一块符合 SMARC 2.2 标准的模组，用于嵌入式设备开发。",
+    "check": "找到原厂规格、接口和可以买到的开发套件再拍。",
+    "basis": "listing"
+  },
+  "github.com/qzhou711/robofig": {
+    "title": "RoboFig 把机器人论文首图做成可检索图库",
+    "summary": "作者称工具会抽取论文首图，再加标签供检索。",
+    "check": "演示同一个术语能找到哪些图，展示时保留论文与图像出处。",
+    "basis": "listing"
+  },
+  "github.com/daiyuqing98/chemscape": {
+    "title": "Chemscape 给巡检机器人生成虚拟场景",
+    "summary": "仓库简介称它能搭建供机器人训练的虚拟化工厂，支持 OpenUSD 等格式。",
+    "check": "有可打开的场景图再拍，标明仿真画面。",
+    "basis": "listing"
+  },
+  "github.com/yakamoz-27/rebot-b601-pingpong": {
+    "title": "这只机械臂在练托球、颠球和回球",
+    "summary": "作者改装 Seeed 机械臂，公开了托球真机日志及颠球和回球仿真。回球仍在开发中。",
+    "check": "第一镜并排放真机托球和回球仿真，加上醒目的画面标注。",
+    "basis": "source",
+    "source": {
+      "label": "作者仓库与三项演示",
+      "url": "https://github.com/Yakamoz-27/rebot-b601-pingpong"
+    }
+  },
+  "github.com/hushuguo/awesome-rua": {
+    "title": "一个汇总机器人智能体项目的开源清单",
+    "summary": "作者简介称它收集论文、基准和开源项目。",
+    "check": "按实际可复现的硬件或仿真案例挑一条，再追作者。",
+    "basis": "listing"
+  },
+  "github.com/onesay-ai/onesay-cpp-sdk": {
+    "title": "OneSay 发布机器人控制接口的 C++ SDK",
+    "summary": "仓库简介称它提供 C++17 和 ROS 2 SDK，包含硬件配对与控制接口。",
+    "check": "先查支持的机器型号和授权入口。",
+    "basis": "listing"
+  },
+  "x.com/status/2130409054237298715": {
+    "title": "Anthropic CEO 评论加州前沿 AI 法案草案",
+    "summary": "Dario Amodei 讨论了算力门槛、驻场评估和举报人规则。公开报道显示，此时有关提案仍在讨论。",
+    "check": "可问外部审查员应该拥有什么权力。上稿前核对草案版本和公司正式立场。",
+    "basis": "source",
+    "source": {
+      "label": "公开报道与原帖引文",
+      "url": "https://news.sulat.com/2026/12/09/amodei-california-ai-bills/"
+    }
+  },
+  "daringfireball.net/2026/12/britches_resizing": {
+    "title": "苹果该不该为 AI 重做 iOS，两位科技作者意见相左",
+    "summary": "John Gruber 撰文反驳 Mark Gurman 对苹果重做 iOS 的主张，也引用前 SwiftUI 开发者对苹果决策方式的回忆。",
+    "check": "可以讲守成公司怎么让反对意见进决策室。观点文章里的建议和当事人回忆各有归属。",
+    "basis": "source",
+    "source": {
+      "label": "John Gruber 原文",
+      "url": "https://daringfireball.net/2026/12/britches_resizing"
+    }
   }
 };
