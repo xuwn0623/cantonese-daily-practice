@@ -1,7 +1,7 @@
 window.VIEWPOINT_EDITIONS = [
   {
     "date": "2026-12-09",
-    "summary": "本期 30 条观点选题，另有 9 条 AI 实用技巧。",
+    "summary": "本期补充小红书作者图文、X 文字讨论和其他作者公开用法。",
     "items": [
       {
         "id": "viewpoint-homework-without-ai",
@@ -99,20 +99,18 @@ window.VIEWPOINT_EDITIONS = [
           }
         ],
         "precedent": {
-          "platform": "公众号",
-          "format": "公众号文章",
-          "creator": "数字生命卡兹克",
-          "title": "记一个我被Claude Fable 5震撼的瞬间。",
-          "url": "https://mp.weixin.qq.com/s/L6R_SPWlOBv6dI0wWWHQrg",
-          "readingUrl": "https://qnmlgb.tech/articles/6a470036003b07f9af2bfcef/",
-          "published": "2026-07-03",
-          "observed": "2026-07-21",
-          "metric": "阅读",
-          "count": 100000,
-          "qualifier": "lower-bound",
-          "metricsUrl": "https://viyi.cc/docs/ip_khazix_social_media_analysis/01_wechat_content_distribution_analysis/",
-          "pattern": "借原文用亲身遇到的一件事把抽象的模型能力讲具体。用固定自用任务复测，把令人意外的结果和付费取舍同时讲清。",
-          "whyNow": "11 月 23 日 OpenAI 推出新的 GPT-6.2 聊天版本。读者会再遇到要不要换工具的问题，用同题盲比比换一个产品名称更有信息量。"
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "魚怒",
+          "title": "提升幸福感的实用app合集",
+          "url": "https://www.xiaohongshu.com/explore/6a44b2a7000000001603f0a4?xsec_token=YBI5BtxvkJ1UltmEtWbpkxll0_mUGiabC1MdomfrcHNbk%3D",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2026-07-01",
+          "observed": "2026-10-23",
+          "metric": "点赞",
+          "count": 7573,
+          "pattern": "借个人清单一项配一张真实使用图的结构。把每个软件的介绍缩成一件你确实会做的事。",
+          "whyNow": "新一轮聊天模型更新让读者再次选择要不要升级。借清单的场景切法，用同样的三个日常动作复测新旧工具。"
         }
       },
       {
@@ -223,6 +221,69 @@ window.VIEWPOINT_EDITIONS = [
           "metricsUrl": "https://viyi.cc/docs/ip_khazix_social_media_analysis/01_wechat_content_distribution_analysis/",
           "pattern": "借原文把学习陌生领域写成可操作流程的思路。从读者熟悉的查证任务切入，演示结论怎样落回原始材料。",
           "whyNow": "Google 11 月公布把资料笔记生成交互网页的功能，生成的成品更易分享。现在值得演示的是，一句醒目的结论能否让下一位读者找到原句。"
+        }
+      },
+      {
+        "category": "AI 实用技巧",
+        "id": "viewpoint-tip-ask-for-one-real-test",
+        "title": "AI 说网页改好了，让它像用户一样真的点一次",
+        "evidence": "Simon Willison 公开实践 · 功能验收",
+        "claim": "把常见的点击路径写成一个验收动作，并要求可看到的结果。",
+        "fact": "Simon Willison 分享让编码助手实际操作界面的习惯，包括查看页面和截图，以发现自动测试没覆盖的问题。",
+        "tryIt": "给自己的测试页一句验收指令：「点收藏，刷新，进我的收藏看还在不在；告诉我你实际看到什么。」",
+        "angle": "用一个按钮演示代码通过和用户实际能用分别要怎样验证。最重要的镜头是刷新后的状态。",
+        "limit": "助手要能打开浏览器或运行预览。缺工具时记录验证缺口，用自己的浏览器补测。",
+        "links": [
+          {
+            "label": "Simon Willison 的验收方法",
+            "url": "https://simonwillison.net/guides/agentic-engineering-patterns/agentic-manual-testing/"
+          }
+        ],
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "Boris Cherny · @bcherny",
+          "title": "Claude Code 创作者公开自己的使用方法",
+          "url": "https://x.com/bcherny/status/2007179832300581177",
+          "metricsUrl": "https://api.fxtwitter.com/status/2007179832300581177",
+          "published": "2026-01-03",
+          "observed": "2026-12-09",
+          "metric": "点赞",
+          "count": 54136,
+          "pattern": "借用文字串里让 Claude 获得可验证结果的做法。把经验缩成一个观众可以照着走的用户动作。",
+          "whyNow": "浏览器自动化已进入日常编码工具。今天可用普通网页的收藏流程重复测试，展示刷新后的实际状态。",
+          "readingUrl": "https://bryanwhiting.com/ideas/how-boris-uses-claude-code/"
+        }
+      },
+      {
+        "id": "viewpoint-tip-voice-to-brief",
+        "category": "AI 实用技巧",
+        "evidence": "Andrej Karpathy 作者文字 · X 公开转引快照",
+        "title": "想法太乱写不出提示词？先说 90 秒，让 AI 复述一遍",
+        "claim": "在开始长任务前，用口述快速补足背景，再用复述确认软件听懂了什么。",
+        "fact": "Karpathy 在 X 分享先语音说一遍零散想法，再让模型整理或追问的做法。作者说的是自己的使用习惯。",
+        "tryIt": "录 90 秒说清打算做什么、给谁用、哪里最卡。请 AI 回三行「目标、边界、还要问我什么」，你确认完再让它执行。",
+        "angle": "先放一个只有「帮我把选题工作台做好」的指令，再用同一任务的口述背景对照，让观众看两版差在哪里。",
+        "limit": "90 秒是便于复现的演示时长。转录可能错听产品名和数字，由你确认关键限制。",
+        "links": [
+          {
+            "label": "Karpathy 的公开文字帖",
+            "url": "https://x.com/karpathy/status/2079610838143623371"
+          }
+        ],
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "Andrej Karpathy · @karpathy",
+          "title": "先用语音随口讲一遍，让 AI 整理散乱的想法",
+          "url": "https://x.com/karpathy/status/2079610838143623371",
+          "metricsUrl": "https://api.fxtwitter.com/status/2079610838143623371",
+          "published": "2026-07-22",
+          "observed": "2026-12-09",
+          "metric": "点赞",
+          "count": 50317,
+          "pattern": "借作者先口述、再确认理解的节奏，利用繁琐任务里常有的上下文缺失。",
+          "whyNow": "语音输入和本地项目可以连成一段日常操作。把它写成本地项目开工前的一次复述核对，减少方向讲歪后的返工。"
         }
       },
       {
@@ -345,23 +406,6 @@ window.VIEWPOINT_EDITIONS = [
           {
             "label": "Anthropic 长任务实践原文",
             "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
-          }
-        ]
-      },
-      {
-        "category": "AI 实用技巧",
-        "id": "viewpoint-tip-ask-for-one-real-test",
-        "title": "AI 说网页改好了，让它像用户一样真的点一次",
-        "evidence": "Simon Willison 公开实践 · 功能验收",
-        "claim": "把常见的点击路径写成一个验收动作，并要求可看到的结果。",
-        "fact": "Simon Willison 分享让编码助手实际操作界面的习惯，包括查看页面和截图，以发现自动测试没覆盖的问题。",
-        "tryIt": "给自己的测试页一句验收指令：「点收藏，刷新，进我的收藏看还在不在；告诉我你实际看到什么。」",
-        "angle": "用一个按钮演示代码通过和用户实际能用分别要怎样验证。最重要的镜头是刷新后的状态。",
-        "limit": "助手要能打开浏览器或运行预览。缺工具时记录验证缺口，用自己的浏览器补测。",
-        "links": [
-          {
-            "label": "Simon Willison 的验收方法",
-            "url": "https://simonwillison.net/guides/agentic-engineering-patterns/agentic-manual-testing/"
           }
         ]
       },
@@ -811,6 +855,27 @@ window.VIEWPOINT_EDITIONS = [
           {
             "label": "国家网信办等部门公布的标识办法",
             "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-tip-own-detail-before-polish",
+        "category": "AI 实用技巧",
+        "evidence": "宝玉 · 作者公开图文",
+        "title": "AI 写出来总有套话？先塞进一个只有你知道的细节",
+        "claim": "添一条真实具体的经历，再让助手处理句子。",
+        "fact": "宝玉的文章从写作内容和作者自己的观察切入，讨论所谓 AI 味和成文方式。",
+        "tryIt": "拿一句「这个工具显著提升效率」，换成你亲历的一次操作、具体耗时和哪里卡住。请 AI 只帮你改语序，保留这条可回查的细节。",
+        "angle": "并排放一段通顺但空泛的初稿，以及补上一句具体动作后的开头。让观众说出哪条听完能描述当时发生了什么。",
+        "limit": "耗时用自己的记录。没有记录就保留真实动作与观察，别填一个看起来有说服力的数字。",
+        "links": [
+          {
+            "label": "宝玉的作者原文",
+            "url": "https://baoyu.io/blog/2026-02-14/remove-ai-writing-flavor"
+          },
+          {
+            "label": "宝玉 AI 的公众号文章索引",
+            "url": "https://www.jintiankansha.com/column/ACwxMI3nji"
           }
         ]
       }

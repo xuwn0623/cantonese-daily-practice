@@ -409,6 +409,15 @@ function render() {
   const edition = editions.find(({ date }) => date === state.date);
   const base = edition?.items ?? [];
   const isIdeas = channelId === 'ideas';
+  if (isIdeas) {
+    const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai' }).format();
+    const latest = editions[0]?.date;
+    const status = byId('view-description');
+    status.hidden = latest === today;
+    status.textContent = latest
+      ? `今日更新待发布，最新一期为 ${formatDate(latest)}。`
+      : '首期待发布。';
+  }
   byId('precedent-control').hidden = !isIdeas;
   const onlyPrecedents = isIdeas && precedentOnly.checked;
   const categories = ['', ...new Set(base.map((item) => item[field]).filter(Boolean))];
@@ -522,8 +531,7 @@ const sourceSearch = byId('source-search');
 const sourceCreators = byId('source-creators');
 const sourceList = byId('source-list');
 const sourceFilters = byId('source-filters');
-const sourceAreas = [['', '全部'], ...Object.entries(channels).filter(([, channel]) => channel.radar !== false)
-  .map(([key, { label }]) => [key, label])];
+const sourceAreas = [['', '全部'], ...Object.entries(channels).map(([key, { label }]) => [key, label])];
 let sourceArea = 'ai';
 function renderSourceFilters() {
   buildFilters(sourceFilters, sourceAreas, sourceArea, (area) => {
@@ -533,7 +541,7 @@ function renderSourceFilters() {
   });
 }
 byId('open-sources').addEventListener('click', () => {
-  sourceArea = activeView === 'saved' || channels[channelId].radar === false ? '' : channelId;
+  sourceArea = activeView === 'saved' ? '' : channelId;
   sourceSearch.value = '';
   sourceCreators.checked = false;
   renderSourceFilters();
@@ -542,8 +550,10 @@ byId('open-sources').addEventListener('click', () => {
 });
 function renderSources() {
   const query = sourceSearch.value.trim().toLowerCase();
-  const sources = (window.SOURCES || []).filter(({ name, group, purpose, area, kind, aliases = [] }) =>
-    (!sourceArea || (area || 'ai') === sourceArea) &&
+  const isIdeas = sourceArea === 'ideas';
+  const catalog = (isIdeas ? window.VIEWPOINT_SOURCES : window.SOURCES) ?? [];
+  const sources = catalog.filter(({ name, group, purpose, area, kind, aliases = [] }) =>
+    (isIdeas || !sourceArea || (area || 'ai') === sourceArea) &&
     (!sourceCreators.checked || kind === 'creator') &&
     [name, group, purpose, ...aliases].some((value) => value.toLowerCase().includes(query))
   );
