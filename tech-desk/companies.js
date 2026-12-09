@@ -1,5 +1,38 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-09",
+    "summary": "追英国对社媒账号年龄的新规则，切入点是平台哪些功能会改变合规责任。",
+    "items": [
+      {
+        "id": "uk-social-age-under-16-platform-design",
+        "category": "平台规则",
+        "evidence": "英国政府议会声明 · 监管细节",
+        "eventDate": "2026-12-08（伦敦，议会声明）",
+        "foundDate": "2026-12-09",
+        "title": "社交平台要用哪些功能，才会被当成社交平台监管？",
+        "fact": "英国数字、文化、媒体和体育大臣 12 月 8 日提交社媒年龄限制规定，拟将相关服务的账号最低使用年龄提至 16 岁。声明以无限滚动、推荐、互动指标等功能为判断要素。",
+        "angle": "现场画两款软件：一个只有聊天，另一个多了无限推荐和公开互动数字。用这两张图讲平台为了继续服务未成年人，可能选择验证年龄、调整功能或拆分入口。",
+        "limit": "以英国最终法规范围、监管机构清单和执行规则为准。不同平台的产品选择仍待各自确认。",
+        "heat": "当天议会声明与公开的立法材料。",
+        "links": [
+          {
+            "label": "英国政府议会声明",
+            "url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16"
+          },
+          {
+            "label": "英国下议院研究简报",
+            "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10468/"
+          }
+        ],
+        "company": "社交平台与英国监管方",
+        "region": "海外",
+        "analysis": "按功能划范围，会把平台对推荐、互动指标和账号验证的决定放到台前。平台有动力选择覆盖风险较小的设计，仍取决于执法口径与合规成本。",
+        "impact": "青少年、家长和对跨境产品负责的团队可以关注，账号是否能注册、有账号才能用的功能，以及谁接收年龄验证信息。",
+        "watch": "跟踪具体生效安排、年龄验证的隐私要求，并比较同家公司对推荐流和私信做了哪些调整。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "summary": "AI 建站平台停运引出网站归属问题，算力供应商的新融资交代谁在为机器先垫钱。",
     "items": [

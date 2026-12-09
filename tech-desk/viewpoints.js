@@ -1,7 +1,7 @@
 window.VIEWPOINT_EDITIONS = [
   {
     "date": "2026-12-09",
-    "summary": "观点选题首期 30 条，10 条补有旧视频原帖、公开热度和重讲理由。",
+    "summary": "本期 30 条，12 条有已核对的旧视频。",
     "items": [
       {
         "id": "viewpoint-github-for-everyone",
@@ -356,6 +356,78 @@ window.VIEWPOINT_EDITIONS = [
         }
       },
       {
+        "id": "viewpoint-measure-ai-coding",
+        "category": "职场与创作",
+        "evidence": "随机试验 · 后续复盘",
+        "title": "AI 十五分钟做出一个小工具，验收到能交要多久？",
+        "claim": "用从接任务到复核和交付的总时间衡量收益。",
+        "fact": "METR 的早期研究在熟悉成熟项目的开发者中测到耗时上升，后续研究又报告了参与选择和并行使用等测量难题。",
+        "angle": "开场让计时器在第一个能打开的页面停一次，在别人能照说明用完、你能恢复一次错误后再停一次。",
+        "limit": "早期试验所用工具和样本有明确时期。研究方的后续数据也难以给出通用提速倍数。",
+        "links": [
+          {
+            "label": "OECD 12 月专题报告",
+            "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html"
+          },
+          {
+            "label": "早期试验论文",
+            "url": "https://arxiv.org/abs/2507.09089"
+          },
+          {
+            "label": "METR 后续方法说明",
+            "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+          }
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "Vibe coding成瘾。一开始觉得很兴奋，但是玩多了就有一种游戏开挂的感觉。像这个小demo古法编程怎么也要写两天，AI来写15分钟搞定了，一开始挺期待的…",
+          "published": "2026-05-30",
+          "creator": "工科男孙老师",
+          "count": 243300,
+          "duration": 15,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV1CDVu6TEnv/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CDVu6TEnv",
+          "pattern": "旧视频用一个十五秒的个人感受讲出了「一下做出来」的兴奋。借前半句抓人，用验收和重复使用补完整个对照。",
+          "whyNow": "12 月 OECD 的经济展望把流程重做、评估和员工培训计入采用成本。可以用自己的小工具，现场把这些被忽略的时间逐项量出来。"
+        }
+      },
+      {
+        "id": "viewpoint-personal-prototype-support",
+        "category": "职场与创作",
+        "evidence": "作者经验 · 可上手",
+        "title": "AI 帮你做出第一个网站后，敢叫一个陌生人来用吗？",
+        "claim": "先确定工具给谁用、坏了找谁，再决定是否把演示发给更多人用。",
+        "fact": "独立开发者 Simon Willison 区分了随手生成代码的玩法与需要理解和验证代码的 AI 辅助开发。",
+        "angle": "开头先让一个没听过项目的人试一次。记录他第几步找不到入口，再演示如何把这个问题交回工具作者处理。",
+        "limit": "作者文章是实践观点，不能据此归纳所有工具的维护成本。",
+        "links": [
+          {
+            "label": "Arcay 今日公开试玩",
+            "url": "https://arcay.ai/"
+          },
+          {
+            "label": "Simon Willison 作者原文",
+            "url": "https://simonwillison.net/2025/Mar/19/vibe-coding/"
+          }
+        ],
+        "precedent": {
+          "platform": "B 站",
+          "title": "练习两年半，我做了个免费 AI编程自学网！吊打付费课，会打字就能学",
+          "published": "2026-01-14",
+          "creator": "程序员鱼皮",
+          "count": 592658,
+          "duration": 150,
+          "metric": "播放",
+          "observed": "2026-12-09",
+          "url": "https://www.bilibili.com/video/BV1smrnBKEgk/",
+          "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1smrnBKEgk",
+          "pattern": "鱼皮用约两分半展示免费自学网站，把「普通人能做产品」落到自己做出来的东西。借成品开场，再追问有人用了以后会遇到哪一步。",
+          "whyNow": "今天可玩的 Arcay 把 AI 做游戏从截图推进到真人游玩。拿昨晚做的小工具请一个陌生人试，关注他第一次卡住的位置。"
+        }
+      },
+      {
         "id": "viewpoint-start-a-task",
         "category": "学习与生活",
         "evidence": "行为研究 · 可做自测",
@@ -420,26 +492,6 @@ window.VIEWPOINT_EDITIONS = [
           {
             "label": "Google Notebook 引用说明",
             "url": "https://support.google.com/gemininotebook/answer/16179559"
-          }
-        ]
-      },
-      {
-        "id": "viewpoint-measure-ai-coding",
-        "category": "职场与创作",
-        "evidence": "随机试验 · 后续复盘",
-        "title": "写得快只是半场，AI 编程要计时到哪一步？",
-        "claim": "用从接任务到复核和交付的总时间衡量收益。",
-        "fact": "METR 的早期研究在熟悉成熟项目的开发者中测到耗时上升，后续研究又报告了参与选择和并行使用等测量难题。",
-        "angle": "开场「三分钟写完，二十分钟才确认能交。」把同类小改动按编写、理解、测试和返工分别计时。",
-        "limit": "早期试验所用工具和样本有明确时期。研究方的后续数据也难以给出通用提速倍数。",
-        "links": [
-          {
-            "label": "早期试验论文",
-            "url": "https://arxiv.org/abs/2507.09089"
-          },
-          {
-            "label": "METR 后续方法说明",
-            "url": "https://metr.org/blog/2026-02-24-uplift-update/"
           }
         ]
       },
@@ -636,22 +688,6 @@ window.VIEWPOINT_EDITIONS = [
           {
             "label": "斯坦福 2026 AI 指数报告",
             "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
-          }
-        ]
-      },
-      {
-        "id": "viewpoint-personal-prototype-support",
-        "category": "职场与创作",
-        "evidence": "作者经验 · 可上手",
-        "title": "AI 一下午做出来的小工具，谁来维护第二年？",
-        "claim": "先确定工具给谁用、坏了找谁，再决定是否把演示发给更多人用。",
-        "fact": "独立开发者 Simon Willison 区分了随手生成代码的玩法与需要理解和验证代码的 AI 辅助开发。",
-        "angle": "开场「AI 帮我做了一个好用的选题表，第二天同事问我忘了账号怎么办。」在白板写出使用出口、备份和维护人。",
-        "limit": "作者文章是实践观点，不能据此归纳所有工具的维护成本。",
-        "links": [
-          {
-            "label": "Simon Willison 作者原文",
-            "url": "https://simonwillison.net/2025/Mar/19/vibe-coding/"
           }
         ]
       },

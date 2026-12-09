@@ -1,5 +1,137 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-09",
+    "summary": "重点看 AI 图片拆图层、视频即时反应、AI 生成小游戏，以及同一动作在不同机器人仿真上的对照。",
+    "items": [
+      {
+        "id": "nano-banana-3-layer-edit",
+        "category": "创意演示",
+        "evidence": "Google 官方发布 · 分层演示",
+        "eventDate": "2026-12-08（发布方日期）",
+        "foundDate": "2026-12-09",
+        "title": "AI 海报可以拆成图层后，改一句文案还会动整张图吗？",
+        "fact": "Google 把 Nano Banana 3 带到 Flow。官方演示把背景、单个主体和文字拆开，部分入口支持输出可继续编辑的 SVG。",
+        "angle": "拿自己做的一张海报，先只换价格，再平移被遮住的商品，检查背景补全和同一个字体能不能保住。",
+        "limit": "Google 说明部分交互演示使用预生成结果。Flow 新编辑器及工具为网页版，部分能力依订阅与地区开放。",
+        "heat": "进入 XHunt 全球榜，当前记录仅作发现依据。",
+        "links": [
+          {
+            "label": "模型方分层和透明样例",
+            "url": "https://deepmind.google/models/nano-banana/nano-banana-3/"
+          },
+          {
+            "label": "Flow 发布及开放范围",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+          }
+        ]
+      },
+      {
+        "id": "fastframes-interactive-demo",
+        "category": "创意演示",
+        "evidence": "Apple 研究 · 官方对照样片",
+        "eventDate": "2026-12（研究页发布；论文初版 2026-11-17）",
+        "foundDate": "2026-12-09",
+        "title": "在 AI 视频里按方向键，画面会跟着转吗？",
+        "fact": "Apple 研究团队公开 FastFrames 模型及官方演示。演示让原实现和加速后的版本同时接收同一操作，分别展示键盘移动镜头和拖动物体。",
+        "angle": "先定格指令输入的同一帧，再数两边第一次正确响应之间的差。把反应速度和转身后是否还像同一个场景分两遍看。",
+        "limit": "属于研究演示。论文给出的毫秒值与 480p、特定 B200 配置相对应，家庭设备需另测。",
+        "heat": "12 月研究页与模型材料已可查，论文更早。",
+        "links": [
+          {
+            "label": "研究团队互动对照",
+            "url": "https://apple-aiml-research.github.io/ml-fastframes/"
+          },
+          {
+            "label": "Apple 官方研究说明",
+            "url": "https://machinelearning.apple.com/research/fastframes-video-generation"
+          },
+          {
+            "label": "Apple 在 Hugging Face 的模型卡",
+            "url": "https://huggingface.co/apple/FastFrames-S"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://apple-aiml-research.github.io/ml-fastframes/static/videos/interactive/fastframes_demo_923.mp4",
+            "source": "https://apple-aiml-research.github.io/ml-fastframes/",
+            "label": "Apple 研究团队演示 · 同步输入对照",
+            "alt": "左边是模型原实现，右边是加速版，两边接收同一组键盘或拖动操作。"
+          }
+        ]
+      },
+      {
+        "id": "arcay-playtime-models",
+        "category": "工作实测",
+        "evidence": "制作者提交 · 可玩网页",
+        "eventDate": "2026-12-09（北京时间，Show HN）",
+        "foundDate": "2026-12-09",
+        "title": "同题让三个 AI 做游戏，玩得久的就赢吗？",
+        "fact": "Arcay 的制作者把 Claude、GPT 与 Gemini 生成的游戏放到一个可玩网页，提出用玩家游玩时长比较结果。",
+        "angle": "针对同一玩法盲玩三局。除了停留时间，还数第一次知道怎么赢用了多久，以及失败后是否愿意重开。",
+        "limit": "平台提交者选择了模型、任务和计量方式，缓存和挂机等因素会影响停留时间。样本不足时只比较这几局。",
+        "heat": "早间读到 Show HN 3 分、1 条评论，单次公开数据。",
+        "links": [
+          {
+            "label": "Arcay 可玩项目",
+            "url": "https://arcay.ai/"
+          },
+          {
+            "label": "作者 Show HN 提交",
+            "url": "https://news.ycombinator.com/item?id=50812703"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://arcay.ai/og.png?3",
+            "source": "https://arcay.ai/",
+            "label": "Arcay 项目封面",
+            "alt": "Arcay 项目的公开封面，提示比较不同 AI 模型生成的网页游戏。"
+          }
+        ]
+      },
+      {
+        "id": "kinpi-cross-robot-simulation",
+        "category": "硬科技",
+        "evidence": "研究团队源代码 · 仿真演示",
+        "eventDate": "2026-12-08（北京时间，GitHub 首发）",
+        "foundDate": "2026-12-09",
+        "title": "同一支舞给不同身材的机器人，谁先摔？",
+        "fact": "NaturalPad 团队发布 Kin-Π。作者用模拟环境比较不同体重和关节构造的人形平台能否复用走路、下蹲或舞蹈动作，也公开了失败边界。",
+        "angle": "先在作者同屏演示里选一个共同动作，标出每个身材第一次偏离目标的位置。再对照作者报告里哪种关节结构未通过。",
+        "limit": "仓库里的场景和评价为仿真条件。缺少公开的同组实机视频与实际运动验收。",
+        "heat": "早间 GitHub 快照记录 8 个星标，单次读数。",
+        "links": [
+          {
+            "label": "作者仿真演示合集",
+            "url": "https://naturalpad-studio.github.io/kin-pi/"
+          },
+          {
+            "label": "作者 README 和演示",
+            "url": "https://github.com/Naturalpad-studio/kin-pi"
+          },
+          {
+            "label": "首版代码与模型发布",
+            "url": "https://github.com/Naturalpad-studio/kin-pi/releases/tag/v1.0.0"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://naturalpad-studio.github.io/kin-pi/media/candidates/disco_fever.mp4",
+            "poster": "https://naturalpad-studio.github.io/kin-pi/media/candidates/disco_fever.webp",
+            "source": "https://naturalpad-studio.github.io/kin-pi/",
+            "label": "NaturalPad 仿真录像 · 多机型同步舞蹈",
+            "alt": "不同体格和关节布局的虚拟人形机器人在同一个仿真场景里随同一个动作参考起舞。"
+          }
+        ],
+        "topic": "人形机器人",
+        "stage": "开源与仿真"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "summary": "从 45 秒 AI 样片、中文字幕和科研产出三个场景看 AI 能做什么，再跟进 Tensor 量产车下线。",
     "items": [
