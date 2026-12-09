@@ -13,7 +13,7 @@ const channels = {
     placeholder: '搜公司、人物或事件', includes: () => true, collection: window.COMPANY_EDITIONS,
   },
   ideas: {
-    label: '观点选题', summary: '从小红书图文、公众号文章和微博文字观点里找跑出过成绩的题，用今天的证据重新讲。',
+    label: '观点选题', summary: '从历史爆款图文找角度，也收录能马上试的 AI 实用技巧。',
     field: 'category', filter: '题材', placeholder: '搜问题、观点、公司或出处', includes: () => true,
     collection: window.VIEWPOINT_EDITIONS, radar: false,
   },
@@ -109,6 +109,7 @@ async function copyMaterial(item) {
     ] : []),
     `观点　${item.claim}`,
     `依据　${item.fact}`,
+    ...(item.tryIt ? [`马上试　${item.tryIt}`] : []),
     `开场与拍法　${item.angle}`,
     `判断边界　${item.limit}`,
     ...item.links.map(({ label, url }) => `${label} ${url}`),
@@ -357,7 +358,10 @@ function buildViewpointCard(item, fromSaved) {
   header.append(meta, bookmarkButton(item, 'ideas'));
 
   const fields = element('dl', '', 'viewpoint-fields');
-  for (const [label, value] of [['观点', item.claim], ['依据', item.fact], ['开场与拍法', item.angle], ['判断边界', item.limit]]) {
+  const entries = [['观点', item.claim], ['依据', item.fact]];
+  if (item.tryIt) entries.push(['马上试', item.tryIt]);
+  entries.push(['开场与拍法', item.angle], ['判断边界', item.limit]);
+  for (const [label, value] of entries) {
     fields.append(element('dt', label), element('dd', value));
   }
   const actions = element('div', '', 'card-actions');
@@ -418,7 +422,7 @@ function render() {
   const matches = base.filter((item) => (
     (!state.category || item[field] === state.category) &&
     (!onlyPrecedents || item.precedent) &&
-    [item.title, item.category, item.claim, item.fact, item.angle, item.company, item.region, item.topic, item.stage, item.analysis, item.impact,
+    [item.title, item.category, item.claim, item.fact, item.angle, item.tryIt, item.company, item.region, item.topic, item.stage, item.analysis, item.impact,
       item.precedent?.title, item.precedent?.creator, item.precedent?.whyNow, ...item.links.map(({ label }) => label)]
       .some((value) => typeof value === 'string' && value.toLowerCase().includes(query))
   ));

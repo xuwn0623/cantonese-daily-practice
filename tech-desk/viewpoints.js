@@ -1,7 +1,7 @@
 window.VIEWPOINT_EDITIONS = [
   {
     "date": "2026-12-09",
-    "summary": "本期 30 条观点选题，6 条有可回查的爆款图文参照。",
+    "summary": "本期 30 条观点选题，另有 9 条 AI 实用技巧。",
     "items": [
       {
         "id": "viewpoint-homework-without-ai",
@@ -224,6 +224,163 @@ window.VIEWPOINT_EDITIONS = [
           "pattern": "借原文把学习陌生领域写成可操作流程的思路。从读者熟悉的查证任务切入，演示结论怎样落回原始材料。",
           "whyNow": "Google 11 月公布把资料笔记生成交互网页的功能，生成的成品更易分享。现在值得演示的是，一句醒目的结论能否让下一位读者找到原句。"
         }
+      },
+      {
+        "category": "AI 实用技巧",
+        "id": "viewpoint-tip-memory-audit",
+        "title": "AI 总按你以前的习惯回答？先去看看它记住了什么",
+        "evidence": "ChatGPT 官方帮助 · 记忆",
+        "claim": "把长期记忆当成会过期的个人设置，定期核掉失效的偏好。",
+        "fact": "ChatGPT 的记忆设置可显示摘要或已保存记忆，具体入口随账户界面和工作区设置变化。",
+        "tryIt": "用一句无敏感信息的偏好试验，例如「回答默认给三点」。在可用的记忆界面查看它，再把旧偏好更新为「只给两点」。",
+        "angle": "第一镜给出它反复回答三点的例子，第二镜打开记忆列表，第三镜新开对话问同一个问题，检查回复有无变化。",
+        "limit": "摘要可能只展示一部分信息，新对话的表现也会受其他上下文影响。清理涉及个人信息时，按官方说明检查保存记录和相应聊天。",
+        "links": [
+          {
+            "label": "ChatGPT 记忆帮助",
+            "url": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt"
+          }
+        ]
+      },
+      {
+        "category": "AI 实用技巧",
+        "id": "viewpoint-tip-project-only-memory",
+        "title": "把两个长期项目分开，让 AI 只接着聊这一摊",
+        "evidence": "ChatGPT 官方帮助 · 项目",
+        "claim": "用途差异大的长期任务，分别建项目并使用项目专属记忆。",
+        "fact": "ChatGPT 的项目专属记忆允许聊天参考本项目里的其他聊天，它的上下文范围限于项目内；项目可用设置受账号和工作区影响。",
+        "tryIt": "分别给科技稿和旅行计划建测试项目。在支持的项目设置中选择项目专属记忆；在一个项目里定下一个可辨认的中性例子，新开同项目和另一项目的聊天测试。",
+        "angle": "用同一句「按上次的要求继续」做左右对照，把本项目能继承什么直接拍出来。",
+        "limit": "同项目可引用上下文的能力仍依赖可用的记忆设置。需要稳定遵循的篇幅、风格和交付要求，也写进项目指令。",
+        "links": [
+          {
+            "label": "ChatGPT 项目记忆设置",
+            "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
+          }
+        ]
+      },
+      {
+        "category": "AI 实用技巧",
+        "id": "viewpoint-tip-local-project-scope",
+        "title": "让 Codex 打开电脑上的项目，第一句先指定一个文件",
+        "evidence": "Codex 官方文档 · 本地项目",
+        "claim": "从一个公开或可丢弃的小目录开始，把目标文件和验收动作说具体。",
+        "fact": "Codex 桌面项目可关联本地文件夹，新的聊天从主目录开始。实际文件与网络访问按授权和沙箱规则执行。",
+        "tryIt": "在测试项目里附加一个只有 `notes.md` 的文件夹，先问「确认当前目录，只读 notes.md，告诉我哪一行需要改标题」；确认后再要求改那一行并展示差异。",
+        "angle": "左边 15 秒演示来回粘文件，右边用一个目录完成读取、改一行和看差异。",
+        "limit": "授权前确认目录与执行模式。本地目录用于确定工作范围，模型服务与数据设置需要按对应产品说明另看。",
+        "links": [
+          {
+            "label": "Codex 项目与本地文件夹",
+            "url": "https://learn.chatgpt.com/docs/projects?surface=app#use-local-projects-for-folders-and-codebases"
+          },
+          {
+            "label": "Codex 执行环境",
+            "url": "https://learn.chatgpt.com/docs/environments/modes"
+          }
+        ]
+      },
+      {
+        "category": "AI 实用技巧",
+        "id": "viewpoint-tip-project-rules-file",
+        "title": "同一句要求说过三遍，就把它写进项目规则里",
+        "evidence": "Codex 官方文档 · AGENTS.md",
+        "claim": "把跨聊天都有效的工作习惯写进项目根目录的 AGENTS.md。",
+        "fact": "Codex 会发现适用的 AGENTS.md。官方文档分别说明了全局与项目范围，以及更具体的目录规则。",
+        "tryIt": "在测试项目根目录写一条可验收的约定，例如「修改页面后先运行 node validate.mjs」，新开项目聊天，让 Codex 先复述从哪里读到这条规则。",
+        "angle": "录两次新开聊天，展示一条永久写在项目文件里的约定怎样省掉重复说明。",
+        "limit": "实际命令要适合该项目。规则写成常用路径、执行动作和验收条件，具体任务的临时要求仍随任务交代。",
+        "links": [
+          {
+            "label": "Codex AGENTS.md 官方指南",
+            "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md"
+          }
+        ]
+      },
+      {
+        "category": "AI 实用技巧",
+        "id": "viewpoint-tip-claude-memory-command",
+        "title": "Claude Code 说它记住了？输入 /memory 看它存在哪",
+        "evidence": "Claude Code 官方文档 · 记忆",
+        "claim": "重要约定查一次实际位置，方便后面审阅和复用。",
+        "fact": "Claude Code 文档区分手写的项目指令和自动记忆。`/memory` 可显示记忆与规则文件的入口，也可打开自动记忆目录。",
+        "tryIt": "在测试项目输入 `/memory`，找一项项目规则和一条测试用偏好，核对它们各属于哪个文件。",
+        "angle": "第一镜是「已记住」提示，第二镜直接打开 `/memory`，对照手写项目规则和 Claude 自己记录的经验。",
+        "limit": "命令适用于 Claude Code。文件入口与自动记忆是否启用会随环境或设置变化。",
+        "links": [
+          {
+            "label": "Claude Code 的项目记忆指南",
+            "url": "https://code.claude.com/docs/en/memory#view-and-edit-with-memory"
+          }
+        ]
+      },
+      {
+        "category": "AI 实用技巧",
+        "id": "viewpoint-tip-notebook-source-freshness",
+        "title": "原文更新后，先确认 AI 手里读的是哪一版",
+        "evidence": "Google 官方帮助 · 资料同步",
+        "claim": "做政策、价格或流程整理时，把来源版本的检查放在追问之前。",
+        "fact": "Gemini Notebook 对从 Google Drive 导入的源支持自动更新，也提供手动同步入口；来源类型不同，更新机制会有差别。",
+        "tryIt": "在自己的 Google 文档写「版本 A」，作为 Drive 来源导入。改成「版本 B」后重新打开笔记、点回引用。需要时打开来源并选择与 Google Drive 同步。",
+        "angle": "一个回答说 A、另一个说 B。现场点引用、确认来源类型和版本，观众能看出差异发生在哪一步。",
+        "limit": "可用入口以 Google 当前支持的来源类型和账号为准。手动上传的文件更新时，核对该来源是否需要重新提交。",
+        "links": [
+          {
+            "label": "Gemini Notebook 添加与更新来源",
+            "url": "https://support.google.com/gemininotebook/answer/16215270"
+          }
+        ]
+      },
+      {
+        "category": "AI 实用技巧",
+        "id": "viewpoint-tip-three-line-handoff",
+        "title": "AI 聊天快结束时，留三行交接，下次开新聊天也能继续",
+        "evidence": "Anthropic 工程实践 · 会话交接",
+        "claim": "把只对当前任务有用的进度落到一份能读回的交接笔记。",
+        "fact": "Anthropic 的工程实践用进度文件和版本记录，把一段工作的状态带到接下来的会话。",
+        "tryIt": "让助手在项目里留三行：刚做了什么及文件位置、亲自核过什么、下一步先做哪件事。下次开新聊天先读这份笔记。",
+        "angle": "让一段长对话和一份三行交接分别接同一个任务，比较谁能更快指出下一步和已验证的事实。",
+        "limit": "最好写能定位的文件名和核查结果。交接里写的是线索与状态，接手时可以再验证。",
+        "links": [
+          {
+            "label": "Anthropic 长任务实践原文",
+            "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
+          }
+        ]
+      },
+      {
+        "category": "AI 实用技巧",
+        "id": "viewpoint-tip-ask-for-one-real-test",
+        "title": "AI 说网页改好了，让它像用户一样真的点一次",
+        "evidence": "Simon Willison 公开实践 · 功能验收",
+        "claim": "把常见的点击路径写成一个验收动作，并要求可看到的结果。",
+        "fact": "Simon Willison 分享让编码助手实际操作界面的习惯，包括查看页面和截图，以发现自动测试没覆盖的问题。",
+        "tryIt": "给自己的测试页一句验收指令：「点收藏，刷新，进我的收藏看还在不在；告诉我你实际看到什么。」",
+        "angle": "用一个按钮演示代码通过和用户实际能用分别要怎样验证。最重要的镜头是刷新后的状态。",
+        "limit": "助手要能打开浏览器或运行预览。缺工具时记录验证缺口，用自己的浏览器补测。",
+        "links": [
+          {
+            "label": "Simon Willison 的验收方法",
+            "url": "https://simonwillison.net/guides/agentic-engineering-patterns/agentic-manual-testing/"
+          }
+        ]
+      },
+      {
+        "category": "AI 实用技巧",
+        "id": "viewpoint-tip-one-good-bad-example",
+        "title": "让 AI 写顺嘴一点，最好给它一好一坏两句例子",
+        "evidence": "Ethan Mollick 公开心得 · 示例反馈",
+        "claim": "抽象风格要求可以改写成一对具体样例，连同差别一起告诉助手。",
+        "fact": "Ethan Mollick 在提示实践文章里建议用好坏回应的示例帮助模型理解要求，并用反馈逐轮调整。",
+        "tryIt": "给一条自己写的好例子和一条太抽象的反例，只指出一个差别，例如「第一句先说我刚遇到了什么」。拿同一素材分别有例子和无例子各写一遍。",
+        "angle": "画面并排两版 10 秒开场。请观众说哪一版听完知道发生了什么，再揭晓给助手的例子。",
+        "limit": "例子尽量来自自己的表达，重点写明你喜欢它的哪处效果。一次对照只能说明手头素材。",
+        "links": [
+          {
+            "label": "Ethan Mollick 的提示实践",
+            "url": "https://www.oneusefulthing.org/p/getting-started-with-ai-good-enough"
+          }
+        ]
       },
       {
         "id": "viewpoint-github-for-everyone",
