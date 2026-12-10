@@ -1,5 +1,144 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-10",
+    "summary": "看 Claude 小工具如何复制编辑、Canva 怎样接住整套物料，以及斯坦福现场教机械臂、马自达用仿真复核 AI 设计。",
+    "items": [
+      {
+        "id": "claude-explore-artifact-dec09",
+        "category": "产品更新",
+        "evidence": "Anthropic 官方说明与演示",
+        "eventDate": "2026-12-09",
+        "foundDate": "2026-12-10",
+        "title": "同事做的 AI 小工具，点开就能改成自己的版本吗？",
+        "fact": "Anthropic 新增 Explore，用来发现 Artifact 并创建自己的版本。Team 与 Enterprise 可按组织设置发现内部作品。",
+        "angle": "用官方演示里的报价器，先当用户填数，再复制一份只改计价单位，并检查原版是否维持之前的设置。",
+        "limit": "个人公开页、组织分享和地区权限各有条件。团队产品需要管理员设置。",
+        "heat": "已回查一手材料，尚无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "Claude Explore 发布",
+            "url": "https://claude.com/resources/articles/explore-artifacts"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://assets.claude.com/4d298af9ccf11d13c973d099450e95032e458ea5.png",
+            "source": "https://claude.com/resources/articles/explore-artifacts",
+            "label": "Anthropic 官方界面",
+            "alt": "Explore 作品页上可看到报价器、班次表和股票工具"
+          }
+        ]
+      },
+      {
+        "id": "canva-cora-dec09",
+        "category": "产品更新",
+        "evidence": "Canva 官方发布与帮助",
+        "eventDate": "2026-12-09",
+        "foundDate": "2026-12-10",
+        "title": "给 Canva 一个活动 brief，临时改期后整套物料能一起跟上吗？",
+        "fact": "Canva 推送创意助手 Cora，官方展示从需求到一套设计，产出仍可在编辑器里修改。",
+        "angle": "同一份活动资料生成海报和社媒图，再把周六改周日，数一数要改几个地方。",
+        "limit": "正在渐进推出，按账号查看。元素是否一处修改多处更新需实际测试。",
+        "heat": "已回查一手材料，尚无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "Canva Cora 发布",
+            "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+          },
+          {
+            "label": "Canva Cora 帮助中心",
+            "url": "https://www.canva.com/help/using-cora/"
+          }
+        ]
+      },
+      {
+        "id": "hy3d-polygen3-dec09",
+        "category": "创意演示",
+        "evidence": "混元发布帖与产品入口",
+        "eventDate": "2026-12-09",
+        "foundDate": "2026-12-10",
+        "title": "让腾讯混元把角色转成低模，抬一下胳膊就露底",
+        "fact": "Hy3D PolyGen 3.0 上线旗舰版和快速版，支持用图片或高面数模型生成四边面低模。快速版最快 15 秒为厂商示例。",
+        "angle": "让同一角色做抬手动作，先给结果、再放大肘关节与线框，让观众看它是否适合动画。",
+        "limit": "厂商规格与对照测试分开。成品的骨骼绑定、权重与极端动作仍需人工或工具逐步验收。",
+        "heat": "已回查一手材料，尚无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "混元官方发布帖",
+            "url": "https://x.com/TencentHunyuan/status/2130603359417541069"
+          },
+          {
+            "label": "腾讯混元 3D Studio 使用入口",
+            "url": "https://3d.hunyuan.tencent.com/studio/creation/model/low"
+          }
+        ]
+      },
+      {
+        "id": "live-imitation-stanford-dec08",
+        "category": "硬科技",
+        "evidence": "斯坦福作者、论文和真机动图",
+        "eventDate": "2026-12-08",
+        "foundDate": "2026-12-10",
+        "title": "教机器人倒饮料，人接管几次它才能自己做？",
+        "fact": "研究在运行时根据操作者的纠正更新机械臂策略。论文报告九项双臂任务中有七项从开机 17 至 40 分钟达到 88% 至 100% 成功率。",
+        "angle": "开场把人接管和机器独立操作分两个颜色标。问为什么第一次做错发生的位置比把正确动作再录一遍更有价值。",
+        "limit": "成功率与指定机械臂、任务和测试条件有关。部分任务还使用强化学习。作者动图为实验演示。",
+        "heat": "已回查一手材料，尚无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "斯坦福作者项目与演示",
+            "url": "https://aneeshers.github.io/live-imitation/"
+          },
+          {
+            "label": "研究团队论文",
+            "url": "https://aneeshers.github.io/live-imitation/assets/live_imitation.pdf"
+          }
+        ],
+        "topic": "机器人",
+        "stage": "研究原型与真机演示",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/Aneeshers/live-imitation/master/docs/img/policy_takeover.gif",
+            "source": "https://github.com/Aneeshers/live-imitation",
+            "label": "斯坦福作者实机动图",
+            "alt": "机械臂在训练过程中由人接管完成动作"
+          }
+        ]
+      },
+      {
+        "id": "mazda-astra-airflow-dec09",
+        "category": "硬科技",
+        "evidence": "合作方工程材料与图示",
+        "eventDate": "2026-12-09",
+        "foundDate": "2026-12-10",
+        "title": "AI 改好车头，怎么反而让整辆车更费力？",
+        "fact": "马自达与 OpenAI 的公开仿真案例中，Astra 找到能让车头局部气流损失更低的面板。马自达模拟整车时发现车尾阻力增幅抵消了车头收益。",
+        "angle": "用气流线在车头和车尾各停一次，先让观众猜哪边拖了后腿，再解释空气怎样绕到尾部。",
+        "limit": "项目公开的是仿真和方案筛选，车辆实际风阻、道路使用与量产需要其他验证。",
+        "heat": "已回查一手材料，尚无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "OpenAI 与马自达工程案例",
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+          }
+        ],
+        "topic": "汽车工程",
+        "stage": "工程仿真与合作案例",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png",
+            "source": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+            "label": "OpenAI 合作说明图",
+            "alt": "参与车辆空气动力学优化的 AI 代理团队工作流程"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "summary": "重点看 AI 图片拆图层、视频即时反应、AI 生成小游戏，以及同一动作在不同机器人仿真上的对照。",
     "items": [

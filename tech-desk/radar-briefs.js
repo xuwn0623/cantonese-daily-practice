@@ -2034,5 +2034,385 @@ window.RADAR_BRIEFS = {
     "summary": "仓库简介称它提供 3D 仿真、飞行日志与部分硬件联调能力。",
     "check": "先看能否重放一条飞行日志。仿真与实际试飞需分别标注。",
     "basis": "listing"
+  },
+  "openai.com/index/how-much-water-and-electricity-does-ai-use": {
+    "title": "一次 AI 查询要用多少电和水",
+    "summary": "OpenAI 发布估算分布，分别列出数据中心用水和电力环节，另给高消耗样本口径。单次请求差异大，平均印象不能代替分布。",
+    "check": "把短问答与长任务的口径放在一张图里，数据中心用水和发电用水分开。",
+    "basis": "source",
+    "source": {
+      "label": "查阅一手材料",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    }
+  },
+  "x.com/status/2130738235211129256": {
+    "title": "Claude 新增可发现和改用作品的 Explore",
+    "summary": "Anthropic 的 Explore 可以让符合条件的用户查找 Artifact 并复制适配。组织内共享和面向公众的展示权限有区别。",
+    "check": "用同事做的报价器改一项税率，检查谁能发现原版、谁能修改副本。",
+    "basis": "source",
+    "source": {
+      "label": "查阅一手材料",
+      "url": "https://claude.com/resources/articles/explore-artifacts"
+    }
+  },
+  "x.com/status/2130769873542205743": {
+    "title": "OpenAI 用查询次数举例说明数据中心用水",
+    "summary": "官方的瓶装水类比讨论数据中心直接用水，查询中位与第 90 百分位相差很大，发电用水另列。",
+    "check": "先读原图的分母和样本范围，再判断能否把数字套到视频生成。",
+    "basis": "source",
+    "source": {
+      "label": "查阅一手材料",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    }
+  },
+  "x.com/status/2130780173574512938": {
+    "title": "X 流传英伟达 CEO 人事消息，待核实",
+    "summary": "该帖子讨论市场如何解读管理层消息。单凭转帖不足以确认董事会已任命或更换任何人。",
+    "check": "先查公司新闻室和 SEC 当日披露，有文件再更新。",
+    "basis": "listing"
+  },
+  "x.com/status/2130779997388612029": {
+    "title": "有 X 帖宣称黄仁勋辞职，原始披露待查",
+    "summary": "榜单收录未经核实的人事断言。此处未见与该断言对应的公司文件。",
+    "check": "把帖子、披露时间、实际人事动作逐项对照。",
+    "basis": "listing"
+  },
+  "x.com/status/2130780877664006555": {
+    "title": "X 帖把英伟达传言与下单联系起来",
+    "summary": "这是一则关于人事传闻及市场反应的个人说法。公开材料不足以判断交易动机。",
+    "check": "只采用可确认的人事和披露时间。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50822944": {
+    "title": "Hacker News 讨论为什么会重视 AI 高管的预测",
+    "summary": "论坛发帖质疑科技高管的预测应获得多大权重。",
+    "check": "找同一人的旧预测和可核对结果，比单截一句话更有价值。",
+    "basis": "listing"
+  },
+  "weightspacelabs.ai/theta": {
+    "title": "Theta 团队探索从神经网络权重中学习",
+    "summary": "项目页介绍让模型读取一批网络的参数这一研究方向。",
+    "check": "镜头画出权重和模型输出两种输入，核对训练样本和测试任务后再评价。",
+    "basis": "listing"
+  },
+  "bbc.com/news/articles/cmg46px4gee7o": {
+    "title": "Anthropic 更新 Claude 对密码学工作的使用规则",
+    "summary": "BBC 追踪了公司对高风险密码学用法采取限制的消息。",
+    "check": "可谈平台如何划出可研究的范围，核对正式条款与生效时间。",
+    "basis": "listing"
+  },
+  "arxiv.org/abs/2612.13694": {
+    "title": "论文讨论量子能力对区块链签名的风险",
+    "summary": "雷达收录的是研究预印本。结论依赖研究设定的量子计算能力与不同链的时间参数。",
+    "check": "讲清条件、缓解方向和验证范围。",
+    "basis": "listing"
+  },
+  "reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09": {
+    "title": "路透与 Ipsos 调查美国人对 AI 和英伟达 CEO 的看法",
+    "summary": "报道公布的是一项美国民调，涉及 AI 的信任以及受访者对黄仁勋的评价。",
+    "check": "先核问法、调查时间和样本，再对照公众对产品与个人的评价。",
+    "basis": "listing"
+  },
+  "claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah": {
+    "title": "Claude 分享的演示作品讨论无趣的幻灯片",
+    "summary": "榜单指向一份 Artifact。其展示效果和适用条件需要打开作品确认。",
+    "check": "同一页拿来比较信息层级和后续可编辑性。",
+    "basis": "listing"
+  },
+  "github.com/quarklocksmithdetect/ai-engineering-lab": {
+    "title": "GitHub 上出现一组 AI 工程练习",
+    "summary": "仓库简介称整理 LLM、检索增强和智能体的教程。",
+    "check": "先查是否有能独立完成的例题、材料许可，以及实际更新日期。",
+    "basis": "listing"
+  },
+  "github.com/raingracklegive/ai-engineering-workshop": {
+    "title": "一个涵盖 RAG 和 MCP 的练习仓库",
+    "summary": "作者简介列出检索增强、工具连接和智能体入门练习。",
+    "check": "挑一个可运行例子，先读依赖和测试输出。",
+    "basis": "listing"
+  },
+  "github.com/patrolninjavelocity/ai-sdk-app-toolkit": {
+    "title": "一个用于 TypeScript AI 应用的工具包仓库",
+    "summary": "简介称支持多个模型供应商，包含聊天界面和智能体示例。",
+    "check": "核项目归属和依赖清单，再比较实际可替换的部分。",
+    "basis": "listing"
+  },
+  "github.com/navyaccountant/ai-sdk-typescript-toolkit": {
+    "title": "一份跨模型供应商的 TypeScript SDK 线索",
+    "summary": "仓库作者把项目描述为构建生成应用的工具包。",
+    "check": "看是否有清晰版本、文档和可验证作者身份。",
+    "basis": "listing"
+  },
+  "nearauth.ai/continuous-authentication": {
+    "title": "NearAuth 尝试把手机就在旁边用成登录校验",
+    "summary": "作者在 Show HN 介绍用手机和电脑之间的距离增加身份核验。",
+    "check": "核对手机离开、睡眠、失联时怎么处理。",
+    "basis": "listing"
+  },
+  "github.com/comfy-org/comfyui/releases/tag/v0.48.0": {
+    "title": "ComfyUI 发布 v0.48.0",
+    "summary": "项目仓库已打版本标签，发布页可查此次改动。",
+    "check": "用同一个工作流对照更新前后，先验证所用插件兼容。",
+    "basis": "source",
+    "source": {
+      "label": "查阅一手材料",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0"
+    }
+  },
+  "openai.com/index/violence-interventions-in-chatgpt": {
+    "title": "OpenAI 和 Moonshot 介绍针对暴力风险的早期干预",
+    "summary": "双方发布说明，介绍面对部分可能伤害他人的对话如何更早引导用户寻求支持。",
+    "check": "区分产品提示、人工流程和干预效果的公开证据。",
+    "basis": "source",
+    "source": {
+      "label": "查阅一手材料",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+    }
+  },
+  "openai.com/index/mazda-openai-automotive-design-astra": {
+    "title": "马自达和 OpenAI 用 Astra 辅助空气动力学设计",
+    "summary": "合作案例把代理接入工程分析流程，使用历史仿真数据加快方案筛选，并让工程师复核。",
+    "check": "用车身气流图展示为什么改前部也会影响车尾。实车需另行验证。",
+    "basis": "source",
+    "source": {
+      "label": "查阅一手材料",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+    }
+  },
+  "github.com/yourappspace/yourappspace-mcp": {
+    "title": "一个给智能体读业务数据的 MCP 项目",
+    "summary": "Show HN 的作者强调按表结构和权限提供访问。",
+    "check": "验证两个角色读取的字段有何差异，再谈实际用途。",
+    "basis": "listing"
+  },
+  "github.com/second-moment-ai/shmem": {
+    "title": "Shmem 想给团队多个编程智能体共享记忆",
+    "summary": "开源项目在 Show HN 发布，目标是让不同会话使用项目经验。",
+    "check": "放入一条过期规则，看团队能否知道来源并纠正。",
+    "basis": "listing"
+  },
+  "github.com/stringsaeed/kudzu": {
+    "title": "Mac 工具 Kudzu 收录短语展开和剪贴板历史",
+    "summary": "作者在 Show HN 发布免费开源的 macOS 工具。",
+    "check": "输入一个缩写展开固定格式，再查剪贴板记录和排除规则。",
+    "basis": "listing"
+  },
+  "qframe3d.com/en": {
+    "title": "网页里排出可组装的三维攀爬架",
+    "summary": "作者介绍一个浏览器中的模块搭建规划器。",
+    "check": "第一镜展示两个不同装配顺序。软件里的可组装不代表结构已通过安全测试。",
+    "basis": "listing"
+  },
+  "github.com/m-sanchez/calendo": {
+    "title": "Calendo 想在模型前先解决日期歧义",
+    "summary": "Show HN 的作者介绍可放进 AI 系统前面的日期解析器。",
+    "check": "对照同一句「下周五」从不同时区和基准日期得到什么。",
+    "basis": "listing"
+  },
+  "vocalspark.app/vocal-range-test": {
+    "title": "浏览器里的音高与音域测量",
+    "summary": "作者称工具能在浏览器读取音高并显示范围。",
+    "check": "先核对麦克风权限和典型误差，再用同一段音参考。",
+    "basis": "listing"
+  },
+  "x.com/status/2130705554733682972": {
+    "title": "马斯克转述 Neuralink 手术相关消息",
+    "summary": "XHunt 收录了一则关于 Neuralink 受试者手术的动态。",
+    "check": "核对临床登记或医院公告，患者个案只能说明这一例。",
+    "basis": "listing"
+  },
+  "x.com/status/2130627778429010240": {
+    "title": "X 帖转述 Anthropic CEO 谈受版权保护材料",
+    "summary": "榜单概括涉及下载与版权的说法，光看标题无法确认发言内容与时间。",
+    "check": "回完整访谈或案件文件区分指控、事实和裁定。",
+    "basis": "listing"
+  },
+  "x.com/status/2130665348483665927": {
+    "title": "Paul Graham 讨论避免用 AI 代写",
+    "summary": "榜单收录作者谈独立写作的帖子。",
+    "check": "拿一段自己写过的草稿做对照，先找作者真正担心失去的步骤。",
+    "basis": "listing"
+  },
+  "x.com/status/2130720574414663727": {
+    "title": "前 AI 研究人员公开批评一个模型项目",
+    "summary": "热榜转述一则个人批评，未展开被批评系统及结果。",
+    "check": "追原帖和确认哪些信息可独立检验。",
+    "basis": "listing"
+  },
+  "x.com/status/2130621090518974743": {
+    "title": "一支团队介绍用多模态数据训练大脑模型",
+    "summary": "原帖被发现入口概括为一项神经数据模型的发布。",
+    "check": "核对公开任务和基准，避免把研究指标当成全脑能力。",
+    "basis": "listing"
+  },
+  "x.com/status/2130483496271613964": {
+    "title": "一篇 X 引用帖谈 AI 能从公开材料推断生活信息",
+    "summary": "该帖讨论模型从个人发布内容中归纳信息的案例。",
+    "check": "可以用虚构账户演示什么信息会意外连起来。",
+    "basis": "listing"
+  },
+  "x.com/status/2130796267362197537": {
+    "title": "一则帖子讨论 Google AI Ultra 套餐",
+    "summary": "榜单引用帖指向套餐变化，具体支持入口与地区有待核对。",
+    "check": "报价和额度以官方页面为准。",
+    "basis": "listing"
+  },
+  "x.com/status/2130470882795475291": {
+    "title": "有人报告 Gemini 4 Neon 加速改写代码库",
+    "summary": "榜单概括个人经验，没有给出迁移范围和验收细节。",
+    "check": "要拍先拿到原始任务和可比较的耗时，明确返工如何计入。",
+    "basis": "listing"
+  },
+  "github.com/sandover/plasmite": {
+    "title": "Plasmite 2.0 让本地小程序互相传消息",
+    "summary": "作者在 Show HN 介绍无固定数据结构的进程间消息工具。",
+    "check": "用两个简单程序展示发送和接收，再查容量限制。",
+    "basis": "listing"
+  },
+  "github.com/csa7mdm/mizan": {
+    "title": "Mizan 1.5 公布本地优先的智能体连接器",
+    "summary": "项目自称面向 Node 24 并可以集中管理多个工具或智能体。",
+    "check": "关注各工具权限能否独立配置，实际效果以文档和试跑为准。",
+    "basis": "listing"
+  },
+  "quiltpatternmaker.com": {
+    "title": "在浏览器设计拼布并打印纸样",
+    "summary": "作者的 Show HN 项目称可输出带一英寸校准的 PDF。",
+    "check": "打印一页用尺子核比例，先排除打印机缩放。",
+    "basis": "listing"
+  },
+  "github.com/lovelybunch/workshops": {
+    "title": "一个名为 Coconut Workshops 的公开仓库",
+    "summary": "GitHub 简介只给出工作坊名称，暂未交代课程内容。",
+    "check": "等待有目录、可运行示例或课堂观察再选。",
+    "basis": "listing"
+  },
+  "github.com/pofky/asc-mcp": {
+    "title": "Asc-MCP 试着把应用发布流程接入智能体",
+    "summary": "Show HN 项目介绍让编程工具辅助处理 App Store 操作。",
+    "check": "先问哪一步仍由账号所有者批准，用测试应用录制。",
+    "basis": "listing"
+  },
+  "github.com/janaehab/disastervision-ai": {
+    "title": "DisasterVision AI 研究用卫星图判断建筑受损",
+    "summary": "仓库描述为灾前灾后图像对比及云端结果展示。",
+    "check": "选可公开回查的同一地点，核对模型没见过的新灾区和误报。",
+    "basis": "listing"
+  },
+  "github.com/lit-protocol/boxcop": {
+    "title": "BoxCop 试图查看并限制编程智能体的本机动作",
+    "summary": "作者在 Show HN 发布面向 macOS 的本地权限项目。",
+    "check": "核对第三方工具的工作范围，用无敏感文件的样例演示。",
+    "basis": "listing"
+  },
+  "vibestreak.dev/wrapped": {
+    "title": "有人把 2026 年使用编程 AI 的记录变成年报",
+    "summary": "开发者发布年度汇总入口，标题未交代能读取哪些数据。",
+    "check": "录制前检查需导入哪些内容以及是否只在本机处理。",
+    "basis": "listing"
+  },
+  "github.com/inesreis99/marketlens-ai": {
+    "title": "MarketLens AI 整理营销报告的问答项目",
+    "summary": "仓库简介称用检索和本地语言模型从 PDF 找可回查的内容。",
+    "check": "拿两份不同日期的报告测试它会不会答错年份。",
+    "basis": "listing"
+  },
+  "github.com/mudasir-afaq-bhat/sixth-sense-ai": {
+    "title": "Sixth Sense AI 尝试做可放大浏览的商品流",
+    "summary": "项目作者列出商品发现、语音助手和图像标签等设想。",
+    "check": "有正式演示后再核对哪个页面可用。",
+    "basis": "listing"
+  },
+  "liliputing.com/recent-exploits-bring-custom-roms-to-amazon-fire-tablets-raspberry-pi-5-learns-to-go-to-sleep-and-lenovos-concept-laptop-with-a-rotating-screen-gets-real-liliputing-news-roundup": {
+    "title": "硬件通讯讨论联想旋转屏概念和树莓派休眠",
+    "summary": "行业通讯汇总多条更新，树莓派 5 的官方休眠说明此前已发布。",
+    "check": "分开核对联想原型、实际上市时间和树莓派固件条件。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps": {
+    "title": "Elecrow 电子纸手表将 LoRa 和 GPS 放到手腕上",
+    "summary": "行业媒体报道 ThinkNode M8 的屏幕和通信配置。",
+    "check": "现场查手机没信号时还能收到什么，区分测试距离和厂商标称。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/09/efinix-titanium-edge-ti125-fpga-development-kit-targets-vision-and-edge-ai-applications": {
+    "title": "Efinix 推出面向边缘视觉的 FPGA 开发板线索",
+    "summary": "行业媒体称开发套件面向视觉和端侧推理。",
+    "check": "找原厂示意图和可运行范例，再说明同普通开发板的区别。",
+    "basis": "listing"
+  },
+  "raspberrypi.com/news/run-a-local-llm-ai-projects-with-raspberry-pi": {
+    "title": "树莓派官方用项目演示运行本地语言模型",
+    "summary": "厂商教程给出在小型设备上跑语言模型的流程。",
+    "check": "开场断网，看模型是否还能回答，再量硬件功耗和等待时间。",
+    "basis": "source",
+    "source": {
+      "label": "查阅一手材料",
+      "url": "https://www.raspberrypi.com/news/run-a-local-llm-ai-projects-with-raspberry-pi/"
+    }
+  },
+  "github.com/alisaadatpour2003-cmd/robotics-portfolio": {
+    "title": "一份个人机器人项目索引",
+    "summary": "GitHub 简介列的是项目和开发时间表。",
+    "check": "优先追清单里可独立回查的作者原作品。",
+    "basis": "listing"
+  },
+  "github.com/thesleepypig/sight-rlt": {
+    "title": "Sight RLT 研究将视觉语言动作模型用于控制",
+    "summary": "仓库简介指向用视觉语言动作模型提取控制相关特征的实验。",
+    "check": "核对任务、对照组和真机证据。",
+    "basis": "listing"
+  },
+  "github.com/kevinkodawa/goal-oriented-robotics-agent-showcase": {
+    "title": "用规划与动作检查搭建机器人流程的样例",
+    "summary": "作者介绍规划与逐项验证的机器人任务展示。",
+    "check": "查看哪些实际动作有外部测试，材料未公开时只作为线索。",
+    "basis": "listing"
+  },
+  "github.com/kktoucheme/householdtwin": {
+    "title": "HouseholdTwin 尝试用室内视频搭建机器人仿真",
+    "summary": "GitHub 简介称从带深度信息的视频生成有任务的 MuJoCo 环境。",
+    "check": "用真实室内与仿真画面并列，核对遮挡处如何处理。",
+    "basis": "listing"
+  },
+  "github.com/onjas-6/mlx-pulse": {
+    "title": "MLX Pulse 面向苹果芯片上的多模态推理",
+    "summary": "仓库自述支持多轮视觉语言模型和部分动作模型。",
+    "check": "先查能运行的硬件、内存和真实延时。",
+    "basis": "listing"
+  },
+  "github.com/andrewsbott-lgtm/robotics-engineering-path": {
+    "title": "一个从主板到视觉的机器人开源项目学习路线",
+    "summary": "仓库简介称按学习顺序列出约二十个项目。",
+    "check": "挑三份有官方资料的项目，分别展示看图、接线和仿真需要的前置知识。",
+    "basis": "listing"
+  },
+  "x.com/status/2130481225211248646": {
+    "title": "投资人认为某些 AI 监管可能增加初创成本",
+    "summary": "X 引用帖传达投资人的担忧。",
+    "check": "看看草案门槛设在哪、审计与合规成本由哪类企业承担。",
+    "basis": "listing"
+  },
+  "science.nasa.gov/mission/roman-space-telescope/first-images": {
+    "title": "NASA 公开罗曼太空望远镜的首批图像",
+    "summary": "NASA 于 12 月 7 日公布七组初始观察，同一材料本轮重新进入讨论。",
+    "check": "从宽幅图像放大到一片星云，标注图像与处理出处。",
+    "basis": "source",
+    "source": {
+      "label": "查阅一手材料",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    }
+  },
+  "6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293": {
+    "title": "评论把本地基建与对科技公司的不满联系起来",
+    "summary": "聚合条目指向一篇费城桥梁人行道关闭的报道。文章与 AI 的具体关联需要独立回查。",
+    "check": "先核对预算和工程原文，再决定两者能否联系。",
+    "basis": "listing"
+  },
+  "newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider": {
+    "title": "Railway 团队谈小规模公司怎样搭裸金属云",
+    "summary": "作者原采访谈一家约 48 人的团队怎样搭建硬件云基础设施。",
+    "check": "关注小团队选择哪些事自己做、哪些交给供应商。",
+    "basis": "listing"
   }
 };

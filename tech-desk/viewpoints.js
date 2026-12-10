@@ -1,5 +1,647 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-10",
+    "summary": "今天有 30 条观点与 5 条实用技巧。三条历史参照可回查到单帖互动，其中小红书两条、X 一条。暂未核到适合本期的公众号和微博旧爆款单篇数据。",
+    "items": [
+      {
+        "id": "viewpoint-design-playable-joints",
+        "category": "职场与创作",
+        "evidence": "作者公开图文及厂商发布",
+        "title": "AI 做 3D 游戏时，哪些模型动起来才露馅？",
+        "claim": "第一遍评估模型时就做动作测试。手指、肘弯和膝盖比一张漂亮转台图更容易暴露问题。",
+        "fact": "Sac 的长文写到把生成资产送入 Blender 与 Unity。混元 12 月 9 日发布的新工具宣称能由图片或高模生成四边面低模。",
+        "angle": "拿自己做的角色转低模，录同一个抬手动作。放大肘弯，再给观众看线框。",
+        "limit": "工具宣称的四边面和生成速度不能证明角色已经适合绑定和动画。",
+        "links": [
+          {
+            "label": "混元官方发布帖",
+            "url": "https://x.com/TencentHunyuan/status/2130603359417541069"
+          }
+        ],
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "Sac (@Saccc_c)",
+          "title": "手把手教你用 Opus 5.5 / Astra + Tripo 制作 3D 游戏",
+          "url": "https://x.com/Saccc_c/status/2110694725640474759",
+          "readingUrl": "https://robot.agientry.com/en/articles/little-prince-3d-game-opus-astra-tripo",
+          "metricsUrl": "https://api.fxtwitter.com/status/2110694725640474759",
+          "published": "2026-10-15",
+          "observed": "2026-12-10",
+          "metric": "评论",
+          "count": 375,
+          "pattern": "把完整的图文制作流程拆为模型、场景、绑定与动画，最值得借的是用成片回查每一步。第三方公开快照同时显示 5,125 赞。评论内容未完整读取。",
+          "whyNow": "混元新的自动拓扑让生成更快，今天可用自己的角色实测动作有没有变形。"
+        }
+      },
+      {
+        "id": "viewpoint-one-inbox-review",
+        "category": "学习与生活",
+        "evidence": "作者公开图文及产品说明",
+        "title": "日记、待办和灵感放一个地方，一周后还能找到吗？",
+        "claim": "收件箱减少的是记下来的阻力。能否找回并付诸行动，要另做一次复盘。",
+        "fact": "独立开发者 llkkxx 用一篇图文拆解自己从多个记录工具切到同一入口的过程。Gemini Notebook 已支持把笔记与来源放在一起，并可把资料做成互动页。",
+        "angle": "拍自己的一周，把一条真实但不敏感的待办、一个灵感、一份资料放进同一个笔记本。第二镜只给关键词，看能否在三十秒内找回。",
+        "limit": "个人小样只能比较检索与行动成本。不要使用有隐私的原始记录。",
+        "links": [
+          {
+            "label": "Gemini Notebook 学习工具",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/"
+          },
+          {
+            "label": "Gemini Notebook 生成互动网页",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/"
+          }
+        ],
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "llkkxx在创造",
+          "title": "厌倦下载各种APP，我做了款全能记录APP",
+          "url": "https://www.xiaohongshu.com/explore/68cb7068000000001301e8fe?xsec_token=YBS4E_K2eUoOUWvUMzBARd5hLS3horwKz0pFouUSxp4OA%3D",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2025-09-18",
+          "observed": "2026-10-23",
+          "metric": "评论",
+          "count": 1396,
+          "pattern": "作者把自己来回切换记录应用的烦恼做成七张图。NewMax 同期记录 8,078 赞和 3,337 收藏。原帖评论区未能完整核对。",
+          "whyNow": "今天的笔记本可以把手写笔记、资料和网页放进同一个流程，值得实际测试一周后能否找到并采取行动。"
+        }
+      },
+      {
+        "id": "viewpoint-avatar-focus-assistant",
+        "category": "学习与生活",
+        "evidence": "作者公开图文及产品说明",
+        "title": "AI 桌宠真能让你开工，还是让你多玩十分钟？",
+        "claim": "想提升专注，先测它能否让你真正开始一项任务。",
+        "fact": "妮蔻三三的旧图文把原创角色做成桌宠，并展示番茄钟和任务对话。ChatGPT 的 Dots 等新工具也开始主动跟进任务。",
+        "angle": "让同一个人先用纯计时器，再用带角色的提醒做十分钟工作。只比较从坐下到第一步实际开始的时间和中途打断次数。",
+        "limit": "桌宠和 Dots 是不同类型的工具。用同一项任务的个人对照只能说明当次体验。",
+        "links": [
+          {
+            "label": "ChatGPT Dots 官方发布",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+          }
+        ],
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "妮蔻三三",
+          "title": "做了一个可以把oc变成桌宠的软件！",
+          "url": "https://www.xiaohongshu.com/explore/6ace05e7000000000a01e018?xsec_token=YBY5BCeswXA-xehLJ2tyIKnxC2leTuw4Gl9MLzd-AMKSI%3D",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2026-10-13",
+          "observed": "2026-10-23",
+          "metric": "评论",
+          "count": 705,
+          "pattern": "六张图把自设角色、番茄钟和拆任务放到同一个界面。快照另有 7,343 赞。原帖评论区未能完整核对。",
+          "whyNow": "主动跟进任务的 AI 工具开始进入普通用户日常，可以比较表情、陪伴感和真实开工时间。"
+        }
+      },
+      {
+        "id": "viewpoint-org-centralizes-three-rights",
+        "category": "公司与组织",
+        "evidence": "记者向公司核实",
+        "title": "老板亲自管 AI 后，下面还有谁敢叫停？",
+        "claim": "组织变革的实质要从资源权、用人权与否决权一起看。",
+        "fact": "人民财讯确认字节由梁汝波兼任大模型负责人，多个业务的产品战略、研发和算法整合。",
+        "angle": "把抖音、TikTok 和大模型分别画成框，三次切镜问谁能借人、谁能拿算力、谁能按下暂停。",
+        "limit": "公开可查的是人事和归口。预算权、团队发言空间与后续结果仍要找证据。",
+        "links": [
+          {
+            "label": "人民财讯向字节核实",
+            "url": "https://www.stcn.com/article/detail/4372201.html"
+          },
+          {
+            "label": "财新记者原采",
+            "url": "https://www.caixin.com/2026-12-08/102513319.html"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-teach-robot-while-it-works",
+        "category": "硬科技与社会",
+        "evidence": "研究作者与真机演示",
+        "title": "机器人做错了，人扶一下，它下一轮能学会吗？",
+        "claim": "测具身学习的速度，应把接管、重置和失败时间一起算进去。",
+        "fact": "斯坦福团队在九项双臂任务中，用现场人工纠正和并行训练验证方法。七项在 17 至 40 分钟内达到论文所报的较高成功率。",
+        "angle": "先放倒饮料，叠上同一时间轴标出人接管和机器人独立操作的区间。",
+        "limit": "实验是特定机械臂和场景的结果。少数任务使用了额外强化学习。",
+        "links": [
+          {
+            "label": "斯坦福作者项目与演示",
+            "url": "https://aneeshers.github.io/live-imitation/"
+          },
+          {
+            "label": "研究团队论文",
+            "url": "https://aneeshers.github.io/live-imitation/assets/live_imitation.pdf"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-cheap-sketch-expensive-check",
+        "category": "硬科技与社会",
+        "evidence": "工程案例与产品公告",
+        "title": "AI 能算车的风阻，为什么厂家还要把车送进风洞？",
+        "claim": "低成本预测负责挑值得试的方案，昂贵验证负责挡住有真实后果的错误。",
+        "fact": "马自达合作案例用仿真数据训练替代模型来预测车身气流，在参考车型数据集上比较了误差。",
+        "angle": "用三张卡排出预测、数值仿真、风洞。每翻一张问它能排除哪类错误。",
+        "limit": "参考模型和训练样本都有边界。合作复盘不能当作所有车型的工程认证。",
+        "links": [
+          {
+            "label": "OpenAI 与马自达工程案例",
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-storefront-old-quirks",
+        "category": "职场与创作",
+        "evidence": "工程团队复盘",
+        "title": "用 AI 重写系统，第一步为什么要把旧系统的怪脾气写下来？",
+        "claim": "用户会依赖连团队都忘了的历史行为，迁移前应先把它们转成可跑的例子。",
+        "fact": "Shopify 用旧渲染器的请求与响应验收 Rust 新系统，包括多币种价格等规则，逐步接入生产流量。",
+        "angle": "两处界面售价不同，先让观众猜哪边对，再展示汇率和地区规则。",
+        "limit": "同样的验收流程只能覆盖已观察到的场景，仍需要逐步切换和回退。",
+        "links": [
+          {
+            "label": "Shopify 工程团队复盘",
+            "url": "https://shopify.engineering/rust"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-traffic-fork-replay",
+        "category": "硬科技与社会",
+        "evidence": "公司公开发布",
+        "title": "前车突然急刹，自动驾驶怎么同时练刹车和变道？",
+        "claim": "仿真最有价值时，可以从同一个起点对比两种行动的后果。",
+        "fact": "文远知行的 GENESIS 2.0 按厂商披露能由同一初始场景生成多个动作分支，并模拟后续反馈。",
+        "angle": "分屏让两辆虚拟车遇到同一次急刹。暂停在两种选择的分叉点。",
+        "limit": "演示是公司仿真，不能代替道路安全统计或监管测试。",
+        "links": [
+          {
+            "label": "文远知行 GENESIS 2.0 公告",
+            "url": "https://ir.weride.ai/news-releases/news-release-details/weride-unveils-genesis-20-advancing-world-models-reconstructing"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-audit-geography-three-addresses",
+        "category": "公司与组织",
+        "evidence": "上市公司正式披露",
+        "title": "一块芯片卖到哪里，财报里可能有三种地址",
+        "claim": "读地区收入至少要分清开票、直接客户总部和最终交付的概念。",
+        "fact": "英伟达季度披露解释过不同地理收入归属方法，直接客户所在地和最终客户、送货地可能不同。",
+        "angle": "用订单快递单类比，贴上开票、经销商和收件三个地址，让观众猜哪个进了表。",
+        "limit": "企业的公开汇总不能用来推断单笔交易的实际去向。",
+        "links": [
+          {
+            "label": "NVIDIA 本季 10-Q 文件",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf"
+          },
+          {
+            "label": "NVIDIA 提交 SEC 的收入表",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-energy-water-boundaries",
+        "category": "硬科技与社会",
+        "evidence": "厂商资源估算",
+        "title": "问 AI 一次耗多少水，先问你算了哪一段",
+        "claim": "用水数字至少应写明任务类型、冷却用水是否包括发电、中位数还是高消耗样本。",
+        "fact": "OpenAI 对典型请求和较高消耗请求分别给出对照，并把数据中心直接用水与发电环节分开。",
+        "angle": "两个量杯分别代表运行场地和发电，把同一个传言数字放进其中一个杯再问遗漏了什么。",
+        "limit": "估算由厂商发布，模型、查询长度、机房和发电结构都会改变结论。",
+        "links": [
+          {
+            "label": "OpenAI 资源估算",
+            "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-retro-photo-match-map",
+        "category": "硬科技与社会",
+        "evidence": "地图厂商公开案例",
+        "title": "一张旧照片在今天还能找到原来的站位吗？",
+        "claim": "检验空间 AI 应问它能否对齐位置，还要问下一张相似照片会不会串地标。",
+        "fact": "Niantic Spatial 的 Vega 展示用根据现代资料生成的地图定位历史照片。",
+        "angle": "找一张有公开许可的老街照片，把老照片与现代画面对齐，标出三处稳定参照物。",
+        "limit": "发布方演示是经过挑选的样例。重复楼面、拆迁或视角变化都可能误导。",
+        "links": [
+          {
+            "label": "Niantic Spatial 定位案例",
+            "url": "https://nianticspatial.com/blog/vega-localization"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-public-data-second-discovery",
+        "category": "学习与生活",
+        "evidence": "研究人员公开复盘",
+        "title": "旧资料还有新发现，普通人能学哪一个做法？",
+        "claim": "重复查公开资料前，先明确过去为什么没看见要找的现象。",
+        "fact": "研究人员借助 Claude 在 TESS 公开图像中筛查候选天体，MIT 团队在并行研究中也找到它。",
+        "angle": "用固定星点和移动亮点做一张简单演示，逐步叠加不同日期的图。",
+        "limit": "入选是候选体，仍需独立观测与研究确认。",
+        "links": [
+          {
+            "label": "Anthropic 研究复盘",
+            "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-large-context-zoom",
+        "category": "硬科技与社会",
+        "evidence": "NASA 原始图像",
+        "title": "望远镜照片应该先放大，还是先把镜头拉远？",
+        "claim": "广角提供邻近环境，细节提供对象内部结构。两者解决不同的观察问题。",
+        "fact": "NASA 公开罗曼望远镜首批图像，介绍在大视野下获取全局与细节的能力。",
+        "angle": "先展示一处很小的星云细节，连续缩小到宽幅全图，请观众判断位置。",
+        "limit": "举例用 NASA 给出的曝光和拼接条件，避免把不同设备承担的任务做粗略倍数对比。",
+        "links": [
+          {
+            "label": "NASA 首批图像公告",
+            "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-visual-suite-handoff",
+        "category": "职场与创作",
+        "evidence": "产品公告与帮助文档",
+        "title": "AI 做完一套活动物料，改一次时间要改几处？",
+        "claim": "交付最重要的成本在修改和多人协作发生时才显出来。",
+        "fact": "Canva Cora 宣称可以生成整套可编辑项目，功能正在渐进推送。",
+        "angle": "用同一份活动时间制作海报与社媒图，再临时改期，记录需要修改的页面和操作。",
+        "limit": "可编辑范围和不同元素能否联动需要实测，账号可用性也有差异。",
+        "links": [
+          {
+            "label": "Canva Cora 发布",
+            "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+          },
+          {
+            "label": "Canva Cora 帮助中心",
+            "url": "https://www.canva.com/help/using-cora/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-shared-app-two-audiences",
+        "category": "公司与组织",
+        "evidence": "产品官方说明",
+        "title": "公司内部的 AI 小工具，谁能决定让所有人都看到？",
+        "claim": "内部分享入口越方便，越需要知道发布、撤下与打理敏感数据的人是谁。",
+        "fact": "Claude Explore 在组织场景区分作者、管理员和精选作品的角色，不同套餐默认设置不同。",
+        "angle": "用制作人、同事、管理员三个名字标在屏幕，演一遍谁发现、谁复制、谁撤下。",
+        "limit": "演示前确认组织配置、区域及内容分享范围。",
+        "links": [
+          {
+            "label": "Claude Explore 发布",
+            "url": "https://claude.com/resources/articles/explore-artifacts"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-training-deployment-cost",
+        "category": "硬科技与社会",
+        "evidence": "大学研究报道",
+        "title": "模型训练贵一点，有没有可能用起来便宜很多？",
+        "claim": "比较技术路线要算部署后使用多少次以及每次要付的资源费。",
+        "fact": "MIT 介绍研究人员探索在尽量保持训练可行的条件下提高部署效率。",
+        "angle": "画两张账单：造出来花多少，每运行一千次还要花多少。用论文一个设置解释拐点。",
+        "limit": "具体结论受架构、硬件和模型负载影响。",
+        "links": [
+          {
+            "label": "深度学习部署研究",
+            "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-verbatim-before-clean",
+        "category": "职场与创作",
+        "evidence": "模型官方说明",
+        "title": "做口播字幕，为什么先留一份带口误的原稿？",
+        "claim": "逐字稿可以保住现场断句和推理痕迹，清洁稿更适合阅读。两份分开更好复核。",
+        "fact": "Cohere 的转录接口把逐字和清洁转录做成可选模式。",
+        "angle": "自己录一段有改口和停顿的口播，同时跑两份，圈出哪一个词被整理掉了。",
+        "limit": "注意支持语言和界面是否开放对应选项。高风险引用回原音。",
+        "links": [
+          {
+            "label": "Cohere 官方转录说明",
+            "url": "https://docs.cohere.com/v2/changelog/transcribe-2"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-compute-ceo-approval-boundary",
+        "category": "公司与组织",
+        "evidence": "公司原文与研究复盘",
+        "title": "AI 快到等不及开会时，哪件事必须停下找人？",
+        "claim": "把团队会议改成少量明确的暂停条件，会让自动化的责任更清楚。",
+        "fact": "微软 Brad Smith 提倡赋权政府延迟过于危险模型的发布。Dify 则展示团队工作流内的审批入口。",
+        "angle": "举工单发出、对外发布、影响资金三个动作，给不同审批条件。",
+        "limit": "软件团队审批和公共监管是不同层级。只比较谁能暂停、根据什么证据以及谁承担后果。",
+        "links": [
+          {
+            "label": "微软 Brad Smith 原文",
+            "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+          },
+          {
+            "label": "Dify 审批及追踪更新",
+            "url": "https://dify.ai/zh/blog/smoother-approvals-clearer-visibility"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-visibility-source-first",
+        "category": "职场与创作",
+        "evidence": "作者实测",
+        "title": "一张数据表贴在社交平台上，观众能点进去查行吗？",
+        "claim": "分享结论时也给出可查询数据，可以把争论从立场变回例子。",
+        "fact": "Simon Willison 演示通过 dbshare.town 发布公开 SQLite，并在浏览器直接查询记录。",
+        "angle": "先放一条关于中央公园松鼠颜色的判断，再从公开表查询支持它的条目。",
+        "limit": "只上传公开或可授权的表格，原始数据字段的定义需要保留。",
+        "links": [
+          {
+            "label": "Simon Willison 数据库分享实录",
+            "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-small-computer-two-tests",
+        "category": "硬科技与社会",
+        "evidence": "硬件原厂教程",
+        "title": "树莓派上跑得动 AI，对家里真的有用吗？",
+        "claim": "值不值得部署，既要看离线是否有用，也要算等待、功耗和维护。",
+        "fact": "树莓派官网发布本地语言模型项目教程，同时为树莓派 5 提供内存休眠预览。",
+        "angle": "关网后处理一份短文本，计时并切到功率计。再测从休眠到可响应的时间。",
+        "limit": "量化大小、硬件和散热都影响结果，和云端模型不能直接按名字比较。",
+        "links": [
+          {
+            "label": "树莓派本地模型教程",
+            "url": "https://www.raspberrypi.com/news/run-a-local-llm-ai-projects-with-raspberry-pi/"
+          },
+          {
+            "label": "树莓派休眠说明",
+            "url": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-finance-uncertainty-disclosure",
+        "category": "公司与组织",
+        "evidence": "财务报告及记者核查",
+        "title": "公司说可能被罚，普通投资人该先找哪一栏？",
+        "claim": "阅读风险披露时，把已计提、尚难估计和是何机构在调查分开。",
+        "fact": "英伟达补交季度报告，并公开说明某些交付的合规审查及可能承担的后果。",
+        "angle": "把三行来自报告的不同动词标出来，解释每种表示事情走到哪一步。",
+        "limit": "属企业披露的风险判断。具体处罚、金额和最终责任由后续事实决定。",
+        "links": [
+          {
+            "label": "NVIDIA 本季 10-Q 文件",
+            "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-dataset-vs-screen-looks-good",
+        "category": "硬科技与社会",
+        "evidence": "公司官方研究案例",
+        "title": "地图验收为什么要故意找两条长得一样的街？",
+        "claim": "系统能猜到一个熟悉地标，对高相似场景仍可能错得很自信。",
+        "fact": "Vega 公开跨视角地图匹配案例，包含地面照片和其他视角的参照。",
+        "angle": "两条外观相似的街只露两秒，让观众和系统分别给依据。",
+        "limit": "拍摄对照建议用合法公开图和人工核查坐标。厂商案例不能代表全部地区。",
+        "links": [
+          {
+            "label": "Niantic Spatial 定位案例",
+            "url": "https://nianticspatial.com/blog/vega-localization"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-autonomy-nudge",
+        "category": "学习与生活",
+        "evidence": "产品公告",
+        "title": "AI 说得特别笃定时，用户还会去确认吗？",
+        "claim": "可对照有无核查提醒时，用户愿意多走一步的程度。",
+        "fact": "OpenAI 的更新说明展示产品在某些高风险对话里试图更早提示用户求助。",
+        "angle": "用虚构、低风险材料展示一个通用提醒和一个带具体核查动作的提醒，再请人选择。",
+        "limit": "不能从模拟测试推断真实危机干预效果。",
+        "links": [
+          {
+            "label": "OpenAI 产品说明",
+            "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-maintain-workflow-update",
+        "category": "职场与创作",
+        "evidence": "开源项目版本",
+        "title": "一个 AI 工作流用了半年，更新以后哪一步最容易坏？",
+        "claim": "先留一个最小输入与预期结果，再更新工具。出错时更容易定位到插件或版本。",
+        "fact": "ComfyUI 发布 0.48.0，项目以公开版本记录追踪变更。",
+        "angle": "复制自己的工作流，用一张测试图，只打开一个原先依赖的自定义节点，比较前后输出。",
+        "limit": "节点社区与主程序各自发布，旧配置的支持要逐项核对。",
+        "links": [
+          {
+            "label": "ComfyUI 版本公告",
+            "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-when-to-capture-correction",
+        "category": "硬科技与社会",
+        "evidence": "研究作者论文与演示",
+        "title": "机器人丢一块积木，人是立刻纠正还是等它做完？",
+        "claim": "把纠正放到真正出现错误的那一刻，可以记录它当时面对的状态。",
+        "fact": "斯坦福 Live Imitation 的方法让操作者在运行中人工接管，并同时更新正在部署的策略。",
+        "angle": "用手摆积木演两种示范，一次演完整正确流程，一次在出错的那一步纠正。",
+        "limit": "实验比较的是特定机械臂和训练方案，不能单独分离每项设计对结果的影响。",
+        "links": [
+          {
+            "label": "研究团队论文",
+            "url": "https://aneeshers.github.io/live-imitation/assets/live_imitation.pdf"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-corporate-client-acceptance",
+        "category": "公司与组织",
+        "evidence": "工程团队一手复盘",
+        "title": "公司让 AI 加班改系统，最后应该谁签字？",
+        "claim": "上线签字要落到能够判断真实用户影响并有回退权限的负责人。",
+        "fact": "Shopify 复盘记录团队用旧系统行为验证新渲染器，然后按页面和店铺逐步切换。",
+        "angle": "用发错价格的虚拟店铺举例，一个人盯测试，一个人看业务影响，一个人有流量开关。",
+        "limit": "公司案例只说明一种流程，责任人和上线节奏取决于行业。",
+        "links": [
+          {
+            "label": "Shopify 工程团队复盘",
+            "url": "https://shopify.engineering/rust"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-practice-quiz-before-review",
+        "category": "学习与生活",
+        "evidence": "官方教学功能说明",
+        "title": "复习前先让 AI 出三道题，会比让它总结更有用吗？",
+        "claim": "在看总结之前作答，比较容易暴露自己不会的地方。",
+        "fact": "NotebookLM 允许从学习资料生成可定制的测验和闪卡。",
+        "angle": "读同一章，一次直接看总结，一次先做三问。一小时后按相同标准复述。",
+        "limit": "个人实验可能受题目难度和练习效应影响。",
+        "links": [
+          {
+            "label": "NotebookLM 闪卡与测验",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-change-only-requested-layer",
+        "category": "职场与创作",
+        "evidence": "官方编辑功能说明",
+        "title": "海报改完了，怎么快速发现 AI 悄悄动了其他地方？",
+        "claim": "要查局部编辑，先留原图，并固定输出尺寸后对照未授权改动。",
+        "fact": "Google Flow 的更新支持把图像分成主体、文字和背景等可编辑层。",
+        "angle": "把旧图和新图叠在一起快速切换，固定看四个角、字体和商标附近。",
+        "limit": "不同编辑入口与账户可能提供不同能力。图像有商标时用自有素材。",
+        "links": [
+          {
+            "label": "Google Flow 官方发布",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-permission-map-robotaxi",
+        "category": "公司与组织",
+        "evidence": "公司产品公告",
+        "title": "一套自动驾驶技术上两种车，普通乘客该期待同样的事吗？",
+        "claim": "先查车上有没有人负责接管、谁能改变运行地点、事故后谁处置。",
+        "fact": "文远知行将同一仿真基础服务于 Robotaxi 与辅助驾驶研发，分别列出目标。",
+        "angle": "把上车乘客和方向盘前的驾驶员放到画面两边，逐项标注责任。",
+        "limit": "L4 运营许可和量产车驾驶辅助属于不同阶段，以当地规则和具体车型说明核实。",
+        "links": [
+          {
+            "label": "文远知行 GENESIS 2.0 公告",
+            "url": "https://ir.weride.ai/news-releases/news-release-details/weride-unveils-genesis-20-advancing-world-models-reconstructing"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-ai-project-correcting-team-memory",
+        "category": "公司与组织",
+        "evidence": "开源作者发布",
+        "title": "团队给 AI 一份共享记忆，谁来删过期规定？",
+        "claim": "共享知识越能影响决策，越要有人标日期、出处和适用项目。",
+        "fact": "Shmem 分享了能让团队编程智能体共享记忆的开源尝试。",
+        "angle": "把同一条规则写成新旧两版，要求返回依据，让团队成员现场决定保留哪条。",
+        "limit": "仓库提供软件机制，团队负责授权和内容质量，组织效果需试。",
+        "links": [
+          {
+            "label": "Shmem 作者仓库",
+            "url": "https://github.com/second-moment-ai/shmem"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-notebook-select-mixed-sources",
+        "category": "AI 实用技巧",
+        "evidence": "官方学习工具说明",
+        "title": "问笔记里的题，先只勾这一讲的资料",
+        "claim": "来源选择可以帮助把题目限定在正在复习的范围。",
+        "fact": "NotebookLM 的官方说明展示用所选资料制作测验。",
+        "angle": "将两个无关主题放入笔记本，只选其中一个主题生成题目。",
+        "limit": "按当前版本界面操作，并回看题目是否确实来自勾选的材料。",
+        "links": [
+          {
+            "label": "NotebookLM 闪卡与测验",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-app-quizzes-flashcards/"
+          }
+        ],
+        "tryIt": "NotebookLM 打开资料列表，勾选一份讲义，在 Studio 生成三道题。"
+      },
+      {
+        "id": "viewpoint-claude-copy-demo-project",
+        "category": "AI 实用技巧",
+        "evidence": "官方产品说明",
+        "title": "复制一个别人做的 Claude 小工具，先只改一处",
+        "claim": "从一个能运行的副本开始，可以看清自己改了什么。",
+        "fact": "Claude Explore 支持打开作品再据此做自己的版本。",
+        "angle": "新旧两个副本并排演示，把默认输入改一项。",
+        "limit": "组织范围和资格按管理面板设置。先挑无敏感数据的演示作品。",
+        "links": [
+          {
+            "label": "Claude Explore 发布",
+            "url": "https://claude.com/resources/articles/explore-artifacts"
+          }
+        ],
+        "tryIt": "在有 Explore 权限的账号打开一个示例，复制成自己的版本，再改默认计价单位。"
+      },
+      {
+        "id": "viewpoint-canva-revise-single-object",
+        "category": "AI 实用技巧",
+        "evidence": "Canva 官方帮助",
+        "title": "Canva 的 AI 一次改太多？先选中你要动的对象",
+        "claim": "针对同一个对象发改动，能更容易检查其他设计内容有没有跟着变。",
+        "fact": "Canva 说明 Cora 可以在编辑器里进行具体修改。",
+        "angle": "一个对象重复做两次，第一次只描述，第二次先点选对象。",
+        "limit": "不同编辑器界面与功能上线节奏可能不同。",
+        "links": [
+          {
+            "label": "Canva Cora 帮助中心",
+            "url": "https://www.canva.com/help/using-cora/"
+          }
+        ],
+        "tryIt": "在有 Cora 的 Canva 账号复制一张海报，选中副标题，再请它只把字号调大一档。"
+      },
+      {
+        "id": "viewpoint-dify-preview-audit",
+        "category": "AI 实用技巧",
+        "evidence": "Dify 官方更新",
+        "title": "AI 工作流发出去之前，加一个能让人按住的步骤",
+        "claim": "让审批卡片明确展示输出与批准人，回查时更省时间。",
+        "fact": "Dify 更新介绍审批可接 Slack、Teams 与 Lark。",
+        "angle": "做一个会生成模拟通知的草稿，用两次预览确认批准和拒绝时各发生什么。",
+        "limit": "请在测试工作空间用虚构内容，配置渠道和角色按企业权限。",
+        "links": [
+          {
+            "label": "Dify 审批及追踪更新",
+            "url": "https://dify.ai/zh/blog/smoother-approvals-clearer-visibility"
+          }
+        ],
+        "tryIt": "在测试工作流加人工审批节点，用虚构通知分别跑一次通过和退回。"
+      },
+      {
+        "id": "viewpoint-transcribe-switch-mode",
+        "category": "AI 实用技巧",
+        "evidence": "Cohere 官方接口说明",
+        "title": "转录工具的逐字模式和清洁模式，可以各留一份",
+        "claim": "每个版本保留不同信息，剪辑时可配合搜索音轨。",
+        "fact": "Cohere 更新文档列出逐字和清洁模式。",
+        "angle": "打开同一音频两栏，把口头重复和原始措辞划出不同颜色。",
+        "limit": "这是 Cohere 提供的设置，其他软件的命名和行为可能不同。",
+        "links": [
+          {
+            "label": "Cohere 官方转录说明",
+            "url": "https://docs.cohere.com/v2/changelog/transcribe-2"
+          }
+        ],
+        "tryIt": "用 Cohere 上传一段自己录的二十秒语音，逐字和清洁模式各导出一次，比较漏掉的词。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "summary": "本期补充小红书作者图文、X 文字讨论和其他作者公开用法。",
     "items": [
