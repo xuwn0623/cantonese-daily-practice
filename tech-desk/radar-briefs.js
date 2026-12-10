@@ -2660,5 +2660,227 @@ window.RADAR_BRIEFS = {
     "summary": "仓库说明用 MuJoCo 展示模拟的 Unitree G1 跟随动作。",
     "check": "第一镜人和仿真同屏，关心重心与跟随延时，标明画面是仿真。",
     "basis": "listing"
+  },
+  "blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
+    "title": "Google AI Ultra 对符合条件的第三方编程工具开放试点",
+    "summary": "Google 公告说明部分编程工具可以使用 Ultra 计划。实际模型、地区及用量按试点条款。",
+    "check": "拿同一任务查是原有额度还是新额度、登录和授权要走哪一步。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    }
+  },
+  "github.com/ddharm007/synthesis-1": {
+    "title": "Synthesis-1 想在本机可视化模型内部状态",
+    "summary": "GitHub 项目简介列出结构、激活与网络调整的可视化。",
+    "check": "先找可运行样例，区分观察到的数值和作者关于模型行为的解释。",
+    "basis": "listing"
+  },
+  "github.com/partially-human/monochord-daw": {
+    "title": "Monochord 尝试让 AI 协助 Linux 音乐制作",
+    "summary": "作者在 Show HN 介绍工作站与作曲流程。",
+    "check": "用四小节自制旋律试改一个和弦，检查工程文件能否继续手动编辑。",
+    "basis": "listing"
+  },
+  "github.com/karlmoriaty/office-command-operate": {
+    "title": "Cmd_op 让工作代理预览自己做出的办公文档",
+    "summary": "Show HN 的作者把工具定位为能让代理看见文档交付结果的办公套件。",
+    "check": "给同一份简报放一张故意溢出的表格，验证能否发现版式问题。",
+    "basis": "listing"
+  },
+  "podyard.dev": {
+    "title": "PodYard 介绍按需启动的智能体沙箱",
+    "summary": "Show HN 线索强调用不同隔离方式快速启动执行环境。",
+    "check": "对照空环境与装有依赖的任务，分别量启动时间和实际可用时间。",
+    "basis": "listing"
+  },
+  "github.com/a220man/nexus-foundry-146": {
+    "title": "Nexus Foundry 146 公布在建仓库",
+    "summary": "仓库简介将项目标为建设中，暂缺清晰用途。",
+    "check": "等开发者补说明与样例后再做视频。",
+    "basis": "listing"
+  },
+  "jiffylang.com": {
+    "title": "JiffyLang 把网站文案和 HTML 标记分开翻译",
+    "summary": "作者称模型只看到需要翻译的文字。",
+    "check": "拿一段带链接和专有名词的页面，核对翻译后链接、占位与版式。",
+    "basis": "listing"
+  },
+  "github.com/rustnew/systems-engineering-lab": {
+    "title": "一份面向有经验工程师的 Rust 与 AI 实践手册",
+    "summary": "仓库简介称内容以系统工程项目为主。",
+    "check": "先核原始材料和项目的可运行性，再选一个能说明工程能力的章节。",
+    "basis": "listing"
+  },
+  "github.com/evergreen-it-dev/folio": {
+    "title": "FolioWiki 把可编辑知识库存进 Git",
+    "summary": "作者称 Wiki 可以实时编辑，并为代理提供 MCP 接口。",
+    "check": "改一条事实后看人和 AI 如何同步，以及谁能回看差异。",
+    "basis": "listing"
+  },
+  "x.com/status/2130947049944457306": {
+    "title": "玉伯谈 AI 创业产品趋同",
+    "summary": "作者从智能体方向讨论创业过密时产品可能变得相似。",
+    "check": "挑两个具体产品，比较用户每天会真正留下哪一步。",
+    "basis": "listing"
+  },
+  "x.com/status/2130972563518181397": {
+    "title": "路透援引知情人士称 DeepSeek 考虑春节前提交上市文件",
+    "summary": "报道谈的是目标时间和筹备方向，仍待公司及交易所披露。",
+    "check": "可以讲融资消息到正式受理之间有哪些台阶。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://new.streetinsider.com/Reuters/Exclusive-DeepSeek%2Bweighs%2B%24250%2Bbillion%2BIPO%2Bvaluation%2C%2Bfiling%2Bby%2Bearly%2BFebruary%2C%2Bpeople%2Bsay/27458702.html"
+    }
+  },
+  "x.com/status/2130950315587592486": {
+    "title": "一则 X 引用帖分享 AI 创作活动获奖",
+    "summary": "榜单记录获奖说法，评选规则、奖项口径与作品本体仍待核对。",
+    "check": "先看组织方公布名单，再追获奖作品和过程。",
+    "basis": "listing"
+  },
+  "x.com/status/2130956688324972599": {
+    "title": "创作者演示用 Tripo H3.5 和 MetaHuman 做面捕",
+    "summary": "榜单指向两种工具结合的民间场景，适用角色和实际动作细节待回原片。",
+    "check": "用原视频并排看捕捉表情之前和之后，查绑定是否需要额外步骤。",
+    "basis": "listing"
+  },
+  "x.com/status/2130974920482107787": {
+    "title": "一位作者用 Gemini 生成高保真落地页",
+    "summary": "中文榜单收录个人案例。",
+    "check": "对比生成稿与可交付网页，把手机布局和真实操作跑一遍。",
+    "basis": "listing"
+  },
+  "x.com/status/2130991973221945582": {
+    "title": "0x0funky 分享一个名为 AudioGhost 的项目",
+    "summary": "榜单记录作者动态，标题未交代具体功能。",
+    "check": "找作者仓库和音频对比，再按原演示核实。",
+    "basis": "listing"
+  },
+  "x.com/status/2130986003611681061": {
+    "title": "中文帖讨论美国开放模型草案是否增加身份核验",
+    "summary": "议员官网原件是 SAFE AI Act 草案。适用模型范围、例外和实际动议进展需要分开看。",
+    "check": "讲清下载、发布、部署是不同动作，逐条对照草案。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+  },
+  "x.com/status/2130957789354758411": {
+    "title": "博主称完成「喵喵知识库」",
+    "summary": "榜单记录一条引用帖，产品入口、可用性和数据结构待核。",
+    "check": "用一份材料测试检索、导出和改错，先确认是否公开可试。",
+    "basis": "listing"
+  },
+  "x.com/status/2130946856331182449": {
+    "title": "一条 X 帖分析 Termix 的 AACP 评估",
+    "summary": "榜单没有展开完整方法和样本。",
+    "check": "先看被测指标、作者与外部对照。",
+    "basis": "listing"
+  },
+  "maxtaylor.me/articles/i-ran-3-465-scams-past-33-ai-guards-here-s-who-caught-them-ethglobal": {
+    "title": "开发者测试 AI 代理的付款审核",
+    "summary": "Show HN 项目介绍对代理支付审核器的对照。结果要回测试集与监督条件解释。",
+    "check": "用虚构订单清楚展示批准权限、撤回选项和误拦截。",
+    "basis": "listing"
+  },
+  "github.com/manucoffin/faster-fixes": {
+    "title": "Faster Fixes 用录屏回报网站问题",
+    "summary": "开源项目作者在 Show HN 介绍通过录屏记录错误。",
+    "check": "从发现错位到让同事复现计一次时，同时看录屏记录哪些网页内容。",
+    "basis": "listing"
+  },
+  "github.com/feedmypixel/pipes": {
+    "title": "Pipes 在浏览器查看多个代码平台的构建状态",
+    "summary": "作者称项目聚合 GitHub Actions 与 GitLab CI 的状态。",
+    "check": "放一个失败任务，看看能否点回日志与负责仓库。",
+    "basis": "listing"
+  },
+  "github.com/panyanyany/spotmyrep": {
+    "title": "浏览器本地的健身动作观察工具",
+    "summary": "Show HN 项目称基于 MediaPipe 获取动作关键点，视频无需上传。",
+    "check": "试一个常见动作，观察角度、遮挡和光线如何影响检测结果。",
+    "basis": "listing"
+  },
+  "github.com/hrabanazviking/agi-is-already-possible": {
+    "title": "GitHub 仓库公开讨论 AGI 能否实现",
+    "summary": "页面标题给出一个判断，尚需核查作者定义、论据与可反驳标准。",
+    "check": "可先问同一词在不同研究者口中究竟指哪种能力。",
+    "basis": "listing"
+  },
+  "syntax.energy/quantum": {
+    "title": "作者公开在真实 IBM 量子设备上的自选实验",
+    "summary": "Show HN 线索转向一个自建报告。",
+    "check": "回项目核对测的是哪种电路、设备和样本，区别真实芯片与软件模拟。",
+    "basis": "listing"
+  },
+  "github.com/axiomlanguage/axiom": {
+    "title": "Axiom 语言仓库仍在准备发布代码",
+    "summary": "仓库简介说计划于 12 月 13 日所在一周公布代码。",
+    "check": "等实际仓库标记版本，再试基本语法和运行环境。",
+    "basis": "listing"
+  },
+  "github.com/yinchhay/cambodia-bank-data-extractor": {
+    "title": "一套用 AI 结构化整理柬埔寨银行信息的代码",
+    "summary": "仓库简介称结合抽取与验证来整理公开金融信息。",
+    "check": "拿两份不同日期的公开文件，检查字段、单位与原出处。",
+    "basis": "listing"
+  },
+  "x.com/status/2130949849562677535": {
+    "title": "创作者分享把 3D 发型转为 Unreal Groom 的演示",
+    "summary": "榜单给出用时约 15 秒的说法，作者的素材准备、硬件与测试口径待核。",
+    "check": "让同一角色转头，放大头发轮廓，并分别量生成和导入时间。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/10/orange-pi-aifly-hi3403v100-ai-vision-sbc-targets-drones-robots-battery-powered-camera-applications": {
+    "title": "Orange Pi 推出面向相机和机器人的小型视觉板",
+    "summary": "行业媒体列出 AIFLY Hi3403V100，并举电池相机、机器人等场景。",
+    "check": "回厂商规格看摄像头、供电和实际演示，再拍工作时功耗。",
+    "basis": "listing"
+  },
+  "github.com/prathiknaveen/mini-ai-robot": {
+    "title": "有人把语音和摄像头做进树莓派桌面机器人",
+    "summary": "仓库简介列出语音识别、语音输出、相机和外部推理服务。",
+    "check": "验证断网还能做什么，现场标明本地和云端的各项分工。",
+    "basis": "listing"
+  },
+  "github.com/rose-zg/aka-studio": {
+    "title": "AKA Studio 为桌面机器人准备控制界面",
+    "summary": "仓库简介称它包含实时相机、方向和机械臂控制。",
+    "check": "分别演遥控与自动感知，说明哪些动作由人手输入。",
+    "basis": "listing"
+  },
+  "github.com/kawashimaaya/macbook-air-walker": {
+    "title": "这台仿 MacBook 在仿真里靠屏轴挪动",
+    "summary": "作者把笔记本铰链做成一套 MuJoCo 模型，用强化学习探索移动。",
+    "check": "第一镜拍一台笔记本掀盖的动作，再切到仿真，重点观察机身怎样借铰链移动。",
+    "basis": "listing"
+  },
+  "github.com/skzoid/clawbot": {
+    "title": "Clawbot 在模拟场景里练夹娃娃",
+    "summary": "项目在 MuJoCo 中组织检测、抓取、示范学习等练习。",
+    "check": "用同一轮物体分布对照不同抓法，明确画面是仿真。",
+    "basis": "listing"
+  },
+  "github.com/pth6254/so101_bc_generalization": {
+    "title": "作者测试 SO-101 仿真机械臂的动作泛化",
+    "summary": "仓库简介公布随机目标的前后成功率变化。",
+    "check": "上稿先核样本数、未见目标和仿真设置，再对照失败在哪。",
+    "basis": "listing"
+  },
+  "github.com/codedadeadfish/parallax": {
+    "title": "PARALLAX 尝试低成本三维激光建图",
+    "summary": "项目简介把机械扫描、定位与实时网页预览结合起来。",
+    "check": "用同一个房间展示扫描图和实物，量最容易出错的边缘。",
+    "basis": "listing"
+  },
+  "x.com/status/2130823612852523146": {
+    "title": "X 帖谈及 Anthropic 一名员工离职",
+    "summary": "榜单标题不足以证明人事范围及成因。",
+    "check": "先找当事人可公开的完整发言，再判断是具体离职还是组织变化。",
+    "basis": "listing"
   }
 };
