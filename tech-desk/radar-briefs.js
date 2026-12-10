@@ -2414,5 +2414,251 @@ window.RADAR_BRIEFS = {
     "summary": "作者原采访谈一家约 48 人的团队怎样搭建硬件云基础设施。",
     "check": "关注小团队选择哪些事自己做、哪些交给供应商。",
     "basis": "listing"
+  },
+  "x.com/status/2130777672460505514": {
+    "title": "有 X 帖把美国 SAFE AI Act 草案解读为开源模型身份审查",
+    "summary": "原帖给出强结论。当前材料是提案草案，对哪些模型和发布者适用要逐条回正文。",
+    "check": "讲清谁可能需要核验身份、草案走到哪一步。",
+    "basis": "source",
+    "source": {
+      "label": "查阅相关原始材料",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+  },
+  "x.com/status/2130793015321215148": {
+    "title": "Google AI Ultra 订阅可在一批第三方工具里试用模型",
+    "summary": "Google 人员在 X 介绍七种符合条件的代码工具。",
+    "check": "先核对可用名单、账号、模型与独立额度，再展示一条可复现操作。",
+    "basis": "listing"
+  },
+  "github.com/facebookresearch/universal-brain": {
+    "title": "Meta 试验用一个模型编码五种脑信号",
+    "summary": "作者公开的 Universal Brain Model 涵盖 EEG、MEG、颅内 EEG、fMRI 和 fNIRS。研究聚焦不同设备信号的共同表征。",
+    "check": "并排画出不同仪器得到的信号，拿论文任务说明编码能做什么。",
+    "basis": "source",
+    "source": {
+      "label": "查阅相关原始材料",
+      "url": "https://github.com/facebookresearch/universal-brain"
+    }
+  },
+  "sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": {
+    "title": "美国议员公开 SAFE AI Act 草案",
+    "summary": "议员官网公布法案文本。关于开放权重的具体影响取决于适用范围、义务与例外条款。",
+    "check": "先找条文再讲它会影响个人、小团队或大厂的哪一种动作。",
+    "basis": "source",
+    "source": {
+      "label": "查阅相关原始材料",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+  },
+  "claude.com/resources/articles/explore-artifacts": {
+    "title": "Claude 推出可以发现与复用 Artifact 的 Explore",
+    "summary": "Anthropic 说明用户可查找和修改实例，组织内分享和公开个人主页分别受设置、套餐和地区影响。",
+    "check": "复制一个可公开的报价器，把默认币种改一次，检查原版是否受影响。",
+    "basis": "source",
+    "source": {
+      "label": "查阅相关原始材料",
+      "url": "https://claude.com/resources/articles/explore-artifacts"
+    }
+  },
+  "latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus": {
+    "title": "Latent Space 讨论 Meta Muse 的使用规模与留存",
+    "summary": "行业通讯转述产品使用估计。两个发现口径给出的月活数字存在差别。",
+    "check": "引用数据前核对原样本、产品边界和留存分母，勿把估计当作 Meta 正式披露。",
+    "basis": "listing"
+  },
+  "earthskip.com?place=starbase&trace=hn": {
+    "title": "有人用 Three.js 做一比一的 SpaceX 星港",
+    "summary": "项目作者在 Show HN 分享浏览器里的 Starbase 三维场景。",
+    "check": "可先试走一条短路，说明比例和位置采用的地图与建模资料。",
+    "basis": "listing"
+  },
+  "github.com/standardapplied/helios-benchmark": {
+    "title": "作者把六个 Java 智能体库放进同一组测试",
+    "summary": "Show HN 项目称用脚本控制的本地服务比较库的行为。",
+    "check": "给同一个会失败的工具，有依据后再讲重试、错误反馈和不同版本。",
+    "basis": "listing"
+  },
+  "research.callable.com.ai/lipsync": {
+    "title": "一个在浏览器运行的轻量口型同步模型",
+    "summary": "Show HN 作者称用约 240 万参数做口型同步。",
+    "check": "同一段说话对照普通话、快语速和停顿，核对应的设备和帧率。",
+    "basis": "listing"
+  },
+  "github.com/kasimlohar/engram": {
+    "title": "Engram 用 Git 记录智能体维护的 Markdown 知识图谱",
+    "summary": "作者在 Show HN 介绍以文本文件保存与关联项目知识的做法。",
+    "check": "改一条错误信息，演示能否看到提交记录和影响的链接。",
+    "basis": "listing"
+  },
+  "teekamsuthar.com/duoshots": {
+    "title": "DuoShots 在浏览器排 iPhone Duo 商店截图",
+    "summary": "作者称工具可生成适合商店展示的手机截图。",
+    "check": "用自己的素材试两款尺寸，核对导出是否贴合实际提交要求。",
+    "basis": "listing"
+  },
+  "x.com/status/2130724703157273020": {
+    "title": "研究者发帖说 Anthropic 的规则内容有所扩充",
+    "summary": "榜单用大比例概括版本之差，指标是规则数量、篇幅还是某一条款尚须回查。",
+    "check": "先对照前后条款与统计口径。",
+    "basis": "listing"
+  },
+  "x.com/status/2130760914219790409": {
+    "title": "有 X 帖讨论模型是否会用人难以理解的表达",
+    "summary": "榜单使用拟人化标题，目前未从原始实验核实所谓语言、推理和隐蔽意图。",
+    "check": "回论文区分可观测输出、实验设置和作者解释。",
+    "basis": "listing"
+  },
+  "x.com/status/2130873054922440708": {
+    "title": "有博主提醒留意流行 AI 新词",
+    "summary": "中文榜单收录一则对 AI 术语相关站点的个人评论。",
+    "check": "看看是否能归纳出一个有出处的术语核验方法。",
+    "basis": "listing"
+  },
+  "x.com/status/2130865346483786077": {
+    "title": "WquGuru 分享开源英语面试练习插件",
+    "summary": "中文 X 帖描述一个英语面试插件。",
+    "check": "试一段常用回答，核对反馈和评分依据，以及是否上传语音。",
+    "basis": "listing"
+  },
+  "x.com/status/2130869392066126206": {
+    "title": "卡兹克分享 Agent Cast 多模型调度",
+    "summary": "作者展示一套在 Claude、GPT 和 Gemini 之间分派任务的技能。",
+    "check": "拿一件小活看谁分工、谁验收，以及其中一个模型失败时如何回退。",
+    "basis": "listing"
+  },
+  "x.com/status/2130870306009227733": {
+    "title": "有创作者分享 Live2D 对话动画工作流",
+    "summary": "中文榜单记录三种工具串联生成对话动画的演示线索。",
+    "check": "按声音、口型、动作三层拆看，核每一环的样片和作者归属。",
+    "basis": "listing"
+  },
+  "x.com/status/2130872369313136689": {
+    "title": "一位作者报告 Codex 当时不可用",
+    "summary": "中文榜单记录个人体验。仅凭这一条不能判断服务影响范围。",
+    "check": "核服务状态页、报错和出现时间。",
+    "basis": "listing"
+  },
+  "x.com/status/2130888401901797601": {
+    "title": "工业聚相关账号转发 Agent Feed",
+    "summary": "中文榜单记录一个叫 Agent Feed 的线索。",
+    "check": "先核对作者所指产品和公开使用入口。",
+    "basis": "listing"
+  },
+  "x.com/status/2130854176888701016": {
+    "title": "图拉鼎讨论多家 AI 供应商竞争",
+    "summary": "中文榜收录一条关于供应商竞争状况的个人观点。",
+    "check": "找一件更换模型时要重做的工作，比较切换成本。",
+    "basis": "listing"
+  },
+  "x.com/status/2130860803909943342": {
+    "title": "一条中文帖子转引老董叔的具身智能讨论",
+    "summary": "目前依据是榜单摘要，原话与例子待查。",
+    "check": "优先追到视频、真实任务与测试场地。",
+    "basis": "listing"
+  },
+  "embarko.ai": {
+    "title": "Embarko 想给团队放 AI 做出来的共享成果",
+    "summary": "Show HN 作者介绍面向 AI 产物的共享空间。",
+    "check": "用临时活动页看能否回找提示、作者与历史版本。",
+    "basis": "listing"
+  },
+  "github.com/juans-urbano/redes-bayesianas-pgmpy": {
+    "title": "用贝叶斯网络演示天气与交通的代码示例",
+    "summary": "作者仓库包含三个模拟场景，使用 pgmpy 展示概率推断。",
+    "check": "选天气或交通例子，调一个条件看看结果怎么变。",
+    "basis": "listing"
+  },
+  "nexaiz.com/free-apis": {
+    "title": "一个目录汇总可公开访问的 API",
+    "summary": "Show HN 标题称核过数千个免费接口，覆盖与可用性仍需独立验证。",
+    "check": "抽查接口原文、速率和免费范围，样本有限就照实标注。",
+    "basis": "listing"
+  },
+  "yeet.xheldon.com": {
+    "title": "Yeet 尝试从 iPhone 调用 Mac 上的代理",
+    "summary": "作者称可以从 iOS 分享与翻译菜单把任务交给 Mac。",
+    "check": "先测设备是否需要在线，以及内容会传到哪里。",
+    "basis": "listing"
+  },
+  "nixieterminal.com": {
+    "title": "开发者把财务独立情景模拟做成终端风界面",
+    "summary": "Show HN 作品以图形界面展示假设下的储蓄和支出路径。",
+    "check": "同一设定改一个参数，展示假设如何改变轨迹。",
+    "basis": "listing"
+  },
+  "x.com/status/2130863372761764304": {
+    "title": "Midjourney V9 已设为默认版本",
+    "summary": "官方文档列出长提示、Thinking 和 4K 放大，也明确 V9 图片的编辑仍用 V8.2 编辑模型。",
+    "check": "用同一张海报做生成与局部编辑，专看中文字和人物细节如何变化。",
+    "basis": "source",
+    "source": {
+      "label": "查阅相关原始材料",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    }
+  },
+  "x.com/status/2130856578169622647": {
+    "title": "有中文帖子讨论企业 AI 转型中收益怎么分",
+    "summary": "转帖把成功的企业改造与员工是否受益连在一起。",
+    "check": "选一家有公开用工和绩效披露的公司，分别核对成本和分配。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/10/dragon-labs-cr-8-8-channel-coherent-sdr-supports-up-to-8-mhz-per-channel-25-mhz-to-1750-mhz-tuning-range": {
+    "title": "Dragon Labs CR-8 多通道软件无线电进入众筹",
+    "summary": "行业媒体列出八个相干通道与调谐范围。",
+    "check": "先核项目方演示与交付状态，再谈实验用途。",
+    "basis": "listing"
+  },
+  "jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings": {
+    "title": "Jeff Geerling 提出 macOS 系统设置可怎么改",
+    "summary": "作者博客标题聚焦设置界面的改进。",
+    "check": "用一个常用但难找的设置实际点一遍，再做界面前后对照。",
+    "basis": "listing"
+  },
+  "github.com/natsuku-lab/batchplan": {
+    "title": "Batchplan 尝试用不同 GPU 并行规划机械臂轨迹",
+    "summary": "仓库提供基于 wgpu 的批量运动规划和 CPU 后端，面向不同图形接口。",
+    "check": "拍一组仿真同时求解同一场地的动作，注明后端、时间和硬件。",
+    "basis": "source",
+    "source": {
+      "label": "查阅相关原始材料",
+      "url": "https://github.com/natsuku-lab/batchplan"
+    }
+  },
+  "isaacquadron.dev": {
+    "title": "在 Isaac Sim 场景里用游戏方式学机器人策略",
+    "summary": "Show HN 作者将项目介绍为具身策略学习场景。",
+    "check": "先找可玩的操控录像，标清模拟环境。",
+    "basis": "listing"
+  },
+  "github.com/yihang-lv/yhorizon-jm-engineering": {
+    "title": "一位作者公开机器人关节模块的工程研究目录",
+    "summary": "项目描述列出仿真、实验和结构优化。",
+    "check": "看到载荷、散热或重复性数据前，先只按作者工程记录描述。",
+    "basis": "listing"
+  },
+  "github.com/tigeromp/vex-tracking-odometry": {
+    "title": "用轮子和惯性传感器估计 VEX 机器人位置",
+    "summary": "仓库简介给出两只跟踪轮加惯性传感器的定位思路。",
+    "check": "用同一段打滑路况对照估计与实际终点。",
+    "basis": "listing"
+  },
+  "github.com/xtremestyle/forja": {
+    "title": "FORJA 公开一个课堂软件项目",
+    "summary": "简介列出前端和后端技术，未体现与机器人硬件的具体联系。",
+    "check": "优先作为软件练习素材，等有可验证硬件案例再选。",
+    "basis": "listing"
+  },
+  "github.com/gersonaguiartech/gestor-bancada-java": {
+    "title": "一个管理电子元件库存的 Java 练习项目",
+    "summary": "作者称用网页界面管理实验台的电子和机器人零件。",
+    "check": "用十个常见零件对照录入速度与后来能否找回。",
+    "basis": "listing"
+  },
+  "github.com/edsonpetrinijr/humanoid-boxing-sim": {
+    "title": "开发者用摄像头把人的拳击动作映射到人形机器人仿真",
+    "summary": "仓库说明用 MuJoCo 展示模拟的 Unitree G1 跟随动作。",
+    "check": "第一镜人和仿真同屏，关心重心与跟随延时，标明画面是仿真。",
+    "basis": "listing"
   }
 };
