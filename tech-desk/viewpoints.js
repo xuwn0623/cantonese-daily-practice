@@ -1,5 +1,695 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-11",
+    "summary": "本期 30 条观点、5 条实用技巧。三条历史图文有单篇互动证据，来自财联社公众号和两位小红书作者；尚未筛到本期可用的微博与 X 旧图文。",
+    "items": [
+      {
+        "id": "viewpoint-send-undo-copy",
+        "category": "职场与创作",
+        "evidence": "原发布方传播复盘与产品文件",
+        "title": "AI 替你发错消息，撤回以后还留着什么？",
+        "claim": "给 AI 放开发送之前，先用两台设备试清楚收件方看见什么、留档在哪。",
+        "fact": "财联社发布的微信撤回图文聚焦发错后的可见痕迹。Claude Duet 已面向部分套餐开放，官方说明可连接工作应用并主动发现任务。",
+        "angle": "同一条测试消息分别录发送端和接收端，再把「草稿、等待批准、已送达」三个画面摆在一起。",
+        "limit": "用于产品演示的都是虚构消息；不同服务的撤回、保留和审批能力由各自设置决定。",
+        "links": [
+          {
+            "label": "Anthropic 发布及开放范围",
+            "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+          },
+          {
+            "label": "Anthropic 权限与隐私说明",
+            "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+          },
+          {
+            "label": "财联社同题正文",
+            "url": "https://api3.cls.cn/share/article/2448891?app=&os=CailianpressWeb&sv=838"
+          }
+        ],
+        "precedent": {
+          "platform": "公众号",
+          "format": "公众号文章",
+          "creator": "财联社",
+          "title": "微信新功能，你可以“撤回”你的撤回了",
+          "url": "https://api3.cls.cn/share/article/2448891?app=&os=CailianpressWeb&sv=838",
+          "metricsUrl": "https://www.jfdaily.com/sgh/detail?id=4096671",
+          "published": "2026-08-07",
+          "observed": "2026-11-18",
+          "metric": "阅读",
+          "count": 3560000,
+          "qualifier": "approximate",
+          "pattern": "财联社复盘列同篇约 356 万阅读，现有正文为财联社站内同题链接，微信评论和原转发未核实。辨清自己的屏幕与对方屏幕，是文章可复用的观察手法。",
+          "whyNow": "主动工作助手开始连上工作应用，可以用双设备演示撤回、提审和发出分别何时能停止。"
+        }
+      },
+      {
+        "id": "viewpoint-journal-trash-once",
+        "category": "学习与生活",
+        "evidence": "旧图文快照与新产品说明",
+        "title": "有些话只想写下来，AI 为什么一定要帮你分析？",
+        "claim": "记一笔时可先决定是留下、分析，还是结束后就处理掉。",
+        "fact": "创作者 ruha 的旧图文让用户把情绪写在虚拟纸条上再处理。新一代个人工作助手在接入更多资料并保留上下文。",
+        "angle": "同一句虚构日记，分屏进普通便签和有历史记录的 AI。十秒演示后把镜头切到能看见和清理的设置。",
+        "limit": "这是个人使用取舍。不能用它判断情绪问题或推断所有产品的数据保留行为。",
+        "links": [
+          {
+            "label": "小红书旧图文正文与互动快照",
+            "url": "https://newmax.cc/share/xiaohongshu-software-share-top20.html"
+          },
+          {
+            "label": "Anthropic 权限与隐私说明",
+            "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+          }
+        ],
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "ruha",
+          "title": "上线了！可爱到上头的解压记录app🥹",
+          "url": "https://www.xiaohongshu.com/explore/6942b63c000000000d03dd50?xsec_token=YBOU9peDSHEus5CouscdG_2UVw4vfETlRIBHp7WA26qIg%3D",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2025-12-17",
+          "observed": "2026-10-23",
+          "metric": "评论",
+          "count": 448,
+          "pattern": "用九张图讲一次把情绪写下来再放下的操作。第三方快照另记 7,377 赞、831 分享。原评论未完整核对。",
+          "whyNow": "长期记忆、跨应用代理在增加。值得在一条实际记录上对照是留档、分析，还是只完成当下动作。"
+        }
+      },
+      {
+        "id": "viewpoint-low-friction-small-task",
+        "category": "学习与生活",
+        "evidence": "历史图文快照与公开产品更新",
+        "title": "你需要一张完美计划表，还是一个真的能做完的五分钟任务？",
+        "claim": "先观察自己是否完成第一个动作，再决定要不要增加计划复杂度。",
+        "fact": "香蕉皮喵的图文用画面展示把运动拆成五分钟。Anthropic 发布面向工作的主动助手，能结合已连接信息准备任务。",
+        "angle": "同样五分钟，一边让 AI 生成整页安排，一边只做一个实际动作。画面记录完成情况。",
+        "limit": "个人对照不能证明一般人都会改善拖延，也不能作健康干预依据。",
+        "links": [
+          {
+            "label": "小红书旧图文正文与互动快照",
+            "url": "https://newmax.cc/share/xiaohongshu-software-share-top20.html"
+          },
+          {
+            "label": "Anthropic 发布及开放范围",
+            "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+          }
+        ],
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "香蕉皮喵",
+          "title": "为低精力女孩量身定制的一款app！",
+          "url": "https://www.xiaohongshu.com/explore/6aa78cde00000000260388c7?xsec_token=YBdFmQ96FNOyTcTMLNLVg3f9XCUoZsbn8tcyjhL4UPneg%3D",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2026-09-14",
+          "observed": "2026-10-23",
+          "metric": "收藏",
+          "count": 3900,
+          "pattern": "用五张截图具体展示极小的行动。第三方快照另记 8,647 赞与 59 评论。原评论区未完整核对。",
+          "whyNow": "主动式代理上新后，正好拆开可执行的第一步与自动生成的完整规划，拍一个可复测的开工对照。"
+        }
+      },
+      {
+        "id": "viewpoint-time-agent-review-overhead",
+        "category": "职场与创作",
+        "evidence": "产品公告与权限说明",
+        "title": "AI 跑了一晚，第二天先算你验收了几分钟",
+        "claim": "主动代理的总成本包括发起、等待、查错和接受或拒绝后从头补做。",
+        "fact": "Claude Duet 独立应用可以主动察看连接工具并接任务。",
+        "angle": "晚上交同一份简报，早晨先打开操作历史，计人工查错和定稿两个时间。",
+        "limit": "账户资格和连接的应用不同，样例使用虚构数据。",
+        "links": [
+          {
+            "label": "Anthropic 发布及开放范围",
+            "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+          },
+          {
+            "label": "Anthropic 权限与隐私说明",
+            "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-one-calendar-notification",
+        "category": "学习与生活",
+        "evidence": "官方产品说明",
+        "title": "助理每隔一会儿就来问你，算不算又多了一份工作？",
+        "claim": "把提醒留给需要决策的节点，重复报告可以等到同一个窗口再看。",
+        "fact": "Claude Duet 新版本面向一批用户提供主动工作和提醒。",
+        "angle": "设置两个同样的日程，一次每个状态都通知，一次只在冲突时提醒，比较打断次数。",
+        "limit": "该题可用真实人的小样演示。通知习惯的判断要留给观众。",
+        "links": [
+          {
+            "label": "Anthropic 发布及开放范围",
+            "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-ai-asks-what-users-want",
+        "category": "学习与生活",
+        "evidence": "公开访谈与招募说明",
+        "title": "问了 49 万人想要什么 AI，第一反应该是问他们怎么来的",
+        "claim": "样本大让小群体更有机会被听见，但样本招募仍会影响结果。",
+        "fact": "Anthropic 公开 490,074 名参与者的自愿访谈并说明使用条件。",
+        "angle": "用两张照片给观众选，一张是随机问路人，一张是请现有应用用户聊，讨论为什么结果可能不一样。",
+        "limit": "这批结果不能按一般人口代表性问卷解读。",
+        "links": [
+          {
+            "label": "Anthropic 访谈结果",
+            "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+          },
+          {
+            "label": "Anthropic 招募说明",
+            "url": "https://www.anthropic.com/research/your-thoughts-on-ai"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-ai-independent-assistant-accountability",
+        "category": "公司与组织",
+        "evidence": "厂商资料及团队功能说明",
+        "title": "公司给每人一个 AI 助理，出了问题先找谁？",
+        "claim": "把谁可以接邮箱、谁能对外操作、谁能查日志写成三条分工，避免责任落空。",
+        "fact": "Claude Duet 开放于部分付费套餐并可继承已连接应用与权限。",
+        "angle": "拿审批前的测试邮件举例，给员工、管理员、服务商各贴一个动作。",
+        "limit": "具体发信和授权规则要按企业配置与产品文档。",
+        "links": [
+          {
+            "label": "Anthropic 发布及开放范围",
+            "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+          },
+          {
+            "label": "Anthropic 权限与隐私说明",
+            "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-code-animation-is-editable",
+        "category": "职场与创作",
+        "evidence": "通义研究样片及源码",
+        "title": "AI 动画能改哪一帧，取决于它到底交了什么文件",
+        "claim": "要大量复用的动画应检查画面、字幕和时间轴能否单独改。",
+        "fact": "Qwen-SVG 原仓库提供在浏览器渲染一体化画面和声音的例子，可回看源结构。",
+        "angle": "先把 MP4 和代码文件的图标并排，再演改一句字幕和一次停顿。",
+        "limit": "官方项目是研究例子。具体音色、资源兼容和浏览器设置需要验证。",
+        "links": [
+          {
+            "label": "Qwen-SVG 官方中文说明",
+            "url": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.zh-CN.md"
+          },
+          {
+            "label": "通义可观看样片和源文件",
+            "url": "https://github.com/QwenLM/Qwen-SVG#one-code-file-for-visuals-text-and-sound"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-svg-motion-file-cost",
+        "category": "职场与创作",
+        "evidence": "通义研究原文",
+        "title": "改一秒动画到底要重做多少，才是创作者该看的成本",
+        "claim": "比较生成方式时同时计第一次制作和后来三次改稿的用时。",
+        "fact": "Qwen-SVG 把外观、动画、文字和音频表征放进代码文件，样片也可直接播放。",
+        "angle": "录同一段十秒字幕动画，指定换台词、改颜色、调停顿三项独立要求。",
+        "limit": "成熟的剪辑器也能低成本操作。对照仅限同样素材和交付要求。",
+        "links": [
+          {
+            "label": "Qwen-SVG 官方中文说明",
+            "url": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.zh-CN.md"
+          },
+          {
+            "label": "通义可观看样片和源文件",
+            "url": "https://github.com/QwenLM/Qwen-SVG#one-code-file-for-visuals-text-and-sound"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-code-file-offline-view",
+        "category": "学习与生活",
+        "evidence": "作者发布示例",
+        "title": "网页动画打包成一个文件，为什么换台电脑就没声音？",
+        "claim": "先验证本地运行和浏览器播放规则，再承诺分享出去别人能看到一样的结果。",
+        "fact": "Qwen-SVG 样片依赖浏览器渲染和脚本音频解码，官方提示浏览器可能限制自动播放。",
+        "angle": "同一个官方例子先静音打开再点击播放，给出桌面与手机两组观察。",
+        "limit": "权限、资源加载和浏览器差异都会影响可用性。",
+        "links": [
+          {
+            "label": "通义可观看样片和源文件",
+            "url": "https://github.com/QwenLM/Qwen-SVG#one-code-file-for-visuals-text-and-sound"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-smart-glasses-listener-expect",
+        "category": "硬科技与社会",
+        "evidence": "首发厂商和零售渠道",
+        "title": "AI 眼镜戴进餐厅，谁最先知道它正在录？",
+        "claim": "评估拍摄类穿戴应该同时看佩戴者操作和旁人可见的状态。",
+        "fact": "Google 与三星按上市公告把摄像头与语音助手放进眼镜形态。",
+        "angle": "分屏让镜头分别在眼镜内外，用同意出镜的同伴看看录像提示是否容易识别。",
+        "limit": "选定实际型号，区分产品宣称、当地要求和不同照明下的观察。",
+        "links": [
+          {
+            "label": "Google 官方眼镜资料",
+            "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/"
+          },
+          {
+            "label": "三星上市公告",
+            "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-glasses-phone-check-pocket",
+        "category": "硬科技与社会",
+        "evidence": "厂商与渠道说明",
+        "title": "戴上 AI 眼镜之后，手机真能少掏几次吗？",
+        "claim": "挑一个习惯动作数手机取出次数，包括配对、确认和结果回看。",
+        "fact": "Google 的长戴眼镜搭载安卓 XR 与 Gemini，并公开兼容手机条件。",
+        "angle": "走同一段路采购同样三样物品，数戴眼镜和用手机时各掏了几次。",
+        "limit": "翻译等功能有地区与语言上限，不能推到所有国家。",
+        "links": [
+          {
+            "label": "Google 官方眼镜资料",
+            "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/"
+          },
+          {
+            "label": "Warby Parker 门店体验与眼镜",
+            "url": "https://www.warbyparker.com/intelligent-eyewear"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-glasses-shop-optician",
+        "category": "公司与组织",
+        "evidence": "厂商与渠道披露",
+        "title": "科技公司做眼镜，为什么还得借眼镜店的手？",
+        "claim": "把戴得合适、镜片支持和售后归属算进硬件的商业能力。",
+        "fact": "Google、三星分别与 Warby Parker 和 Gentle Monster 做上市产品，部分型号可在零售门店体验。",
+        "angle": "从挑镜架、配镜到换货，用一条普通用户购买路径区分各方负责哪一步。",
+        "limit": "要按美国和韩国的不同渠道对照，不能只从一款眼镜判断商业成效。",
+        "links": [
+          {
+            "label": "Google 官方眼镜资料",
+            "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/"
+          },
+          {
+            "label": "三星上市公告",
+            "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+          },
+          {
+            "label": "Warby Parker 门店体验与眼镜",
+            "url": "https://www.warbyparker.com/intelligent-eyewear"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-headset-translation-feedback",
+        "category": "学习与生活",
+        "evidence": "Google 官方产品披露",
+        "title": "实时翻译眼镜碰上三个人抢话，还能帮上忙吗？",
+        "claim": "测翻译时要看谁在说、整句是否完整和延迟，别只看一句话演示。",
+        "fact": "Google 宣传眼镜支持 Gemini 的实时语音场景，相关功能按地区推出。",
+        "angle": "同一句先一个人顺着讲，再让同伴在一半时插一句，看输出怎样变化。",
+        "limit": "地区、噪声和口音都会改变效果。",
+        "links": [
+          {
+            "label": "Google 官方眼镜资料",
+            "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-robot-frontier-camera-vs-hand",
+        "category": "硬科技与社会",
+        "evidence": "当事两方公开研究",
+        "title": "AI 会生成一段手在拧螺丝的视频，机械手就能照做吗？",
+        "claim": "机器人验证得包括力、真实装配公差和连续任务的失败率。",
+        "fact": "Black Forest Labs 与 mimic 展示把视频建模和机器人动作预测结合到实际生产任务的研发材料。",
+        "angle": "把生成的一次拧螺丝放左边，右边把真实手上力与拧歪的一次切出来。",
+        "limit": "公司展示的成功片段不能代表连续生产或全部零件。",
+        "links": [
+          {
+            "label": "Black Forest Labs 机器人业务",
+            "url": "https://bfl.ai/robotics"
+          },
+          {
+            "label": "mimic 工业研究和实机示例",
+            "url": "https://www.mimicrobotics.com/blog/introducing-flux-mimic"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-robot-purchase-factory-check",
+        "category": "公司与组织",
+        "evidence": "公司公开机器人业务材料",
+        "title": "生成视频公司买机器人团队，买的是哪种现场能力？",
+        "claim": "工厂合作的独特价值可以从真实工位、产品数据及部署责任核实。",
+        "fact": "Black Forest Labs 公开机器人方向和 mimic 业务。双方此前在实际工业任务上合作。",
+        "angle": "现场分解一只夹爪从拿到零件到交付质量记录，问这几个步骤目前分别由谁掌握。",
+        "limit": "实际收购整合和利润贡献需要后续运营数据。",
+        "links": [
+          {
+            "label": "Black Forest Labs 收购公告",
+            "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+          },
+          {
+            "label": "Black Forest Labs 机器人业务",
+            "url": "https://bfl.ai/robotics"
+          },
+          {
+            "label": "mimic 工业研究和实机示例",
+            "url": "https://www.mimicrobotics.com/blog/introducing-flux-mimic"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-port-tractor-robot-not-car",
+        "category": "硬科技与社会",
+        "evidence": "厂商认证公告",
+        "title": "港口无人车拿到安全认证，对街上的无人出租车意味着什么？",
+        "claim": "同一个「无人」标签下，限定地点、授权工况、接管措施与监管体系会不同。",
+        "fact": "Oxa 公告指出首款取得认证的港口牵引车型号适用欧盟机械法规规定的场景。",
+        "angle": "同屏摆一张港口围栏和一张城市斑马线，给两个设备画运行边界。",
+        "limit": "Oxa 说明范围不代表任何其他车辆或地区同时获准。",
+        "links": [
+          {
+            "label": "Oxa 官方认证说明",
+            "url": "https://oxa.tech/news-and-insights/oxa-launches-oxa-nexsys/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-engine-part-vs-fleet",
+        "category": "硬科技与社会",
+        "evidence": "厂商与公开试验材料",
+        "title": "发动机点着了，离一架飞机能载人还有多少步？",
+        "claim": "地面点火、整机飞试、适航与商业运营各自回答不同问题。",
+        "fact": "Boom 公开新发动机共享核心的地面点火，供航空与发电方向验证。",
+        "angle": "第一镜给点火画面停住，逐项指出你还没看到的试验。",
+        "limit": "发布的是厂商阶段性记录，后续适航与交付需独立证据。",
+        "links": [
+          {
+            "label": "Boom 官方地面点火",
+            "url": "https://boomsupersonic.com/"
+          },
+          {
+            "label": "发动机制作公开视频",
+            "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-jet-shared-core-two-markets",
+        "category": "公司与组织",
+        "evidence": "公司公开产品说明",
+        "title": "一家超音速飞机公司为什么也做发电机？",
+        "claim": "新领域若能共享已投入的部件，也要看外部客户和验证条件是否真的重合。",
+        "fact": "Boom 同时公开 Symphony 与 Superpower，强调共享核心在地面测试中的价值。",
+        "angle": "画同一个核心分出两端，一端飞机、一端机房，标注两边的使用约束。",
+        "limit": "可讨论工程共用和资金回收的假设，勿推断未披露的收入结构。",
+        "links": [
+          {
+            "label": "Boom 官方地面点火",
+            "url": "https://boomsupersonic.com/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-housing-economics-announcement",
+        "category": "公司与组织",
+        "evidence": "公司正式公告",
+        "title": "科技公司说给城市投住房，市民该看承诺还是开工？",
+        "claim": "将项目融资、范围、开工与真正交付的住房分开数。",
+        "fact": "OpenAI 公布旧金山住房融资安排，首项计划是为非营利住房机构提供融资。",
+        "angle": "三张卡标出资金、施工、入住，指出受益人的申请和交付在哪一步。",
+        "limit": "公告金额是计划或融资承诺，实际覆盖需按项目跟进。",
+        "links": [
+          {
+            "label": "OpenAI 住房融资公告",
+            "url": "https://openai.com/index/investing-in-san-francisco-housing/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-handover-operating-rights",
+        "category": "公司与组织",
+        "evidence": "正式人事公告与当季财报",
+        "title": "创始级老将交班后还在董事会，新老板怎么证明自己能拍板？",
+        "claim": "经营权限可以从预算、关键人选与业务目标由谁公开负责来观察。",
+        "fact": "Adobe 早先公告 Anil Chakravarthy 接任 CEO、Shantanu Narayen 继续任执行董事长。最新业绩是可观察的一次报告节点。",
+        "angle": "用一条时间轴标新旧角色和财报，追一次产品资源配置的问题。",
+        "limit": "正式头衔与日常权力不完全对应。执行董事长和 CEO 的具体决策范围需公开依据。",
+        "links": [
+          {
+            "label": "Adobe 业绩公告",
+            "url": "https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results"
+          },
+          {
+            "label": "Adobe 接班人公告",
+            "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-quarter-record-workload",
+        "category": "公司与组织",
+        "evidence": "Adobe 正式业绩发布",
+        "title": "公司报出纪录收入，你怎么看 AI 产品有没有人真在续费？",
+        "claim": "增长指标结合续费、已签约但未确认收入和单品付费范围读。",
+        "fact": "Adobe 披露了季度与全年业绩。",
+        "angle": "开场两张虚构收据对比一次试用升级和连续续费。再标财报能看到哪一级。",
+        "limit": "报告本身不必单独披露某款 AI 功能的收入，不能用总数替它证明增长。",
+        "links": [
+          {
+            "label": "Adobe 业绩公告",
+            "url": "https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-api-accounts-model-portability",
+        "category": "职场与创作",
+        "evidence": "Google 官方试点文档",
+        "title": "同一个模型能从七个工具调用了，你的项目能跟着走吗？",
+        "claim": "换入口时至少检查历史、项目规则和验收条件三样能否再用。",
+        "fact": "Google 宣布从符合条件的第三方编程工具试用部分订阅能力。",
+        "angle": "把一个自己能验收的小任务从原工具移到新入口，数要重设的项目项。",
+        "limit": "试点资格、工具支持和套餐限制独立于个人项目的可迁移性。",
+        "links": [
+          {
+            "label": "Google 编程工具试点说明",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-open-governance-vote-right",
+        "category": "公司与组织",
+        "evidence": "Linux 基金会公告",
+        "title": "大厂捐出一个开源项目，谁还能打断它的决定？",
+        "claim": "开放仓库之后，还要看谁定路线、谁审核改动、外部维护者怎么获得席位。",
+        "fact": "Linux 基金会宣布筹备 Velox 基金会并介绍 Meta 贡献项目。",
+        "angle": "用三张参与者牌写公司、独立贡献者和使用者，现场分一次合并权限。",
+        "limit": "筹备声明不等同于全部治理条款已落定。",
+        "links": [
+          {
+            "label": "Linux 基金会治理公告",
+            "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-intent-to-launch-velox-foundation"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-midjourney-edit-generation-check",
+        "category": "职场与创作",
+        "evidence": "官方版本文档",
+        "title": "出图用 V9，改一处用 V8.2，创作者怎么做版本记录？",
+        "claim": "在最终交付前保存出图和编辑版本与设置，之后复现修订才容易。",
+        "fact": "Midjourney 文档称 V9 成为默认，V9 图片局部编辑仍使用 V8.2 编辑模型。",
+        "angle": "同一招牌画面依次记第一张版本、修改步骤和改了哪一处。",
+        "limit": "实际影响取决于提示、模型设置与素材。无需预设风格一定会变。",
+        "links": [
+          {
+            "label": "Midjourney 官方版本文档",
+            "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-vhs-style-proof-source",
+        "category": "职场与创作",
+        "evidence": "作者网页演示",
+        "title": "明明是昨天拍的，为什么一加 VHS 滤镜就像 1998 年？",
+        "claim": "真实感可以来自帧间不稳定、噪声和边缘缺陷等可观察细节。",
+        "fact": "作者公开一个可模拟 VHS 信号与磨损的网页工具。",
+        "angle": "用自拍前后对照先猜年代，再逐层拿掉一种效果。",
+        "limit": "标明画面是今日复古处理，不暗示原始时间。",
+        "links": [
+          {
+            "label": "VHS 网页工具作者页",
+            "url": "https://www.apposite.ai/vhs/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-ascii-legible-first",
+        "category": "职场与创作",
+        "evidence": "作者网页演示",
+        "title": "把照片变成字符动画，什么细节值得留下？",
+        "claim": "优先保住让人识别对象的轮廓，再根据平台调字符密度。",
+        "fact": "ASCII Studio 公开用浏览器转换图像的演示。",
+        "angle": "用自己的半身照从低到高推密度，停在观众能认出表情的一帧。",
+        "limit": "要确认导出规格和平台重压缩后的效果。",
+        "links": [
+          {
+            "label": "ASCII Studio 作者网页",
+            "url": "https://ascii.kushagraswami.com/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-same-voice-two-local-modes",
+        "category": "硬科技与社会",
+        "evidence": "作者模型报告",
+        "title": "手机上的 AI 转录省的是数据上传，还是录完等字幕的时间？",
+        "claim": "同一讲话要分别量开始等待、出结果、返工三段。",
+        "fact": "QVAC 给出不同规格的转录模型，举例可在手机或 GPU 运行。",
+        "angle": "录一条含中英专有词的虚构演讲，开两个秒表并用红框标错字。",
+        "limit": "模型、语言和设备不同，暂勿推到所有本地工具。",
+        "links": [
+          {
+            "label": "QVAC 开发者转录说明",
+            "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-gpu-memory-explained-by-file",
+        "category": "硬科技与社会",
+        "evidence": "MiniMax 官方工程材料",
+        "title": "把 AI 的部分缓存放进硬盘，为什么还能跑得快？",
+        "claim": "成本优化应同时问总缓存放哪、每次读取哪部分和显卡需保留什么。",
+        "fact": "MiniMax 的 MFlashKV 将部分缓存移到 SSD，在特定模型和架构下公布结果。",
+        "angle": "用一张常翻的纸和整柜旧稿说明访问频率，再让观众看对应的实验条件。",
+        "limit": "仅以厂商披露的测试设置为例，无法推断普通电脑换硬盘就提速。",
+        "links": [
+          {
+            "label": "MiniMax 工程论文与报告",
+            "url": "https://www.minimax.io/blog/mflashkv-open"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-show-announcement-live-ride",
+        "category": "硬科技与社会",
+        "evidence": "项目方公开活动日程",
+        "title": "无人车先开发布会，离普通人叫到车还有几张票？",
+        "claim": "公开首秀、实际开放和日常运营，需要分别找使用范围与乘客条件。",
+        "fact": "HYPRLABS 发布 Roobot 线上首秀活动日程。",
+        "angle": "先画第一位乘客要走的步骤，再用官方公布信息填能确认的格子。",
+        "limit": "在看到许可、服务区和普通乘客入口前按预告看待。",
+        "links": [
+          {
+            "label": "HYPRLABS Roobot 官方直播日程",
+            "url": "https://luma.com/roobot-live"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-duet-limit-one-connector",
+        "category": "AI 实用技巧",
+        "evidence": "Anthropic 设置说明",
+        "title": "试 Claude Duet，先只给一份测试日历",
+        "claim": "减少连接范围，方便第一轮看清主动助手何时介入。",
+        "fact": "厂商称 Duet 可以复用账户中的连接应用和技能。",
+        "angle": "让一个虚构会议发生时间冲突，录它怎样找到和提示。",
+        "limit": "当次使用前看套餐和地区，授权范围与测试数据要可撤回。",
+        "links": [
+          {
+            "label": "Anthropic 发布及开放范围",
+            "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+          },
+          {
+            "label": "Anthropic 权限与隐私说明",
+            "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+          }
+        ],
+        "tryIt": "用测试日历写两项冲突安排，只连接这一项资料，再看 Duet 会提示什么。"
+      },
+      {
+        "id": "viewpoint-mj-mark-edit-variant",
+        "category": "AI 实用技巧",
+        "evidence": "Midjourney 版本文档",
+        "title": "Midjourney 改图前，先记下生成和编辑各是哪一版",
+        "claim": "记录两个版本可以解释后续画风或细节差异。",
+        "fact": "文档列出 V9 与 V8.2 编辑模型的组合。",
+        "angle": "开场在画布旁放两个版本标签，分别在出图和局部编辑时打勾。",
+        "limit": "当前版本的生成设置和编辑选项不同，按界面展示。",
+        "links": [
+          {
+            "label": "Midjourney 官方版本文档",
+            "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+          }
+        ],
+        "tryIt": "复制一张自己的 V9 测试图，记下设置，只改一个字并保存编辑前后两张。"
+      },
+      {
+        "id": "viewpoint-caption-one-line-svg",
+        "category": "AI 实用技巧",
+        "evidence": "通义作者样片说明",
+        "title": "做字幕对照，先在自己的 SVG 文件改一行字",
+        "claim": "把原件复制一份，检查改动是否仅落在想动的文字层。",
+        "fact": "Qwen-SVG 的官方案例同时提供浏览器样片和源码。",
+        "angle": "先播放原文件，再播放只改一行的副本。",
+        "limit": "如浏览器挡住声音，按示例说明点击允播。素材用途遵循作者授权。",
+        "links": [
+          {
+            "label": "通义可观看样片和源文件",
+            "url": "https://github.com/QwenLM/Qwen-SVG#one-code-file-for-visuals-text-and-sound"
+          }
+        ],
+        "tryIt": "用自己有权使用的 SVG 副本改一行字幕，保存后重新打开并检查画面。"
+      },
+      {
+        "id": "viewpoint-test-release-with-one-robot",
+        "category": "AI 实用技巧",
+        "evidence": "LeRobot 官方版本页",
+        "title": "更新机器人项目，先重放一条录好的仿真动作",
+        "claim": "固定输入便于判断变化出现在哪一步。",
+        "fact": "LeRobot 的版本页跟踪功能改动与版本号。",
+        "angle": "用已保存的仿真记录跑一遍，给输出标注时间与版本。",
+        "limit": "仿真验证不能直接代表真实设备工作。",
+        "links": [
+          {
+            "label": "LeRobot 版本说明",
+            "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1"
+          }
+        ],
+        "tryIt": "在仿真中把同一条现有轨迹分别用原环境和新版本重放，记录错误和帧。"
+      },
+      {
+        "id": "viewpoint-export-plan-two-file-types",
+        "category": "AI 实用技巧",
+        "evidence": "Canva 产品帮助",
+        "title": "要给同事继续改，提前问他要可编辑文件还是成图",
+        "claim": "同样的画面交给后续做法不同的同事，需要不同格式。",
+        "fact": "Canva 说明助手生成的内容可以继续在编辑器处理。",
+        "angle": "同一海报交付共编链接和一张图，分别模拟改活动时间。",
+        "limit": "方案与协作者权限和格式支持有关。",
+        "links": [
+          {
+            "label": "Canva 项目编辑帮助",
+            "url": "https://www.canva.com/help/using-cora/"
+          }
+        ],
+        "tryIt": "在测试项目用同一张海报分享编辑副本和导出图，让同事各改一次时间。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "summary": "今天有 30 条观点与 5 条实用技巧。三条历史参照可回查到单帖互动，其中小红书两条、X 一条。暂未核到适合本期的公众号和微博旧爆款单篇数据。",
     "items": [

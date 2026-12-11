@@ -1,5 +1,155 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-11",
+    "summary": "看通义的有声 SVG、Claude 主动助理、已到发售日的眼镜，以及机器人与发动机的真实演示。",
+    "items": [
+      {
+        "id": "qwen-svg-code-audio-dec10",
+        "category": "创意演示",
+        "evidence": "通义官方代码与样片",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-11",
+        "title": "一段带声音的动画，只交一个 SVG 文件够吗？",
+        "fact": "Qwen-SVG 样片把视觉、动作、字幕和声音表征放进同一个 SVG。浏览器画图，JavaScript 解码声音。",
+        "angle": "先放官方样片，再用自己的替代素材只改一句字幕，看看声音要不要跟着改。",
+        "limit": "这是研究展示。浏览器可能拦自动播放，具体输出和编辑限制按官方说明。",
+        "heat": "已回查公开材料，暂无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "Qwen-SVG 官方中文说明",
+            "url": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.zh-CN.md"
+          },
+          {
+            "label": "通义可观看样片和源文件",
+            "url": "https://github.com/QwenLM/Qwen-SVG#one-code-file-for-visuals-text-and-sound"
+          }
+        ]
+      },
+      {
+        "id": "claude-duet-general-dec10",
+        "category": "产品更新",
+        "evidence": "Anthropic 官方公告与权限说明",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-11",
+        "title": "Claude 能自己找活干后，你可以在哪一步叫停？",
+        "fact": "独立应用 Duet 结束研究预览并取消候补。官方称符合条件的用户可借已连接的资料发现待办并接收主动提示。",
+        "angle": "设置一张没有真实邮件的测试日历，录下两件事撞时间时它先提示什么，又能改哪一步。",
+        "limit": "按套餐、地区和组织设置开放。外部可见动作和账户授权要回实际设置核实。",
+        "heat": "已回查公开材料，暂无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "Anthropic 发布及开放范围",
+            "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+          },
+          {
+            "label": "Anthropic 权限与隐私说明",
+            "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+          }
+        ]
+      },
+      {
+        "id": "google-samsung-glasses-sale-dec10",
+        "category": "硬科技",
+        "evidence": "上市公告、零售商及品牌演示",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-11",
+        "title": "戴上 Gemini 眼镜逛超市，你还会掏几次手机？",
+        "fact": "Google、三星与 Warby Parker、Gentle Monster 合作的智能眼镜进入既定发售日，公开支持语音助手、摄像头与手机配对。",
+        "angle": "把同一张购物清单交给两个人，实测找货、添加商品和检查结果时分别在哪一步掏手机。",
+        "limit": "首发地区、配对设备及翻译支持按官方页面。",
+        "heat": "已回查公开材料，暂无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "Google 官方眼镜资料",
+            "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/"
+          },
+          {
+            "label": "三星上市公告",
+            "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world"
+          },
+          {
+            "label": "Warby Parker 门店体验与眼镜",
+            "url": "https://www.warbyparker.com/intelligent-eyewear"
+          }
+        ],
+        "topic": "智能眼镜",
+        "stage": "上市与零售演示",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/gzx1OeV0Cl4/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=gzx1OeV0Cl4",
+            "embed": "https://www.youtube-nocookie.com/embed/gzx1OeV0Cl4",
+            "label": "Warby Parker 官方产品片",
+            "alt": "Warby Parker 与 Gemini 合作智能眼镜的官方视频预览"
+          }
+        ]
+      },
+      {
+        "id": "blackforest-mimic-actions-dec10",
+        "category": "硬科技",
+        "evidence": "当事方公开材料与实机原片",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-11",
+        "title": "会生成视频的模型，凭什么能教工厂机器人动手？",
+        "fact": "Black Forest Labs 与 mimic 先前公开把视频表征用于机器人动作预测的研究。收购消息将两方能力放进同一团队。",
+        "angle": "同屏放生成动作和真实机械手的动作，追问对准零件、误差和连续运行怎样验收。",
+        "limit": "演示和测试有任务与场地范围，仍需实际工位长期数据。",
+        "heat": "已回查公开材料，暂无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "Black Forest Labs 收购公告",
+            "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+          },
+          {
+            "label": "Black Forest Labs 机器人业务",
+            "url": "https://bfl.ai/robotics"
+          },
+          {
+            "label": "mimic 工业研究和实机示例",
+            "url": "https://www.mimicrobotics.com/blog/introducing-flux-mimic"
+          }
+        ],
+        "topic": "工业机器人",
+        "stage": "研究演示与公司整合"
+      },
+      {
+        "id": "boom-engine-core-ground-fire-dec08",
+        "category": "硬科技",
+        "evidence": "Boom 官方地面点火记录",
+        "eventDate": "2026-12-08",
+        "foundDate": "2026-12-11",
+        "title": "喷气发动机点着了，离载人还有多远？",
+        "fact": "Boom 公开 Superpower 与 Symphony 共享发动机核心的点火画面，作为地面试验的一项进展。",
+        "angle": "把点火停在最热闹的一帧，再给观众画出核心、整机、飞试与适航之间的差别。",
+        "limit": "后续验证阶段与商业交付要各自回官方记录。",
+        "heat": "已回查公开材料，暂无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "Boom 官方地面点火",
+            "url": "https://boomsupersonic.com/"
+          },
+          {
+            "label": "发动机制作公开视频",
+            "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o"
+          }
+        ],
+        "topic": "航空工程",
+        "stage": "核心地面验证",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+            "embed": "https://www.youtube-nocookie.com/embed/-ieJwYq4j-o",
+            "label": "发动机制作公开视频",
+            "alt": "喷气发动机开发视频的预览画面"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "summary": "看 Claude 小工具如何复制编辑、Canva 怎样接住整套物料，以及斯坦福现场教机械臂、马自达用仿真复核 AI 设计。",
     "items": [

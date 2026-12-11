@@ -1,5 +1,84 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-11",
+    "summary": "看 Adobe 新旧负责人怎么分决策权、OpenAI 城市住房计划，以及路透报道的 DeepSeek 上市筹备。",
+    "items": [
+      {
+        "id": "adobe-first-new-ceo-q4-dec09",
+        "category": "经营与治理",
+        "evidence": "公司人事公告和季报",
+        "eventDate": "2026-12-09",
+        "foundDate": "2026-12-11",
+        "title": "Adobe 换了 CEO，留下来的执行董事长还能决定什么？",
+        "fact": "Adobe 公告由 Anil Chakravarthy 从 12 月 1 日接任 CEO，Shantanu Narayen 转任执行董事长。公司随后发布年末业绩。",
+        "angle": "用经营和董事会两把椅子，问预算、用人与产品方向在哪个角色的议程里。",
+        "limit": "实际决策权需后续管理安排和公开文件支持。",
+        "heat": "已回查公开材料，暂无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "Adobe 接班人公告",
+            "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+          },
+          {
+            "label": "Adobe 业绩公告",
+            "url": "https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results"
+          }
+        ],
+        "company": "Adobe",
+        "region": "海外",
+        "analysis": "前任留任可以给交接提供连续性，也可能带来新的协调成本。可用产品投资和关键负责人的安排检验。",
+        "impact": "业务负责人要知道向谁确认资源，客户则需观察产品投入与订阅变化。",
+        "watch": "追新管理层公开问答、董事会职责和重大的业务资源分配。"
+      },
+      {
+        "id": "openai-sf-housing-dec10",
+        "category": "经营与治理",
+        "evidence": "OpenAI 正式公告",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-11",
+        "title": "OpenAI 给旧金山投住房，谁来把钱变成能住的房？",
+        "fact": "公司承诺最高 1 亿美元贷款支持当地住房建设。更广泛基金的首项计划涉及为 Mercy Housing California 提供 3,000 万美元融资。",
+        "angle": "把贷款、开工、入住分成三格，问每一格由哪个主体负责。",
+        "limit": "首项仍是计划口径，完工和入住需按项目披露跟进。",
+        "heat": "已回查公开材料，暂无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "OpenAI 住房融资公告",
+            "url": "https://openai.com/index/investing-in-san-francisco-housing/"
+          }
+        ],
+        "company": "OpenAI",
+        "region": "海外",
+        "analysis": "企业贷款可以补足项目的资金缺口，审批、施工和长期运营还依赖各自组织。",
+        "impact": "潜在住户关心租金和入住资格，社区关心开工进度和配套。",
+        "watch": "追踪融资签署、施工节点、实际租金和入住条件。"
+      },
+      {
+        "id": "deepseek-ipo-preparation-dec10",
+        "category": "经营与治理",
+        "evidence": "路透记者援引知情人士",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-11",
+        "title": "DeepSeek 若要上市，谁会开始追问它怎么花钱？",
+        "fact": "路透援引两名知情人士称，DeepSeek 正考虑上海上市，拟在 2027 年 2 月初前提交文件。时间表属于报道中的筹备信息。",
+        "angle": "拿融资、提交和受理三个节点当场解释。然后问哪些成本和收入将进入公众视野。",
+        "limit": "计划需公司和交易所正式材料确认。现有报道不足以判断战略会怎样变化。",
+        "heat": "已回查公开材料，暂无两次可比较的互动快照。",
+        "links": [
+          {
+            "label": "路透社记者原采的公开转载",
+            "url": "https://new.streetinsider.com/Reuters/Exclusive-DeepSeek%2Bweighs%2B%24250%2Bbillion%2BIPO%2Bvaluation%2C%2Bfiling%2Bby%2Bearly%2BFebruary%2C%2Bpeople%2Bsay/27458702.html"
+          }
+        ],
+        "company": "DeepSeek",
+        "region": "中国",
+        "analysis": "公开资金可能要求更透明的支出、收入与治理，也可能支持扩大长线研发。两个方向都要靠文件验证。",
+        "impact": "员工关心激励和资源，用户关心产品服务和开放策略是否改变。",
+        "watch": "追上海证券交易所受理记录及正式招股文件。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "summary": "字节大模型汇报线变化，追问经营权怎样划分。英伟达补交季报，讲清直接客户、交付地和最终用户的区别。",
     "items": [

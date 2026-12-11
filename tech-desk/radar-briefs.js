@@ -2882,5 +2882,385 @@ window.RADAR_BRIEFS = {
     "summary": "榜单标题不足以证明人事范围及成因。",
     "check": "先找当事人可公开的完整发言，再判断是具体离职还是组织变化。",
     "basis": "listing"
+  },
+  "x.com/status/2131006656469475441": {
+    "title": "《时代》选 Anthropic CEO 达里奥·阿莫迪为年度人物",
+    "summary": "评选方刊出人物专访，回顾其公司发展与公开主张。",
+    "check": "把作者评选和受访者对行业的判断区分开。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+    }
+  },
+  "x.com/status/2131028913715605747": {
+    "title": "有转帖称多国边检系统涉及证件信息外泄",
+    "summary": "标题是对事件的转述，国家、规模及确认状态需官方通报。",
+    "check": "关注受影响者怎样获得通知和补救。",
+    "basis": "listing"
+  },
+  "x.com/status/2131120636642615546": {
+    "title": "《60 分钟》发布与阿莫迪的采访片段",
+    "summary": "榜单概括了他对硅谷业内看法的评价。",
+    "check": "核完整采访，不把一句重话当作整体结论。",
+    "basis": "listing"
+  },
+  "x.com/status/2131090969177334183": {
+    "title": "Claude Duet 取消候补，部分套餐可直接使用",
+    "summary": "Anthropic 说主动工作代理结束研究预览，面向 Pro、Max、Ultra 和 Team 等符合地区条件用户开放。",
+    "check": "用测试日历看它会主动发现什么，实际操作前确认账号与授权。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    }
+  },
+  "x.com/status/2130950396084711534": {
+    "title": "X 帖讨论美国 AI 草案的身份核验",
+    "summary": "议员官网展示的是草案。具体适用范围要按条款确认。",
+    "check": "分别核对开发、下载和部署义务。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+  },
+  "x.com/status/2130830636852416577": {
+    "title": "研究者发帖谈开放模型与表达权",
+    "summary": "这是公开的个人观点，讨论模型开放与言论自由的关系。",
+    "check": "挑一项明确政策，用条文说明论点所指。",
+    "basis": "listing"
+  },
+  "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
+    "title": "Google DeepMind 介绍 AlphaFold 相关研究",
+    "summary": "机构博客写的是支持基础研究的数据与观察方法。",
+    "check": "按公开研究的范围描述，区分计算线索和验证。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50840177": {
+    "title": "Hacker News 讨论 YC 是否还会接纳非 AI 项目",
+    "summary": "这是申请人和创始人的问答讨论。",
+    "check": "找已公开的各届项目类型再判断。",
+    "basis": "listing"
+  },
+  "institute.anthropic.com/your-thoughts-on-ai": {
+    "title": "Anthropic 公开近 49 万名参与者对 AI 的期望",
+    "summary": "项目面向符合条件的 Claude 用户开展自愿访谈。",
+    "check": "讲人们希望 AI 帮什么，并标明受访范围与自选样本限制。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+    }
+  },
+  "youtube.com/watch?v=claxN4oxDuY": {
+    "title": "视频作者自述收到过一份有条件的报酬邀请",
+    "summary": "雷达标题呈现作者的第一人称说法。",
+    "check": "看原视频给了什么可独立核对的材料。",
+    "basis": "listing"
+  },
+  "lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware": {
+    "title": "Daniel Lemire 讨论软件标称的 CPU 档位",
+    "summary": "作者标题质疑 x86-64 档位与实际机型能力如何对应。",
+    "check": "取同一台机器对照软件要求和可查指令支持。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50835699": {
+    "title": "开发者讨论 AI 的效率到底体现在哪一步",
+    "summary": "Hacker News 讨论生产率，评论里可能存在不同行业的经验。",
+    "check": "把首次出稿、返工与上线分别计时。",
+    "basis": "listing"
+  },
+  "youtube.com/watch?v=-ieJwYq4j-o": {
+    "title": "Boom 公开从头开发喷气发动机的影片",
+    "summary": "作者公开视频围绕发动机建设过程。",
+    "check": "可并排放核心试车和整机示意，标明各自阶段。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o"
+    }
+  },
+  "hatamoto.dev/post/funding-hatamoto-300k-no-vc": {
+    "title": "开源 CMS 作者公开 30 万美元投入计划",
+    "summary": "文章标题指向为自己的开源内容管理项目提供资金。",
+    "check": "核作者资金来源、时间与具体维护支出。",
+    "basis": "listing"
+  },
+  "x.com/status/2131141229132009631": {
+    "title": "一位作者认为 AI 时代面临的挑战是注意力",
+    "summary": "XHunt 收录了关于专注力的个人观点。",
+    "check": "用关闭打扰和主动提醒两种设置做一轮个人对照。",
+    "basis": "listing"
+  },
+  "x.com/status/2131134682330722336": {
+    "title": "宝玉谈 Gemini 漫画功能的体验",
+    "summary": "这是榜单转述的个人使用感受。",
+    "check": "用一致的角色素材逐格核文字、角色和画风。",
+    "basis": "listing"
+  },
+  "muscle.fyi": {
+    "title": "一个可以旋转查看的人体肌肉三维图谱",
+    "summary": "Show HN 作者推出能看对应动作的网页图谱。",
+    "check": "可拍交互体验。动作适用性回到可靠教学材料。",
+    "basis": "listing"
+  },
+  "openai.com/index/investing-in-san-francisco-housing": {
+    "title": "OpenAI 公布旧金山住房融资安排",
+    "summary": "公司公告披露首个计划项目向 Mercy Housing California 提供 3,000 万美元融资。",
+    "check": "区分融资落地、动工与实际供房，追施工和入住。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing/"
+    }
+  },
+  "openai.com/index/honoring-human-rights-defenders": {
+    "title": "OpenAI 发布关于人权捍卫者的公开材料",
+    "summary": "官方页面公布相关表述或项目。",
+    "check": "回正文核实际参与者、支持内容及能否验证的进展。",
+    "basis": "listing"
+  },
+  "openai.com/policies/au-privacy-information": {
+    "title": "OpenAI 补充澳大利亚用户隐私说明",
+    "summary": "政策页面向特定区域的用户。",
+    "check": "涉及数据删除或访问时，以当地适用条款与版本为准。",
+    "basis": "listing"
+  },
+  "openai.com/index/reconstructing-molecular-structures-with-ai": {
+    "title": "OpenAI 介绍用 AI 辅助结构研究的案例",
+    "summary": "文章聚焦研究中的结构重建，属于公开科研案例。",
+    "check": "讲清研究团队与工具分别承担了什么。",
+    "basis": "listing"
+  },
+  "merrai.co": {
+    "title": "Merrai 尝试在不同模型入口之间携带上下文",
+    "summary": "作者把应用描述为可互操作的 AI 界面。",
+    "check": "模拟切换两种模型，观察源资料是否仍在，谁可查看。",
+    "basis": "listing"
+  },
+  "pistograph.com": {
+    "title": "Pistograph 把图案变成可打印的金字塔浮雕",
+    "summary": "开发者在 Show HN 介绍网页设计与三维打印。",
+    "check": "先放斜光照过打印件，再对照生成图和实物。",
+    "basis": "listing"
+  },
+  "latent.space/p/lovable": {
+    "title": "Latent Space 访谈 Lovable 的内部工程实践",
+    "summary": "节目讨论 AI 应用搭建平台如何组织工程工作。",
+    "check": "挑一个团队明确说过的流程，试着比较可迁移条件。",
+    "basis": "listing"
+  },
+  "latent.space/p/decision-models-security": {
+    "title": "行业通讯比较模型做安全决策的表现",
+    "summary": "标题给出几种模型的排名与成本，具体任务和统计需回原文。",
+    "check": "关注误放、误拦与人工复核，避免照搬总排名。",
+    "basis": "listing"
+  },
+  "ascii.kushagraswami.com": {
+    "title": "ASCII Studio 让图片在网页上变成字符动画",
+    "summary": "Show HN 的作者提供从图像到可动字符画的演示。",
+    "check": "给一张自有照片，调字符密度看轮廓何时清晰。",
+    "basis": "listing"
+  },
+  "apposite.ai/vhs": {
+    "title": "有人做了一个模拟老录像带的网页滤镜",
+    "summary": "作者试着模拟 VHS 磁带信号与磨损。",
+    "check": "用自己的同一段画面，区分合成抖动和真实旧设备痕迹。",
+    "basis": "listing"
+  },
+  "github.com/lklynet/aurral": {
+    "title": "Aurral 公布音乐服务器和桌面应用",
+    "summary": "开源项目尝试让用户自行管理播放。",
+    "check": "用自有音频看导入、搜歌与跨设备体验。",
+    "basis": "listing"
+  },
+  "bulx.ai": {
+    "title": "Bulx 在浏览器模拟一批 AI 对同一创意的反馈",
+    "summary": "作者声称可同时生成许多模拟反应。",
+    "check": "拿真实用户的结果做对照，标明这种反馈属于模型样本。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/sentinel-studio-146": {
+    "title": "Sentinel Studio 仓库处于开发中",
+    "summary": "仓库简介未介绍可以使用的产品能力。",
+    "check": "等出现版本说明与可运行示例再选。",
+    "basis": "listing"
+  },
+  "blackhole.ndot.io": {
+    "title": "有人发布了一个黑洞主题的浏览器小游戏",
+    "summary": "Show HN 作者分享网页玩法。",
+    "check": "先确认自己理解得了规则，再录一轮完整交互。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/cobalt-hub-147": {
+    "title": "Cobalt Hub 仓库处于开发中",
+    "summary": "作者公开名称，暂未交代用途。",
+    "check": "待仓库说明更新后回查。",
+    "basis": "listing"
+  },
+  "nexis4.rmaa.pk": {
+    "title": "Nexis-4 展示用自研工具制作的虚拟组合",
+    "summary": "项目作者称使用音频与矢量引擎。",
+    "check": "先听样片，核样本和素材归属后再谈制作方法。",
+    "basis": "listing"
+  },
+  "github.com/magdaasantoss-pereira/manutencao-preditiva-rodeiros-ferroviarios-ia": {
+    "title": "一份铁路轮组预测维修的研究报告",
+    "summary": "仓库简介为 MBA 咨询报告，目标是减少提前报废。",
+    "check": "查真实运营数据与故障定义，区分报告和部署。",
+    "basis": "listing"
+  },
+  "github.com/sadlil/gravitybot": {
+    "title": "GravityBot 尝试在 Antigravity 中保留 AI 工作上下文",
+    "summary": "Show HN 作者提供插件入口。",
+    "check": "核对退出后保存什么，以及怎样清除会话记录。",
+    "basis": "listing"
+  },
+  "detourssh.com": {
+    "title": "Detour 发布面向团队的 SSH 和 SFTP 客户端",
+    "summary": "项目称开源免费，重点是团队连接管理。",
+    "check": "可以验证谁能查看配置、离职成员的权限怎么收回。",
+    "basis": "listing"
+  },
+  "github.com/stass/cadr-doom": {
+    "title": "开发者把老式 Lisp 工作站带到浏览器",
+    "summary": "作者用公开项目演示早期硬件架构和游戏环境。",
+    "check": "从启动画面讲模拟设备的年代和实际运行方式。",
+    "basis": "listing"
+  },
+  "meets.chat": {
+    "title": "有人用 AI 给同场活动的参与者做介绍",
+    "summary": "Show HN 项目试做活动匹配。",
+    "check": "用公开活动核是否征得同意以及能否拒绝介绍。",
+    "basis": "listing"
+  },
+  "github.com/bhartiaditya730-ux/core2web-rag-assistant": {
+    "title": "一个把公开资料做成检索问答的代码仓库",
+    "summary": "作者列出 LlamaIndex、ChromaDB 和 Gemini 组件。",
+    "check": "同一材料试问两个版本才有区别的问题，检查引用。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/orbit-hub-146": {
+    "title": "Orbit Hub 仍在开发",
+    "summary": "仓库简介未提供可用功能和示例。",
+    "check": "等可以试用的页面再进入内容候选。",
+    "basis": "listing"
+  },
+  "x.com/status/2130946559743267157": {
+    "title": "X 帖转发机器人复刻主播动作的片段",
+    "summary": "榜单标题指向动作捕捉，剪辑、控制和现场条件待核。",
+    "check": "同屏放人和机器人，标动作来源与控制方式。",
+    "basis": "listing"
+  },
+  "x.com/status/2130954197541794174": {
+    "title": "一则 X 帖展示机器人后空翻",
+    "summary": "榜单收录短片，延时与控制方式尚待验证。",
+    "check": "不要用单次成功推导整套控制效果。",
+    "basis": "listing"
+  },
+  "github.com/huggingface/lerobot/releases/tag/v0.7.1": {
+    "title": "LeRobot 发布 v0.7.1",
+    "summary": "开源项目版本有公开发布页。",
+    "check": "上线自己的任务前先看变更与环境兼容。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1"
+    }
+  },
+  "cnx-software.com/2026/12/10/jetway-f35-twl3-a-3-5-inch-intel-n150-sbc-for-industrial-control-factory-automation-and-digital-signage": {
+    "title": "Jetway 发布面向工控的 Intel N150 小板线索",
+    "summary": "行业媒体列出工厂自动化和数字标牌用途。",
+    "check": "回原厂配置，区分尺寸、接口和销售状态。",
+    "basis": "listing"
+  },
+  "github.com/darthh/kestrel-autonomy": {
+    "title": "有仓库展示自主导航的模拟研究",
+    "summary": "项目简介涉及定位与闭环仿真。",
+    "check": "只讲仿真怎样测漂移和限制。",
+    "basis": "listing"
+  },
+  "github.com/tahaumer7/line-following-robot": {
+    "title": "用低成本硬件做循线运输车",
+    "summary": "仓库简介列出传感器、任务调度和模拟实验。",
+    "check": "让小车在交叉口走两轮，观察何时偏离。",
+    "basis": "listing"
+  },
+  "github.com/guzelalper/robot-inspector-go2": {
+    "title": "Go2 工业巡检的机器人仿真项目",
+    "summary": "项目简介写的是用 ROS 2 等环境试做自主巡检。",
+    "check": "用同一条模拟路线比较巡检是否漏点，注明仿真边界。",
+    "basis": "listing"
+  },
+  "github.com/causalumeai/causalume-eval": {
+    "title": "项目尝试为仓库机器人建立失败场景测试",
+    "summary": "作者称能从模拟器日志评分并输出多种报告。",
+    "check": "用货架遮挡例子说明为什么失败样本比一个总分有信息。",
+    "basis": "listing"
+  },
+  "github.com/tejuas98/echodock": {
+    "title": "EchoDock 公开超声探头机械支架的模拟设计",
+    "summary": "仓库简介给出控制与安全设计的工程描述。",
+    "check": "区分模拟、台架和临床验证。",
+    "basis": "listing"
+  },
+  "github.com/alhammam28/baygo": {
+    "title": "BAYGO 为 FTC 机器人项目整理代码工具",
+    "summary": "仓库简介包含路径跟随和调试界面。",
+    "check": "拿一小段任务看队员能否找到机器人出错的位置。",
+    "basis": "listing"
+  },
+  "github.com/adirbd97/finalprojectrup": {
+    "title": "一个面向学业建议的语音交互学生项目",
+    "summary": "仓库简介说有识别、合成和检索记忆。",
+    "check": "用虚构课程和出处验证建议是否按学校公开规则。",
+    "basis": "listing"
+  },
+  "x.com/status/2130956967006908910": {
+    "title": "中文 X 帖讨论美国的两项开放模型提案",
+    "summary": "榜单概括监管动向，具体草案文本与进度仍需核对。",
+    "check": "按法案名称逐一查条例、适用范围和是否生效。",
+    "basis": "listing"
+  },
+  "whyileftgoogle.ai": {
+    "title": "Google 翻译团队一名工程师公开解释离职理由",
+    "summary": "当事人以个人网站谈对 AI 递归自我改进的担忧。",
+    "check": "用当事人原文核职位、时间与理由，区分个人判断和公司政策。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://whyileftgoogle.ai/"
+    }
+  },
+  "techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder": {
+    "title": "TechCrunch 报道 Character.AI 破产程序中的数据处置",
+    "summary": "报道日期为 12 月 1 日，相关线索重新进入雷达。",
+    "check": "用法院文件核出价、购买方和授权状态后再讲。",
+    "basis": "listing"
+  },
+  "techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all": {
+    "title": "TechCrunch 讨论 iPhone Duo 假日库存",
+    "summary": "报道指向该产品的供货可得性。",
+    "check": "核原厂地区与渠道，库存只能按观测时点说明。",
+    "basis": "listing"
+  },
+  "simplebits.com/n/flyrail-pre-release": {
+    "title": "设计师预发布 Flyrail 字体",
+    "summary": "作者博客介绍新字体处于预发布阶段。",
+    "check": "用同一短句对照字形和排版，确认使用许可。",
+    "basis": "listing"
+  },
+  "daringfireball.net/thetalkshow/2026/12/04/ep-459": {
+    "title": "Daring Fireball 发布《Make Oscar Sing》节目",
+    "summary": "这是作者访谈节目，榜单尚未给出可核的具体新事件。",
+    "check": "先看节目材料，再挑能单独证实的观点。",
+    "basis": "listing"
+  },
+  "newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft": {
+    "title": "工程通讯讨论开放模型监管争议",
+    "summary": "文章标题把 Anthropic 和微软的相关立场放在一起。",
+    "check": "回当事人原文和条款，避免把相近建议写成共同决策。",
+    "basis": "listing"
   }
 };
