@@ -3262,5 +3262,239 @@ window.RADAR_BRIEFS = {
     "summary": "文章标题把 Anthropic 和微软的相关立场放在一起。",
     "check": "回当事人原文和条款，避免把相近建议写成共同决策。",
     "basis": "listing"
+  },
+  "x.com/status/2131212874148393120": {
+    "title": "卡兹克分享 Antigravity 界面操作与入门",
+    "summary": "帖子介绍 Google 编程工具使用方法，榜单还转述了一项使用人数说法。",
+    "check": "优先选可录屏复现的一项操作，使用人数要回官方口径。",
+    "basis": "listing"
+  },
+  "x.com/status/2130839147124519241": {
+    "title": "开放权重 AI 模型的监管讨论进入 Hacker News",
+    "summary": "讨论标题推断政府与若干实验室的动机，真实立法状态应回草案。",
+    "check": "逐条标注涉及谁、跑到哪一步，谁公开表达了支持。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    }
+  },
+  "alignment.anthropic.com/2026/pretraining-misalignment": {
+    "title": "Anthropic 研究预训练数据怎样影响模型行为",
+    "summary": "作者公开了有关训练数据与偏离预期行为的研究。",
+    "check": "区分实验变量、可测表现与现有产品的行为，不凭研究标题泛化。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    }
+  },
+  "trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": {
+    "title": "一篇文章讨论开源 AI 的社会标签",
+    "summary": "页面标题以问句讨论开源使用者形象。",
+    "check": "回原文判断体裁和论据，再决定是否适合作观点参照。",
+    "basis": "listing"
+  },
+  "x.com/status/2130982160744251476": {
+    "title": "Hugging Face 联合创始人呼吁关注开放模型",
+    "summary": "榜单摘录其在 X 关于开放 AI 的表态。",
+    "check": "拿一条已公开的政策提议核对可能受到影响的维护者。",
+    "basis": "listing"
+  },
+  "x.com/status/2131011887093444743": {
+    "title": "X 帖描述用 AI 核对奥斯汀的公共支出",
+    "summary": "发帖方称找到了值得继续调查的金额线索。",
+    "check": "先找到预算、合同与付款原件，分清报表差异、质疑和查证结果。",
+    "basis": "listing"
+  },
+  "github.com/krewbot-organization/localmuse": {
+    "title": "Krewbot 发布在 Mac 运行的本地 AI 项目",
+    "summary": "Show HN 作者把项目描述为类似 Muse 的开源 Mac 工具。",
+    "check": "检查在离线条件下能否运行，以及数据与推理各在何处。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/atlas-observatory-146": {
+    "title": "Atlas Observatory 146 公开在建仓库",
+    "summary": "项目简介标为建设中，未说明可用功能。",
+    "check": "有演示或版本再评估。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/nexus-observatory-144": {
+    "title": "Nexus Observatory 144 公开在建仓库",
+    "summary": "项目简介标为建设中。",
+    "check": "等发布者说明用途及输入输出。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/lumen-workbench-147": {
+    "title": "Lumen Workbench 147 仍在开发",
+    "summary": "GitHub 简介暂无可验证产品功能。",
+    "check": "等能运行的工作流程。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/atlas-studio-145": {
+    "title": "Atlas Studio 145 仍在开发",
+    "summary": "GitHub 项目仅可确认名称和开发状态。",
+    "check": "先等作者补 README 和样例。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/orbit-foundry-147": {
+    "title": "Orbit Foundry 147 公开在建项目",
+    "summary": "仓库简介标为在建，暂无可核演示。",
+    "check": "需要公开版本或文档才适合引用。",
+    "basis": "listing"
+  },
+  "x.com/status/2131241423131594866": {
+    "title": "X 帖自述数字资产实盘结果",
+    "summary": "榜单摘录的是个人数字和策略宣称，未核损失、成本及成交。",
+    "check": "按个人经验看待，勿将数字推及一般参与者。",
+    "basis": "listing"
+  },
+  "x.com/status/2131229538457960645": {
+    "title": "中文 X 帖引用阿莫迪的访谈",
+    "summary": "榜单线索指向 Anthropic 首席执行官的表态。",
+    "check": "找完整问答，厘清被问的对象及表述条件。",
+    "basis": "listing"
+  },
+  "x.com/status/2131230866416574924": {
+    "title": "用户讨论如何识别社交平台的假互动",
+    "summary": "中文 X 帖将焦点放在异常互动账号。",
+    "check": "对照几个公开样本，核区分标准与潜在误判。",
+    "basis": "listing"
+  },
+  "x.com/status/2131229572423397454": {
+    "title": "作者称一次模型辅助改写删减约半数代码",
+    "summary": "帖文转述其在单项目中的差异与回归判断。",
+    "check": "找提交、原测试范围和删减口径，再判断复杂度是否真正下降。",
+    "basis": "listing"
+  },
+  "x.com/status/2131228135349735451": {
+    "title": "Berryxia 分享用多个 AI 工具做 MV",
+    "summary": "中文榜单收录一条创作案例，可能涉及音乐和视频工具。",
+    "check": "回作者原片逐步核实际交付和音乐授权。",
+    "basis": "listing"
+  },
+  "x.com/status/2131252529774334330": {
+    "title": "一位作者提醒第三方 Claude 账号交易可能有风险",
+    "summary": "榜单收录个人看法，未核所说样本和事实范围。",
+    "check": "优先引服务条款或具体维权证据。",
+    "basis": "listing"
+  },
+  "x.com/status/2131251567022227673": {
+    "title": "创作者不二分享 AI 小游戏《卖鱼大侠》",
+    "summary": "榜单概括为个人完成的小游戏案例。",
+    "check": "找公开试玩，拍第一次操作与游戏规则。",
+    "basis": "listing"
+  },
+  "x.com/status/2131236973129965683": {
+    "title": "中文作者讨论 Google AI 积分是否跨月",
+    "summary": "这一说法来自个人帖子。",
+    "check": "请按账户、套餐和正式积分说明分别验证。",
+    "basis": "listing"
+  },
+  "x.com/status/2131220677332267330": {
+    "title": "开发者讨论取消流式生成后服务器是否真的停了",
+    "summary": "中文帖子指出客户端停止显示与服务端停止执行可能是两件事。",
+    "check": "用一条可查任务对照界面、任务状态和计费。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50840628": {
+    "title": "Cekura 尝试测试语音 AI 的情绪互动表现",
+    "summary": "Show HN 项目拟比较模型面对不同情绪线索的反馈。",
+    "check": "给同一句话不同语气，核评分是否可复核，避免将表现等同感受。",
+    "basis": "listing"
+  },
+  "steelmanlabs.com/blog/dexter-1-08b": {
+    "title": "Steelman Labs 发布小型屏幕操作模型 Dexter-1",
+    "summary": "开发者强调视觉定位和控制的轻量化，相关速度比较属实验口径。",
+    "check": "同一张屏幕看按钮定位和整项任务的区别，别把定位快当成任务做得快。",
+    "basis": "source",
+    "source": {
+      "label": "查阅原始材料",
+      "url": "https://steelmanlabs.com/blog/dexter-1-08b"
+    }
+  },
+  "github.com/mirabase/mirabase": {
+    "title": "Mirabase 开源面向智能体的文件协作空间",
+    "summary": "作者在 Show HN 把它描述为团队共享文件的入口。",
+    "check": "看同名文档有更新后谁能访问、能否恢复旧版。",
+    "basis": "listing"
+  },
+  "github.com/amirapanel/amirapanelsolo": {
+    "title": "Amira Solo 公布带 MCP 的开源托管面板",
+    "summary": "作者把项目定位为可供代理连接的服务器管理界面。",
+    "check": "用空白测试项目检查权限和撤回，分清人和工具能做什么。",
+    "basis": "listing"
+  },
+  "github.com/antann/watchfaceskill": {
+    "title": "开发者让一张照片变成 Zepp OS 表盘",
+    "summary": "Show HN 发布面向 Zepp OS 的表盘生成技能。",
+    "check": "用自己的照片做两版，拍实际手表上的时间可读性。",
+    "basis": "listing"
+  },
+  "modakmmo.com": {
+    "title": "作者分享用 Go 和 SQLite 搭多人网页游戏",
+    "summary": "发帖人提供玩家时长和机器配置的线索。",
+    "check": "并排核用户数、在线峰值、游戏时长与数据库负载。",
+    "basis": "listing"
+  },
+  "lingey-ping.vercel.app": {
+    "title": "一个可以在网页上玩的巨型竹秋千",
+    "summary": "作者在 Show HN 分享交互模拟。",
+    "check": "摇一次展示视角、输入控制和移动，标明是数字演示。",
+    "basis": "listing"
+  },
+  "github.com/goshitsarch-eng/goshcoder": {
+    "title": "GoshCoder 尝试把现有代理交给监督工具",
+    "summary": "作者介绍可接现有编程代理的监督项目。",
+    "check": "演示把一个明确的失败交给人看，确认可追溯性。",
+    "basis": "listing"
+  },
+  "versionsofyou.org": {
+    "title": "网站尝试用一张照片做多种风格头像",
+    "summary": "Show HN 作者给出多种风格的产品定位。",
+    "check": "用本人许可的素材看脸和配饰在哪些风格里变形。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/11/the-21-5-inch-hmi-all-in-one-touch-display-is-made-for-the-raspberry-pi-sbcs-and-compute-modules": {
+    "title": "面向树莓派的一体化触摸屏线索",
+    "summary": "行业媒体介绍 21.5 英寸屏支持部分树莓派单板和计算模块。",
+    "check": "先核型号、触控适配和安装，再录现场操作。",
+    "basis": "listing"
+  },
+  "github.com/kazah-png/kinetix-slam": {
+    "title": "Kinetix SLAM 公开机器人定位的 Julia 实现",
+    "summary": "仓库简介涉及估计与控制。",
+    "check": "拍一条仿真路线并说清估计误差，避免将研究等同产品。",
+    "basis": "listing"
+  },
+  "github.com/gersonaguiartech/robo-vision-tracker": {
+    "title": "Robo Vision Tracker 展示四驱机器人的视觉方案",
+    "summary": "作者简介说结合 Python 视觉和网页遥测。",
+    "check": "并排看摄像头画面、实际路线和追踪结果。",
+    "basis": "listing"
+  },
+  "github.com/blue-studio-lab/open-glasses": {
+    "title": "Open Glasses 尝试给低价眼镜接机器视觉",
+    "summary": "项目把图像筛选及模型调用应用到眼镜、手机等设备。",
+    "check": "看镜头选择和每次询问成本，查有无可运行样片。",
+    "basis": "listing"
+  },
+  "github.com/mendresvon/agv-line-follower": {
+    "title": "一辆用传感器跟线走的 Arduino 小车",
+    "summary": "仓库简介列出循线和障碍功能的开发进度。",
+    "check": "让它过一个岔口，关注能否选择正确线路。",
+    "basis": "listing"
+  },
+  "github.com/1morshed1/mars-rover-ros2": {
+    "title": "用 ROS 2 做一个仿真的火星车",
+    "summary": "GitHub 简介称项目包含虚拟火星车和路径规划。",
+    "check": "放不同坡面跑一遍，画面明确是模拟。",
+    "basis": "listing"
+  },
+  "github.com/hruochenucla2021/blending-in-time": {
+    "title": "Blending in Time 研究怎样平滑控制路径时间",
+    "summary": "仓库公开样条随时间变化的研究和工具。",
+    "check": "同一路径放两种速度变化，观察为何过同一点时还能有不同感觉。",
+    "basis": "listing"
   }
 };
