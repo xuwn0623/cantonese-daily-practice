@@ -3496,5 +3496,227 @@ window.RADAR_BRIEFS = {
     "summary": "仓库公开样条随时间变化的研究和工具。",
     "check": "同一路径放两种速度变化，观察为何过同一点时还能有不同感觉。",
     "basis": "listing"
+  },
+  "x.com/status/2131305734633841081": {
+    "title": "用 AI 做像素游戏有哪些容易踩的坑？",
+    "summary": "中文热榜收录了一份八条做法。先核对角色比例、像素网格之类的建议是否附有素材和逐帧对照。",
+    "check": "拿同一角色的走路帧做叠放，有画面证据再拍。",
+    "basis": "listing"
+  },
+  "x.com/status/2131316558962340294": {
+    "title": "有帖子称小模型超过旧旗舰",
+    "summary": "榜单标题没有交代模型、测试题和推理成本。",
+    "check": "先找双方版本和完整测试，暂不采用性能结论。",
+    "basis": "listing"
+  },
+  "mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai": {
+    "title": "用 AI 做像素游戏，怎样把素材变成可用的帧",
+    "summary": "Mopan 发布像素游戏制作指南。可沿原文看素材生成、像素一致性和导入游戏之间有哪些步骤。",
+    "check": "用一个角色做小样，记录哪一步还得手工修改。",
+    "basis": "listing",
+    "source": {
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "label": "制作原文"
+    }
+  },
+  "x.com/status/2131095500732665969": {
+    "title": "美国议员围绕数据中心限制提出质询",
+    "summary": "榜单只显示质询主题，法案、听证记录和适用地区仍待核对。",
+    "check": "找原始质询，区分议员观点和已生效政策。",
+    "basis": "listing"
+  },
+  "huggingface.co/Ricuicui/pioupiou-jepa-1.8": {
+    "title": "Pioupiou 展示了不靠 Transformer 的表示预测模型",
+    "summary": "作者在 Show HN 拿实验模型和一个 7B 语言模型比较速度。标题上的倍数需要结合任务、硬件和输出要求阅读。",
+    "check": "先确认两边完成的是不是同一件事。",
+    "basis": "listing"
+  },
+  "monid.ai/lp/free-social-api": {
+    "title": "Monid 公布社媒数据 API 的免费入口",
+    "summary": "发布帖称可以读取 YouTube、TikTok 和 Reddit 的部分公开数据。免费额度、平台覆盖和授权范围以产品页为准。",
+    "check": "用一个公开帖子检查发布日期和互动字段是否齐全。",
+    "basis": "listing"
+  },
+  "github.com/upsidelab/suvereo": {
+    "title": "Suvereo 用 Django 搭建可自托管的 AI 助手框架",
+    "summary": "Show HN 的作者发布了一个 Django 框架，面向需要自己部署和管理工具的团队。",
+    "check": "先核对最小示例和部署依赖，再判断值不值得做上手。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/axiom-observatory-145": {
+    "title": "Alan Vo 的 Axiom Observatory 仍在开发",
+    "summary": "GitHub 简介标为开发中，目前摘要没有用途、版本和演示。",
+    "check": "等作者补上可运行例子。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/signal-lab-146": {
+    "title": "Alan Vo 的 Signal Lab 仍在开发",
+    "summary": "仓库简介只有项目名和开发状态，暂时看不出 Signal Lab 要解决什么问题。",
+    "check": "等作者说明输入、输出和使用对象。",
+    "basis": "listing"
+  },
+  "github.com/friendly-neighborhood-coding-man/hermes-universal-plugin-port": {
+    "title": "社区提交 Hermes Agent 技能导入修复",
+    "summary": "Show HN 作者称其项目解答了部分 Hermes Agent 技能导入失败的问题。具体影响版本和兼容性还需核对。",
+    "check": "用不含敏感信息的示例技能检查修复前后。",
+    "basis": "listing"
+  },
+  "x.com/status/2131129663707898296": {
+    "title": "榜单称 Grok Bot 出现于智能手表",
+    "summary": "现有标题没说明哪款手表、应用开发者和地区。",
+    "check": "回应用商店确认开发者与支持机型，再判断是否官方。",
+    "basis": "listing"
+  },
+  "x.com/status/2131186019987063040": {
+    "title": "Anthropic 更新自动化 AI 研发风险评估",
+    "summary": "12 月 10 日的专项更新把自动化 AI 研发带来的灾难性风险列为不确定。专项评估的范围和公司内部审批安排见原文。",
+    "check": "可以问谁能批准更强模型开训，以及公司依据什么改变风险等级。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.anthropic.com/responsible-scaling-policy",
+      "label": "Anthropic 风险政策与报告"
+    }
+  },
+  "x.com/status/2131080373824049547": {
+    "title": "榜单转述 Anthropic CEO 的 AI 行业整合观点",
+    "summary": "聚合条目无法确认说的是行业预测、政策建议还是具体公司交易。",
+    "check": "回访谈逐字稿后再判断。",
+    "basis": "listing"
+  },
+  "x.com/status/2131322054700065004": {
+    "title": "Primus 希望用 zkTLS 给代理数据加可验证凭据",
+    "summary": "中文榜单将 Primus 与代理验证关联起来。还需要看验证针对数据出处、计算过程还是最终答案。",
+    "check": "先用公开例子指出凭据能证明的那一部分。",
+    "basis": "listing"
+  },
+  "x.com/status/2131305349085065489": {
+    "title": "帖子讨论开源权重与收费 API 并行",
+    "summary": "榜单只显示商业模式判断，具体公司和产品范围还未核实。",
+    "check": "可追问用户何时自己部署，何时会为按量调用付费。",
+    "basis": "listing"
+  },
+  "x.com/status/2131349488250020231": {
+    "title": "社交帖预测少数团队将占多数市场",
+    "summary": "转载帖给出两组比例，尚缺原文、统计范围和时间。",
+    "check": "保留为观点线索，核到数据前不以市场份额作标题。",
+    "basis": "listing"
+  },
+  "x.com/status/2131336288456565049": {
+    "title": "有帖子把 MiniMax 运营表现与改名联系起来",
+    "summary": "这是聚合榜转引的博主观点，没有经核对的经营数字可以建立关系。",
+    "check": "需有相同口径的前后指标或公司披露。",
+    "basis": "listing"
+  },
+  "x.com/status/2131327620142989326": {
+    "title": "有人质疑一张 Astra 相关图片",
+    "summary": "二次转引不足以确认图片出处、日期和是否被修改。",
+    "check": "先找最早可定位的原图和发布记录。",
+    "basis": "listing"
+  },
+  "x.com/status/2131331020225999306": {
+    "title": "XHunt 收录 LobsterAI 3.0 开源消息",
+    "summary": "榜单称本版与 DSH 有关，改动范围、发布标签和许可尚待核对。",
+    "check": "看正式版本说明有没有能实际操作的变化。",
+    "basis": "listing"
+  },
+  "x.com/status/2131333579380761025": {
+    "title": "长提示词在更强模型上还有用吗？",
+    "summary": "榜单转引一个判断，没给同题对照结果。",
+    "check": "拿同一任务试短指令与完整要求，比较遗漏和返工。",
+    "basis": "listing"
+  },
+  "github.com/xqtrai/irtex": {
+    "title": "Irtex 用离线日志辅助事件排查",
+    "summary": "作者在 Show HN 介绍了一个面向现有 Web 日志的离线排查项目。",
+    "check": "适合看团队如何保留和整理防守证据，先核对可读日志格式。",
+    "basis": "listing"
+  },
+  "github.com/parvez1521/opendm": {
+    "title": "OpenDM 把 Instagram 评论和私信回复连起来",
+    "summary": "作者在 Show HN 介绍了一个 MIT 许可的自动回复工具。接入条件及平台授权尚需核对。",
+    "check": "先查哪些账号类型和官方接口允许使用。",
+    "basis": "listing"
+  },
+  "github.com/richkeyricks/richkeyricks": {
+    "title": "RichKeyRick 发布个人开发项目入口",
+    "summary": "仓库简介列出 AI 应用和音频工具方向，暂未看到明确新版本。",
+    "check": "等具体产品发布再安排实测。",
+    "basis": "listing"
+  },
+  "x.com/status/2131312184252862512": {
+    "title": "社交帖讨论 Anthropic 模型推理表现",
+    "summary": "热榜只保留对表现上升的转述，对照模型、指标和推理预算不清楚。",
+    "check": "找到原始测试后再核速度、成本和正确率。",
+    "basis": "listing"
+  },
+  "x.com/status/2131011496905949228": {
+    "title": "榜单收录 Speed 在深圳和机器人互动",
+    "summary": "标题写的是直播桥段。动作、机器人型号和是否有人操控都需看完整直播。",
+    "check": "先找到连续原画面以确认实际发生了什么。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/11/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package": {
+    "title": "M5Stack 把 8MB PSRAM 装进更小的 Stamp 模块",
+    "summary": "CNX 报道 Stamp-S3 Mini 采用更紧凑的平台封装，仍提供 8MB PSRAM。由报道看这是面向开发者的模块。",
+    "check": "拍旧款和新款的体积与引脚，再确认实际供货。",
+    "basis": "listing"
+  },
+  "github.com/lidambrunel309-ship-it/coregold-usdt-vcc-physical-ai-robotics-funding-86-percent-hardware-procurement-guide": {
+    "title": "有仓库借机器人融资数据推广采购卡",
+    "summary": "仓库简介混合产业数字和采购宣传。融资份额需回原始报告核统计范围。",
+    "check": "目前只适合作低优先级商业线索。",
+    "basis": "listing"
+  },
+  "raspberrypi.com/news/reducing-raspberry-pis-carbon-footprint-with-the-right-low-power-modes": {
+    "title": "树莓派官方解释怎样用低功耗模式减少耗电",
+    "summary": "官方文章把功耗管理和环境影响联系起来，实际效果取决于板卡、供电和任务。",
+    "check": "拿功率表拍同一块板的运行、空闲和低功耗状态。",
+    "basis": "listing",
+    "source": {
+      "url": "https://www.raspberrypi.com/news/reducing-raspberry-pis-carbon-footprint-with-the-right-low-power-modes/",
+      "label": "树莓派官方文章"
+    }
+  },
+  "cnx-software.com/2026/12/11/2599-amd-spartan-ultrascale-fpga-scu200-evaluation-kit-targets-post-quantum-security-industrial-automation-medical-equipment-and-more": {
+    "title": "AMD 推出面向工业开发的 Spartan UltraScale+ FPGA 评估套件",
+    "summary": "CNX 报道这块评估板面向工业自动化等应用，报道标价 2,599 美元。",
+    "check": "先看板上接口和示例，评估板价格不代表量产成本。",
+    "basis": "listing"
+  },
+  "github.com/battam1111/vmaxrl": {
+    "title": "VmaxRL 尝试并行跑机器人强化学习实验",
+    "summary": "仓库简介强调 JAX 环境并行与 MuJoCo 仿真。实际性能和可复现性要看硬件与任务设置。",
+    "check": "优先比较同一任务的步速和学习结果。",
+    "basis": "listing"
+  },
+  "github.com/giraycevher/12-dof-bipedal-robot": {
+    "title": "十二自由度双足机器人公开步态仿真",
+    "summary": "作者用 MuJoCo 展示双足行走和扰动恢复的控制方案。现有简介描述的是仿真，未确认实机结果。",
+    "check": "画面可选平地步态与小幅扰动恢复的对照。",
+    "basis": "listing"
+  },
+  "github.com/mariojcervantes/gnc-portfolio": {
+    "title": "开发者整理 MATLAB 与 C++ 控制仿真实验",
+    "summary": "GitHub 简介称代码可重现作者报告的模型。目前没有核到硬件和效果演示。",
+    "check": "先对照报告和一组可运行结果。",
+    "basis": "listing"
+  },
+  "github.com/nngocnd/receptionist-robot": {
+    "title": "项目尝试用语音模型做双语接待机器人",
+    "summary": "仓库简介称接待系统可用英语和越南语，并列出实时语音与长期记忆组件。暂未核到大堂实测。",
+    "check": "看嘈杂环境和两种语言切换能否稳定识别，先用虚构访客测试。",
+    "basis": "listing"
+  },
+  "github.com/mhatre-shubham/vla-robotics-manipulation": {
+    "title": "仓库探索通过语言指令操纵机器人",
+    "summary": "GitHub 简介只确认视觉、语言和动作模型方向。任务范围、设备和结果需要看 README 或原片。",
+    "check": "等可回看的实机或仿真例子。",
+    "basis": "listing"
+  },
+  "github.com/roboticsexpert1/cycloid-reducer-freecad": {
+    "title": "FreeCAD 项目公开可打印的 6 比 1 摆线减速器",
+    "summary": "设计库提供通过滑块调整的设计助手。机械负载、寿命与材料效果需要实物测量。",
+    "check": "先拍调模型，然后用样件对照空程间隙。",
+    "basis": "listing"
   }
 };
