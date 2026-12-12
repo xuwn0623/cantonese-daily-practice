@@ -1,5 +1,157 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-12",
+    "summary": "试一段原生音视频理解、给截图查来源，追宇树技能、川崎养老试点和 AMD 仓库模拟。",
+    "items": [
+      {
+        "id": "astra-audio-video-dec11",
+        "category": "产品更新",
+        "eventDate": "2026-12-11",
+        "foundDate": "2026-12-12",
+        "title": "Astra 能听见球落地，能指出画面是哪一刻吗？",
+        "fact": "OpenAI 发布 GPT-6.3 Astra，可直接处理声音和画面。官方互动演示用一段合成网球视频对照击球声、落地和运动轨迹。",
+        "angle": "一上来给观众听同一段网球。再拿自己的拍手录像，让模型分别看原片和只读转录，检查时间点。",
+        "limit": "官方网球素材是合成视频。音视频能力向支持的 ChatGPT、Codex 和 API 用户逐步开放。",
+        "evidence": "OpenAI 发布与互动样片",
+        "heat": "已回查公开来源，暂无可比较的两次互动采样。",
+        "links": [
+          {
+            "label": "OpenAI 发布与互动样片",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          }
+        ]
+      },
+      {
+        "id": "synthid-c2pa-dec10",
+        "category": "工作实测",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-12",
+        "title": "AI 图片在群里变成一张截图，还能查到出处吗？",
+        "fact": "Google 的 SynthID Detector 新增对 C2PA 内容凭证的检查，并保留对受支持水印的检测。图片、视频和音频的具体支持范围看官方说明。",
+        "angle": "先传原文件，再查截图，分别展示水印与元数据结果。",
+        "limit": "来源检测覆盖有限。只凭两项都没检出无法判断内容一定由真人制作。",
+        "evidence": "Google SynthID 发布说明",
+        "heat": "已回查公开来源，暂无可比较的两次互动采样。",
+        "links": [
+          {
+            "label": "Google SynthID 发布说明",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+          }
+        ]
+      },
+      {
+        "id": "gemini-transcribe-dec10",
+        "category": "产品更新",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-12",
+        "title": "AI 自动字幕听到三个人抢话，能把名字和时间都写对吗？",
+        "fact": "Google 发布 Gemini Transcribe 1 与实时版，提供适用于不同长度和场景的转写模式。",
+        "angle": "录一段可公开的 30 秒对话，混入人名和数字，按原音、时间戳和说话人逐项对照。",
+        "limit": "说话人功能有时长和模式限制。官方叙述未替代普通话实测。",
+        "evidence": "Google 转写发布",
+        "heat": "已回查公开来源，暂无可比较的两次互动采样。",
+        "links": [
+          {
+            "label": "Google 转写发布",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+          },
+          {
+            "label": "Google Cloud 转写参数",
+            "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1"
+          }
+        ]
+      },
+      {
+        "id": "unitree-robot-skills-dec11",
+        "category": "硬科技",
+        "eventDate": "2026-12-11",
+        "foundDate": "2026-12-12",
+        "title": "宇树机器人会做三明治，视频里有多少等待被剪掉？",
+        "fact": "宇树的公开技能库列出支持机型与任务，附做三明治、画画和下棋的实机片段。",
+        "angle": "先放做三明治的片段，再标出模型选动作、机械臂执行和需要等的部分。",
+        "limit": "样片加速并剪去部分推理和网络等待，不能按画面计真实完成耗时。",
+        "evidence": "宇树官方技能与实机演示",
+        "heat": "已回查公开来源，暂无可比较的两次互动采样。",
+        "links": [
+          {
+            "label": "宇树官方技能与实机演示",
+            "url": "https://github.com/unitreerobotics/unitree_robotskills#2-video-demo"
+          }
+        ],
+        "topic": "机器人",
+        "stage": "技能库开放与厂商实机演示"
+      },
+      {
+        "id": "kawasaki-home-leo-kobe-dec11",
+        "category": "硬科技",
+        "eventDate": "2026-12-11",
+        "foundDate": "2026-12-12",
+        "title": "养老院的机器人先试做三件事，最该测哪一件？",
+        "fact": "川崎重工公告列出 12 月 7 日至 11 日在神户养老机构试点对谈、陪同行走及生活记录。",
+        "angle": "先用原型片交代机器长什么样，再拿虚构交班记录问护理员需要怎样复核。",
+        "limit": "附片是厂商原型介绍。试点公告没有公开量化结果，厂商目标是 2028 财年投放。",
+        "evidence": "川崎重工试点公告",
+        "heat": "已回查公开来源，暂无可比较的两次互动采样。",
+        "links": [
+          {
+            "label": "川崎重工试点公告",
+            "url": "https://www.khi.co.jp/pressrelease/detail/20261207_1.html"
+          },
+          {
+            "label": "川崎重工 Home LEO 原型片",
+            "url": "https://www.youtube.com/watch?v=edW8007uOb0"
+          }
+        ],
+        "topic": "机器人",
+        "stage": "养老机构现场试点",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/edW8007uOb0/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=edW8007uOb0",
+            "embed": "https://www.youtube-nocookie.com/embed/edW8007uOb0",
+            "label": "川崎重工 Home LEO 原型片",
+            "alt": "川崎重工 Home LEO 原型公开介绍片的封面"
+          }
+        ]
+      },
+      {
+        "id": "amd-kria-order-dec10",
+        "category": "硬科技",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-12",
+        "title": "让仓库小车自己回充，AMD 的演示走到了哪一步？",
+        "fact": "AMD 开放 Kria AI Robotics 开发平台订购，官方开箱片展示供电和在模拟仓库运行的回充路线。",
+        "angle": "定格小车靠近充电站，解释在真仓库还要证实对位、避障和失败后的接管。",
+        "limit": "视频里的仓库是模拟环境。开发平台可订购与整机量产是不同阶段。",
+        "evidence": "AMD 开售说明",
+        "heat": "已回查公开来源，暂无可比较的两次互动采样。",
+        "links": [
+          {
+            "label": "AMD 开售说明",
+            "url": "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html"
+          },
+          {
+            "label": "AMD 开箱与模拟仓库演示",
+            "url": "https://www.youtube.com/watch?v=bthNL-A1FK4"
+          }
+        ],
+        "topic": "机器人",
+        "stage": "开发套件可订购与仿真演示",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/bthNL-A1FK4/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=bthNL-A1FK4",
+            "embed": "https://www.youtube-nocookie.com/embed/bthNL-A1FK4",
+            "label": "AMD 开箱与模拟仓库演示",
+            "alt": "AMD 开发套件开箱与模拟仓库回充演示封面"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "summary": "看通义的有声 SVG、Claude 主动助理、已到发售日的眼镜，以及机器人与发动机的真实演示。",
     "items": [

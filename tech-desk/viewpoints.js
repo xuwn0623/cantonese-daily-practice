@@ -1,5 +1,673 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-12",
+    "summary": "今天有 30 条观点和 5 条 AI 实用技巧，核到 3 条有单帖互动数据的 X 历史图文。小红书、微信公众号和微博候选还缺可复核的图文格式或单帖数据。",
+    "items": [
+      {
+        "id": "viewpoint-speaker-notes-handoff",
+        "category": "职场与创作",
+        "title": "让 AI 做 PPT，为什么应该请一个没看过需求的人试讲？",
+        "claim": "演讲者能从备注里找回事实与过渡，才说明文件能交接。",
+        "fact": "歸藏的开源流程后续加入演讲者视图，补足幻灯片无法容纳的讲述细节。",
+        "angle": "同时打开听众屏和演讲者屏，请同事跳到第 3 页直接讲。",
+        "limit": "一次试讲只能覆盖该套材料和讲者。",
+        "evidence": "歸藏演讲者视图更新",
+        "links": [
+          {
+            "label": "歸藏演讲者视图更新",
+            "url": "https://www.guizang.ai/articles/ppt-skill-presenter-view"
+          },
+          {
+            "label": "歸藏官方仓库",
+            "url": "https://github.com/op7418/guizang-ppt-skill"
+          }
+        ],
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "歸藏 · @op7418",
+          "title": "开源一个 PPT Skill｜压进了我 10 年的设计经验",
+          "url": "https://x.com/op7418/status/2047486546300051478",
+          "metricsUrl": "https://blewup.co/zh/cases/guizang/",
+          "readingUrl": "https://m.huxiu.com/article/4853323.html",
+          "published": "2026-04-24",
+          "observed": "2026-11-25",
+          "metric": "收藏",
+          "count": 6563,
+          "pattern": "把设计经验拆成版式、网格和字号，让表达标准可以展示。",
+          "whyNow": "作者后来补了演讲者视图。可以把原报告交给没参与写稿的人，现场试讲找交接缺口。"
+        }
+      },
+      {
+        "id": "viewpoint-wiki-reconcile-sources",
+        "category": "学习与生活",
+        "title": "给 AI 建知识库，先纠正一条错消息",
+        "claim": "每份整理稿保留原出处和冲突，才方便更正。",
+        "fact": "Karpathy 的方法将原材料与生成的 Markdown 分开放，并用回链和整理规则维护。",
+        "angle": "用两个报价和一封更正邮件做三份示例材料，让 AI 从错误数字跳回原句。",
+        "limit": "只评估这套材料的追溯和更正。",
+        "evidence": "Karpathy 公开方法原文",
+        "links": [
+          {
+            "label": "Karpathy 公开方法原文",
+            "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+          },
+          {
+            "label": "Google Workspace 审计更新归档",
+            "url": "https://workspaceupdates.googleblog.com/2026/12/"
+          }
+        ],
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "Andrej Karpathy · @karpathy",
+          "title": "LLM Knowledge Bases",
+          "url": "https://x.com/karpathy/status/2039805659525644595",
+          "metricsUrl": "https://xitter.gq/karpathy/status/2039805659525644595",
+          "readingUrl": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+          "published": "2026-04-02",
+          "observed": "2026-12-09",
+          "metric": "浏览",
+          "count": 22080388,
+          "pattern": "把原始材料跟 AI 整理的 Markdown 分开放，答案可以追溯。指标取网页缓存的第三方快照。",
+          "whyNow": "拿三份相互矛盾的资料做一个小库，看看塞进更多资料和补上原始链接，哪一步对查错有帮助。"
+        }
+      },
+      {
+        "id": "viewpoint-parallel-review-time",
+        "category": "职场与创作",
+        "title": "三路 AI 一起干活，一个人验收会不会更慢？",
+        "claim": "并行省下的等待，需要扣除审阅与合并成本。",
+        "fact": "Claude Code 团队公开分享分工作树并行，OpenAI 则把单任务长时运行加入 Codex。",
+        "angle": "同样三处小改，跑一次串行、一次并行，用表单计人工分钟。",
+        "limit": "相同项目与测试，记录重试时间。",
+        "evidence": "Boris Cherny 文字串公开镜像",
+        "links": [
+          {
+            "label": "Boris Cherny 文字串公开镜像",
+            "url": "https://mobile.twstalker.com/bcherny/status/2017742743125299476"
+          },
+          {
+            "label": "OpenAI 发布与互动样片",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          }
+        ],
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "Boris Cherny · @bcherny",
+          "title": "Claude Code 团队怎样使用 Claude Code",
+          "url": "https://x.com/bcherny/status/2017742743125299476",
+          "metricsUrl": "https://mobile.twstalker.com/bcherny/status/2017742743125299476",
+          "published": "2026-01-31",
+          "observed": "2026-12-11",
+          "metric": "浏览",
+          "count": 9300000,
+          "qualifier": "approximate",
+          "pattern": "多个会话分别处理独立任务，评估拆分与汇总开销。第三方原帖镜像显示约 930 万浏览。",
+          "whyNow": "用目前的长时运行能力和相同小任务对照，分别计等待、验收和合并的时间。"
+        }
+      },
+      {
+        "id": "viewpoint-camera-consent-owner",
+        "category": "公司与组织",
+        "title": "谁能同意把车库摄像头里的画面拿去训练？",
+        "claim": "买设备的人和画面里的人可能各自承担隐私成本。",
+        "fact": "myQ 修订拟生效条款并说明视频训练的主动选择。",
+        "angle": "用一个家庭摄像头画面模拟扫到邻居的情形，再展示谁能操作同意开关。",
+        "limit": "这是美国厂商个案。真实默认值等实际版本。",
+        "evidence": "myQ 拟生效的官方条款",
+        "links": [
+          {
+            "label": "myQ 拟生效的官方条款",
+            "url": "https://www.myq.com/terms-of-use-2027"
+          },
+          {
+            "label": "The Verge 后续原采",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-privacy-fine-destination",
+        "category": "公司与组织",
+        "title": "平台为儿童隐私付了和解款，钱怎么才算回到问题上？",
+        "claim": "支付责任和支出权可以分开，公开账目决定公众能查到哪一步。",
+        "fact": "12 月 11 日美国参议员向 TikTok 和司法部发函追问和解款去向。",
+        "angle": "桌上画三个信封，分别写付款、入账和支出，让前两个联不到第三个。",
+        "limit": "质询提出待查问题，款项责任以公开文件和后续回复为准。",
+        "evidence": "美国参议员发给 TikTok 的信",
+        "links": [
+          {
+            "label": "美国参议员发给 TikTok 的信",
+            "url": "https://www.appropriations.senate.gov/imo/media/doc/letter_to_tiktok_on_settlement_and_nps_donation_account.pdf"
+          },
+          {
+            "label": "对美国司法部的质询",
+            "url": "https://www.appropriations.senate.gov/imo/media/doc/letter_to_doj_re_tiktok_settlement.pdf"
+          },
+          {
+            "label": "美联社原采",
+            "url": "https://apnews.com/article/218bd5d5401aeb2eea07116b0914b45c"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-receive-funding-shares",
+        "category": "公司与组织",
+        "title": "AI 高管送公司股票，孩子什么时点能真正受益？",
+        "claim": "捐赠承诺、入账、持有与可出售是不同节点。",
+        "fact": "Axios 报道 Tom Brown 夫妇承诺捐出个人持股。财政部有接收符合条件股票的框架。",
+        "angle": "把四个节点排成时间线，先问家庭收到什么可核对的记录。",
+        "limit": "承诺让哪些家庭实际收到、何时发放，仍需公开执行材料。",
+        "evidence": "Axios 对捐赠承诺的报道",
+        "links": [
+          {
+            "label": "Axios 对捐赠承诺的报道",
+            "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts"
+          },
+          {
+            "label": "美国财政部股票捐赠说明",
+            "url": "https://home.treasury.gov/news/press-releases/sb0552"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-retraining-approval-owner",
+        "category": "公司与组织",
+        "title": "当公司说要踩刹车，谁有权把模型训练停下来？",
+        "claim": "能否明确指出审批人和批准时点，比公开姿态更可检验。",
+        "fact": "Anthropic 更新风险评估，并说明更强训练或部署须取得负责人的批准。",
+        "angle": "把研发负责人和风险负责人放在两张椅子上，讨论谁能拒签。",
+        "limit": "这是公司自报治理安排，效果要看后续执行。",
+        "evidence": "Anthropic 风险更新",
+        "links": [
+          {
+            "label": "Anthropic 风险更新",
+            "url": "https://www.anthropic.com/news/risk-report-updates"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-funding-editorial-chain",
+        "category": "公司与组织",
+        "title": "剪辑工具做成爆款后，经营权为什么会交给另一个人？",
+        "claim": "判断公司怎么用功臣，可以跟负责人、汇报线和预算走。",
+        "fact": "财新核到张楠转内部顾问、支颖接手剪映系。腾讯公示另有微信业务负责人。",
+        "angle": "同一演示版写两栏，比较负责产品经营的头衔，实际预算未知处留空。",
+        "limit": "只比较公开职位，不从个案推断字节或腾讯整套文化。",
+        "evidence": "财新人事原采",
+        "links": [
+          {
+            "label": "财新人事原采",
+            "url": "https://companies.caixin.com/2026-12-04/102511900.html"
+          },
+          {
+            "label": "腾讯管理团队公示",
+            "url": "https://www.tencent.com/zh-cn/newsroom/media-resources/our-people/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-voice-vs-word-transcript",
+        "category": "职场与创作",
+        "title": "同一句「行」，AI 看转录稿和听录音会给出同样的判断吗？",
+        "claim": "文本适合找话，录音仍然能提供语气和现场线索。",
+        "fact": "OpenAI 展示 Astra 直接处理音频，Google 提供逐字转写。",
+        "angle": "自己读三版「行」，把音频和相同文字分开测，然后回原音确认。",
+        "limit": "一段录音不代表能读懂说话人的真实意图。",
+        "evidence": "OpenAI 发布与互动样片",
+        "links": [
+          {
+            "label": "OpenAI 发布与互动样片",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          },
+          {
+            "label": "Google Cloud 转写参数",
+            "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-transcribe-familiar-name",
+        "category": "职场与创作",
+        "title": "开会字幕常写错名字，怎么做一份像样的测试？",
+        "claim": "字幕能否交稿可以用专名、数字和说话人来衡量。",
+        "fact": "Google 的批量转写提供时间戳，较短音频另有说话人区分条件。",
+        "angle": "录一段虚构访谈，事先写下正确人名和数字，再逐字统计错法。",
+        "limit": "结果仅适用于该语种、噪声和设备。",
+        "evidence": "Google 转写发布",
+        "links": [
+          {
+            "label": "Google 转写发布",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+          },
+          {
+            "label": "Google Cloud 转写参数",
+            "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-audio-action-offset",
+        "category": "职场与创作",
+        "title": "素材里的声音比画面早半秒，AI 能指出哪一帧对不上吗？",
+        "claim": "视频理解最适合拿已知偏移做可复核的测试。",
+        "fact": "OpenAI 发布页有一组音轨和动作对齐的演示。",
+        "angle": "拍三次拍手，把一段音轨提前半秒，公布正确答案再对照。",
+        "limit": "别从一条样本推定所有格式的时间精度。",
+        "evidence": "OpenAI 发布与互动样片",
+        "links": [
+          {
+            "label": "OpenAI 发布与互动样片",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-astracost-attempts",
+        "category": "职场与创作",
+        "title": "模型单价写一样，为什么两次改片账单差很多？",
+        "claim": "算一次真正完成任务的成本要把更正、失败尝试和审阅算进去。",
+        "fact": "OpenAI 公布 Astra 的 API 单价、运行模式和基准任务成本。",
+        "angle": "把两次修改都写进账本，展示尝试数如何改变总价。",
+        "limit": "基准平均支出不能代替你的任务实际账单。",
+        "evidence": "OpenAI 发布与互动样片",
+        "links": [
+          {
+            "label": "OpenAI 发布与互动样片",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-protected-camera-control",
+        "category": "学习与生活",
+        "title": "家用摄像头的主要功能，关掉 AI 后还剩什么？",
+        "claim": "同一个开关的附带代价可以用四项功能逐个核。",
+        "fact": "myQ 条款分别写到服务、摄像视频和可选训练。",
+        "angle": "用一张纸画远程查看、提醒、录像、训练四行，再对照适用条款。",
+        "limit": "以本地版本、账户和设备支持为准。",
+        "evidence": "myQ 拟生效的官方条款",
+        "links": [
+          {
+            "label": "myQ 拟生效的官方条款",
+            "url": "https://www.myq.com/terms-of-use-2027"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-ai-image-cropped-chain",
+        "category": "职场与创作",
+        "title": "一张图发到群里再截图，出处凭证还在吗？",
+        "claim": "把原文件与二次截图分开存，才能验证信息丢在哪一步。",
+        "fact": "SynthID Detector 开始同时检查 C2PA 凭证与支持的水印。",
+        "angle": "拿自己生成的图片，现场查原文件、压缩转发、截图三个版本。",
+        "limit": "工具对来源和格式的支持有限，查不到仍要回原始材料。",
+        "evidence": "Google SynthID 发布说明",
+        "links": [
+          {
+            "label": "Google SynthID 发布说明",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-provenance-edit-history-proof",
+        "category": "学习与生活",
+        "title": "软件能看内容凭证，为什么还要问画面是谁拍的？",
+        "claim": "工具记录制作线索，事实核查还要查拍摄时间地点和授权。",
+        "fact": "Google 将内容凭证和水印的检查结果放在同一入口。",
+        "angle": "拿一张自己拍的无凭证老照片和一张带凭证的生成图分栏展示。",
+        "limit": "凭证存在与现实是否发生是不同的审查。",
+        "evidence": "Google SynthID 发布说明",
+        "links": [
+          {
+            "label": "Google SynthID 发布说明",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-robot-demo-edit-clock",
+        "category": "硬科技与社会",
+        "title": "机器人做一个三明治要多久，为什么样片回答不了？",
+        "claim": "剪掉等待会改变观众对效率的感受。",
+        "fact": "宇树公开实机样片并标明加速和删减等待。",
+        "angle": "给画面加两只表，分别讲动作已经发生的时长和等待尚缺的那一段。",
+        "limit": "等待时间需实机原速测试。",
+        "evidence": "宇树官方技能与实机演示",
+        "links": [
+          {
+            "label": "宇树官方技能与实机演示",
+            "url": "https://github.com/unitreerobotics/unitree_robotskills#2-video-demo"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-robot-skill-fallback",
+        "category": "硬科技与社会",
+        "title": "机器人抓空了，技能库能告诉它下一步怎么办吗？",
+        "claim": "演示中最有信息量的是失败后怎么停、重试或交给人。",
+        "fact": "宇树的技能仓库公开任务说明、支持机型和样片。",
+        "angle": "拿厨房台面示意第一次抓取，停在应重试的位置让观众选。",
+        "limit": "先核代码与实机限制，样片未覆盖的应明确留白。",
+        "evidence": "宇树官方技能与实机演示",
+        "links": [
+          {
+            "label": "宇树官方技能与实机演示",
+            "url": "https://github.com/unitreerobotics/unitree_robotskills#2-video-demo"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-shared-skill-portability",
+        "category": "硬科技与社会",
+        "title": "同一张任务说明，换台机器人还能照着做吗？",
+        "claim": "相同任务名称下面可以有不同的身体与程序约束。",
+        "fact": "宇树为不同型号分别列出部分下棋、画画或接待场景的技能。",
+        "angle": "把型号、动作范围与桌高列成测试卡，先看原片支持什么。",
+        "limit": "不同型号的相同技能仍需用相同道具验证。",
+        "evidence": "宇树官方技能与实机演示",
+        "links": [
+          {
+            "label": "宇树官方技能与实机演示",
+            "url": "https://github.com/unitreerobotics/unitree_robotskills#2-video-demo"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-care-record-correction",
+        "category": "硬科技与社会",
+        "title": "养老院用机器人记日常，记错了谁来改？",
+        "claim": "记录工作是否省人，取决于员工能否方便地核对和纠正。",
+        "fact": "川崎在神户的试点项目明确包含生活记录。",
+        "angle": "用虚构交班表演示把「喝过水」的错误记录改回来。",
+        "limit": "公开材料暂未给出实际差错率和更正流程。",
+        "evidence": "川崎重工试点公告",
+        "links": [
+          {
+            "label": "川崎重工试点公告",
+            "url": "https://www.khi.co.jp/pressrelease/detail/20261207_1.html"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-care-permission-notification",
+        "category": "硬科技与社会",
+        "title": "陪护机器人一句提醒，最后要通知谁？",
+        "claim": "看护效果取决于通知能否找到当班负责的人。",
+        "fact": "川崎将更及时的观察和通知列为后续开发方向。",
+        "angle": "画老人与机器、当班人、家属之间的消息顺序，看看谁确认接到。",
+        "limit": "计划中的提醒能力以产品实证为准。",
+        "evidence": "川崎重工试点公告",
+        "links": [
+          {
+            "label": "川崎重工试点公告",
+            "url": "https://www.khi.co.jp/pressrelease/detail/20261207_1.html"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-simulation-charger-occlusion",
+        "category": "硬科技与社会",
+        "title": "仓库里一辆小车能自己回去充电，第一道实机考题该是什么？",
+        "claim": "完成路线是开始，现场临时障碍与对位误差才是下一环。",
+        "fact": "AMD 展示机器人在模拟仓库回充。",
+        "angle": "定格模拟路线终点，展示真实仓库里停错半个车身会遇到什么。",
+        "limit": "官方片段是仿真，尚无本次演示的实机通过率。",
+        "evidence": "AMD 开箱与模拟仓库演示",
+        "links": [
+          {
+            "label": "AMD 开箱与模拟仓库演示",
+            "url": "https://www.youtube.com/watch?v=bthNL-A1FK4"
+          },
+          {
+            "label": "AMD 开售说明",
+            "url": "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-edge-robot-cloud-delay",
+        "category": "硬科技与社会",
+        "title": "机器人为什么还要在身体上装电脑？",
+        "claim": "本地算力可以处理对时延、网络或数据回传敏感的任务。",
+        "fact": "AMD 的开发平台把嵌入式算力与连接传感器和执行端的开发板配在一起。",
+        "angle": "画出一次相机观察到电机动作的路径，比较本地与云上有哪些环节。",
+        "limit": "具体延时要按设备与程序实测。",
+        "evidence": "AMD 开售说明",
+        "links": [
+          {
+            "label": "AMD 开售说明",
+            "url": "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-same-city-claim-fairness",
+        "category": "硬科技与社会",
+        "title": "无人车说更安全，为什么首先要找同城人类司机做对照？",
+        "claim": "在不同道路和时间直接比事故数会混入路况与暴露量差异。",
+        "fact": "Swiss Re 公布 Waymo 运营邮编区的保险索赔对照。",
+        "angle": "画一张只有两个区的地图，让观众看样本换了区会发生什么。",
+        "limit": "保单与运营样本仍有选择差异，结论限于研究范围。",
+        "evidence": "瑞士再保险赔案分析",
+        "links": [
+          {
+            "label": "瑞士再保险赔案分析",
+            "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-insurance-two-outcomes",
+        "category": "硬科技与社会",
+        "title": "自动驾驶少赔了，乘客应该先看哪一类赔案？",
+        "claim": "财损和人伤说的是不同后果，需要分别看。",
+        "fact": "Swiss Re 独立列出财产损害和人身伤害责任赔案。",
+        "angle": "用维修单和医疗责任两张卡解释各自统计的是什么。",
+        "limit": "赔案频率不能直接换成任何一程的安全保证。",
+        "evidence": "瑞士再保险赔案分析",
+        "links": [
+          {
+            "label": "瑞士再保险赔案分析",
+            "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-design-data-dither",
+        "category": "职场与创作",
+        "title": "为什么两张同样只有四种颜色的图，一张看起来层次更多？",
+        "claim": "像素布局也能表达色阶，观察距离影响效果。",
+        "fact": "作者用交互网页解释抖动在三维物体上的视觉效果。",
+        "angle": "把自己的灰度渐变分别硬切和做抖动，再缩小画面比较。",
+        "limit": "图形细节、观看距离、屏幕尺寸都会影响感受。",
+        "evidence": "三维抖动交互页",
+        "links": [
+          {
+            "label": "三维抖动交互页",
+            "url": "https://devonperoutky.com/dithering"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-evidence-build-to-merge",
+        "category": "职场与创作",
+        "title": "AI 帮你改好代码，为什么提交时还要附复现步骤？",
+        "claim": "维护者更容易审查能重放的证据。",
+        "fact": "一篇研究关注合并请求中 AI 痕迹与评审结果之间的关系。",
+        "angle": "拿相同修复做两份说明，随机给同事看后记录审查耗时。",
+        "limit": "小样本只能检验一次说明差异。",
+        "evidence": "作者预印本",
+        "links": [
+          {
+            "label": "作者预印本",
+            "url": "https://arxiv.org/abs/2612.00544"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-photo-moment-search-sound",
+        "category": "职场与创作",
+        "title": "视频搜索只看画面时，最容易漏掉什么？",
+        "claim": "声音能标出画面里相似的两个时刻。",
+        "fact": "微信视觉团队发布能表示音频、视频和文本的向量模型。",
+        "angle": "拍同样画面各两遍，其中一段响了铃，试用声音描述查找。",
+        "limit": "该用例需要适合的模型配置和检索索引。",
+        "evidence": "微信视觉团队仓库",
+        "links": [
+          {
+            "label": "微信视觉团队仓库",
+            "url": "https://github.com/Tencent/WeMM-Embedding"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-audit-reads-vs-answer",
+        "category": "公司与组织",
+        "title": "公司日志能记下谁用了 AI，那能证明答案来自哪份文件吗？",
+        "claim": "管理审计和答案证据链回答的是不同的问题。",
+        "fact": "Google Workspace 的 Gemini Notebook 管理控制台公布审计与用量变化。",
+        "angle": "展示一条示例日志和一段回答出处，问出事时各找哪一份。",
+        "limit": "各账户日志字段不同，逐项以管理员文档为准。",
+        "evidence": "Google Workspace 审计更新归档",
+        "links": [
+          {
+            "label": "Google Workspace 审计更新归档",
+            "url": "https://workspaceupdates.googleblog.com/2026/12/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-admin-switch-model",
+        "category": "公司与组织",
+        "title": "一家平台能开三家模型，为什么采购还要问数据流向？",
+        "claim": "前端入口统一以后，模型、接入控制和数据处理范围仍需要分别确认。",
+        "fact": "Google 公布企业管理员可开通选定的外部模型。",
+        "angle": "把同一份样稿的连接、模型和权限画成三层，问谁能关哪一个开关。",
+        "limit": "企业不同合同和地区可能有差异。",
+        "evidence": "Google 企业助理公告",
+        "links": [
+          {
+            "label": "Google 企业助理公告",
+            "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-follow-up-source-notebook",
+        "category": "学习与生活",
+        "title": "第二次问自己的资料库，有没有办法看出它学到了什么？",
+        "claim": "把新材料写进源目录并留下版本，才能区分进步和碰巧答对。",
+        "fact": "Google 有自动加入来源的功能，Karpathy 则公开了原材料和整理稿分开的做法。",
+        "angle": "同一问题先问一次，再加一张更新通知，要求说出是哪份新材料改变了答案。",
+        "limit": "简单例子展示证据变化，不能代表长期记忆能力。",
+        "evidence": "Karpathy 公开方法原文",
+        "links": [
+          {
+            "label": "Karpathy 公开方法原文",
+            "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+          },
+          {
+            "label": "Google Notebook 来源录入文档",
+            "url": "https://workspaceupdates.googleblog.com/2026/08/automatically-add-sources-to-your-Gemini-Notebooks-in-Workspace-Studio.html"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-astra-clip-time-index",
+        "category": "AI 实用技巧",
+        "title": "在 Astra 里问一段短片的声音发生在第几秒",
+        "claim": "先用你知道答案的短片建立对照。",
+        "fact": "GPT-6.3 Astra 在受支持的 ChatGPT 和 Codex 账户逐步开放音视频理解。",
+        "angle": "先播一段自录的拍手，再让它引用时间。",
+        "limit": "账号和版本得到该功能后再试。",
+        "evidence": "OpenAI 发布与互动样片",
+        "links": [
+          {
+            "label": "OpenAI 发布与互动样片",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          }
+        ],
+        "tryIt": "上传自己的十秒视频，在第六秒拍手，问事件和时间戳，然后回播放器核。"
+      },
+      {
+        "id": "viewpoint-synthid-own-exports",
+        "category": "AI 实用技巧",
+        "title": "同一张图片保存成原文件和截图，各查一次来源凭证",
+        "claim": "先知道转发过程会给材料留下什么。",
+        "fact": "SynthID Detector 可以检查受支持的水印和 C2PA 凭证。",
+        "angle": "把两份文件并排录屏，先报出它们的真实出处。",
+        "limit": "工具覆盖取决于格式和来源。",
+        "evidence": "Google SynthID 发布说明",
+        "links": [
+          {
+            "label": "Google SynthID 发布说明",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+          }
+        ],
+        "tryIt": "拿自己生成并保存的原图与自己的截图，分别上传并记录两项结果。"
+      },
+      {
+        "id": "viewpoint-speaker-view-handoff",
+        "category": "AI 实用技巧",
+        "title": "AI 网页 PPT 交给别人前，打开一次演讲者视图",
+        "claim": "确定台上看得见需要的提示。",
+        "fact": "歸藏的 PPT Skill 更新了演讲者视图。",
+        "angle": "并排录观众画面和讲者备注。",
+        "limit": "按仓库当前说明验证你的模板和浏览器。",
+        "evidence": "歸藏演讲者视图更新",
+        "links": [
+          {
+            "label": "歸藏演讲者视图更新",
+            "url": "https://www.guizang.ai/articles/ppt-skill-presenter-view"
+          },
+          {
+            "label": "歸藏官方仓库",
+            "url": "https://github.com/op7418/guizang-ppt-skill"
+          }
+        ],
+        "tryIt": "打开仓库样例的演讲者视图，跳到中间某页，检查这一页能否看见提示和下一步。"
+      },
+      {
+        "id": "viewpoint-gemini-transcribe-names",
+        "category": "AI 实用技巧",
+        "title": "转录费劲的会议前，先用专名录一段样音",
+        "claim": "可以提前发现音频设备与人名识别的常见错误。",
+        "fact": "Google 说明转写模式和说话人功能具有不同音频限制。",
+        "angle": "人名写在卡片上，先读出来，再核字幕。",
+        "limit": "仅使用自己可公开的录音。",
+        "evidence": "Google Cloud 转写参数",
+        "links": [
+          {
+            "label": "Google Cloud 转写参数",
+            "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1"
+          }
+        ],
+        "tryIt": "在支持 Gemini Transcribe 的工具里放一段含两个虚构人名和三个数字的短录音，用时间戳逐句回听。"
+      },
+      {
+        "id": "viewpoint-notes-three-provenance-tags",
+        "category": "AI 实用技巧",
+        "title": "把 AI 笔记里的结论加上原文件名",
+        "claim": "把能验证的来源留给下一个读者。",
+        "fact": "Karpathy 的文本提案将原资料和整理稿分开管理。",
+        "angle": "故意把整理稿中的日期写错，再走回原材料。",
+        "limit": "这是可在任意纯文本目录里做的手工验收。",
+        "evidence": "Karpathy 公开方法原文",
+        "links": [
+          {
+            "label": "Karpathy 公开方法原文",
+            "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+          }
+        ],
+        "tryIt": "建 raw 与 wiki 两个目录，给一段笔记附一个实际文件名和段落号，换一个窗口重新核对。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "summary": "本期 30 条观点、5 条实用技巧。三条历史图文有单篇互动证据，来自财联社公众号和两位小红书作者；尚未筛到本期可用的微博与 X 旧图文。",
     "items": [

@@ -1,5 +1,92 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-12",
+    "summary": "追 TikTok 和解款去哪、myQ 改了怎样的训练同意，以及模型公司的停训签字权。",
+    "items": [
+      {
+        "id": "tiktok-privacy-settlement-use-dec11",
+        "category": "经营与治理",
+        "eventDate": "2026-12-11",
+        "foundDate": "2026-12-12",
+        "title": "TikTok 为儿童隐私付了和解款，谁有权决定钱花在哪？",
+        "fact": "美国参议员 12 月 11 日分别向 TikTok 与司法部发函，追问 3 亿美元和解款进入哪个账户、是否约定用途。",
+        "angle": "先画从公司到收款机构再到建设项目的三步，指出哪一步正在被追问。",
+        "limit": "文件是质询，美国司法部与 TikTok 的说法存在分歧。",
+        "evidence": "美国参议员发给 TikTok 的信",
+        "heat": "已回查公开来源，暂无可比较的两次互动采样。",
+        "links": [
+          {
+            "label": "美国参议员发给 TikTok 的信",
+            "url": "https://www.appropriations.senate.gov/imo/media/doc/letter_to_tiktok_on_settlement_and_nps_donation_account.pdf"
+          },
+          {
+            "label": "对美国司法部的质询",
+            "url": "https://www.appropriations.senate.gov/imo/media/doc/letter_to_doj_re_tiktok_settlement.pdf"
+          },
+          {
+            "label": "美联社原采",
+            "url": "https://apnews.com/article/218bd5d5401aeb2eea07116b0914b45c"
+          }
+        ],
+        "company": "TikTok",
+        "region": "中国",
+        "analysis": "看平台如何履行支付义务，也看行政机构与拨款监督如何分配决定权。可以由和解协议、付款凭证和支出授权检验。",
+        "impact": "儿童隐私受影响的家庭想知道和解将怎样改善保护，纳税人和公共机关关心公共资金怎么被分配。",
+        "watch": "看指定回复期限之后公开的付款记录、拨款依据和双方回函。"
+      },
+      {
+        "id": "myq-video-training-choice-dec10",
+        "category": "经营与治理",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-12",
+        "title": "买了家用摄像头，厂商能凭什么用你家的录像训练 AI？",
+        "fact": "The Verge 报道 Chamberlain 在争议后修订 myQ 拟于 2027 年 1 月 6 日生效的条款。修订版区分内容所有权、运营所需许可和摄像视频训练选择。",
+        "angle": "把条款和 App 开关放在同一屏，先指出谁在什么时候要点同意。",
+        "limit": "不同地区条款与应用开关可能不同，实际版本需上线后复核。",
+        "evidence": "myQ 拟生效的官方条款",
+        "heat": "已回查公开来源，暂无可比较的两次互动采样。",
+        "links": [
+          {
+            "label": "myQ 拟生效的官方条款",
+            "url": "https://www.myq.com/terms-of-use-2027"
+          },
+          {
+            "label": "The Verge 后续原采",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+          }
+        ],
+        "company": "Chamberlain myQ",
+        "region": "海外",
+        "analysis": "设备卖出后，云服务权限仍能改变用户掌控程度。修订究竟影响多大，要看 App 默认选项及关闭后保留的功能。",
+        "impact": "设备主人做选择，家人和来访者也可能出现在镜头里。",
+        "watch": "看生效版条款、应用默认、撤回后已有素材的处理方式。"
+      },
+      {
+        "id": "anthropic-frontier-approval-dec10",
+        "category": "经营与治理",
+        "eventDate": "2026-12-10",
+        "foundDate": "2026-12-12",
+        "title": "下一代模型谁能批准开训，AI 公司会给安全负责人多大的实权？",
+        "fact": "Anthropic 在专项风险更新中说，更强训练或部署目前需负责扩展政策的主管批准，并更新了自动化 AI 研发风险判断。",
+        "angle": "把开发团队、审批人和高层摆在同一张表，先问发生争议谁能把项目按住。",
+        "limit": "公司自报的审批步骤与一次实际停训并非同一证据。",
+        "evidence": "Anthropic 风险更新",
+        "heat": "已回查公开来源，暂无可比较的两次互动采样。",
+        "links": [
+          {
+            "label": "Anthropic 风险更新",
+            "url": "https://www.anthropic.com/news/risk-report-updates"
+          }
+        ],
+        "company": "Anthropic",
+        "region": "海外",
+        "analysis": "放在流程里的批准权有可能改变研发激励，实质权力要由否决实例、披露和董事会制度检验。",
+        "impact": "研发要为跨门槛测试留时间，公众需要依据判断高风险决策有没有独立制衡。",
+        "watch": "关注后续训练延期、第三方评估、董事会职责及批准记录是否公开。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "summary": "看 Adobe 新旧负责人怎么分决策权、OpenAI 城市住房计划，以及路透报道的 DeepSeek 上市筹备。",
     "items": [

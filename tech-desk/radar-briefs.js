@@ -3718,5 +3718,325 @@ window.RADAR_BRIEFS = {
     "summary": "设计库提供通过滑块调整的设计助手。机械负载、寿命与材料效果需要实物测量。",
     "check": "先拍调模型，然后用样件对照空程间隙。",
     "basis": "listing"
+  },
+  "openai.com/index/introducing-gpt-6-3-astra": {
+    "title": "OpenAI 发布 GPT-6.3 Astra",
+    "summary": "模型新增原生音频和动态画面理解。支持的账户和 API 陆续开放。",
+    "check": "拿自己的短片对照只读转录和看原片。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "label": "OpenAI 发布"
+    }
+  },
+  "x.com/status/2131466959531442389": {
+    "title": "XHunt 收录 GPT-6.3 Astra 上线消息",
+    "summary": "OpenAI 官方公告确认了模型版本及音视频理解。社交帖提供发现入口。",
+    "check": "先看发布页确定账户能否使用。",
+    "basis": "listing"
+  },
+  "x.com/status/2131402783832056235": {
+    "title": "Anthropic 联合创始人夫妇承诺捐公司股票",
+    "summary": "Axios 报道 Tom Brown 夫妇计划经儿童账户捐出个人持股。",
+    "check": "回查资格和入账安排，避免把覆盖人数写成股数。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
+      "label": "Axios 原采"
+    }
+  },
+  "x.com/status/2131493670914556180": {
+    "title": "有人用 GPT-6.3 Astra 生成鹈鹕动画",
+    "summary": "XHunt 转引一个创作案例，提示词、迭代轮次和文件类型待查。",
+    "check": "回原演示看连续动作能否重做。",
+    "basis": "listing"
+  },
+  "x.com/status/2131297203998036158": {
+    "title": "社交帖展示 AI 参与 Roblox 游戏制作",
+    "summary": "榜单给出项目线索，尚需作品和制作流程。",
+    "check": "先核可玩的入口、作者与 AI 分工。",
+    "basis": "listing"
+  },
+  "x.com/status/2131218656440812027": {
+    "title": "社交帖讨论 Claude Fable 5 的使用限制",
+    "summary": "榜单概括没有交代模型设置或官方变化。",
+    "check": "找完整上下文再评估。",
+    "basis": "listing"
+  },
+  "openface.co": {
+    "title": "OpenFace 尝试长期存档开放 AI 模型",
+    "summary": "发现页称项目面向公开模型存档。权重能否下载和再分发仍需查许可。",
+    "check": "试找一个旧版本，核对原作者和版本标记。",
+    "basis": "listing"
+  },
+  "cryptography-letter.ai": {
+    "title": "密码学研究者发表公开声明",
+    "summary": "雷达收录声明入口，具体主张、签名人和日期以原文为准。",
+    "check": "仅追政策争议和研究机构公开回应。",
+    "basis": "listing"
+  },
+  "swissre.com/reinsurance/insights/waymo-safety.html": {
+    "title": "瑞士再保险用责任险赔案比较 Waymo 与人类驾驶",
+    "summary": "报告基于逾 2.2 亿英里的 Waymo 数据和运营区域参照，分别研究财损和人伤赔案。",
+    "check": "先讲同地区和赔案的统计口径。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "label": "瑞士再保险研究"
+    }
+  },
+  "artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
+    "title": "第三方测 GPT-6.3 Astra 的能力和单题成本",
+    "summary": "Artificial Analysis 以同一指数比较新模型，成本倍数限于指定的基准和设置。",
+    "check": "把单题成本和成功表现放在同一张表。",
+    "basis": "listing"
+  },
+  "github.com/manmay01-bug/local-llm-chat-ui": {
+    "title": "本地模型聊天工具发布 Windows 项目",
+    "summary": "简介称可选择 GGUF 文件，并在本机用浏览器聊天，实际硬件门槛与打包版本待核。",
+    "check": "先用一个小模型检查能否离线跑起来。",
+    "basis": "listing"
+  },
+  "x.com/status/2131499179629568412": {
+    "title": "社交榜单转引虎小象 AI 视频线索",
+    "summary": "榜单是转引，未确认对应版本和实际生成入口。",
+    "check": "核对官方样片和可用账户再做实测。",
+    "basis": "listing"
+  },
+  "interconnects.ai/p/advice-for-new-people-in-ml": {
+    "title": "研究者写给机器学习新人的建议",
+    "summary": "Interconnects 发布入门建议文章，具体做法和适用学习背景需要读原文。",
+    "check": "找一项新人能亲手做的练习。",
+    "basis": "listing"
+  },
+  "github.com/ohseeeye/dossier": {
+    "title": "Dossier 尝试让 AI 任务产物可以分享",
+    "summary": "作者在 Show HN 介绍产物共享平台。权限和导出能力尚需核实。",
+    "check": "拿两种文件试打开和下载。",
+    "basis": "listing"
+  },
+  "github.com/arnob1998/kavero-studio": {
+    "title": "Kavero Studio 发布开放设计画布",
+    "summary": "作者把自己掌握设计文件作为卖点。离线保存和图层兼容性待实测。",
+    "check": "导入已有设计，再尝试导出可编辑文件。",
+    "basis": "listing"
+  },
+  "github.com/agi-ceo/antigravity-game-dev": {
+    "title": "开发者把 Unreal 与 Blender 接入 AI 创作流程",
+    "summary": "Show HN 投稿指向无需图形界面的操作流程。",
+    "check": "先确认有无能重做的作者样例。",
+    "basis": "listing"
+  },
+  "devonperoutky.com/dithering": {
+    "title": "三维交互指南讲像素抖动",
+    "summary": "作者发布网页演示入口，用于理解像素怎样表达灰度或颜色过渡。",
+    "check": "给自己的灰度渐变图做有无抖动对照。",
+    "basis": "listing"
+  },
+  "github.com/blackriver-ai/rvr": {
+    "title": "RVR 探索统一表达数字资料",
+    "summary": "简介称研究面向 AI 的信息表示，暂缺已核对的应用实例。",
+    "check": "等有清晰的输入输出对照。",
+    "basis": "listing"
+  },
+  "github.com/triarchal-democracy/triarchal-democracy": {
+    "title": "社区提出保留公开记录的治理方案",
+    "summary": "Show HN 投稿介绍开放治理项目，决策与记录修订机制仍待核。",
+    "check": "沿着一次提案找到是谁签字。",
+    "basis": "listing"
+  },
+  "github.com/kris1225-hash/tack": {
+    "title": "Tack 提供面向 Anthropic 的终端助手框架",
+    "summary": "作者希望在终端组织 AI 任务，支持版本和操作权限还要核对。",
+    "check": "先试只读的本地示例文本。",
+    "basis": "listing"
+  },
+  "github.com/nikhilshinday/plug": {
+    "title": "Plug 研究 AI 如何协调任务",
+    "summary": "目前见到 Show HN 产品定位，尚缺用例的独立验证。",
+    "check": "用一个两人交接的日常任务看实际步骤。",
+    "basis": "listing"
+  },
+  "x.com/status/2131470192236515461": {
+    "title": "社交帖转发 GPT-6.3 Astra 发布",
+    "summary": "官方说明覆盖版本、开放计划和额度变化。",
+    "check": "用可实际进入的产品演示对应功能。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "label": "OpenAI 公告"
+    }
+  },
+  "x.com/status/2131458547317604808": {
+    "title": "帖子讨论马斯克在一项咨询中的角色",
+    "summary": "榜单仅给出转引，需回到当事人完整说法核身份。",
+    "check": "区分征求意见和正式任命。",
+    "basis": "listing"
+  },
+  "x.com/status/2131357156003680586": {
+    "title": "帖子担心美国 SAFE AI 提案影响开放模型",
+    "summary": "目前只看到聚合榜对作者解读的概括。",
+    "check": "回原始条款与进度核适用模型范围。",
+    "basis": "listing"
+  },
+  "x.com/status/2131417489804530106": {
+    "title": "社交帖讨论政府控制 AI 与人才流动",
+    "summary": "现有信息是关于安全审查和准入的观点摘录。",
+    "check": "明确制度是谁提出的，查是否实际生效。",
+    "basis": "listing"
+  },
+  "x.com/status/2131188641116381487": {
+    "title": "社交帖讨论 Anthropic Model 7 的推理可见性",
+    "summary": "原榜缺少产品运行设置与具体所指。",
+    "check": "先核报告里的评估对象、入口与原始表述。",
+    "basis": "listing"
+  },
+  "x.com/status/2131518458584240613": {
+    "title": "连续运行的 AI 工作也要验收",
+    "summary": "社交帖提醒连续运行和无差错是两个判断。OpenAI 公开单任务长时模式。",
+    "check": "用小任务分别计重试与手动验收时间。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "label": "OpenAI 长时模式"
+    }
+  },
+  "x.com/status/2131521140518707440": {
+    "title": "GPT-6.3 Astra 开始直接处理音频",
+    "summary": "官方发布展示理解语气、背景音与声画对应的场景。",
+    "check": "用同一句话录两个语气，再对照文字稿。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "label": "OpenAI 音视频演示"
+    }
+  },
+  "github.com/korbutmykhailo/ai-labs-korbut": {
+    "title": "学生仓库整理人工智能课程实验",
+    "summary": "简介显示是高校实验材料，没有确认面向用户的软件发布。",
+    "check": "找一项有完整复现步骤的练习。",
+    "basis": "listing"
+  },
+  "github.com/diggerhq/digger": {
+    "title": "OpenTaco 展示开源基础设施管理入口",
+    "summary": "Show HN 作者提到替代 Terraform 云端管理。具体支持和迁移成本待实测。",
+    "check": "用隔离的空项目核对状态和导出。",
+    "basis": "listing"
+  },
+  "snipmill.com": {
+    "title": "Snipmill 把裁剪、转换和音视频转录放到一个页面",
+    "summary": "文件格式、大小与是否离开本机需看实际隐私说明。",
+    "check": "用自录短片核对处理方式。",
+    "basis": "listing"
+  },
+  "github.com/corwyndicarlo-ops/project-lighthouse": {
+    "title": "Project Lighthouse 公开 AI 通信实验线索",
+    "summary": "仓库简介把它定位为通信与探索行为实验，未核到研究结果。",
+    "check": "先查对照设定和实验记录。",
+    "basis": "listing"
+  },
+  "en.zonneuren.nl": {
+    "title": "荷兰三维日照地图模拟建筑阴影",
+    "summary": "Show HN 收录交互入口，覆盖和数据精度以站点为准。",
+    "check": "拿同一地点对比上午和下午的阴影。",
+    "basis": "listing"
+  },
+  "github.com/msfanai/ai-powered-youtube-summarizer": {
+    "title": "开发者尝试用视频字幕做带出处问答",
+    "summary": "仓库简介提到字幕、图示和检索，能否回到原始片段待验证。",
+    "check": "拿自己的短片问一条只在画面上出现的信息。",
+    "basis": "listing"
+  },
+  "blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field": {
+    "title": "电力线充电无人机研究旧文再被收录",
+    "summary": "页面日期线索指向 11 月，当前上榜不代表本周新发布。",
+    "check": "优先看研究方公开的安全受控实验材料。",
+    "basis": "listing"
+  },
+  "jeffgeerling.com/blog/2026/nanovna-dipstick-firmware": {
+    "title": "Jeff Geerling 展示 NanoVNA 固件界面",
+    "summary": "标题指向作者上手，实际兼容机型与测量用途需要核对。",
+    "check": "用同一设备比较旧界面和新版读数。",
+    "basis": "listing"
+  },
+  "jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr": {
+    "title": "Jeff Geerling 上手八通道软件无线电",
+    "summary": "文章是射频实验入口，效果需要看作者在什么设备和环境测试。",
+    "check": "拍公开测试参数和测量画面。",
+    "basis": "listing"
+  },
+  "github.com/aiofsauron/sulimo": {
+    "title": "Sulimo 开放无人机竞速仿真项目",
+    "summary": "简介列出竞速控制与仿真组件，实际飞行验证范围尚未查到。",
+    "check": "先看虚拟赛道如何记录路线和完成状态。",
+    "basis": "listing"
+  },
+  "nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026": {
+    "title": "开发者抽样检查百个网站的爬虫声明",
+    "summary": "作者称核对 robots.txt 与 llms.txt。根据这些声明无法证明爬虫实际行为。",
+    "check": "查样本名单、日期和统计方法。",
+    "basis": "listing"
+  },
+  "github.com/maik13579/tf2_shm": {
+    "title": "ROS 2 项目用共享内存让多个程序查询坐标",
+    "summary": "简介描述由一处保管坐标变换历史并供多个客户端读取。",
+    "check": "试对照相同机器上的客户端行为。",
+    "basis": "listing"
+  },
+  "github.com/inheritancesoronnadi-bot/rosetta-bot": {
+    "title": "项目尝试在不同机器人之间转换运动轨迹",
+    "summary": "简介提到 MuJoCo 仿真校验。实际硬件能复用多少仍需实证。",
+    "check": "比较不同机型的动作范围。",
+    "basis": "listing"
+  },
+  "github.com/raaaaaif/aleph-lockstep": {
+    "title": "开发者试做多实例飞控同步仿真",
+    "summary": "仓库给出运行吞吐，速度取决于统计方式和机器条件。",
+    "check": "实地验证和软件仿真分别记录。",
+    "basis": "listing"
+  },
+  "github.com/notahuman1998/coconut-quadruped": {
+    "title": "Coconut 是带表情屏幕的小型四足机器人",
+    "summary": "简介列出 ESP32-S3 和手柄操作，影片或实物完成度尚未核。",
+    "check": "对照网页操作和屏幕表情能否同时工作。",
+    "basis": "listing"
+  },
+  "github.com/chrisjzac/sleeper-robotics": {
+    "title": "开发者测集成显卡运行机器人视觉定位",
+    "summary": "仓库注明定位组件和 Intel 集成显卡，尚未核到真实场景效果。",
+    "check": "用同一批数据比较速度与漂移。",
+    "basis": "listing"
+  },
+  "techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development": {
+    "title": "Google 工程师辞职并公开说明原因",
+    "summary": "TechCrunch 报道其对公司 AI 发展节奏和政策的批评。",
+    "check": "追工程师能通过哪些渠道影响公司决策。",
+    "basis": "source",
+    "source": {
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "label": "TechCrunch 原采"
+    }
+  },
+  "samhenri.gold/blog/20261209-rebuild-what-exactly": {
+    "title": "Sam Henri Gold 追问重做产品究竟要重做哪部分",
+    "summary": "作者发布观点文章，标题尚不足以核清被讨论的产品和具体改动。",
+    "check": "回正文找可验证的项目范围。",
+    "basis": "listing"
+  },
+  "bigtechnology.com/p/the-big-technology-guide-to-ai-roi": {
+    "title": "Big Technology 发布企业 AI 投资回报观察",
+    "summary": "文章聚焦企业 AI 投入产出，具体案例与计量方式需回原文。",
+    "check": "先核是否把人工复核时间算进去。",
+    "basis": "listing"
+  },
+  "anthropic.com/news/risk-report-updates": {
+    "title": "Anthropic 更新 AI 研发风险评估与内部审批说明",
+    "summary": "12 月 10 日公布的专项更新将自动化 AI 研发带来的灾难性风险列为不确定，并说明更强训练或部署的内部审批安排。",
+    "check": "从谁有暂停权讲起，跟进有无实际否决和独立审查。",
+    "basis": "source",
+    "source": {
+      "label": "Anthropic 官方风险更新",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    }
   }
 };
