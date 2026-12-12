@@ -4272,5 +4272,201 @@ window.RADAR_BRIEFS = {
     "summary": "仓库简介列出了可打印部件、CAD 和 ESP32 固件。实际重复精度和负载均未查到。",
     "check": "优先等作者拿实物做连续重复动作。",
     "basis": "listing"
+  },
+  "x.com/status/2131680464155075032": {
+    "title": "一条社交帖被标为原创，主题待核",
+    "summary": "XHunt 没给具体事件、项目或正文，无法判断内容。",
+    "check": "等作者原文与可回查素材再收。",
+    "basis": "listing"
+  },
+  "x.com/status/2131669139999891918": {
+    "title": "卡兹克分享 GPT-6.3 内存问题线索",
+    "summary": "榜单转述一例内存问题。需要确认是浏览器、宿主工具、项目还是模型服务。",
+    "check": "回原帖看设备、动作与可复现日志。",
+    "basis": "listing"
+  },
+  "danshapiro.com/blog/2026/12/search-smuggling": {
+    "title": "AI 搜索会不会先猜一个答案，再拿它当关键词？",
+    "summary": "Dan Shapiro 记录在研究一类报价问题时，模型有时先猜价格，并把猜测写进搜索词。记者采访进一步核对了实验过程。",
+    "check": "拍两次检索的关键词和样本来源，说明这是特定任务的结果。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "label": "实验作者原文"
+    }
+  },
+  "magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": {
+    "title": "Sebastian Raschka 讨论中美模型怎样互相借鉴",
+    "summary": "作者文章从公开模型发展脉络切入。可回文中检查各架构、论文和时间顺序。",
+    "check": "聚焦能回查的公开技术传承，别从相似外观推断来源。",
+    "basis": "listing"
+  },
+  "brevier.bizibah.com": {
+    "title": "Brevier 试做专注阅读的 Rust 浏览器",
+    "summary": "Show HN 题目将产品定位为只读网页内容的轻量工具，列出没有 CSS 与 JavaScript 的运行方式。",
+    "check": "拿文章、登录页与互动图表对比能读到多少。",
+    "basis": "listing"
+  },
+  "github.com/baukaalm/ai-era": {
+    "title": "AI Era 开放编辑 AI 历史时间线",
+    "summary": "仓库简介称每个事件有独立数据文件和出处，可走合并请求提案。",
+    "check": "找一件熟悉的新闻对照原文和时间轴。",
+    "basis": "listing"
+  },
+  "wantmade.ai": {
+    "title": "Wantmade 尝试把服装描述变成定制订单",
+    "summary": "Show HN 作者提供产品入口。价格、可交付地区、退换和打样流程要另外核对。",
+    "check": "先看尺寸修改在哪一步确认。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/signal-console-147": {
+    "title": "Alan Vo 的 Signal Console 仍在开发",
+    "summary": "仓库简介只显示名称与开发中状态，尚缺用途和样例。",
+    "check": "等能验证的功能再收。",
+    "basis": "listing"
+  },
+  "visafilecheck.com": {
+    "title": "VisaFileCheck 尝试用官方清单做材料对照",
+    "summary": "Show HN 项目将材料检查与使领馆公开项目结合，完整性、地区版本与隐私处理待核。",
+    "check": "材料准备只回对应使领馆官方要求，演示使用虚构文件。",
+    "basis": "listing"
+  },
+  "x.com/status/2131675188471230570": {
+    "title": "社交帖比较国产 GPU 与专用加速器",
+    "summary": "榜单给出代际与超越说法，未核芯片型号、实验任务和推理负载。",
+    "check": "把同一模型在训练或推理的口径分开。",
+    "basis": "listing"
+  },
+  "x.com/status/2131512385060155713": {
+    "title": "社交帖跟进 Inkling 2",
+    "summary": "目前仅见发布名称的榜单摘录，具体版本、权重、许可与使用入口以作者发布为准。",
+    "check": "先判定是基础模型、研究版还是面向用户的产品。",
+    "basis": "listing"
+  },
+  "x.com/status/2131458851761172516": {
+    "title": "社交帖讨论限制中国开放模型的影响",
+    "summary": "这是关于技术生态的个人判断。缺少提案条文与研究者实际使用数据。",
+    "check": "可以从企业更换模型的成本去核说法。",
+    "basis": "listing"
+  },
+  "x.com/status/2131705147852214308": {
+    "title": "海伦子评论马斯克与投资者的关系",
+    "summary": "榜单保留评价，没有可核完整表述和事件背景。",
+    "check": "先寻找当事人披露的具体承诺。",
+    "basis": "listing"
+  },
+  "x.com/status/2131702619907227876": {
+    "title": "Yuyue 借游戏设定讨论 AI 社会",
+    "summary": "榜单用游戏世界做类比。帖子讨论什么制度或行业尚未核实。",
+    "check": "把类比对应的现实机制讲清才适合收。",
+    "basis": "listing"
+  },
+  "x.com/status/2131672847978496158": {
+    "title": "社交帖讨论聊天机器人和自主助理的路径",
+    "summary": "目前仅看到对比式观点，没有产品、用户或测试支持结论。",
+    "check": "明确哪个实际任务能体现区别。",
+    "basis": "listing"
+  },
+  "x.com/status/2131701625731633575": {
+    "title": "范凯讨论多个机器人助手怎么协作",
+    "summary": "聚合报道只给出架构立场，部门交接、人工介入和实际效果待核。",
+    "check": "用一张任务流图对照一个与多个助手。",
+    "basis": "listing"
+  },
+  "x.com/status/2131674136779042979": {
+    "title": "有人分享 Codex 跑三维任务的用量",
+    "summary": "7% 来自转引帖的个案口径，具体账户、统计区间和用时未确认。",
+    "check": "让实际完成的动作、耗时与用量出现在同一录屏。",
+    "basis": "listing"
+  },
+  "xqc.academy": {
+    "title": "XQc AI Academy 汇集代理使用内容",
+    "summary": "Show HN 标题列出多助手、用量和重置主题。实际课程、出处与适用版本需看站点。",
+    "check": "先判断是产品教学、案例整理还是成本复盘。",
+    "basis": "listing"
+  },
+  "zonbielikesinging.github.io/test-one.github.io/table-cleaner": {
+    "title": "作者发布可在网页里清理表格的工具",
+    "summary": "Show HN 称这是零上传的浏览器工具。离线支持和处理大文件的情况待核。",
+    "check": "用虚构 CSV 断网测试并检查导出格式。",
+    "basis": "listing"
+  },
+  "github.com/seikhsarifulislam/machine-learning-tutorial": {
+    "title": "开发者整理机器学习入门材料",
+    "summary": "GitHub 简介列出回归、分类、神经网络和模型评估，未确认课程质量。",
+    "check": "从一份有答案的数据做小练习，确认目标和步骤。",
+    "basis": "listing"
+  },
+  "github.com/himanshusekharsahoo/axiom": {
+    "title": "Axiom 尝试生成带证据的调研报告",
+    "summary": "仓库简介列出文档检索、证据合成和引用。引用能否支持关键句有待核对。",
+    "check": "从输出里抽三句话逐句点回原文。",
+    "basis": "listing"
+  },
+  "x.com/status/2131690641390293464": {
+    "title": "转引帖汇总八位创作者的 AI 性价比实测",
+    "summary": "题面只显示人数。没有同一任务、设备或收费口径时不能直接做总排名。",
+    "check": "保留原始结果和测试条件再比较。",
+    "basis": "listing"
+  },
+  "x.com/status/2131669070844195180": {
+    "title": "社交帖称 Astra 半小时做出一段动作视频",
+    "summary": "榜单转述创作耗时。未确认人机分工、可编辑文件和素材归属。",
+    "check": "沿用原创测试素材复现同一类动作和剪辑。",
+    "basis": "listing"
+  },
+  "github.com/yihang-lv/ro80-idspg-16": {
+    "title": "开源仓库展示紧凑型机器人关节减速方案",
+    "summary": "简介列出减速比例与 CAD。承载、寿命和传动误差需实测。",
+    "check": "用样件解释同体积条件下的设计取舍。",
+    "basis": "listing"
+  },
+  "github.com/mohammad-azimi/robot-arm-pick-and-place": {
+    "title": "项目在网页里比较两种机械臂待机策略",
+    "summary": "作者简介称仿真包含排队与取放过程，可用交互面板比策略。",
+    "check": "同一批订单比较等待时间和空转。",
+    "basis": "listing"
+  },
+  "github.com/shengbin-101/transparent-grasp-stack": {
+    "title": "项目试图让机械臂更准确地抓透明物品",
+    "summary": "仓库简介称用学习方法处理深度缺失，来自腕部相机。未核到对照环境与成功率。",
+    "check": "让透明杯与不透明杯在相同时段、灯光和相机下对照。",
+    "basis": "listing"
+  },
+  "github.com/pratyushm982/openmanipulator-x-digital-twin": {
+    "title": "开源项目为 ROBOTIS 机械臂做数字孪生",
+    "summary": "GitHub 简介列出 MuJoCo 的取放、双臂演示和硬件支持。",
+    "check": "把仿真和实物的同一动作放在两屏核对。",
+    "basis": "listing"
+  },
+  "github.com/hankle139/umt-dd": {
+    "title": "UMT-DD 发布夜间单目深度研究代码线索",
+    "summary": "作者仓库称根据可靠性组织夜间深度估计训练。测试范围和夜间实拍应以公开数据为准。",
+    "check": "比较相同场景有灯与无灯的深度图。",
+    "basis": "listing"
+  },
+  "github.com/luckistt99/nero-vla-reproduction": {
+    "title": "作者公开 Nero 机械臂 VLA 复现笔记",
+    "summary": "简介列出训练、诊断与实物到仿真工具，真实任务的复现程度尚未核到。",
+    "check": "先对齐作者数据、版本和操作条件。",
+    "basis": "listing"
+  },
+  "github.com/fulei1232/chord-rua": {
+    "title": "ChordRUA 尝试用双臂感知隐藏线路",
+    "summary": "仓库简介只涉及仿真夹具和成对试验。暂未核到实际物件上的结果。",
+    "check": "对照试验动作和判定指标后再讲。",
+    "basis": "listing"
+  },
+  "bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says": {
+    "title": "彭博转述 OpenAI 企业产品营收差距",
+    "summary": "标题注明数字来自其他媒体报道的内部目标。正式披露和实际收入仍待公司确认。",
+    "check": "把内部预期与实际账期分开。",
+    "basis": "listing"
+  },
+  "github.com/ishaandxt/earnings-brief-agent": {
+    "title": "开发者试做财报线索整理助手",
+    "summary": "简介称会解析数据、检查财务信息和生成简报。准确性仍要回正式披露。",
+    "check": "拿公开年报逐项比币种、季度和数据表。",
+    "basis": "listing"
   }
 };
