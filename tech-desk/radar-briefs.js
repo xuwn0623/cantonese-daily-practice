@@ -4038,5 +4038,239 @@ window.RADAR_BRIEFS = {
       "label": "Anthropic 官方风险更新",
       "url": "https://www.anthropic.com/news/risk-report-updates"
     }
+  },
+  "x.com/status/2131583084319375585": {
+    "title": "傅盛展示 GPT-6.3 参与做 MOBA 原型",
+    "summary": "中文热榜收录快速生成案例。五分钟是标题里的作者口径，尚未核到完整计时、后续修改和可玩入口。",
+    "check": "追原片看地图、操作、对局规则哪一项能实际运行。",
+    "basis": "listing"
+  },
+  "x.com/status/2131590027503436112": {
+    "title": "歸藏展示用 GPT-6.3 写中式三维场景",
+    "summary": "XHunt 收录作者案例，尚缺可读原帖正文和可运行源码。",
+    "check": "先分清实时网页、最终视频和各自使用的素材。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50854831": {
+    "title": "Hacker News 读者征集 AI 技术入门书单",
+    "summary": "这是社区问答，推荐的教材深度和前置知识不一。",
+    "check": "挑一本能做出小实验的书，读实际章节后再推荐。",
+    "basis": "listing"
+  },
+  "arxiv.org/abs/2509.24372": {
+    "title": "研究者讨论用进化策略微调语言模型",
+    "summary": "论文编号显示原始工作可追到 2025 年 9 月。这次是讨论再现，实验要看模型大小、计算量与任务。",
+    "check": "先对齐训练预算，再比较是否适合普通开发者。",
+    "basis": "listing"
+  },
+  "blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to": {
+    "title": "NGINX 作者展示用 AI 搭实验集群",
+    "summary": "文章题目将案例称为 Buubernetes，并涉及 NGINX Gateway Fabric。",
+    "check": "看能否重建，同时核对验证与故障恢复步骤。",
+    "basis": "listing"
+  },
+  "theguardian.com/technology/2026/dec/11/ai-income-inequality-economy": {
+    "title": "《卫报》讨论 AI 收益可能怎样分配",
+    "summary": "评论以收入不平等为议题，需要区分作者判断、经济数据和预测情景。",
+    "check": "先问谁掌握投入、收益归谁、哪些成本外移。",
+    "basis": "listing"
+  },
+  "eraofai.org": {
+    "title": "AI Era 发布一条开放的 AI 历史时间线",
+    "summary": "Show HN 作者介绍可浏览长时段事件的站点。条目的来源和选择标准要回页面。",
+    "check": "拿一件熟悉的变革核年份、人物和出处。",
+    "basis": "listing"
+  },
+  "latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": {
+    "title": "Latent Space 整理 GPT-6.3 Astra 的发布变化",
+    "summary": "二次汇总把音视频、三维生成和长时模式放在一起。具体费用倍率取决于测试与模式。",
+    "check": "需要算成本就回原厂基准和具体任务。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "label": "OpenAI 发布说明"
+    }
+  },
+  "latent.space/p/ainews-template-substack-style-02ee96225573512b": {
+    "title": "Latent Space 讨论 TRACE Act 与开放权重分发",
+    "summary": "这是对美国政策的行业解读，提案版本、管辖范围与审议状态需查原文。",
+    "check": "把拟议义务与已生效规则分开解释。",
+    "basis": "listing"
+  },
+  "twostrangers.org": {
+    "title": "作者用 AI 和 Cloudflare 搭匿名聊天网站",
+    "summary": "投稿展示站点入口，作品的运行与管理细节需回查。",
+    "check": "观察用户能否退出、举报和管理公开聊天内容。",
+    "basis": "listing"
+  },
+  "github.com/a220man/orbit-observatory-145": {
+    "title": "Ryan Vo 的 Orbit Observatory 仍在开发",
+    "summary": "仓库简介只有项目名和开发状态。",
+    "check": "等公开说明、样例和用途可核后再看。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/axiom-foundry-149": {
+    "title": "Alan Vo 的 Axiom Foundry 仍在开发",
+    "summary": "GitHub 简介缺功能与版本信息。",
+    "check": "等有可跑示例再评估。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/axiom-pilot-146": {
+    "title": "Alan Vo 的 Axiom Pilot 仍在开发",
+    "summary": "Github 简介只标记为进行中，没法判断是工具还是试验。",
+    "check": "补到实际运行样本再放进选题。",
+    "basis": "listing"
+  },
+  "postjson.com/en": {
+    "title": "PostJson 集中提供声称在浏览器本地处理的开发工具",
+    "summary": "站点在 Show HN 介绍 65 个工具，本地处理范围需实际核对。",
+    "check": "用虚构数据断网试一项，再看网络请求。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/vector-foundry-145": {
+    "title": "Alan Vo 的 Vector Foundry 仍在开发",
+    "summary": "只有开发中标签，名称不能用来推定功能。",
+    "check": "等 README 和效果对照。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/sentinel-station-146": {
+    "title": "Alan Vo 的 Sentinel Station 仍在开发",
+    "summary": "仓库简介没有公开操作或演示。",
+    "check": "待作者说明实际用途。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/sentinel-lens-145": {
+    "title": "Alan Vo 的 Sentinel Lens 仍在开发",
+    "summary": "暂只读到仓库名称与开发中状态。",
+    "check": "等能复现一项具体能力。",
+    "basis": "listing"
+  },
+  "playlikeboy.github.io/tomato-player": {
+    "title": "Tomato Player 提供开源的网页视频播放器",
+    "summary": "Show HN 标题给出了换肤、插件和 HLS／DASH。浏览器和播放条件仍需实测。",
+    "check": "把自有测试片放到两种浏览器对照字幕、切码率和键盘操作。",
+    "basis": "listing"
+  },
+  "x.com/status/2131582919953236008": {
+    "title": "Cumora 社区线索指向用户二次修改",
+    "summary": "榜单称作者继续跟进用户改造。官方仓库能看社区更新，特定贡献仍需核对提交。",
+    "check": "对照原项目和提交差异，再讲改出了什么。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/yetone/cumora/releases",
+      "label": "Cumora 官方版本记录"
+    }
+  },
+  "x.com/status/2131576001645662298": {
+    "title": "转引帖讨论主播 xQc 的工具花费",
+    "summary": "榜单只留金额，没有收据、期间或具体用途。",
+    "check": "原视频的口述和实际支出分开核。",
+    "basis": "listing"
+  },
+  "x.com/status/2131482624455745896": {
+    "title": "社交帖转引马斯克对 AI 代理的效率预测",
+    "summary": "千倍是社交转引中的说法。公开摘录没有任务或计时基准。",
+    "check": "保留为观点，先找完整发言及假设。",
+    "basis": "listing"
+  },
+  "x.com/status/2131498515415355899": {
+    "title": "榜单收录 Clavicular 的模型点评",
+    "summary": "所用版本、具体任务和原文评价需要回帖确认。",
+    "check": "等相同题与实际结果再安排对比。",
+    "basis": "listing"
+  },
+  "x.com/status/2131507140171030579": {
+    "title": "有回复声称 o3 表现强于 6.3",
+    "summary": "这是榜单上的个人判断，没有统一设置、任务或评分。",
+    "check": "同任务固定输入与验证步骤后再比。",
+    "basis": "listing"
+  },
+  "x.com/status/2131580356403089645": {
+    "title": "社交帖分享用 Opus 评估 Astra 的说法",
+    "summary": "榜单未确认模型是评审、参赛者还是被提到的产品。",
+    "check": "先核是否有独立评分和透明标准。",
+    "basis": "listing"
+  },
+  "x.com/status/2131582405899419696": {
+    "title": "作者在 X 分享 Astra 动画样片线索",
+    "summary": "榜单显示为作者作品线索，提示词、耗时和工程文件尚未核对。",
+    "check": "拿到可编辑项目后试改一个镜头。",
+    "basis": "listing"
+  },
+  "x.com/status/2131579547195965705": {
+    "title": "社交帖转引 BiFu AI 视频活动",
+    "summary": "聚合条目未给出参赛规则、时间和作品权益。",
+    "check": "先看活动主办方和作品许可条款。",
+    "basis": "listing"
+  },
+  "x.com/status/2131594480356876541": {
+    "title": "图拉鼎主张用日常任务评估大模型",
+    "summary": "榜单概括为评测方法建议，尚未看到具体题单和评分规则。",
+    "check": "用自己每周都做的一个任务，计时间与返工。",
+    "basis": "listing"
+  },
+  "github.com/soushiyanspro/sanjesh-gar-lancer": {
+    "title": "波斯语项目尝试按技能生成编程学习路线",
+    "summary": "GitHub 简介称会结合兴趣、技能与目标给建议，可选接入 AI。",
+    "check": "同一个初学者资料走两条路线，看任务是否具体。",
+    "basis": "listing"
+  },
+  "singhpratech.github.io/gpuviewer": {
+    "title": "GPUViewer 把显卡使用历史放进任务管理器",
+    "summary": "作者的公开页面展示可在桌面、终端与托盘查看，能回查应用退出前后的显卡使用。",
+    "check": "录一段渲染任务结束后再回看用量，对照只会显示当前值的工具。",
+    "basis": "source",
+    "source": {
+      "url": "https://singhpratech.github.io/gpuviewer/",
+      "label": "作者产品说明"
+    }
+  },
+  "recommendgap.com": {
+    "title": "RecommendGap 试查购物问答是否提到品牌",
+    "summary": "Show HN 作者称能检查一些 AI 购物回答。样本、地区和运行次数需先核。",
+    "check": "在同一地区重复问三次，品牌出现与否仅对这些回答有效。",
+    "basis": "listing"
+  },
+  "x.com/status/2131599120636969163": {
+    "title": "作者发帖批评 GPT-6.3 的产品方向",
+    "summary": "榜单将观点概括为跟随者，缺具体对照和原文。",
+    "check": "找到作者举的实际例子，以及可重复的任务。",
+    "basis": "listing"
+  },
+  "x.com/status/2131579028905877830": {
+    "title": "X 帖讨论 Termix 配乐与合约",
+    "summary": "聚合标题没有披露合作方、合同条款和可用范围。",
+    "check": "先追发行方或实际授权说明。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/12/up-wcl-review-a-wildcat-lake-credit-card-sized-industrial-sbc-tested-with-ubuntu-26-04": {
+    "title": "CNX 上手信用卡大小的 UP WCL 工业单板机",
+    "summary": "标题写明是搭载 Wildcat Lake 的开发板，并在 Ubuntu 26.04 下测试。",
+    "check": "先展示尺寸，再核持续负载、接口和功耗。",
+    "basis": "listing"
+  },
+  "github.com/dexori/real2sim-skill": {
+    "title": "Real2Sim 项目尝试检查机器人仿真和实物对齐",
+    "summary": "仓库简介描述离线检查工具，用于操控回放、抓取质量和仿真场景核对。",
+    "check": "用同一物体在实拍与仿真中对照位置。",
+    "basis": "listing"
+  },
+  "github.com/wartronick/ptlir-robot": {
+    "title": "研究项目公开输电线路巡检机器人资料",
+    "summary": "GitHub 简介列出硕士论文、图纸和固件。实际户外与高压测试情况未核实。",
+    "check": "用作者公开的安全环境演示交代用途与成熟度。",
+    "basis": "listing"
+  },
+  "github.com/wartronick/rf35h-gameconsole-robotics-iot": {
+    "title": "开发者尝试用小掌机做机器人遥控器",
+    "summary": "项目简介提到现有设备、Debian 和通信能力。还没核到机器人侧与可用距离。",
+    "check": "只看普通桌面演示中的延迟和断联表现。",
+    "basis": "listing"
+  },
+  "github.com/orbinel-robotics/kheiron": {
+    "title": "Kheiron 公布桌面六轴机械臂设计资料",
+    "summary": "仓库简介列出了可打印部件、CAD 和 ESP32 固件。实际重复精度和负载均未查到。",
+    "check": "优先等作者拿实物做连续重复动作。",
+    "basis": "listing"
   }
 };
