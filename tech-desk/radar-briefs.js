@@ -4468,5 +4468,279 @@ window.RADAR_BRIEFS = {
     "summary": "简介称会解析数据、检查财务信息和生成简报。准确性仍要回正式披露。",
     "check": "拿公开年报逐项比币种、季度和数据表。",
     "basis": "listing"
+  },
+  "x.com/status/2131587244045877295": {
+    "title": "Sacks 指责 Anthropic 影响华盛顿的政策",
+    "summary": "X 转引的是 Sacks 的公开指控，现有摘录没有独立证据支持其措辞。",
+    "check": "先找原帖、具体政策提案和被指一方回应，避免凭热度定性。",
+    "basis": "listing"
+  },
+  "x.com/status/2131803672946630736": {
+    "title": "Dan Roberts 发帖谈 OpenAI 数学项目更新",
+    "summary": "OpenAI 的发布记录含论文及形式化代码，外部检查页明示复核边界。",
+    "check": "可拿一条定理陈述对照检查结果。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "label": "项目发布记录"
+    }
+  },
+  "x.com/status/2131604208357106116": {
+    "title": "一位开发者吐槽 AI 改代码时把 Git 用乱了",
+    "summary": "中文榜单只呈现作者的职业吐槽，不足以知道具体操作和结果。",
+    "check": "用同一小改动演示暂存前后能看到什么，原帖只作开场线索。",
+    "basis": "listing"
+  },
+  "x.com/status/2131776475410100377": {
+    "title": "有人把软件的差异归结为产品品味",
+    "summary": "X 的简短观点把软件耐久性与品味放在一起，缺少实践样本。",
+    "check": "挑两个同类工具做同一任务，先定义观众能观察的差别。",
+    "basis": "listing"
+  },
+  "x.com/status/2131686169880809662": {
+    "title": "Sacks 发帖指责 Anthropic 游说",
+    "summary": "这是立场陈述，指控的事实基础仍需找可回查文书。",
+    "check": "看公开游说登记、原话和双方回应，再决定是否写公司题。",
+    "basis": "listing"
+  },
+  "x.com/status/2131598592653807633": {
+    "title": "Sacks 认为可下载权重的模型能分散权力",
+    "summary": "发帖表达监管立场。OpenRouter 报告另给出了其平台内的用量口径。",
+    "check": "可比较许可、算力和分销门槛，用量不能证明权力集中程度。",
+    "basis": "source",
+    "source": {
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "label": "OpenRouter 平台研究"
+    }
+  },
+  "github.com/openai/math": {
+    "title": "OpenAI 公布 Schanuel 猜想的证明稿",
+    "summary": "项目档案列出文件和相关主张，形式化与独立评审进度要逐件看。",
+    "check": "先对照作者 PDF 和原始命题，把声称和获认可分别写。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "label": "作者发布记录"
+    }
+  },
+  "github.com/dadanobel/ptolemy": {
+    "title": "Ptolemy 在 Apple 芯片 Mac 上模拟旧系统",
+    "summary": "作者开源模拟器，展示 Mac OS 9 和早期 Mac OS X 等旧环境的运行方案。",
+    "check": "从当前发布页核对兼容档，用自己有权使用的样例去复现。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/dadanobel/ptolemy/",
+      "label": "作者仓库"
+    }
+  },
+  "github.com/azzurriii/egron": {
+    "title": "Egron 想给 Mac 增加可看见的网络权限控制",
+    "summary": "作者在 HN 推出 macOS 防火墙，仓库提供项目资料。",
+    "check": "关心自己的应用联网需求时先看控制范围、安装权限与卸载流程。",
+    "basis": "listing"
+  },
+  "math.mit.edu/~drew/erh": {
+    "title": "扩展黎曼猜想的形式化证明通过外部 Lean 重放",
+    "summary": "Drew Sutherland 等公开多套检查器的重放结果，另列形式化声明与原文匹配的任务。",
+    "check": "直接放状态表，指出这次检验到底覆盖什么。",
+    "basis": "source",
+    "source": {
+      "url": "https://math.mit.edu/~drew/erh/",
+      "label": "外部复核页面"
+    }
+  },
+  "the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds": {
+    "title": "媒体称部分 Anthropic 员工修建避难设施",
+    "summary": "列表只见一家媒体的说法，没有可独立核对的完整材料。",
+    "check": "暂留线索，不能概括成公司或员工群体的行为。",
+    "basis": "listing"
+  },
+  "blog.peng.ly/advent-of-code-is-shrinking": {
+    "title": "有人统计 Advent of Code 参与数较高点下降",
+    "summary": "作者按公开参与迹象讨论变化，标题对 AI 的归因仍是问题。",
+    "check": "对照发题天数、活动规则和历年统计，单变量归因不成立。",
+    "basis": "source",
+    "source": {
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking",
+      "label": "作者趋势分析"
+    }
+  },
+  "100toolkit.com/blog/uvb-76": {
+    "title": "个人博客声称借 AI 解释短波电台讯号",
+    "summary": "当前是单一博客的主张，缺少权威回应或独立验证。",
+    "check": "可做信源识读案例，暂不把推测说成已证实。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50864361": {
+    "title": "HN 有人用十五分钟做小游戏来试 AI",
+    "summary": "这是用户提出的测试思路，输入、验收与原始产物要回帖子。",
+    "check": "先定义游戏能开局、能结束、能重新开始，再做对照。",
+    "basis": "listing"
+  },
+  "x.com/status/2131676819099361417": {
+    "title": "X 上有人展示 Astra 做的浏览器光照",
+    "summary": "榜单只有演示主题，模型版本、输入和人工修改待查。",
+    "check": "拿原演示和提示对照，记录是否能复现与浏览器帧率。",
+    "basis": "listing"
+  },
+  "x.com/status/2131741640268062734": {
+    "title": "社媒称 TIME 的 CEO 投资 Anthropic",
+    "summary": "目前主要看到转述，投资主体、日期和利益关系尚未从披露核实。",
+    "check": "等待本人、机构或原采，暂不写组织关联的结论。",
+    "basis": "listing"
+  },
+  "github.com/tejasghutukade/stageflow": {
+    "title": "Stageflow 开源多阶段 AI 工作流",
+    "summary": "作者从 Show HN 发布可组织多阶段步骤的项目。",
+    "check": "先跑一个公开例子，记录失败以后从哪一步继续。",
+    "basis": "listing"
+  },
+  "github.com/bytgon/bytgon": {
+    "title": "Bytgon 发布可自托管的开源项目",
+    "summary": "这一条来自新仓库收录，推荐关注点和成熟度需要读项目说明。",
+    "check": "要录视频先确认项目可运行、有原作者样例和版本。",
+    "basis": "listing"
+  },
+  "eremoterra.com": {
+    "title": "Eremoterra 让 AI 助手当慢节奏游戏的玩家",
+    "summary": "开发者把模拟游戏做成 MCP 可交互的环境。",
+    "check": "先演一轮游戏，记录指令变成了哪些动作，核对普通玩家是否也能参加。",
+    "basis": "listing"
+  },
+  "github.com/adammiribyan/superfind": {
+    "title": "Superfind 想帮用户找回过去的 AI 助手会话",
+    "summary": "作者仓库以查找历史会话为目标，兼容范围需按说明核实。",
+    "check": "用一条不含敏感信息的旧对话做查找，比较索引范围和实际读到的材料。",
+    "basis": "listing"
+  },
+  "listenjar.com": {
+    "title": "Listenjar 想把播客和 YouTube 放在同一播放器",
+    "summary": "作者发布开源播客应用，称也支持 YouTube 播放。",
+    "check": "先跑同一节目，确认可用地区、播放入口与界面。",
+    "basis": "listing"
+  },
+  "toolberry.app": {
+    "title": "现场服务软件开发者说 AI 改变了产品方向",
+    "summary": "Show HN 介绍以多年开发经历讨论技术如何变化，缺少可见的外部经营数据。",
+    "check": "看它能否让现场师傅实际省一个动作，再问错误谁修。",
+    "basis": "listing"
+  },
+  "x.com/status/2131716301680984365": {
+    "title": "社媒讨论 Anthropic 顾问的政府履历",
+    "summary": "当前线索只有笼统归纳，人数、任期和角色未核对。",
+    "check": "用公开任命与职能做名单，履历和实际决策权都要查。",
+    "basis": "listing"
+  },
+  "x.com/status/2131856011854258194": {
+    "title": "Tykoo 发帖讨论 AGI 之后会出现什么",
+    "summary": "热榜只提供观点的描述，具体定义和引用还要回原文。",
+    "check": "挑可讨论的一个前提，设计能区分两种解释的问题。",
+    "basis": "listing"
+  },
+  "github.com/yuvakunaal/reel-intelligence": {
+    "title": "Reel Intelligence 出现在 GitHub 新仓库线索中",
+    "summary": "目前是仓库入口，功能范围、维护活跃度和成片质量需要回作者资料。",
+    "check": "先找测试输入和样例，确认原仓库可跑再做播放卡片。",
+    "basis": "listing"
+  },
+  "github.com/bart-creator/so101sim": {
+    "title": "SO101Sim 提供机械臂仿真线索",
+    "summary": "GitHub 新仓库围绕 SO-101 的仿真使用，真实硬件支持仍要核实。",
+    "check": "优先找有运行命令和示意的作者材料。",
+    "basis": "listing"
+  },
+  "github.com/rock-vk/gongchuang-smart-rescue-rdk": {
+    "title": "智能救援项目在 GitHub 公开",
+    "summary": "仓库是救援竞赛方向的线索，目前没有足够的实战数据。",
+    "check": "说明竞赛场景，查传感器、任务说明和失效条件。",
+    "basis": "listing"
+  },
+  "github.com/paulchenx/openaxis": {
+    "title": "OpenAxis 发布六轴运动方向的开源资料",
+    "summary": "新仓库线索显示六轴项目主题，进展与开发版本还需查说明。",
+    "check": "先区分建模、仿真和作者实机，核对照片来源。",
+    "basis": "listing"
+  },
+  "github.com/mrus-lw/smart-robot-yolo": {
+    "title": "树莓派小车项目用视觉识别路标",
+    "summary": "仓库对应检测或小车演示，真实道路能力未获证实。",
+    "check": "适合拍台架测试，记录光线和识别距离。",
+    "basis": "listing"
+  },
+  "github.com/belth-dan/belth-humanoid-autonomy-demo": {
+    "title": "BELTH 人形机器人公开仿真项目",
+    "summary": "新仓库线索指向 ROS 2 和 Gazebo 相关的演示。",
+    "check": "用仿真画面讲任务逻辑，画面和性能都要标仿真。",
+    "basis": "listing"
+  },
+  "github.com/bh-sec/ai-based-robotic-sorter": {
+    "title": "开源机械分拣项目尝试识别物体",
+    "summary": "GitHub 收录了机器人分拣项目，可回作者页面找训练与动作演示。",
+    "check": "复拍可先拿三类道具测错分，不以项目简介推断量产。",
+    "basis": "listing"
+  },
+  "github.com/wartronick/stepper-robotic-gripper": {
+    "title": "步进电机夹爪公开设计线索",
+    "summary": "仓库主题是步进电机驱动的机器人夹爪，未读到独立负载数据。",
+    "check": "把可用设计文件、实物照片和有效夹持范围分开核对。",
+    "basis": "listing"
+  },
+  "github.com/gchiender/johnny": {
+    "title": "Johnny 项目关注机器人研发协作",
+    "summary": "仓库标题尚不足以判断实际维护范围与成熟度。",
+    "check": "先读作者使用说明和可运行样例，找到具体解决的问题。",
+    "basis": "listing"
+  },
+  "x.com/status/2131789822461370401": {
+    "title": "X 转引 Sacks 对开放模型监管的评论",
+    "summary": "这是观点传播，尚未验证引用上下文和其举例。",
+    "check": "回查全部原话与政策文本，具体到是哪一条规则。",
+    "basis": "listing"
+  },
+  "wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98": {
+    "title": "报道说 OpenAI 部分产品收入低于内部目标",
+    "summary": "《华尔街日报》援引内部财务材料，彭博也引述了该报道。",
+    "check": "做经营题先区分预算差距、环比变化和用户续费。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "label": "记者原采"
+    }
+  },
+  "copilot.money/download?promo=DARING": {
+    "title": "Copilot Money 推介个人记账工具",
+    "summary": "链接是产品下载推广页；官网另有融资公告，均属于公司自述。",
+    "check": "拍操作流程可先说明地区和金融机构接入方式。",
+    "basis": "source",
+    "source": {
+      "url": "https://copilot.money/series-a/",
+      "label": "公司公告"
+    }
+  },
+  "weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions": {
+    "title": "SoundSource 6.3 解释 macOS 权限提示",
+    "summary": "开发者说明新版系统提醒与应用权限之间的关系。",
+    "check": "用新旧版本各看一次提示，分别解释能力和权限范围。",
+    "basis": "source",
+    "source": {
+      "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+      "label": "开发者文档"
+    }
+  },
+  "2007.mobile": {
+    "title": "打开网页就能试玩 2007 年的 iPhone OS",
+    "summary": "作者把旧手机系统做成浏览器里可操作的仿真。",
+    "check": "先录滑动解锁，再选一个任务和今天的手机比操作步骤。",
+    "basis": "source",
+    "source": {
+      "url": "https://2007.mobile/",
+      "label": "可操作原作"
+    }
+  },
+  "github.com/regulatorymind/eu-chemical-legislation-wiki": {
+    "title": "有人把欧盟化学品法规整理成 Markdown",
+    "summary": "仓库定位是法规导航与文本整理，版本与适用区域需回官方原文。",
+    "check": "做政策选题先拿一个条文对照原始日期和法律状态。",
+    "basis": "listing"
   }
 };

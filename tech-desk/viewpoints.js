@@ -1,5 +1,515 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-13",
+    "summary": "今天入选 22 条观点、4 条 AI 实用技巧。其中 2 条有可回查的高互动历史图文参照，小红书和 X 各 1 条。公众号与微博本轮未找到同时满足图文、单帖指标和当下改编题的候选。互动采用有日期的第三方快照，原评论未能逐条复核。",
+    "items": [
+      {
+        "id": "viewpoint-words-without-app",
+        "category": "学习与生活",
+        "evidence": "历史图文单帖快照与当下测试材料",
+        "title": "背词 App 里划过“认识”，第二天还能说出来吗？",
+        "claim": "验收学习工具要安排关掉提示的复述，界面反馈只回答当下操作。",
+        "fact": "PlanBingo 的六图长帖以滑动识别、词组与复习设计说明背词体验。可用提取练习框架设计今天的对照。",
+        "angle": "第一镜滑完五个词，把手机扣下，要求用其中两个词介绍昨天做过的事。",
+        "limit": "短演示能帮观众看见测试方式；要谈持久学习效果，应隔天重测并说明样本。",
+        "links": [
+          {
+            "label": "小红书原笔记",
+            "url": "https://www.xiaohongshu.com/explore/69feb546000000001a0369d9"
+          },
+          {
+            "label": "提取练习资料",
+            "url": "https://www.learningscientists.org/blog/2016/6/23-1"
+          }
+        ],
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "PlanBingo",
+          "title": "直接上live！做了一个理想中的单词app",
+          "url": "https://www.xiaohongshu.com/explore/69feb546000000001a0369d9",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2026-05-09",
+          "observed": "2026-10-23",
+          "metric": "评论",
+          "count": 1605,
+          "pattern": "开发者通过六张图把一个单词学习流程拆成滑动、词组与复习。NewMax 的单帖快照同时记录 6,670 点赞、3,451 收藏、555 分享。原平台评论未能逐条读到。",
+          "whyNow": "给当下可用的 AI 练习场景加一个现实任务。用同一组单词做识别与主动表达，借提取练习文献设计次日检查。"
+        }
+      },
+      {
+        "id": "viewpoint-tutorial-first-action-test",
+        "category": "职场与创作",
+        "evidence": "历史图文单帖快照与当下测试材料",
+        "title": "AI 教程讲到第几秒，观众才知道自己要点哪？",
+        "claim": "把第一步交给没用过的人独立做，比讲完所有功能更能测出教程是否可执行。",
+        "fact": "小晚不在的 X 长文把找对标到开始做的流程写成步骤；今天选同一个 Codex 小任务录两种开头。",
+        "angle": "先给零基础观众看两个 15 秒开场，关掉画面让他复述第一步，再看能否独立完成。",
+        "limit": "只比较一个具体任务，样本有限，别推导平台流量。",
+        "links": [
+          {
+            "label": "X 原长文",
+            "url": "https://x.com/bbkirstry/status/2119430655390122208"
+          },
+          {
+            "label": "BlewUp 的单帖数据快照",
+            "url": "https://blewup.co/zh/cases/xiaowan/"
+          },
+          {
+            "label": "Codex 项目规则指南",
+            "url": "https://developers.openai.com/codex/guides/agents-md/"
+          }
+        ],
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "小晚不在",
+          "title": "有手就会的国内社媒起号教程 1.0",
+          "url": "https://x.com/bbkirstry/status/2119430655390122208",
+          "metricsUrl": "https://blewup.co/zh/cases/xiaowan/",
+          "published": "2026-11-08",
+          "observed": "2026-11-25",
+          "metric": "收藏",
+          "count": 11583,
+          "pattern": "公开复盘表明原长文聚焦找对标、开做与商业化。单帖快照另记 2,791,049 浏览；这次未能逐条读取原评论。",
+          "whyNow": "把可操作的步骤迁移到今天的 Codex 新手教程，用零基础观众能否做出第一步做对照。"
+        }
+      },
+      {
+        "id": "viewpoint-math-proof-claim-versus-check",
+        "category": "学习与生活",
+        "evidence": "OpenAI 数学项目记录",
+        "title": "AI 证明一个猜想，数学家最先应该检查哪一句？",
+        "claim": "报结果时把命题原文、机器检查和同行认可分别说清。",
+        "fact": "OpenAI 发布对应代码；外部 Lean 重放的验证页面区分了机器通过和命题比对。",
+        "angle": "屏幕左边逐句圈主张，右边标检查通过的范围，再让观众猜缺哪种证据。",
+        "limit": "结论限定在已读的形式化文件和对应命题。",
+        "links": [
+          {
+            "label": "OpenAI 数学项目记录",
+            "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026"
+          },
+          {
+            "label": "MIT 页面独立复核",
+            "url": "https://math.mit.edu/~drew/erh/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-openrouter-switch-cost",
+        "category": "公司与组织",
+        "evidence": "OpenRouter 平台统计报告",
+        "title": "公司把模型交给中间商，真能随时换供应商吗？",
+        "claim": "先测同一任务的迁移成本，再谈多模型议价权。",
+        "fact": "OpenRouter 报告给出平台内用量结构和路由生态，可以用固定任务比候选后端。",
+        "angle": "拿一份固定 JSON 需求演示切换供应商，再查两家字段、报错和处理时间。",
+        "limit": "同样模型在不同推理商也可能行为不同；测例需公开设置并标采样日。",
+        "links": [
+          {
+            "label": "OpenRouter 平台统计报告",
+            "url": "https://openrouter.ai/state-of-ai/2026"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-audio-local-rights",
+        "category": "职场与创作",
+        "evidence": "ACE Music 项目发布与样例",
+        "title": "本地 AI 做的配乐，可以直接放进商单吗？",
+        "claim": "把输出用途、代码许可和模型权重使用条款分开核对。",
+        "fact": "ACE Music V1 Flash 同时发了样例、代码与权重，每份材料有各自的使用说明。",
+        "angle": "给同一首歌贴三张标签：代码、权重、自己的参考音频；点开分别核查。",
+        "limit": "许可可能更新，涉及具体商单应确认当前版本和输入素材权利。",
+        "links": [
+          {
+            "label": "ACE Music 项目发布与样例",
+            "url": "https://acemusic.ai/acemusic-v1-flash/"
+          },
+          {
+            "label": "公开模型说明及许可",
+            "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          {
+            "label": "作者仓库与运行说明",
+            "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-robot-sim-competition",
+        "category": "硬科技与社会",
+        "evidence": "参赛方成绩与画面",
+        "title": "机器人比赛拿第一，采购经理为什么还要问那 44 次？",
+        "claim": "看失败模式能帮助决定买设备以后要配多少人工兜底。",
+        "fact": "FMC³ Robotics 披露标准真机决赛 156/200 次完成十类双臂任务。",
+        "angle": "出示同一张计分表，再画三个失败位置：没认出来、没抓住、没交过去。",
+        "limit": "这是建立追问的示意，公开总分没有逐次失败原因。",
+        "links": [
+          {
+            "label": "参赛方成绩与画面",
+            "url": "https://www.fmc3-robotics.ai/News/show?id=39"
+          },
+          {
+            "label": "RoboSynChallenge 赛事标准",
+            "url": "https://robosyn-bench.net/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-model-popular-vs-paid",
+        "category": "公司与组织",
+        "evidence": "OpenRouter 平台统计报告",
+        "title": "模型调用量榜第一，能说明它最赚钱吗？",
+        "claim": "用量、成交单价、金额和毛利由不同因素决定。",
+        "fact": "OpenRouter 年度报告按平台 token 计算开放权重份额，未提供全球单一模型的利润。",
+        "angle": "给两张不同单价与量级的样例订单，观众口算后再看排行榜。",
+        "limit": "用虚构价格演示算术；不能外推平台外份额或真实利润。",
+        "links": [
+          {
+            "label": "OpenRouter 平台统计报告",
+            "url": "https://openrouter.ai/state-of-ai/2026"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-handoff-maintenance-cost",
+        "category": "硬科技与社会",
+        "evidence": "UMA 创始人视频",
+        "title": "人形机器人断一根手指，谁来决定全线停多久？",
+        "claim": "要判断工厂价值，采购时应问现场维护、更换时间和验收权限。",
+        "fact": "UMA 的公开演示和后续行业报道描述了可更换手指的结构。",
+        "angle": "摆一只机械手示意图和秒表，分别演更换、重校、恢复三个步骤。",
+        "limit": "当前硬件是公开样机，现场平均修复时间没有完整对照。",
+        "links": [
+          {
+            "label": "UMA 创始人视频",
+            "url": "https://x.com/RemiCadene/status/2130597336459931746"
+          },
+          {
+            "label": "行业报道",
+            "url": "https://eliarobotics.com/news/uma-builds-its-own-tendon-driven-hand-for-industrial-humanoids-lifts-a/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-ai-search-before-answer",
+        "category": "职场与创作",
+        "evidence": "Dan Shapiro 原实验",
+        "title": "AI 还没搜资料，你怎么看出它已经猜了答案？",
+        "claim": "保留实际查询记录能发现问题里的假设何时变成筛选条件。",
+        "fact": "Dan Shapiro 展示特定问题的重复实验，显示模型有时把猜测带进检索措辞。",
+        "angle": "用中性问题录下搜索词，把带预设结论的词标红，再各搜一次正向与反向证据。",
+        "limit": "作者的测试口径只支持其样本；日志还需结合实际返回内容判断。",
+        "links": [
+          {
+            "label": "Dan Shapiro 原实验",
+            "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-legacy-ui-first-use",
+        "category": "学习与生活",
+        "evidence": "原作者网页试玩",
+        "title": "老手机按钮少，就一定更容易上手吗？",
+        "claim": "可见步骤和首次摸索时间比按钮数量更能说明交互顺不顺。",
+        "fact": "2007.mobile 可以操作早期 iPhone 界面，允许和今日手机做同任务对照。",
+        "angle": "随机找一个联系人，录屏并计时找入口，让没用过旧界面的人操作一次。",
+        "limit": "网页延迟和触感与真机不同，体验范围限定在本次任务。",
+        "links": [
+          {
+            "label": "原作者网页试玩",
+            "url": "https://2007.mobile/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-local-ai-music-wait",
+        "category": "职场与创作",
+        "evidence": "ACE Music 项目发布与样例",
+        "title": "做一条 30 秒视频，本地生成音乐时最费时间的是哪一步？",
+        "claim": "算本地效率时，首次加载、生成、挑选和导出都应计时。",
+        "fact": "ACE Music 公开了项目运行说明与样例，方便把模型运行与工作环节分别测量。",
+        "angle": "从写提示词录到把配乐拖进时间线，把四段拆开计时。",
+        "limit": "记录实际设备与设置；单曲结果不能代表所有机器或语言。",
+        "links": [
+          {
+            "label": "ACE Music 项目发布与样例",
+            "url": "https://acemusic.ai/acemusic-v1-flash/"
+          },
+          {
+            "label": "作者仓库与运行说明",
+            "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-cloud-county-vote",
+        "category": "硬科技与社会",
+        "evidence": "县政府许可记录",
+        "title": "一个数据中心过了地方投票，居民还能追问什么？",
+        "claim": "一次投票解决一类权利，水、电和道路影响仍有各自可查的证据。",
+        "fact": "Cochise 县公开特殊用途许可与会议记录，本地记者报道了程序。",
+        "angle": "拿一张地图在投票处打勾，再对照公共成本分别找三个主管方。",
+        "limit": "按当地项目程序讲，跨地区监管与信息公开方式不同。",
+        "links": [
+          {
+            "label": "县政府许可记录",
+            "url": "https://www.cochise.az.gov/1014/Data-Centers/"
+          },
+          {
+            "label": "KJZZ 当地报道",
+            "url": "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-new-model-paid-repeat",
+        "category": "公司与组织",
+        "evidence": "华尔街日报原采",
+        "title": "买了 AI 会员，你过四周还会用它做同一件事吗？",
+        "claim": "判断 AI 订阅的价值可以从每周反复的具体任务及出错成本出发。",
+        "fact": "《华尔街日报》报道内部产品收入目标差异，可作为讨论新品热度和持续使用的入口。",
+        "angle": "打开最近四周的任务记录，圈出重复出现的两种工作，展示一次实际交付。",
+        "limit": "公司实际留存尚无所引报道可证实；镜头是个人验收法。",
+        "links": [
+          {
+            "label": "华尔街日报原采",
+            "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+          },
+          {
+            "label": "彭博报道",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-coding-ritual-advent",
+        "category": "学习与生活",
+        "evidence": "Advent of Code 参与趋势分析",
+        "title": "编程活动人少了，学校还该保留手写调试吗？",
+        "claim": "练习的产出可以从过关数量切换成能解释错误、提出验证假设。",
+        "fact": "对 Advent of Code 的参与趋势分析提供了一个追问，文章标题的因果需要另证。",
+        "angle": "同一道小题先让 AI 答，再给两个错误输入，让学习者解释失败原因。",
+        "limit": "活动流量不能识别 AI 对学习动机的因果影响。",
+        "links": [
+          {
+            "label": "Advent of Code 参与趋势分析",
+            "url": "https://blog.peng.ly/advent-of-code-is-shrinking"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-app-sound-permissions",
+        "category": "学习与生活",
+        "evidence": "开发者权限更新说明",
+        "title": "一个 App 说要录屏才能调音量，它究竟需要碰什么？",
+        "claim": "把权限与要完成的动作逐项对应，再决定是否长期保留。",
+        "fact": "SoundSource 6.3 的开发者写了 macOS 警告和应用实际权限的变化。",
+        "angle": "第一镜打开一个系统权限列表，圈出版本、实际用到的能力和关闭后的影响。",
+        "limit": "版本、应用和权限类型都要记录，系统提醒不能直接证明应用行为。",
+        "links": [
+          {
+            "label": "开发者权限更新说明",
+            "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-local-app-side-by-side",
+        "category": "职场与创作",
+        "evidence": "原作者网页试玩",
+        "title": "用 AI 做网页样机，怎样分辨能点开和真的能用？",
+        "claim": "除主路径之外，可用失败、刷新和恢复三个动作验收网页。",
+        "fact": "2007.mobile 把有状态的手机交互放到浏览器里，能用来示范状态回放的测试方法。",
+        "angle": "当场走完一个应用动作，刷新，再操作一个无效输入，观察状态是否符合预期。",
+        "limit": "只验证选定路径，不能推断整个仿真完整度。",
+        "links": [
+          {
+            "label": "原作者网页试玩",
+            "url": "https://2007.mobile/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-judge-beta-for-client",
+        "category": "职场与创作",
+        "evidence": "作者项目与版本说明",
+        "title": "Beta 工具敢不敢拿来做交付？先拿哪个文件试？",
+        "claim": "先用一份可丢弃样本确认导入、输出和回退，再把它排进交付。",
+        "fact": "Ptolemy 的公开项目和版本说明提供了可练习的场景，兼容范围随版本变化。",
+        "angle": "用一份自己有权使用的旧文件或样例，录一次能否打开、导出和恢复。",
+        "limit": "只能总结这套版本和样本；使用的系统和程序资产应另查授权。",
+        "links": [
+          {
+            "label": "作者项目与版本说明",
+            "url": "https://github.com/dadanobel/ptolemy/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-agent-task-selection",
+        "category": "公司与组织",
+        "evidence": "Agent Arena 榜单",
+        "title": "公司选 AI 助手，谁该决定哪种任务先交给它？",
+        "claim": "由流程负责人提出真实测例，由交付者和审阅者共同定验收线。",
+        "fact": "Agent Arena 提供公开比较，团队还需要用自己的资料和预算决定适用任务。",
+        "angle": "给采购、使用者与验收者各一张卡，现场让他们给同一输出写不同的通过条件。",
+        "limit": "公开榜单的评测任务和版本要回看，团队试用数据只适用于自身流程。",
+        "links": [
+          {
+            "label": "Agent Arena 榜单",
+            "url": "https://arena.ai/leaderboard/agent"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-used-model-analytics-keys",
+        "category": "公司与组织",
+        "evidence": "OpenRouter 平台统计报告",
+        "title": "AI 调得多，是员工在用，还是代码在后台反复用？",
+        "claim": "把人工交互与自动调用分别记账才能判断增长来源。",
+        "fact": "OpenRouter 按使用模式报告平台流量，包含代理式与人类 API 密钥的分类。",
+        "angle": "画一份公司账单的两个栏，让观众标一条人工聊天和一条夜间批处理。",
+        "limit": "平台按自身规则分类，团队要另查重试与批处理造成的 token 用量。",
+        "links": [
+          {
+            "label": "OpenRouter 平台统计报告",
+            "url": "https://openrouter.ai/state-of-ai/2026"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-robot-comp-topline-sample",
+        "category": "硬科技与社会",
+        "evidence": "RoboSynChallenge 赛事标准",
+        "title": "机器人比赛的分数，怎样才算两台机器公平比较？",
+        "claim": "先对齐任务、装置、每项重试次数和计算口径。",
+        "fact": "RoboSynChallenge 使用标准真机平台，有共同任务和比赛两阶段。",
+        "angle": "拿两个夹爪的模拟得分，故意一个多试一次，再用同一分母重算。",
+        "limit": "样例是评测算术演示，实际赛事以官方规则为准。",
+        "links": [
+          {
+            "label": "RoboSynChallenge 赛事标准",
+            "url": "https://robosyn-bench.net/"
+          },
+          {
+            "label": "参赛方成绩与画面",
+            "url": "https://www.fmc3-robotics.ai/News/show?id=39"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-ai-composer-input-demo",
+        "category": "职场与创作",
+        "evidence": "ACE Music 项目发布与样例",
+        "title": "给 AI 一段节奏参考，它到底学到了拍子还是连旋律也跟过去？",
+        "claim": "检验参考素材的影响可以固定提示，只改换一条自己录的输入。",
+        "fact": "ACE Music 公开了不同生成模式与样例，适合先记录输入条件再回听。",
+        "angle": "拍两段同拍速不同音高的原创片段，分屏试听输出拍点与旋律变化。",
+        "limit": "仅讨论实录输出中的变化，不能据相似度单独判断训练来源。",
+        "links": [
+          {
+            "label": "ACE Music 项目发布与样例",
+            "url": "https://acemusic.ai/acemusic-v1-flash/"
+          },
+          {
+            "label": "公开模型说明及许可",
+            "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-external-model-review",
+        "category": "公司与组织",
+        "evidence": "两家公司共同声明",
+        "title": "公司自己发现 AI 风险，外面的人凭什么相信它评估过？",
+        "claim": "公开谁能复核、如何申请受控访问以及会公开哪些结论，能让信任落到责任主体。",
+        "fact": "OpenAI 与 Anthropic 共同说明过受限披露，另有研究人员公开讨论评估访问。",
+        "angle": "在白板写企业、独立评估者、监管三方，圈出谁能看到证据、谁能追问决定。",
+        "limit": "仅讨论责任与复核机制，具体研究和风险以公开原文为准。",
+        "links": [
+          {
+            "label": "两家公司共同声明",
+            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+          },
+          {
+            "label": "研究人员公开信",
+            "url": "https://cryptography-letter.ai/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-search-prompt-query-trace",
+        "category": "AI 实用技巧",
+        "evidence": "Dan Shapiro 原实验",
+        "title": "让 AI 查资料时，顺手把实际搜过的词留下来",
+        "claim": "要求交付包含每轮可见的检索词、原链和待核处。",
+        "fact": "Dan Shapiro 的实验说明查找阶段可以受到初始猜测影响。",
+        "angle": "把一条常做的事实查询交给支持网络搜索的工具，对照搜索活动和引用。",
+        "limit": "有些界面只显示部分活动。模型自己复述的查询不能充当工具日志。",
+        "links": [
+          {
+            "label": "Dan Shapiro 原实验",
+            "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+          }
+        ],
+        "tryIt": "给搜索工具补一句「列出界面可见的搜索词及每个词找到的首条可回查来源；缺失的搜索词标为不可见」。"
+      },
+      {
+        "id": "viewpoint-same-repo-agents-path",
+        "category": "AI 实用技巧",
+        "evidence": "Codex 项目规则指南",
+        "title": "同一个本地项目，不同目录能写不同的 AI 规则吗？",
+        "claim": "小范围的规则放在对应目录，然后从那个目录重新开一个会话验证。",
+        "fact": "Codex 的 AGENTS.md 公开指南说明了从项目根到当前目录的指令覆盖。",
+        "angle": "第一镜显示根目录和子目录两份文件，要求学生任务只读并复述当前适用规则。",
+        "limit": "规则作用随工具、工作目录和项目设置变化。示例先用任务要求短、可手工验收的项目。",
+        "links": [
+          {
+            "label": "Codex 项目规则指南",
+            "url": "https://developers.openai.com/codex/guides/agents-md/"
+          }
+        ],
+        "tryIt": "在两个目录各用一句不同的回答格式作为测试规则，再从子目录新开 Codex 会话，检查回复格式。"
+      },
+      {
+        "id": "viewpoint-git-diff-stage-review",
+        "category": "AI 实用技巧",
+        "evidence": "Git 官方 diff 手册",
+        "title": "AI 说已经改完，你怎么只看打算提交的部分？",
+        "claim": "在本地 Git 项目单独检查暂存区与未暂存区。",
+        "fact": "Git 官方手册列出 git diff 和 git diff --cached 的比较对象。",
+        "angle": "给同一测试文件做两次小改动，只暂存第一次，分别执行两条命令比输出。",
+        "limit": "新建未跟踪文件需要另查 git status。实操用可恢复的测试仓库。",
+        "links": [
+          {
+            "label": "Git 官方 diff 手册",
+            "url": "https://git-scm.com/docs/git-diff"
+          }
+        ],
+        "tryIt": "运行 git status，接着运行 git diff 和 git diff --cached，对照暂存前后。"
+      },
+      {
+        "id": "viewpoint-repeat-memory-verified",
+        "category": "AI 实用技巧",
+        "evidence": "ChatGPT 记忆官方 FAQ",
+        "title": "ChatGPT 说记得你的偏好，你能在哪里删掉那条？",
+        "claim": "先到管理记忆看条目，再在新聊天验证自己删除或更正的内容。",
+        "fact": "ChatGPT 的记忆 FAQ 区分已保存记忆与聊天历史，说明对应设置。",
+        "angle": "选一条无敏感内容的假偏好，找到条目、记录当前开关、删除后重开对话。",
+        "limit": "开关、账号类型、地区与产品变更会影响入口。聊天历史里的相关内容要单独处理。",
+        "links": [
+          {
+            "label": "ChatGPT 记忆官方 FAQ",
+            "url": "https://help.openai.com/en/articles/8590148-memory-faq"
+          }
+        ],
+        "tryIt": "在 ChatGPT 设置的个性化入口找管理记忆，搜索测试偏好，删掉后开新聊天复核。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "summary": "今天有 30 条观点和 5 条 AI 实用技巧，核到 3 条有单帖互动数据的 X 历史图文。小红书、微信公众号和微博候选还缺可复核的图文格式或单帖数据。",
     "items": [

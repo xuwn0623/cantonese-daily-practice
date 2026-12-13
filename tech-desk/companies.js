@@ -1,5 +1,88 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-13",
+    "summary": "今天三条公司题讨论 AI 推理分销谁赚钱、大模型发布后的付费留存，以及数据中心如何取得地方许可。",
+    "items": [
+      {
+        "id": "openrouter-distribution-open-weights-dec13",
+        "category": "经营与治理",
+        "eventDate": "2026-12-09",
+        "foundDate": "2026-12-13",
+        "title": "开源权重用得越多，中间商的生意为什么可能越大？",
+        "fact": "OpenRouter 年度报告披露，开放权重模型从占其平台用量的 31% 升至 78%，口径是平台内处理的 token。",
+        "angle": "画出开发者、路由平台、推理供应商三方。拿同一任务比调用条件，再问是谁在提供稳定服务、谁在定价。",
+        "limit": "数据来自 OpenRouter。比例受客户组合、路由和统计窗口影响，不能据此得出全球收入份额。",
+        "evidence": "OpenRouter 报告与统计口径",
+        "heat": "已回查出处，暂无可比较的两次公开互动采样。",
+        "links": [
+          {
+            "label": "OpenRouter 报告与统计口径",
+            "url": "https://openrouter.ai/state-of-ai/2026"
+          }
+        ],
+        "company": "OpenRouter",
+        "region": "海外",
+        "analysis": "模型选择变多后，分销平台可以靠价格对比、可用性和故障切换收费。模型发布者也可能通过托管、企业运维或分发渠道获得收入。",
+        "impact": "中国团队可以区分模型影响力、推理服务收入和分销议价权，采购方也能检查退出成本。",
+        "watch": "跟踪同一批模型的第三方托管价格、延迟和限流，对照单一供应商和路由平台的实际账单。"
+      },
+      {
+        "id": "cochise-colossus-permit-dec13",
+        "category": "经营与治理",
+        "eventDate": "2026-12-09",
+        "foundDate": "2026-12-13",
+        "title": "几十亿美元的 AI 项目，为什么要等一个县投票？",
+        "fact": "亚利桑那州 Cochise 县监督委员会以 7 比 2 批准 Colossus 3 的特殊用途许可。县官网列出了许可程序与项目记录。",
+        "angle": "从选址地图切到县议事记录，把地址、电力、水和道路各放进要回答的问题。",
+        "limit": "这次投票只解决一项地方许可。投资、就业和资源消耗的预估仍应分开核验。",
+        "evidence": "县政府许可与会议记录",
+        "heat": "已回查出处，暂无可比较的两次公开互动采样。",
+        "links": [
+          {
+            "label": "县政府许可与会议记录",
+            "url": "https://www.cochise.az.gov/1014/Data-Centers/"
+          },
+          {
+            "label": "KJZZ 当地记者报道",
+            "url": "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback"
+          }
+        ],
+        "company": "SpaceX / Colossus 3",
+        "region": "海外",
+        "analysis": "地方层面的土地使用权与基础设施负担是独立的决策。政府与企业都可以讲就业，邻里更直接感受到用水、交通和噪声。",
+        "impact": "居民要看到公共成本如何分摊，也要能读懂项目承诺由谁监督。",
+        "watch": "读后续建设许可、负荷与用水记录，以及对外承诺有没有进入具约束力的文件。"
+      },
+      {
+        "id": "openai-release-paid-retention-dec13",
+        "category": "经营与治理",
+        "eventDate": "2026-12-11",
+        "foundDate": "2026-12-13",
+        "title": "一家 AI 公司总在发新模型，为什么还要看四周后有多少人续费？",
+        "fact": "《华尔街日报》援引内部财务材料报道 OpenAI 部分产品收入低于内部目标，彭博汇总了该报道。",
+        "angle": "画一条从新品试用到第二次付费的漏斗，再标出每次调用和给团队培训的成本。",
+        "limit": "报道口径是内部目标与实际之间的比较。用户留存、客户结构和成本细分尚不能从报道直接推出。",
+        "evidence": "华尔街日报原采",
+        "heat": "已回查出处，暂无可比较的两次公开互动采样。",
+        "links": [
+          {
+            "label": "华尔街日报原采",
+            "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+          },
+          {
+            "label": "彭博对报道的整理",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+          }
+        ],
+        "company": "OpenAI",
+        "region": "海外",
+        "analysis": "发布会拉来首批试用。续费需要日常工作流出现重复需求，也可能被渠道折扣和迁移难度抬高。",
+        "impact": "团队给 AI 工具做预算时，可以问哪些具体任务会每周用、什么时点可以换产品。",
+        "watch": "后续查看官方披露、同批用户续费和推理费用变化，避免把一次新品活跃当作经营趋势。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "summary": "追 TikTok 和解款去哪、myQ 改了怎样的训练同意，以及模型公司的停训签字权。",
     "items": [

@@ -1,5 +1,134 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-13",
+    "summary": "一边看 AI 数学证明究竟核到了哪一步，一边实测本地音乐模型和能在网页里操作的旧 iPhone。硬科技看双臂任务进了多少次、机器人怎么修一根手指。",
+    "items": [
+      {
+        "id": "openai-formal-math-dec12",
+        "category": "前沿观察",
+        "eventDate": "2026-12-12",
+        "foundDate": "2026-12-13",
+        "title": "AI 说解了黎曼猜想，电脑打勾是在确认哪一句？",
+        "fact": "OpenAI 更新数学项目，发布包括扩展黎曼猜想在内的论文和 Lean 源码。Drew Sutherland 团队回放了多套检查器，公开了验证结果与定理陈述核对的边界。",
+        "angle": "先放验证状态表，圈出通过的程序检查。把正式论证中的一句结论放在旁边，问代码实际表达的是同一句话吗？",
+        "limit": "检查器验证给定形式化命题与证明。命题是否准确对应原问题、学界是否接受，还需继续核对。扩展黎曼猜想与千禧年大奖问题的具体表述也要区分。",
+        "evidence": "OpenAI 数学项目发布记录",
+        "heat": "已回查出处，暂无可比较的两次公开互动采样。",
+        "links": [
+          {
+            "label": "OpenAI 数学项目发布记录",
+            "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026"
+          },
+          {
+            "label": "MIT 页面独立复核",
+            "url": "https://math.mit.edu/~drew/erh/"
+          }
+        ]
+      },
+      {
+        "id": "ace-v1-flash-dec11",
+        "category": "产品更新",
+        "eventDate": "2026-12-11",
+        "foundDate": "2026-12-13",
+        "title": "8 GB 显卡能本地做一首歌？先计时，再听人声",
+        "fact": "ACE Music V1 Flash 发布模型、样例和代码，项目方列出显存与可生成时长的配置。",
+        "angle": "用同一句中文提示录屏计时，试听人声、段落过渡和尾部；同时显示硬件、设置与加载耗时。",
+        "limit": "8 GB 是项目给出的配置条件。生成时长、速度因参数和设备变化，商用前核对对应权重许可证。",
+        "evidence": "产品方公开样片",
+        "heat": "已回查出处，暂无可比较的两次公开互动采样。",
+        "links": [
+          {
+            "label": "产品方公开样片",
+            "url": "https://acemusic.ai/acemusic-v1-flash/"
+          },
+          {
+            "label": "权重、说明与许可证",
+            "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+          },
+          {
+            "label": "作者运行代码",
+            "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+          }
+        ]
+      },
+      {
+        "id": "iphone-2007-browser-dec12",
+        "category": "创意演示",
+        "eventDate": "2026-12-12",
+        "foundDate": "2026-12-13",
+        "title": "2007 年的 iPhone 能在网页里滑开，哪一步交互至今没变？",
+        "fact": "2007.mobile 把原版 iPhone OS 1.0 做成可在浏览器操作的仿真实例。",
+        "angle": "第一镜直接录滑动解锁。再把同一个任务在旧网页和手头手机上各做一遍，对照需要点几次。",
+        "limit": "网页仿真适合展示功能路径。触感、性能和当年的网络环境需要别的材料验证。",
+        "evidence": "原作者可操作页面",
+        "heat": "已回查出处，暂无可比较的两次公开互动采样。",
+        "links": [
+          {
+            "label": "原作者可操作页面",
+            "url": "https://2007.mobile/"
+          }
+        ]
+      },
+      {
+        "id": "fmc3-bimanual-neurips-dec11",
+        "category": "硬科技",
+        "eventDate": "2026-12-11",
+        "foundDate": "2026-12-13",
+        "title": "十项双臂任务拿了第一，真实机器人还有 44 次没做成",
+        "fact": "FMC³ Robotics 报告 RoboSynChallenge 仿真阶段 808/1000 次成功，标准真机决赛 156/200 次成功，覆盖十项双臂操作。",
+        "angle": "第一镜拿一个杯子左右手交接，再放参赛方画面与两张计分表，讲哪些细节决定能不能交接成功。",
+        "limit": "仿真和实机的样本与场地不同。比赛成绩可用于讨论评测设计，工业产线的节拍与可靠性还要现场验证。",
+        "evidence": "参赛方公布结果与画面",
+        "heat": "已回查出处，暂无可比较的两次公开互动采样。",
+        "links": [
+          {
+            "label": "参赛方公布结果与画面",
+            "url": "https://www.fmc3-robotics.ai/News/show?id=39"
+          },
+          {
+            "label": "赛事方任务与标准",
+            "url": "https://robosyn-bench.net/"
+          }
+        ],
+        "topic": "机器人",
+        "stage": "赛事标准平台实机验证",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://www.fmc3-robotics.ai/uploads/20261211/c66321403a33335f7b41bd92b2c83b9d.png",
+            "source": "https://www.fmc3-robotics.ai/News/show?id=39",
+            "label": "FMC³ Robotics 公布的赛事画面",
+            "alt": "FMC³ Robotics 公告中的比赛相关画面"
+          }
+        ]
+      },
+      {
+        "id": "uma-modular-fingers-dec11",
+        "category": "硬科技",
+        "eventDate": "2026-12-11",
+        "foundDate": "2026-12-13",
+        "title": "机器人断了一根手指，工厂要拆掉多大一块？",
+        "fact": "UMA 创始人公开了手套遥操作和抓举演示。后续报道介绍了把部分驱动集中到掌部和前臂、单根手指可更换的设计。",
+        "angle": "开头演示一块替换零件，把手指、手掌、前臂框出来。追问换零件需要几个动作，恢复后怎么验收。",
+        "limit": "演示负载只对应当次条件。更换工时、寿命和保有费用需要上机数据。",
+        "evidence": "创始人原帖与抓举演示",
+        "heat": "已回查出处，暂无可比较的两次公开互动采样。",
+        "links": [
+          {
+            "label": "创始人原帖与抓举演示",
+            "url": "https://x.com/RemiCadene/status/2130597336459931746"
+          },
+          {
+            "label": "设计细节的行业报道",
+            "url": "https://eliarobotics.com/news/uma-builds-its-own-tendon-driven-hand-for-industrial-humanoids-lifts-a/"
+          }
+        ],
+        "topic": "机器人",
+        "stage": "样机公开演示"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "summary": "试一段原生音视频理解、给截图查来源，追宇树技能、川崎养老试点和 AMD 仓库模拟。",
     "items": [
