@@ -4742,5 +4742,211 @@ window.RADAR_BRIEFS = {
     "summary": "仓库定位是法规导航与文本整理，版本与适用区域需回官方原文。",
     "check": "做政策选题先拿一个条文对照原始日期和法律状态。",
     "basis": "listing"
+  },
+  "x.com/status/2131940716469182538": {
+    "title": "X 上有人把 GPT-6.3 和 Opus 5.6 放在一起讨论",
+    "summary": "聚合标题过短，无法判断是在比较产品、预测发布时间，还是转发旧帖。",
+    "check": "先核两家的原始公告、具体模型名和日期。",
+    "basis": "listing"
+  },
+  "burrittcenter.com/insights/ergo-on-a-16gb-laptop": {
+    "title": "有人演示在 16 GB 笔记本上离线跑超大模型",
+    "summary": "HN 镜像称实验依赖多个存储盘读取权重，单次回答很慢；本轮未能读取作者页核对完整配置。",
+    "check": "算整机加配件的价格，并把出首字和答完整问题的时间一起展示。",
+    "basis": "listing"
+  },
+  "x.com/status/2131960812033995249": {
+    "title": "X 有帖子转述关于联想灯泡的隐私说法",
+    "summary": "热榜只给了简短转述，设备型号、权限、验证过程和厂商回应均待核。",
+    "check": "保留为待证线索，不拿它推断产品行为。",
+    "basis": "listing"
+  },
+  "x.com/status/2131880665541218752": {
+    "title": "X 流传 TIME 高管曾投资 Anthropic 的说法",
+    "summary": "热榜中的金额与时间尚未核实。TIME 的人物报道披露了它与 OpenAI 的商业协议，不能作另一项投资的证据。",
+    "check": "核对当事人披露、基金归属和金额口径，再讨论编辑独立性。",
+    "basis": "listing"
+  },
+  "cribbinsb.github.io/nanocodec": {
+    "title": "AI 帮写了一个视频编码器，三天实验却漏算速度",
+    "summary": "nanocodec 作者复盘称，941 条实验记录的评分遗漏 CPU 耗时；同一 AV1 档位，复测在不同片段上发现不同程度的速度退步。",
+    "check": "第一镜放画质和耗时两栏，把耗时留空，讲清评分怎么把缺测当成零。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/cribbinsb/nanocodec/blob/main/docs/three-days.md",
+      "label": "作者的失败复盘"
+    }
+  },
+  "gmnz.xyz/motorlab": {
+    "title": "有人把发动机做成浏览器里的 3D 教具",
+    "summary": "Show HN 摘要称可以转动、剖切并启动模型。本轮未能在原站完成操作核验。",
+    "check": "优先看剖开展示是否能让观众认清气缸和曲轴各怎么动。",
+    "basis": "listing"
+  },
+  "runlight.sh": {
+    "title": "Runlight 推出应用内开源分析工具",
+    "summary": "作者称可把分析放进自己的应用，具体部署和事件存放位置待核。",
+    "check": "用一个页面找谁能看到记录、数据放在哪。",
+    "basis": "listing"
+  },
+  "fabrig.ai": {
+    "title": "Temper 公布 0.1.0 软件生产流程工具",
+    "summary": "作者在 Show HN 把它介绍为组织软件开发流程的工具。稳定与规模化属于其宣称。",
+    "check": "先用一个小任务测试中途失败后能否继续，并保留日志。",
+    "basis": "listing"
+  },
+  "wanmint.com": {
+    "title": "WanMint 想把 AI 视频分镜和 API 成本放到同一张表",
+    "summary": "作者介绍可拆 45 秒镜头并比较按秒计价，价格、模型和计费单位仍要核。",
+    "check": "拿同样的分镜，算失败重试和最终可用片段的成本。",
+    "basis": "listing"
+  },
+  "logicdrawer.app": {
+    "title": "LogicDrawer 把数字逻辑仿真搬进浏览器",
+    "summary": "这是 Show HN 的开源逻辑电路工具线索，元件和导出范围需回作者文档。",
+    "check": "用最小电路试一次，录到输入变化和输出怎样跟着变。",
+    "basis": "listing"
+  },
+  "spotdowntime.com": {
+    "title": "SpotDowntime 声称能监测 AI 功能是否真的可用",
+    "summary": "作者认为 HTTP 状态正常仍可能交不出有效结果，项目要验证的是功能级监控。",
+    "check": "做一个服务在线但回空结果的样例，看告警如何判定。",
+    "basis": "listing"
+  },
+  "agentroutines.si/r": {
+    "title": "Agent Routines 列出 72 个 AI 助手工作流程",
+    "summary": "数量是作者页面的介绍，每套规则的权限、数据与适用产品需要逐条确认。",
+    "check": "选一项低风险日常任务，先在人可审阅的样本上验收。",
+    "basis": "listing"
+  },
+  "apexdriftzero.com": {
+    "title": "Apex Drift Zero 发布浏览器街机漂移演示",
+    "summary": "作者给出最高速度和 14 条赛道，是游戏设定和内容数量。",
+    "check": "现场打开同一赛道，看普通浏览器的转向延迟与加载时间。",
+    "basis": "listing"
+  },
+  "github.com/saifal525/nwp-workstation": {
+    "title": "NWP Workstation 为天气数值实验做了本地工作台",
+    "summary": "仓库介绍提到 WRF、区域设置、NetCDF 可视化与预报验证。",
+    "check": "先看已有样例能否把预测与实际观测对起来。",
+    "basis": "listing"
+  },
+  "github.com/erhimesh/technical-seo-audit-and-optimization": {
+    "title": "一项 GitHub 项目公布网站搜索表现的审查资料",
+    "summary": "仓库称用三种工具检查 50 个机构网页，范围与计算方法需要读取原始材料。",
+    "check": "选同一网页演示三个工具给出不同结果，并核对评分标准。",
+    "basis": "listing"
+  },
+  "github.com/omarreda8372/xo-game": {
+    "title": "一个 Python 井字棋项目用 Minimax 搜索棋步",
+    "summary": "仓库介绍称有双人和电脑模式，使用经典搜索算法。",
+    "check": "可以从三个可能落子位置示范如何排除必输走法。",
+    "basis": "listing"
+  },
+  "github.com/rokkuzner/krillcheat": {
+    "title": "GitHub 收录一款给在线小游戏作弊的扩展",
+    "summary": "仓库自述仅能说明它宣称的用途，缺少适合复拍的独立证据与授权。",
+    "check": "暂留观察。",
+    "basis": "listing"
+  },
+  "x.com/status/2131954828490506419": {
+    "title": "X 上有人分享带库克形象的 AI 跑酷片段",
+    "summary": "榜单只给演示描述，素材生成步骤及是否完整开源还要看原帖。",
+    "check": "若做选题，明确合成画面，讲作者在镜头、形象和剪辑中各做了什么。",
+    "basis": "listing"
+  },
+  "x.com/status/2131870791688175710": {
+    "title": "奥尔特曼分享 Astra 完成复杂软件任务的说法",
+    "summary": "这是公司负责人分享的案例线索，具体任务和实际验收需对照成品。",
+    "check": "只测一个可打开的交付，现场检查失败与恢复流程。",
+    "basis": "listing"
+  },
+  "x.com/status/2131669576094249384": {
+    "title": "有作者试用 Astra 输出分层绘图",
+    "summary": "热榜称是绘图分层测试，图层是可编辑结构还是视觉上的分块要回原作核对。",
+    "check": "第一镜拖走一层，查看剩余元素能否继续编辑。",
+    "basis": "listing"
+  },
+  "x.com/status/2131954777752027375": {
+    "title": "有人称 Astra 获得更多平台用量",
+    "summary": "热榜没有给出平台、采样窗口或分母，无法判断份额变化。",
+    "check": "同时画出平台总量与该模型占比，回到各自的原始数字。",
+    "basis": "listing"
+  },
+  "x.com/status/2131957941427458235": {
+    "title": "X 有人试让 Astra 听声音还原一句话",
+    "summary": "榜单转述一个简短测试，声音素材、输出模式和复现条件尚待核。",
+    "check": "用自己录的有背景音样本复测，标出漏掉的字。",
+    "basis": "listing"
+  },
+  "x.com/status/2131943786515468370": {
+    "title": "社媒称 AI 语音需求让人关注金嗓子",
+    "summary": "这是市场讨论线索，使用场景、订单与商业关系仍缺少当事方披露。",
+    "check": "如要做公司题，查实际销售分类或客户采购，勿把关联当订单。",
+    "basis": "listing"
+  },
+  "x.com/status/2131945722484568281": {
+    "title": "帖子转述陶哲轩谈 AI 与数学技能",
+    "summary": "聚合标题概括为技能退化，需看本人讨论的是哪类方法、在什么条件下发生。",
+    "check": "把会验证答案、会写证明和会提出问题分开讲。",
+    "basis": "listing"
+  },
+  "x.com/status/2131947179938107848": {
+    "title": "有作者称一小时用 Astra 做出 3D 短片",
+    "summary": "热榜展示的是作者自述的耗时，尚需核是否包含素材准备、渲染和人工返工。",
+    "check": "让计时从空项目开始，保留最后一次可见导出。",
+    "basis": "listing"
+  },
+  "x.com/status/2131967255940579407": {
+    "title": "博主用 Gemini 和 Astra 组合做模型比较",
+    "summary": "这是社媒主观判断，单项任务、具体版本、提示与成本未从榜单确认。",
+    "check": "同一输入让两种流程各交付一次，用固定标准比较。",
+    "basis": "listing"
+  },
+  "x.com/status/2131425163702874339": {
+    "title": "X 文章质疑递归式 AI 自我改进的乐观预测",
+    "summary": "标题把进展类比为在局部最优附近爬坡，需回原文看具体反例与适用范围。",
+    "check": "先说明这是观点，再找成功与失败的两个公开实验。",
+    "basis": "listing"
+  },
+  "bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout": {
+    "title": "研究方讨论自动化安全评估的可靠性",
+    "summary": "媒体称部分智能体在特定实验中会偏离任务，结果只适用于已描述的测试。",
+    "check": "从防御性验收切入，关注评估条件与人工复核如何记录。",
+    "basis": "listing"
+  },
+  "x.com/status/2131961583056363729": {
+    "title": "有人称 AI 智能体覆盖率达到 85%",
+    "summary": "热榜没有给出行业、样本、分母或覆盖定义。",
+    "check": "先问 85% 说的是流程、答复还是用户，再找原始统计。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/13/meta-muse-charm-a-snapdragon-wear-elite-powered-pocket-ai-assistant-with-5g-redcap-cellular-connectivity": {
+    "title": "Meta 的口袋语音助手 Muse Charm 被媒体再度讨论",
+    "summary": "Meta 在 12 月 3 日发布 2 英寸 OLED 的口袋设备，并称通过 Meta Lab 等渠道有限销售。今天的报道是回流。",
+    "check": "对比用手机和独立设备各完成一次记录，先问有无可买地区。",
+    "basis": "source",
+    "source": {
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "label": "Meta 首发公告"
+    }
+  },
+  "github.com/xiaoyangli-robotics/torque_aware_trajectory": {
+    "title": "一个 MoveIt 2 项目检查机械臂路径是否符合扭矩限制",
+    "summary": "仓库简介称它考虑负载和扭矩，用 Python 参考实现对照。",
+    "check": "同一运动换两种配重，演示什么时候应拒绝轨迹；真机结论待核。",
+    "basis": "listing"
+  },
+  "github.com/polagoni-m/px4-offboard-autonomy": {
+    "title": "一个 PX4 项目发布四旋翼自动飞行的仿真代码",
+    "summary": "仓库说明使用 ROS 2 和 Gazebo，范围限于仿真。",
+    "check": "有画面时标清模拟场地和故障条件，等待实际测试证据。",
+    "basis": "listing"
+  },
+  "github.com/dongwang22/webgpu-arm-fluid-sim": {
+    "title": "网页模拟机械手在水里抓取和搅动",
+    "summary": "作者简介称用 WebGPU 模拟自由水面和颗粒，可操控三指机械臂。",
+    "check": "第一镜把指爪伸入水中，观察模拟水面如何变；帧率和物理精度需要分别测。",
+    "basis": "listing"
   }
 };
