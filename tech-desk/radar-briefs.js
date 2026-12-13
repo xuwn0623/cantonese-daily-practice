@@ -4948,5 +4948,233 @@ window.RADAR_BRIEFS = {
     "summary": "作者简介称用 WebGPU 模拟自由水面和颗粒，可操控三指机械臂。",
     "check": "第一镜把指爪伸入水中，观察模拟水面如何变；帧率和物理精度需要分别测。",
     "basis": "listing"
+  },
+  "x.com/status/2131922735555379638": {
+    "title": "OpenClaw 帖子引发开源话题",
+    "summary": "聚合页没说明具体仓库、版本或开放范围。",
+    "check": "回原帖及对应发布记录，确认是否确有软件新版本。",
+    "basis": "listing"
+  },
+  "arxiv.org/abs/2511.16710": {
+    "title": "一篇论文讨论借引力传递信息的理论问题",
+    "summary": "链接指向 arXiv 上的理论论文，论坛回流时间和论文首发日期应分开。",
+    "check": "先核假设和作者是否给出实验，再判断有没有工程转化。",
+    "basis": "listing"
+  },
+  "x.com/status/2131865781931753511": {
+    "title": "X 流传中国有约四万张 Blackwell 芯片的估算",
+    "summary": "热榜只有数字和对象，统计口径、时间、类型与原始出处未核。",
+    "check": "至少找到可说明采购或使用范围的两个独立来源再做数量判断。",
+    "basis": "listing"
+  },
+  "x.com/status/2131783153215766591": {
+    "title": "X 有人提出一种游戏开发提示方法",
+    "summary": "聚合标题称作者分享游戏优化思路，具体做法和效果仍需回原帖。",
+    "check": "选一个性能问题，把前后帧率与测试设备放在同一段视频。",
+    "basis": "listing"
+  },
+  "x.com/status/2132036624804635031": {
+    "title": "X 有关 TermiX 项目资料外泄的说法",
+    "summary": "聚合页未提供项目方确认或可公开披露的范围。",
+    "check": "等待团队公告，避免把流传材料当产品事实。",
+    "basis": "listing"
+  },
+  "x.com/status/2132036105109467164": {
+    "title": "X 有帖子讨论美国 AI 立法提案",
+    "summary": "榜单使用了缩写，尚未核对应法案、州或联邦层级和程序进度。",
+    "check": "先找法案号，再说明谁将承担义务。",
+    "basis": "listing"
+  },
+  "canvasbrowser.io": {
+    "title": "Canvas Browser 想把网页标签放到可视化画布",
+    "summary": "Show HN 作者把多标签的组织做成空间布局，系统支持和实际性能仍需测。",
+    "check": "开同样十个研究页，比较从一个任务切回另一个任务要点几下。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/vector-lab-147": {
+    "title": "Vector Lab 147 开发者展示在制项目",
+    "summary": "仓库只有开发中的简短说明，当前用途和成熟度没有交代。",
+    "check": "先看有无项目文档、样片或可以跑的版本。",
+    "basis": "listing"
+  },
+  "tulo.in/tools/file-drop": {
+    "title": "File Drop 把文件传输放到两台浏览器之间",
+    "summary": "作者称支持点对点加密，连接方式、对端校验及转发条件需读说明。",
+    "check": "用无敏感信息的样本验证连接和传输，记录哪些配置开启。",
+    "basis": "listing"
+  },
+  "github.com/parhamcmd/parhamcmd": {
+    "title": "ParhamCMD 更新 GitHub 个人项目入口",
+    "summary": "当前候选指向开发者主页，没指向某个确定的发布。",
+    "check": "按作者正式版本或演示筛具体题材。",
+    "basis": "listing"
+  },
+  "thepromptbuilder.ai/try": {
+    "title": "有人整理 AI 厂商的提示文档，按模型做成规则",
+    "summary": "Show HN 作者称读过 142 页资料，工具按模型区分写法；页数和覆盖由作者自报。",
+    "check": "同一任务做两版提示，对照各模型的输出，再查规则版本。",
+    "basis": "listing"
+  },
+  "github.com/arsentev-ai/finbert-alternative-financial-sentiment": {
+    "title": "小模型尝试识别金融文本的情绪倾向",
+    "summary": "作者将它定位为情绪分类器，许可证及适用文本可查仓库。",
+    "check": "放一篇语气乐观但业务下滑的公告，区分文本语气和经营结果。",
+    "basis": "listing"
+  },
+  "github.com/umeshchess/quidgy": {
+    "title": "Quidgy 尝试在 Android 本地做快捷操作和小组件",
+    "summary": "GitHub 简介称它是离线快捷操作和组件编译工具。",
+    "check": "选一项关网也能验收的操作，回查系统版本和本机能力。",
+    "basis": "listing"
+  },
+  "github.com/ai-council-io/ai-council": {
+    "title": "AI Council 给编程助手建立代码关系图和文件索引",
+    "summary": "作者称能把知识与源码文件位置绑定，要求与适用仓库大小需核。",
+    "check": "拿一次跨文件改动比能否回到准确行号。",
+    "basis": "listing"
+  },
+  "github.com/krishchobe/ai-powered-customer-support-rag-automation-system": {
+    "title": "GitHub 有人用检索增强生成做客服自动化",
+    "summary": "作者列出 n8n、Gemini 和 Pinecone，主要演示从多文档检索并生成回复。",
+    "check": "混入一条旧版客服政策，测能否指出出处并发现冲突。",
+    "basis": "listing"
+  },
+  "aioceanblue.com/agentproof/linked-system": {
+    "title": "有项目要求 AI 从已完成且能验收的工作积累经验",
+    "summary": "作者在 Show HN 介绍其流程，当前可验证到哪一步需看原文。",
+    "check": "给它一次成功和一次失败记录，看是否会带错误经验进新任务。",
+    "basis": "listing"
+  },
+  "haikou.leiping.dev": {
+    "title": "有人把海口湾按真实尺度做成浏览器里的 3D 场景",
+    "summary": "Show HN 标题称使用 Blender、Three.js 和 WebGL2，比例精度与资产出处仍要回作者说明。",
+    "check": "第一镜从海边转向城市，用公开地标或地图验证一个比例。",
+    "basis": "listing"
+  },
+  "github.com/abhijeeth12/igotchu": {
+    "title": "Igotchu 推出 AI 写应用后的上线前检查工具",
+    "summary": "作者将其定位为检查授权、支付和数据层配置问题的防御性工具。",
+    "check": "用自己的测试项目确认检查范围和告警能否被复核。",
+    "basis": "listing"
+  },
+  "x.com/status/2132071200641761377": {
+    "title": "X 有作者称 AI 能独立完成 3D 动画制作",
+    "summary": "热榜没有交代镜头素材、人工接手与实际导出耗时。",
+    "check": "锁定一个镜头，记录开始输入、返工和最终交付。",
+    "basis": "listing"
+  },
+  "x.com/status/2132046518094090348": {
+    "title": "X 有帖子讨论算力与 AI 产业的关系",
+    "summary": "目前只读到观点片段，完整语境及比较对象待查。",
+    "check": "要写成观点，找一个有公开成本证据的业务环节。",
+    "basis": "listing"
+  },
+  "x.com/status/2132060590319300894": {
+    "title": "有人分享用 GPT-6.3 生成 3D 内容的线索",
+    "summary": "榜单没有区分网格、场景代码、成片和渲染预览。",
+    "check": "回原作核素材与输出能否编辑。",
+    "basis": "listing"
+  },
+  "x.com/status/2132044086479876463": {
+    "title": "X 有作者提醒把 Gemini 订阅接到第三方 API 有风险",
+    "summary": "热榜是个人风险判断，适用条款、行为类型和账户影响还待核。",
+    "check": "回官方订阅和 API 说明，只讲公开可核的边界。",
+    "basis": "listing"
+  },
+  "x.com/status/2132060240522998049": {
+    "title": "有人在 X 转述 OpenAI Pro 名额赠送",
+    "summary": "热榜没给官方活动、适用账户或截止时间。",
+    "check": "先确认发布人和资格条件，避免传播过期入口。",
+    "basis": "listing"
+  },
+  "x.com/status/2132055342272135486": {
+    "title": "有用户称 Codex 的 GPT-6.3 额度出现变化",
+    "summary": "社媒说法无法确认是某档位、账户重置还是普遍变更。",
+    "check": "对比官方额度说明和不同档位的实际提示。",
+    "basis": "listing"
+  },
+  "x.com/status/2132039666887225493": {
+    "title": "X 出现一条关于 Claude Opus 的简短转引",
+    "summary": "榜单标题不够完整，无法判断是新模型、旧对比还是传闻。",
+    "check": "只以官方公告的模型名与发布日期为准。",
+    "basis": "listing"
+  },
+  "x.com/status/2132035928424415464": {
+    "title": "Eta 展示新的任务页面",
+    "summary": "热榜称有界面样片，产品入口、发布日期和用户范围尚待查。",
+    "check": "回原片走一个任务，判断具体少了哪一步。",
+    "basis": "listing"
+  },
+  "github.com/malighi1994110-netizen/interplanetary2": {
+    "title": "有仓库展示跨行星多人文明游戏概念",
+    "summary": "简介称它由玩家驱动经济并保留世界状态，目前属于早期概念。",
+    "check": "看是否有两人可玩的实例和状态记录。",
+    "basis": "listing"
+  },
+  "github.com/dmoliveira/scikit-learn-in-rust": {
+    "title": "开发者尝试用 Rust 实现常见机器学习工具",
+    "summary": "仓库列出流式回归、并行计算、Python 绑定及实验基准。",
+    "check": "用同一数据集比较峰值内存、完成时间和预测结果。",
+    "basis": "listing"
+  },
+  "x.com/status/2131877756837536203": {
+    "title": "社媒转述 OpenAI 模型与机器人控制的演示",
+    "summary": "榜单未给出可确认的模型名、机器人平台和演示条件。",
+    "check": "先查原片，分清语言指令、控制器和人工操作。",
+    "basis": "listing"
+  },
+  "github.com/parhamcmd/emberx": {
+    "title": "EmberX 演示用教学机器人做火源识别",
+    "summary": "作者简介称用红外循迹和光敏检测，属于教学项目。",
+    "check": "镜头用无火样本演示检测和停止，不凭演示推断消防性能。",
+    "basis": "listing"
+  },
+  "github.com/bhqanhuit/unsplat": {
+    "title": "Unsplat 试着把 3D 扫描拆成可编辑场景",
+    "summary": "作者称可将高斯泼溅采集改造成 Blender 场景，并研究物体物理参数。",
+    "check": "第一镜拖开一个物件，看是否能单独编辑和参与模拟。",
+    "basis": "listing"
+  },
+  "github.com/lucas-sjeong/rl-world-model-care-robot": {
+    "title": "Mobi 以照护为场景探索机器人世界模型",
+    "summary": "开源项目简介展示控制与训练栈，未见经独立核验的人机照护结果。",
+    "check": "优先问目前是模拟、实验室验证还是实际场地试点。",
+    "basis": "listing"
+  },
+  "github.com/imdsafi09/fleet-radio": {
+    "title": "Fleet Radio 用仿无线链路测试多机器人地图",
+    "summary": "仓库简介称能模拟墙体、有限带宽和丢包，面向 ROS 2 测试。",
+    "check": "对同一室内路线比较不同通信条件下地图能否合上。",
+    "basis": "listing"
+  },
+  "github.com/imdsafi09/bag2fleet": {
+    "title": "Bag2Fleet 用一台机器人的记录构造多机器人测试",
+    "summary": "作者称输入是 ROS 2 日志，产出用于多机器人建图实验。",
+    "check": "画出哪些轨迹是原始实测、哪些是构造样本。",
+    "basis": "listing"
+  },
+  "github.com/gatamt/lapwalker": {
+    "title": "Lapwalker 想在 Mac 上训练步行机器人",
+    "summary": "仓库简介称包含 Metal 物理计算、强化学习和实时三维界面。",
+    "check": "试同一小例子记录速度和机器型号，标清是仿真数据。",
+    "basis": "listing"
+  },
+  "github.com/sankethajare44/ros2-ur5e-pick-and-place": {
+    "title": "一个 ROS 2 项目演示机械臂取放",
+    "summary": "仓库列出 UR5e 仿真、MoveIt 2 和夹爪控制模块。",
+    "check": "验证拾取到放下的完整链路，分开说明仿真与真机。",
+    "basis": "listing"
+  },
+  "github.com/abdul-moeed-asad/arduino-line-follower-robot": {
+    "title": "Arduino 小车演示几个复杂路段的循迹",
+    "summary": "作者自述有硬件测试，仓库列出了传感器和急转弯等案例。",
+    "check": "用同样标线做一次短程复测，记录丢线和恢复。",
+    "basis": "listing"
+  },
+  "github.com/xingxiaoyang-888/robochord-hub": {
+    "title": "RoboChord 分享具身智能的可复现实验流程",
+    "summary": "仓库简介称可对比控制回路并复用仿真实验。",
+    "check": "要拍就挑一个具体控制任务，记录版本和同场景对比。",
+    "basis": "listing"
   }
 };
