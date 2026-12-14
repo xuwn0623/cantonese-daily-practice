@@ -5502,5 +5502,374 @@ window.RADAR_BRIEFS = {
     "summary": "聚合标题表意有限，缺少地理和职业范围。",
     "check": "结合公开职位变化及雇主解释，再判断冲击。",
     "basis": "listing"
+  },
+  "x.com/status/2132410901752144128": {
+    "title": "社媒称用 AI 解读采访中的无声片段",
+    "summary": "原帖转述尚无当事人或节目方确认，读唇结果有误认风险。",
+    "check": "可用自愿录制的公开样片测试错误率。",
+    "basis": "listing"
+  },
+  "x.com/status/2132327486491156502": {
+    "title": "有人把真人翻滚转换成游戏动作",
+    "summary": "聚合榜只给了二次转述，原演示和需要的人工处理待查。",
+    "check": "用同一段动作对照原片、骨骼轨迹和最终回放。",
+    "basis": "listing"
+  },
+  "x.com/status/2132123317746499813": {
+    "title": "研究者称将公布 JEPA 相关做法",
+    "summary": "当前是作者预告，项目代码、评测与其他方法的差别尚需核。",
+    "check": "等仓库和任务基线齐了再决定能否复现。",
+    "basis": "listing"
+  },
+  "x.com/status/2132360079894528453": {
+    "title": "马斯克发帖谈技术奇点",
+    "summary": "这是公开观点，短帖没有给出可测的定义和证据。",
+    "check": "若展开，先明确哪项变化能支持他的判断。",
+    "basis": "listing"
+  },
+  "x.com/status/2132171529647526190": {
+    "title": "有人展示在 UEFI 环境运行 Qwen3.5-9B",
+    "summary": "聚合标题指向低层运行实验；模型文件、平台和实际速度还要回作者。",
+    "check": "用开机到首字的时间与正常系统作同设备对照。",
+    "basis": "listing"
+  },
+  "kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content": {
+    "title": "青少年对 AI 内容的兴趣又被讨论",
+    "summary": "链接是 5 月报道，需按原调查的样本和时间理解。",
+    "check": "先分清孩子认不认得 AI 和愿不愿意继续看。",
+    "basis": "listing"
+  },
+  "vurt.org/articles/leaving-canonical": {
+    "title": "一位开发者离开 Canonical 后准备支持纳米比亚开源",
+    "summary": "作者自述离职与下一步计划。项目资金、合作与进度要看此后的公开行动。",
+    "check": "从开源工作如何由当地人持续维护切入。",
+    "basis": "listing"
+  },
+  "tadhglewis.dev/github-sponsors-not-paid": {
+    "title": "开源开发者公开 GitHub Sponsors 到账延迟经历",
+    "summary": "这是个人披露，受影响范围和平台解释仍要核。",
+    "check": "把捐款发出、平台结算、开发者到账三个时间点分开。",
+    "basis": "listing"
+  },
+  "stass.github.io/webcadr": {
+    "title": "有人把 MIT CADR Lisp 电脑做成网页模拟器",
+    "summary": "作者的网页入口用于体验早期 Lisp 机器。仿真兼容度仍需实测。",
+    "check": "第一镜让它启动，再用今天的电脑界面做同一项操作。",
+    "basis": "listing"
+  },
+  "x.com/status/2132153524020502844": {
+    "title": "作者称用单音素材重建一段流行音乐",
+    "summary": "榜单标题没有展示音轨、生成步骤和后期加工。",
+    "check": "用自录原创旋律验证音符与编排能分别还原多少。",
+    "basis": "listing"
+  },
+  "x.com/status/2132398469482779117": {
+    "title": "社媒有人打听 ChatGPT Pro 的获取方式",
+    "summary": "聚合条目没有给出官方活动、账户资格或价格。",
+    "check": "涉及名额和优惠时以账户页面及官方公告为准。",
+    "basis": "listing"
+  },
+  "x.com/status/2132131948612956176": {
+    "title": "社媒讨论用 AI 反思个人认知",
+    "summary": "标题只是观点摘要，原文结构与实证依据待查。",
+    "check": "可以用一个可核对的行为测试替代泛化标签。",
+    "basis": "listing"
+  },
+  "x.com/status/2132397511407173779": {
+    "title": "有人讨论怎样减少文档里的套话",
+    "summary": "社媒只呈现转引标题，需要回原帖了解如何定义改进。",
+    "check": "用同一小段文档对照删去哪些无信息句。",
+    "basis": "listing"
+  },
+  "x.com/status/2132393538478539224": {
+    "title": "社媒讨论 Steam 上使用 AI 的游戏数量",
+    "summary": "聚合条目未交代统计时点、公开披露口径和样本。",
+    "check": "区分使用 AI 的范围、平台披露与真实销量。",
+    "basis": "listing"
+  },
+  "github.com/pretty021/facelookup.online": {
+    "title": "一个仓库介绍反向人脸检索项目",
+    "summary": "作者将其描述为图像检索工具，覆盖范围和实际准确率未独立核对。",
+    "check": "可从知情同意和误认处理讲边界。",
+    "basis": "listing"
+  },
+  "github.com/p10node/aot-llm": {
+    "title": "开源项目把本地语言模型编译为单一可执行文件",
+    "summary": "作者介绍了量化模型和原生程序的编译路径，速度是项目自测。",
+    "check": "录制启动、首字和长文生成三个环节，并说明版本。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/p10node/aot-llm",
+      "label": "作者仓库与测试说明"
+    }
+  },
+  "imageto3dmodels.com": {
+    "title": "有人做了单图转游戏用 GLB 的网页工具",
+    "summary": "Show HN 作者把单图到可导入三维资产作为产品用法，画面外侧重建与兼容范围待核。",
+    "check": "生成后旋转一圈，检查背面、网格和材质能不能改。",
+    "basis": "listing"
+  },
+  "kinference.ai": {
+    "title": "Kinference 尝试为 Kubernetes 管理模型推理",
+    "summary": "作者发帖介绍控制层，部署要求、排队策略和支持模型待回文档。",
+    "check": "找一例负载变化，记录请求是否能排队和恢复。",
+    "basis": "listing"
+  },
+  "github.com/rsamwilson2323-cloud/devcheatsheets": {
+    "title": "开发者整理可打印的编程速查表",
+    "summary": "仓库简介列出文档模板和多个技术类别，数量为作者介绍。",
+    "check": "找一个具体命令回官方文档核表述。",
+    "basis": "listing"
+  },
+  "github.com/dev17-arch/admissions-predictor-skill": {
+    "title": "有人做了估算大学申请结果的 Claude 技能",
+    "summary": "仓库自述将院校划分难度档位，预测来源及可靠性尚未独立核对。",
+    "check": "用虚构样本展示缺哪些数据，不把输出作为录取判断。",
+    "basis": "listing"
+  },
+  "youtube.com/watch?v=mlnoR_6Yxag": {
+    "title": "独立作者发了一段做饭游戏的演示",
+    "summary": "Show HN 链接是创作者演示视频，当前发售和可试玩范围要回主页。",
+    "check": "先看一轮切菜到上桌如何交互，再决定是否有素材。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/beacon-lab-144": {
+    "title": "Beacon Lab 144 公开仓库入口",
+    "summary": "当前简介只说明项目仍在做，暂无明确可用范围。",
+    "check": "等作者补充版本、目标和可复现的演示。",
+    "basis": "listing"
+  },
+  "armyoftools.com": {
+    "title": "一批网页工具称文件一直留在本机",
+    "summary": "作者将 PDF 和图片处理定位为浏览器本地运行，需检查具体功能和网络请求。",
+    "check": "用不含个人内容的样本关网复测，分清初次加载与实际处理。",
+    "basis": "listing"
+  },
+  "getpharon.com": {
+    "title": "有人开发用于网站防御的扫描检测工具",
+    "summary": "作者宣传可检测自动化探查，需要核部署环境和记录范围。",
+    "check": "关注自有系统的告警准确性与误报处理。",
+    "basis": "listing"
+  },
+  "pagaday.com": {
+    "title": "Pagaday 把南亚传统棋盘游戏搬到网页",
+    "summary": "作者介绍可通过浏览器玩 Pagade 或 Pachisi，具体规则与版本需看页面。",
+    "check": "第一镜走一步并展示棋子如何到终点。",
+    "basis": "listing"
+  },
+  "github.com/fattymango/gegen": {
+    "title": "业余球队也能用一段录像做本地分析",
+    "summary": "Gegen 仓库介绍本地追踪、统计、热图和战术板，示例面向 Veo 类全场录像。",
+    "check": "拿授权样片看两名球员交叉后轨迹会不会互换。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/fattymango/gegen",
+      "label": "作者功能说明与示例"
+    }
+  },
+  "posterprinter.app": {
+    "title": "一张图可以分成多页纸打印大海报",
+    "summary": "Show HN 发布网页工具，排版、裁边及纸型支持要实际核对。",
+    "check": "用自己的插画打印四页，拍接缝和尺寸。",
+    "basis": "listing"
+  },
+  "npmjs.com/package/@otterolie/shipcard": {
+    "title": "Shipcard 检查网页分享到社交平台时的卡片",
+    "summary": "npm 项目定位为分析已有 HTML 的链接预览信息。",
+    "check": "对照站点标题、图片和平台实际预览，核实时点。",
+    "basis": "listing"
+  },
+  "github.com/reezaya2009k-ui/persian-nexus-ai": {
+    "title": "Persian Nexus AI 探索波斯语界面的多助手工具",
+    "summary": "仓库自述包含记忆、资料检索和从右至左界面。",
+    "check": "先查完整的波斯语输入、输出和交互演示。",
+    "basis": "listing"
+  },
+  "github.com/reezaya2009k-ui/cs-ai-learning-platform": {
+    "title": "波斯语计算机课程提供浏览器内练习",
+    "summary": "仓库介绍有 Python 实验、章节和自动反馈，课程规模为作者自述。",
+    "check": "挑一课试一下提交错误答案时能看到什么反馈。",
+    "basis": "listing"
+  },
+  "x.com/status/2132416892618903980": {
+    "title": "社媒称部分显示器相关产品存在凭证风险",
+    "summary": "目前是转述，涉及的产品范围、修复公告和影响未核。",
+    "check": "优先看厂商公告与是否有适用更新。",
+    "basis": "listing"
+  },
+  "x.com/status/2132395345242141098": {
+    "title": "网上讨论美国可能限制开放模型的法规",
+    "summary": "聚合标题把拟议条文和身份核验放在一起，未给法案号与程序。",
+    "check": "只有拿到公开草案才写具体义务和责任方。",
+    "basis": "listing"
+  },
+  "x.com/status/2132401171566633105": {
+    "title": "有人评论马斯克在大模型行业的能力",
+    "summary": "这是对个人能力的判断，原作者的具体指标尚待回查。",
+    "check": "若做公司题，优先核产品交付、团队和资金证据。",
+    "basis": "listing"
+  },
+  "x.com/status/2132399870128349656": {
+    "title": "有人发帖称收到 OpenAI Pro 名额",
+    "summary": "榜单显示个人经历，是否属于公开活动未核。",
+    "check": "开放资格与截止时间回发放方确认。",
+    "basis": "listing"
+  },
+  "x.com/status/2132422156764246316": {
+    "title": "另一条社媒转引称有人解决了 JEPA 相关问题",
+    "summary": "可见标题没有描述解决的任务、模型与对照。",
+    "check": "等作者文档明确问题范围。",
+    "basis": "listing"
+  },
+  "x.com/status/2132393455838167459": {
+    "title": "博主称用 Astra 做剪辑后改变招聘计划",
+    "summary": "只见社媒个人自述。岗位范围、任务分工和经营结果未经独立核对。",
+    "check": "若回查成功，可比较招人、验收和返工分别怎样变化。",
+    "basis": "listing"
+  },
+  "getbelay.dev": {
+    "title": "Belay 想记录 AI 执行期间实际改动了哪些本地文件",
+    "summary": "项目定位为把磁盘变化与助手表述对照，监视范围和权限待核。",
+    "check": "用自己的测试目录测新增、删除和保存能否分别被发现。",
+    "basis": "listing"
+  },
+  "github.com/sarthwa8/penny": {
+    "title": "Penny 尝试提前估算编程助手调用成本",
+    "summary": "作者介绍是发送前估算工具，支持供应商、计价来源和误差待核。",
+    "check": "拿同一条任务把事前估算和实际账单放在一起。",
+    "basis": "listing"
+  },
+  "github.com/reezaya2009k-ui/fighter-empire": {
+    "title": "一款波斯语 Telegram 策略游戏公开项目",
+    "summary": "仓库简介称包含小程序、经济和联盟。场景是游戏玩法。",
+    "check": "先核玩家入口和能否完成基础回合。",
+    "basis": "listing"
+  },
+  "github.com/reezaya2009k-ui/reezaya2009k-ui": {
+    "title": "GitHub 收录了一位波斯语项目开发者的作品入口",
+    "summary": "当前链接指向个人主页，需回到具体发布确认项目进展。",
+    "check": "关注有文档与演示的单项作品。",
+    "basis": "listing"
+  },
+  "github.com/atul48kumar90/mutaprobe": {
+    "title": "Mutaprobe 检查现有测试能否识别代码变化",
+    "summary": "作者把工具定位为质量检查。通过的结果取决于它改动了哪些测试条件。",
+    "check": "用自己的小项目示范一条测试为何漏过错误。",
+    "basis": "listing"
+  },
+  "github.com/physiclaw/physiclaw": {
+    "title": "一台机械装置用实体触控操作手机",
+    "summary": "PhysiClaw 作者公开项目与演示，说明工作方式涉及相机和实体触控。",
+    "check": "在自有演示手机上做翻页，区分识别到按钮、点中和确认结果。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/physiclaw/PhysiClaw",
+      "label": "作者仓库与演示"
+    },
+    "demo": {
+      "label": "作者的中文演示入口",
+      "url": "https://b23.tv/jnegfgC"
+    }
+  },
+  "github.com/inspatio/inspatio-r2s2r": {
+    "title": "InSpatio 项目尝试让机械臂在仿真里练完再回到实机",
+    "summary": "仓库简介覆盖工位重建、模拟演示与实机操作。",
+    "check": "同一物体在仿真和现实分别抓一次，记录差异。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/14/pironman-5-ultra-a-raspberry-pi-5-enclosure-with-built-in-ups-two-m-2-pcie-sockets": {
+    "title": "树莓派 5 的一款机箱自带备用电源",
+    "summary": "SunFounder 文档说明 Pironman 5 Ultra 内置 PiPower 5，可用电池启动。",
+    "check": "拔外部供电录像，标当时负载及持续时间。",
+    "basis": "source",
+    "source": {
+      "url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_ultra/set_up/set_up_pironman5.html",
+      "label": "SunFounder 使用手册"
+    }
+  },
+  "cnx-software.com/2026/12/14/vzmore-early-christmas-deals-save-big-on-the-flagship-ax9-max-and-core-ultra-9-ix9-max-mini-pcs": {
+    "title": "小主机商家刊出节日促销",
+    "summary": "文章本身标明为赞助。配置、价格和库存应按地区及结算页核对。",
+    "check": "商家卖点与同负载独立测试并列。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/14/geoshake-t1-pro-earthquake-monitoring-sensor-features-a-4-5-hz-geophone-32-bit-adc-wifi-6-and-poe": {
+    "title": "GeoShake 推出可布在室内的地震监测站",
+    "summary": "项目方公开 T1 Pro 的硬件与设计说明，预计 2027 年 1 月中旬发货。现有样图为渲染，传感规格仍待实机测量。",
+    "check": "从屏幕上两条到达时间不同的波切入，区分检测已发生的震动与预报未来地震。",
+    "basis": "source",
+    "source": {
+      "url": "https://geoshake.org/geoshake-t1-pro",
+      "label": "项目方产品和动画"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "label": "GeoShake 官方产品渲染",
+        "alt": "项目方展示的黑色 GeoShake T1 Pro 外壳形态",
+        "source": "https://geoshake.org/geoshake-t1-pro",
+        "url": "https://geoshake.org/assets/t1-pro/sensing-out-v7c.webp"
+      }
+    ]
+  },
+  "github.com/quincycolin9394/coregold-usdt-vcc-deep-sea-general-purpose-robotics-telemetry-procurement-guide": {
+    "title": "一份 GitHub 页面聚合深海机器人采购说法",
+    "summary": "条目仍需核实发布者、采购方及可回查项目。",
+    "check": "先找厂商产品页、合约披露或实际下水记录。",
+    "basis": "listing"
+  },
+  "github.com/ce1estia1/ssparc_pub": {
+    "title": "一个人形机器人控制项目公开仿真推理资料",
+    "summary": "仓库把工作范围限定为 MuJoCo 中的宇树 G1。",
+    "check": "要拍先展示虚拟地面变化和误差，标清没有实机测试。",
+    "basis": "listing"
+  },
+  "github.com/alexjunholee/lc2pp": {
+    "title": "研究项目公开跨传感器定位代码入口",
+    "summary": "仓库介绍跨模态匹配与几何定位，精度与数据来源要回论文。",
+    "check": "用一个公开样例并排显示传感器输出与位置误差。",
+    "basis": "listing"
+  },
+  "github.com/orribbie/actubench": {
+    "title": "ActuBench 想用摆锤台架估计机器人电机特性",
+    "summary": "作者简介提出台架测量并导出仿真模型，适用电机和精度仍待核。",
+    "check": "对照实测摆动和仿真曲线，标出不吻合的时段。",
+    "basis": "listing"
+  },
+  "github.com/yadunund/fab-agent": {
+    "title": "Fab Agent 试接零件设计与制造准备",
+    "summary": "作者介绍以自然语言生成 CAD 并准备工作，具体软硬件和人审入口待查。",
+    "check": "先只在虚拟工件上比尺寸和公差，等人工检查后再上机。",
+    "basis": "listing"
+  },
+  "github.com/vnmoorthy/measure-twice": {
+    "title": "有项目让机器人在动作之前先做仿真",
+    "summary": "仓库介绍以预测与记录方式核验机器人动作。",
+    "check": "用受控场景展示预测和实测怎么比较，别用仿真推断实际安全。",
+    "basis": "listing"
+  },
+  "github.com/kirill271204/j2-cycloidal-reducer": {
+    "title": "开源项目为六轴机械臂肩部设计摆线减速器",
+    "summary": "作者仓库列出传动比和参数化 CAD，零间隙描述仍需测量。",
+    "check": "分开看设计值、打印件与实测回差。",
+    "basis": "listing"
+  },
+  "github.com/anant-srivastav/go1-locomotion-rl": {
+    "title": "Go1 四足步态项目在 MuJoCo 中训练",
+    "summary": "仓库称用 CPU 仿真做强化学习，未展示对应实机稳定性。",
+    "check": "固定场景比较步态变化，标清仿真与真机。",
+    "basis": "listing"
+  },
+  "github.com/santinocc/construction-fleet-planner": {
+    "title": "开源项目尝试给工地上的多机器人规划路线",
+    "summary": "仓库简介包括避碰算法、基准与 ROS 2 节点，实地部署待查。",
+    "check": "用两个相交任务展示仿真调度，标明场地假设。",
+    "basis": "listing"
+  },
+  "github.com/regulatorymind/us-chemical-legislation-wiki": {
+    "title": "有人把美国化学品法规整理成机器可读文本",
+    "summary": "仓库提供法规导航和整理后的材料，版本与法规效力以官方文本为准。",
+    "check": "挑单条记录核生效日期及原网页。",
+    "basis": "listing"
   }
 };
