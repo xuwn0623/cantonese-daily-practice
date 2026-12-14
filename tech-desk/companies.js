@@ -1,5 +1,88 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-14",
+    "summary": "公司题聚焦三种决定权。办公室提效由谁验收，芯片迁移成本由谁兜底，医院采购 AI 后谁能叫停。",
+    "items": [
+      {
+        "id": "kingsoft-employee-ppt-business-dec13",
+        "category": "经营与治理",
+        "eventDate": "2026-12-13",
+        "foundDate": "2026-12-14",
+        "title": "员工少做了两小时 PPT，公司真的少等了一天吗？",
+        "fact": "《每日经济新闻》现场报道，金山办公 CEO 章庆元在企业家年会上区分员工使用 AI 写 PPT 省时与企业经营收益，提出模型需要企业上下文及统一管控。",
+        "angle": "拿同一份立项提案画两条进度条，第一条量写完时间，第二条量拿到审批需要多久。",
+        "limit": "发言是管理者对实践的判断。尚无可外推的节省时长或对各部门的真实因果估计。",
+        "heat": "暂无同口径的两次互动快照。",
+        "links": [
+          {
+            "label": "《每日经济新闻》现场原采",
+            "url": "https://m.nbd.com.cn/articles/2026-12-13/4677119.html"
+          }
+        ],
+        "evidence": "《每日经济新闻》现场原采",
+        "company": "金山办公",
+        "region": "中国",
+        "analysis": "员工能缩短写作，却可能仍在等待资料、复核和授权。企业把采购标准落到决策速度时，就需要流程负责人说明瓶颈和坏结果由谁承担。",
+        "impact": "员工关心返工和加班，跨部门团队关心谁能取得可信资料和作出决定。",
+        "watch": "找同批业务审批的中位周期、退回率和复核工时，对照 AI 落地前后。"
+      },
+      {
+        "id": "ascend-porting-cost-dec14",
+        "category": "经营与治理",
+        "eventDate": "2026-12-12",
+        "foundDate": "2026-12-14",
+        "title": "国产 AI 芯片接上常用框架，谁来出迁移系统的工时？",
+        "fact": "IT之家现场报道，昇腾开源软件大会上多家模型团队谈到适配合作。可回 vLLM Ascend 插件仓库看框架集成文档、支持版本与跟踪方式。",
+        "angle": "拿一张技术迁移账单拆成首次启动、性能验证、故障处理与版本升级四行。",
+        "limit": "大会合作与适配代码已经可查，行业采用率、完整性能与企业总成本需另找同任务数据。",
+        "heat": "暂无同口径的两次互动快照。",
+        "links": [
+          {
+            "label": "IT之家大会现场报道",
+            "url": "https://www.ithome.com/1/041/108.htm"
+          },
+          {
+            "label": "vLLM Ascend 插件仓库",
+            "url": "https://github.com/vllm-project/vllm-ascend"
+          }
+        ],
+        "evidence": "IT之家大会现场报道",
+        "company": "华为昇腾",
+        "region": "中国",
+        "analysis": "开源插件可以让适配问题早一点进入共享维护流程。谁付后续升级、测试和故障响应，取决于社区负责人、厂商与使用者如何分担。",
+        "impact": "国内研发团队采购时可追问一次能跑与长期稳定上线分别需要多少人。",
+        "watch": "查新版本到兼容发布的间隔、回归测试范围与实际生产事故的责任分工。"
+      },
+      {
+        "id": "kaiser-nurses-ai-stop-right-dec14",
+        "category": "经营与治理",
+        "eventDate": "2026-12-11",
+        "foundDate": "2026-12-14",
+        "title": "医院买了 AI，护士发现不对时能不能按暂停？",
+        "fact": "加州护士工会 12 月 11 日通知计划于 21 日和 22 日举行两天罢工，将 AI 使用纳入合同诉求。Kaiser 在 12 月 10 日另有劳资谈判更新。",
+        "angle": "先拿两张空白表分别写谁买工具、谁作临床决定，最后问谁有权限叫停试点。",
+        "limit": "罢工日期来自工会通知，还需看是否实际发生。工会对安全的描述属于其立场；现有材料没有裁定具体事故。",
+        "heat": "暂无同口径的两次互动快照。",
+        "links": [
+          {
+            "label": "美国护士工会罢工预告",
+            "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai"
+          },
+          {
+            "label": "Kaiser 12 月 10 日谈判更新",
+            "url": "https://about.kaiserpermanente.org/who-we-are/labor-relations/cna-bargaining/cna-bargaining-northern-california/kaiser-permanente-and-cna-bargaining-continues"
+          }
+        ],
+        "evidence": "美国护士工会罢工预告",
+        "company": "Kaiser Permanente",
+        "region": "海外",
+        "analysis": "采购预算、临床现场判断与事故追责通常由不同角色承担。劳资协议可以成为明确培训、临床复核和异常停用权限的场所。",
+        "impact": "护士关心专业判断和工作量，患者关心谁查看资料和发生错误时谁接手。",
+        "watch": "看双方是否公布新的合同文本、权限条款和试点监测方式。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "summary": "今天三条公司题讨论 AI 推理分销谁赚钱、大模型发布后的付费留存，以及数据中心如何取得地方许可。",
     "items": [

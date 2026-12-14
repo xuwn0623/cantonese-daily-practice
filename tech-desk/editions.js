@@ -1,5 +1,144 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-14",
+    "summary": "今天看静态图怎么被代码拼成动画、老纸地图怎样叠上当代地形，以及机器人脸部屏幕的展前预告与无人机配送的噪声账。",
+    "items": [
+      {
+        "id": "simon-astra-cpp-animation-dec13",
+        "category": "工作实测",
+        "eventDate": "2026-12-13",
+        "foundDate": "2026-12-14",
+        "title": "AI 用六张图拼出半分钟动画，哪一帧是代码做的？",
+        "fact": "Simon Willison 在 iOS ChatGPT Work 用 GPT-6.3 Astra Ultra 试做一段动画。其公开材料展示先生成六张图，再用自写代码做变形、位移、合成和配音。",
+        "angle": "先外显作者拆解样片，从静态图切成动图，暂停指给观众看哪一部分是真画出来的、哪一部分是程序让它动。",
+        "limit": "这是作者的一次实测，结果受会话、记忆和工具入口影响。样片没有给出普遍耗时或相同提示的成功率。",
+        "heat": "暂无同口径的两次互动快照。",
+        "links": [
+          {
+            "label": "Simon Willison 原始实测",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+          },
+          {
+            "label": "实测者公开的项目素材与源码",
+            "url": "https://github.com/simonw/zero-likes"
+          }
+        ],
+        "evidence": "Simon Willison 原始实测",
+        "media": [
+          {
+            "kind": "video",
+            "source": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+            "url": "https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4",
+            "poster": "https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.jpg",
+            "label": "Simon Willison 公开的构建拆解",
+            "alt": "显示动画如何由静态素材和程序合成的解释视频"
+          }
+        ]
+      },
+      {
+        "id": "usgs-california-relief-browser-dec13",
+        "category": "创意演示",
+        "eventDate": "2026-12-13",
+        "foundDate": "2026-12-14",
+        "title": "一张百年前纸地图，在网页里把山脊抬了起来",
+        "fact": "California Relief Maps 展示 1892 至 1962 年的加州历史测绘图，并叠加 USGS 的当代高程。页面提供历史与当代视图切换。",
+        "angle": "镜头用鼠标压低视角，让山脊从纸面突出。选同一个河谷，对照地名、纸边和地形三个层。",
+        "limit": "显示的是旧测绘图叠当代高程，解释过去地貌变化需另核历史高程或测绘。日期为本轮发现的社区发布日期。",
+        "heat": "暂无同口径的两次互动快照。",
+        "links": [
+          {
+            "label": "California Relief Maps 作者页面",
+            "url": "https://californiareliefmaps.com/"
+          },
+          {
+            "label": "USGS 历史地形图资料",
+            "url": "https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past"
+          }
+        ],
+        "evidence": "California Relief Maps 作者页面"
+      },
+      {
+        "id": "technomachina-browser-generative-dec13",
+        "category": "创意演示",
+        "eventDate": "2026-12-13",
+        "foundDate": "2026-12-14",
+        "title": "在浏览器随机做一段鼓点，能不能把刚才那版找回来？",
+        "fact": "Technomachina 的作者页面提供播放、随机编排、调节速度和撤销。页面说明随机时节拍会继续播放。",
+        "angle": "第一镜先播四拍再按随机，紧接着撤销，比较随机前后哪个主节奏被保留。",
+        "limit": "这是可试听的浏览器工具演示。导出、商用和不同设备的音频延迟要额外核对。日期采用社区发布日期。",
+        "heat": "暂无同口径的两次互动快照。",
+        "links": [
+          {
+            "label": "Technomachina 作者试玩",
+            "url": "https://technomachina.surge.sh/"
+          }
+        ],
+        "evidence": "Technomachina 作者试玩"
+      },
+      {
+        "id": "lg-real-face-ces-dec13",
+        "category": "硬科技",
+        "eventDate": "2026-12-13",
+        "foundDate": "2026-12-14",
+        "title": "眼神会跟着你走，机器人该怎样显示自己正在听？",
+        "fact": "LG Display 预告 CES 2027 展示人形机器人专用脸部显示，称可用视线追踪调整显示中的眼神，在表情与信息显示间切换。CES 列出 8 英寸光场显示获奖条目。",
+        "angle": "先用官方图画出脸和信息模式，预备同一句提示的侧拍，让两位观众分别站在侧面问它在对谁说。",
+        "limit": "厂商预告和获奖记录已公开。暂无共同场景下的独立实机对照或量产时间。",
+        "heat": "暂无同口径的两次互动快照。",
+        "links": [
+          {
+            "label": "LG Display 预告",
+            "url": "https://www.lgdisplay.com/eng/company/media-center/latest-news?contentId=5605"
+          },
+          {
+            "label": "CES 获奖作品页",
+            "url": "https://www.ces.tech/ces-innovation-awards/2027/8-inch-light-field-display-humanoid-face/"
+          }
+        ],
+        "evidence": "LG Display 预告",
+        "topic": "机器人",
+        "stage": "CES 展前预告，已有主办方获奖记录",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://www.ces.tech/media/2ccmiwp5/v2_2027_8-inch-lightfielddisplay-humanoidface-ces-award_humanoid-1.jpg?format=webp&height=666&quality=80&v=639298268656700000&width=1000",
+            "source": "https://www.ces.tech/ces-innovation-awards/2027/8-inch-light-field-display-humanoid-face/",
+            "label": "CES 获奖页公开的 LG Display 产品图",
+            "alt": "CES 获奖页用于介绍 8 英寸人形机器人光场显示的官方图片"
+          }
+        ]
+      },
+      {
+        "id": "delivery-drone-complaints-dec14",
+        "category": "硬科技",
+        "eventDate": "2026-12-12",
+        "foundDate": "2026-12-14",
+        "title": "一分钟拿到快递，楼上邻居一天要听几次无人机？",
+        "fact": "Ars Technica 采访运营商并引用 FAA 资料，报道 2026 年前三个季度无人机噪声投诉已高于上一年全年。FAA 2025 年统计为 165 件无人机相关投诉或询问。",
+        "angle": "画一条航线及沿线三栋楼，先记每次飞行的分贝、时长和一天重复几次，再决定怎样比较配送效率。",
+        "limit": "投诉量与独立投诉人数不同。FAA 的分类覆盖不同类型无人机，媒体结合地区数据才讨论配送运营商。",
+        "heat": "暂无同口径的两次互动快照。",
+        "links": [
+          {
+            "label": "Ars Technica 访问居民与运营商",
+            "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+          },
+          {
+            "label": "FAA 投诉分类与数据",
+            "url": "https://www.faa.gov/noise/inquiries/noise-complaint-inquiry-policy"
+          },
+          {
+            "label": "FAA 2026 年第三季度报告",
+            "url": "https://www.faa.gov/noise/inquiries/noise-complaint-inquiry-policy/CY-2026-Q3-Report.pdf#page=5"
+          }
+        ],
+        "evidence": "Ars Technica 访问居民与运营商",
+        "topic": "无人机",
+        "stage": "多地商业运营与公开投诉记录"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "summary": "一边看 AI 数学证明究竟核到了哪一步，一边实测本地音乐模型和能在网页里操作的旧 iPhone。硬科技看双臂任务进了多少次、机器人怎么修一根手指。",
     "items": [

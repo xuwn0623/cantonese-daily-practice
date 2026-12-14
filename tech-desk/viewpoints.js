@@ -1,5 +1,500 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-14",
+    "summary": "核实 20 条观点和 4 条 AI 实用技巧。其中 2 条用可回查的 X 历史图文作参照，含读者点名的「大师的AI小灶」。小红书、公众号、微博轮查未补到同时满足单帖互动快照、图文格式和有新切口的先例。",
+    "items": [
+      {
+        "id": "viewpoint-fork-which-parts-live",
+        "category": "职场与创作",
+        "evidence": "历史文字帖单帖快照与当前公开材料",
+        "title": "开源模板复制成功，为什么别人的光标没跟过来？",
+        "claim": "验收开源作品时，把能复制的界面和依赖外部服务的功能逐项测。",
+        "fact": "大师的AI小灶公开了小灶 OS 的前端，README 单列多人在线和访问统计的后端依赖。",
+        "angle": "打开作者网页与一个测试副本，再用两个窗口看别人光标能否出现。",
+        "limit": "只测公开前端和所述功能；不把仓库热度当产品用户数。",
+        "links": [
+          {
+            "label": "大师的AI小灶原帖",
+            "url": "https://x.com/dashiAIxz/status/2123310145543561681"
+          },
+          {
+            "label": "小灶 OS 作者仓库",
+            "url": "https://github.com/chuspeeism/xiaozao-os"
+          },
+          {
+            "label": "小灶 OS 作者站",
+            "url": "https://dsxzai.com/"
+          }
+        ],
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "大师的AI小灶",
+          "title": "个人网站受关注后公开源码",
+          "url": "https://x.com/dashiAIxz/status/2123310145543561681",
+          "metricsUrl": "https://offmedian.com/zh/kol/dashiaixz",
+          "readingUrl": "https://trendshift.io/repositories/366067",
+          "published": "2026-11-19",
+          "observed": "2026-12-11",
+          "metric": "浏览",
+          "count": 181330,
+          "pattern": "作者由个人主页的热度提出开源，在后续仓库区分前端与在线服务。OffMedian 截至 12 月 11 日的公开分析记录本帖 181,330 浏览、15 回复、23 转发、581 收藏，原评论内容未能逐条核对。",
+          "whyNow": "用能在自己电脑上跑的实际副本测一个反常细节，界面能打开，多人光标需要什么服务。"
+        }
+      },
+      {
+        "id": "viewpoint-film-project-handoff",
+        "category": "职场与创作",
+        "evidence": "历史文字帖单帖快照与当前公开材料",
+        "title": "AI 给你一段成片，下周要改一句字幕还得从头做吗？",
+        "claim": "把生成视频的可交接性算进成本，验收时至少试改一处。",
+        "fact": "Eian 旧长文拆过从想法到成片的流程，Simon 新实测公开了生成素材、代码与成片拆解。",
+        "angle": "先放成片五秒，随后在材料中找到字幕位置，亲手改一个字并再次导出。",
+        "limit": "只解释所测流程。素材授权、生成耗时和其他模型的结果需要分别核对。",
+        "links": [
+          {
+            "label": "Eian 的 X 原长文",
+            "url": "https://x.com/EianLu/status/2118317430665613741"
+          },
+          {
+            "label": "BlewUp 公开复盘",
+            "url": "https://blewup.co/zh/cases/eian/"
+          },
+          {
+            "label": "Simon Willison 原始实测",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+          },
+          {
+            "label": "实测者公开的项目素材与源码",
+            "url": "https://github.com/simonw/zero-likes"
+          }
+        ],
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "Eian",
+          "title": "Claude Code/Codex + Seedance AI 视频，从想法到成片的全流程",
+          "url": "https://x.com/EianLu/status/2118317430665613741",
+          "metricsUrl": "https://blewup.co/zh/cases/eian/",
+          "published": "2026-11-05",
+          "observed": "2026-11-25",
+          "metric": "收藏",
+          "count": 76802,
+          "pattern": "旧长文围绕一条片怎样从想法到成品，BlewUp 记下约 578 万浏览与 76,802 收藏，也记录了此前作品的读者关注制作步骤。原评论未能逐条核对。",
+          "whyNow": "Simon 这次发布了样片、素材和源码，可以现场检验交接后改一次字幕要动哪一层。"
+        }
+      },
+      {
+        "id": "viewpoint-ppt-time-to-decision",
+        "category": "公司与组织",
+        "evidence": "《每日经济新闻》现场原采",
+        "title": "AI 十分钟写完一份 PPT，为什么会议依旧开两小时？",
+        "claim": "企业要测从问题到决定总共等了多久，个人做页速度只是其中一段。",
+        "fact": "章庆元的公开发言区分员工写作省时与企业经营收益。",
+        "angle": "分屏同时计时，左边写页，右边从提出问题到得到确认。",
+        "limit": "这是可测假说。会议长度和质量还可能受参会人、权限及资料变化影响。",
+        "links": [
+          {
+            "label": "《每日经济新闻》现场原采",
+            "url": "https://m.nbd.com.cn/articles/2026-12-13/4677119.html"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-power-of-clinical-override",
+        "category": "公司与组织",
+        "evidence": "美国护士工会罢工预告",
+        "title": "医院上了 AI，谁有资格说这次先按人工流程走？",
+        "claim": "上线时应把采购、专业判断与异常处置的权责写明。",
+        "fact": "加州护士工会把 AI 使用写入合同诉求，Kaiser 另有谈判更新。",
+        "angle": "白板画采购、护士与患者三方，从一条假想异常倒推谁能暂停。",
+        "limit": "这是劳动与组织议题，具体临床质量没有从公开冲突得到裁定。",
+        "links": [
+          {
+            "label": "美国护士工会罢工预告",
+            "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai"
+          },
+          {
+            "label": "Kaiser 12 月 10 日谈判更新",
+            "url": "https://about.kaiserpermanente.org/who-we-are/labor-relations/cna-bargaining/cna-bargaining-northern-california/kaiser-permanente-and-cna-bargaining-continues"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-migration-baseline-port",
+        "category": "公司与组织",
+        "evidence": "IT之家大会现场报道",
+        "title": "国产加速卡能跑，同一个团队一年要花多少时间维护？",
+        "claim": "迁移成本要把版本回归、培训和响应一起记，别只看一次成功启动。",
+        "fact": "大会现场有适配合作报道，vLLM Ascend 仓库可对照版本和问题记录。",
+        "angle": "拿一张迁移工时账单，把一个新框架版本升级时需要做的动作圈出来。",
+        "limit": "仓库可用性不等同任意模型支持，先查版本矩阵。",
+        "links": [
+          {
+            "label": "IT之家大会现场报道",
+            "url": "https://www.ithome.com/1/041/108.htm"
+          },
+          {
+            "label": "vLLM Ascend 插件仓库",
+            "url": "https://github.com/vllm-project/vllm-ascend"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-courier-noise-frequency",
+        "category": "硬科技与社会",
+        "evidence": "Ars Technica 访问居民与运营商",
+        "title": "同样一架无人机，飞一次和一天飞二十次有什么差别？",
+        "claim": "社区影响要数暴露时间、飞行重复和受影响住户。",
+        "fact": "FAA 分类记录存在重复件；Ars 用地区记录与运营商访谈讨论新增航线。",
+        "angle": "画一条短航线，从一个窗口视角数一小时经过几次。",
+        "limit": "模拟路线只说明量法。投诉不是全部实际飞行的随机样本。",
+        "links": [
+          {
+            "label": "Ars Technica 访问居民与运营商",
+            "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+          },
+          {
+            "label": "FAA 投诉分类与数据",
+            "url": "https://www.faa.gov/noise/inquiries/noise-complaint-inquiry-policy"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-robot-face-people-signal",
+        "category": "硬科技与社会",
+        "evidence": "LG Display 预告",
+        "title": "机器人看向你时，你会更容易以为它听懂了吗？",
+        "claim": "做拟人界面要把反馈提示与任务理解的验收分开。",
+        "fact": "LG 的展前公告把视线控制与信息模式作为脸部显示用途。",
+        "angle": "播放两段自制界面录像，动作相同，目光方向不同，再让观众判断是否真的收到了任务。",
+        "limit": "产品是展前预告，实验观察只说明测试场景下的观众反馈。",
+        "links": [
+          {
+            "label": "LG Display 预告",
+            "url": "https://www.lgdisplay.com/eng/company/media-center/latest-news?contentId=5605"
+          },
+          {
+            "label": "CES 获奖作品页",
+            "url": "https://www.ces.tech/ces-innovation-awards/2027/8-inch-light-field-display-humanoid-face/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-source-layer-old-maps",
+        "category": "学习与生活",
+        "evidence": "California Relief Maps 作者页面",
+        "title": "旧地图在屏幕上变成立体，我们看到的是哪一年的地形？",
+        "claim": "数字重建需要把底图与高程标各自年代。",
+        "fact": "California Relief Maps 明示历史测绘图与当代 USGS 高程分开。",
+        "angle": "从历史图纸切到当代高程图，给两层分别贴日期。",
+        "limit": "不能把当代高度直接归给历史地貌。",
+        "links": [
+          {
+            "label": "California Relief Maps 作者页面",
+            "url": "https://californiareliefmaps.com/"
+          },
+          {
+            "label": "USGS 历史地形图资料",
+            "url": "https://www.usgs.gov/programs/national-geospatial-program/historical-topographic-maps-preserving-past"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-one-parameter-audio-control",
+        "category": "职场与创作",
+        "evidence": "Technomachina 作者试玩",
+        "title": "生成音乐总要重抽，能不能只换一个参数？",
+        "claim": "先锁住喜欢的节拍，再动单一元素，观众才听得出差异。",
+        "fact": "Technomachina 支持边播边随机、调参数和撤销。",
+        "angle": "循环八拍，分别改 BPM 和鼓点密度，两组都先保留原版。",
+        "limit": "这个界面是互动音频工具，结论限定在可重现的控件与当前版本。",
+        "links": [
+          {
+            "label": "Technomachina 作者试玩",
+            "url": "https://technomachina.surge.sh/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-structure-vs-pixels-motion",
+        "category": "职场与创作",
+        "evidence": "Simon Willison 原始实测",
+        "title": "AI 做出来的动画，哪部分还保留着可编辑的结构？",
+        "claim": "按静态资产、运动代码与渲染结果检查可修改范围。",
+        "fact": "Simon 的项目把参考图、动画代码和成片分开公开。",
+        "angle": "第一镜同时放一张参考图与对应动起来的画面，观众猜动的是哪一层。",
+        "limit": "样本一次。复杂项目中的人物一致性与重渲染开销另测。",
+        "links": [
+          {
+            "label": "Simon Willison 原始实测",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+          },
+          {
+            "label": "实测者公开的项目素材与源码",
+            "url": "https://github.com/simonw/zero-likes"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-teacher-original-question",
+        "category": "学习与生活",
+        "evidence": "斯坦福教师 Christopher Makler 的原文",
+        "title": "教学生自己出题，为什么可能比做对题更能看出理解？",
+        "claim": "用一题的错误选项和解释过程检验学生理解。",
+        "fact": "Christopher Makler 把要求学生编题的经历公开，讨论 AI 改变作业证据的方式。",
+        "angle": "并排放一道答对的题和同知识点的自编题，请观众找错误选项为什么错。",
+        "limit": "这是教师个案。课程成效需更广泛的证据。",
+        "links": [
+          {
+            "label": "斯坦福教师 Christopher Makler 的原文",
+            "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-voluntary-ai-survey",
+        "category": "学习与生活",
+        "evidence": "Anthropic 调查与方法",
+        "title": "近五十万人谈 AI，为什么还不能说全社会都这么想？",
+        "claim": "看调查应先查谁受邀、怎样参与和哪些样本入分析。",
+        "fact": "Anthropic 发布了自愿访谈的方法、490,074 个访谈的分析和可公开的部分文本。",
+        "angle": "开头展示一个硕大的总样本，再在旁边加上招募条件和参与步骤。",
+        "limit": "访谈跨地区不能自动代表各国人口。不同地区报告的关切与抽样要一起读。",
+        "links": [
+          {
+            "label": "Anthropic 调查与方法",
+            "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-approval-failure-weight",
+        "category": "公司与组织",
+        "evidence": "MiniMax 评测原文",
+        "title": "AI 报告看着能给 80 分，为什么领导一个问题就能退回？",
+        "claim": "终审应为有重大后果的错误单列拦截条件。",
+        "fact": "MiniMax 金融评测把资深审阅红线单独计入，展示同模型不同评分的变化。",
+        "angle": "用一个虚构报告，让观众先按格式打分，再揭示漏了关键单位。",
+        "limit": "研究针对指定的机构金融任务，例子不提供真实投资意见。",
+        "links": [
+          {
+            "label": "MiniMax 评测原文",
+            "url": "https://www.minimax.io/blog/finance-last-exam"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-portable-team-knowledge",
+        "category": "公司与组织",
+        "evidence": "Cigref 联合采购倡议",
+        "title": "老板说换项目管理软件，十年前的决定还能找回来吗？",
+        "claim": "迁移验收要覆盖旧链接、附件权限和决策记录。",
+        "fact": "Cigref 公开联合路线图，由若干机构讨论共同资助项目与知识管理替代方案。",
+        "angle": "拿一条三年前的会议决议，在原系统和导出副本各找一次。",
+        "limit": "路线图和迁移实况不同；结果取决于旧资料的格式与权限。",
+        "links": [
+          {
+            "label": "Cigref 联合采购倡议",
+            "url": "https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-noise-not-same-source",
+        "category": "硬科技与社会",
+        "evidence": "Ars Technica 访问居民与运营商",
+        "title": "一条投诉能不能证明楼顶刚飞过的是哪家无人机？",
+        "claim": "当投诉资料没有运营商字段时，需要把声音、时间与企业确认分开比对。",
+        "fact": "FAA 分类公开，Ars 用部分地区和运营商回应解释可能来源。",
+        "angle": "先放一段日常噪声，再把主张来源和证据时间线分开贴。",
+        "limit": "重建设例不识别真实住户或航线，也不能从一次声音指认来源。",
+        "links": [
+          {
+            "label": "Ars Technica 访问居民与运营商",
+            "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+          },
+          {
+            "label": "FAA 2026 年第三季度报告",
+            "url": "https://www.faa.gov/noise/inquiries/noise-complaint-inquiry-policy/CY-2026-Q3-Report.pdf#page=5"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-survey-ai-daily-core",
+        "category": "公司与组织",
+        "evidence": "OECD 使用调查",
+        "title": "公司说全员都用上 AI，为什么核心工作还得另算？",
+        "claim": "划清试过、每天用、核心任务交付三种组织指标。",
+        "fact": "OECD 调查分别统计每日为工作使用和在职受访者在核心任务中使用。",
+        "angle": "从同一张部门表取三列，演示这三个百分比为什么分母不同。",
+        "limit": "自报调查反映受访者陈述，地区和岗位差异需核对。",
+        "links": [
+          {
+            "label": "OECD 使用调查",
+            "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-two-appointment-costs",
+        "category": "硬科技与社会",
+        "evidence": "Ars Technica 访问居民与运营商",
+        "title": "无人机把一单送得更快，哪些成本不会显示在订单里？",
+        "claim": "提速可与公共空间的影响一起计，避免只报拿货等待。",
+        "fact": "FAA 数据和 Ars 原采展示企业配送与社区噪声如何进入不同账单。",
+        "angle": "写三张收据，分别给购买者、配送方和临街住户，问哪一张只写了时间。",
+        "limit": "收费、路线与噪声因运营商和社区不同。",
+        "links": [
+          {
+            "label": "Ars Technica 访问居民与运营商",
+            "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+          },
+          {
+            "label": "FAA 投诉分类与数据",
+            "url": "https://www.faa.gov/noise/inquiries/noise-complaint-inquiry-policy"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-company-knowledge-permission-quiz",
+        "category": "公司与组织",
+        "evidence": "《每日经济新闻》现场原采",
+        "title": "公司让 AI 看文档，谁来决定它能引用哪一份旧报价？",
+        "claim": "资料是否可用需要负责人和版本依据，检索结果要能回到授权与原文。",
+        "fact": "金山办公发言强调上下文与管控，Cigref 公告把长期文档与决定的可访问性作为迁移问题。",
+        "angle": "摆两份同名报价，一份到期一份有效，要求展示采用哪份与理由。",
+        "limit": "虚构材料用于演示决策路径。企业规则与权限必须按实际系统核实。",
+        "links": [
+          {
+            "label": "《每日经济新闻》现场原采",
+            "url": "https://m.nbd.com.cn/articles/2026-12-13/4677119.html"
+          },
+          {
+            "label": "Cigref 联合采购倡议",
+            "url": "https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-proof-process-missing",
+        "category": "职场与创作",
+        "evidence": "nanocodec 作者复盘",
+        "title": "AI 的验收报告全绿，你能看见哪一项其实没测吗？",
+        "claim": "为每个验收项留下已测、缺测和不适用三个独立状态。",
+        "fact": "nanocodec 的作者发现速度缺测进入综合评分，导致部分设置退步。",
+        "angle": "在原有评分表加一个缺测图标，用自己的样例展示如何阻止自动通过。",
+        "limit": "这是具体工程事件；缺测原因需要在实际日志中核对。",
+        "links": [
+          {
+            "label": "nanocodec 作者复盘",
+            "url": "https://github.com/cribbinsb/nanocodec/blob/main/docs/three-days.md"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-project-source-citations-handback",
+        "category": "职场与创作",
+        "evidence": "Simon Willison 原始实测",
+        "title": "AI 交给你一个网页，你能在原材料里找到它引用过的图吗？",
+        "claim": "创作交接要能从最终场景逐项回找原始资产。",
+        "fact": "Simon 同时公开生成素材、构建脚本和拆解片，可做可追溯交付的对照。",
+        "angle": "暂停成片，随机挑一帧，把源图和对应场景文件找出来。",
+        "limit": "可回查归属不等于已确认所有素材可商用。",
+        "links": [
+          {
+            "label": "Simon Willison 原始实测",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+          },
+          {
+            "label": "实测者公开的项目素材与源码",
+            "url": "https://github.com/simonw/zero-likes"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-saved-memory-vs-fresh-session",
+        "category": "AI 实用技巧",
+        "evidence": "Simon Willison 原始实测",
+        "title": "AI 视频无缘无故塞进你的老梗，先查这个聊天入口",
+        "claim": "用同一提示各开普通聊天与临时聊天，记录意外出现的偏好和引用依据。",
+        "fact": "Simon 报告创作中的鹈鹕桥段受记忆上下文影响。官方说明临时聊天对记忆的处理范围。",
+        "angle": "第一镜展示同一提示与两个不同聊天入口，挑一个无敏感信息的测试偏好。",
+        "limit": "临时聊天仍可能应用自定义指令。不同生成结果也受随机性影响。",
+        "links": [
+          {
+            "label": "Simon Willison 原始实测",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+          },
+          {
+            "label": "ChatGPT 临时聊天说明",
+            "url": "https://help.openai.com/en/articles/8914046-temporary-chat-faq"
+          }
+        ],
+        "tryIt": "选一项无敏感内容的历史偏好，把同一个创作提示发给普通聊天和临时聊天，分别记下它是否被用到。"
+      },
+      {
+        "id": "viewpoint-github-line-permalink",
+        "category": "AI 实用技巧",
+        "evidence": "GitHub 文件永久链接说明",
+        "title": "AI 把源码链接给你，改代码后怎么还能点到原来那一行？",
+        "claim": "分享源码证据时固定提交版本与行号。",
+        "fact": "GitHub 帮助文档说明永久文件链接针对具体版本，便于回看。",
+        "angle": "第一镜打开某文件并选一行，再按 y 把当前地址固定在具体提交。",
+        "limit": "需要能访问仓库；同事若无权限仍打不开。",
+        "links": [
+          {
+            "label": "GitHub 文件永久链接说明",
+            "url": "https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files"
+          }
+        ],
+        "tryIt": "在 GitHub 仓库打开文件，按 y，再点行号，将固定提交的 URL 复制到选题核验记录。"
+      },
+      {
+        "id": "viewpoint-codex-persist-done-condition",
+        "category": "AI 实用技巧",
+        "evidence": "Codex 官方持续模式指南",
+        "title": "让 Codex 多跑几个小时，怎么知道它什么时候算做完？",
+        "claim": "打开持续模式前写一条能由人重复运行的验收条件。",
+        "fact": "Codex 官方说明持续模式的工作入口与长任务场景，nanocodec 报告展示缺测怎样误导自动验收。",
+        "angle": "选自己可改的微型项目，把完成条件写成一条命令通过加一处人工预览。",
+        "limit": "账户与版本决定是否可选，技术测试不会自动评价产品体验。",
+        "links": [
+          {
+            "label": "Codex 官方持续模式指南",
+            "url": "https://learn.chatgpt.com/docs/long-running-work"
+          },
+          {
+            "label": "nanocodec 作者复盘",
+            "url": "https://github.com/cribbinsb/nanocodec/blob/main/docs/three-days.md"
+          }
+        ],
+        "tryIt": "在能选 GPT-6.3 Astra 持续模式的客户端，用一个可回退的小任务试跑；开始前写一句『用这条命令、这一处界面和这条人工标准验收』。"
+      },
+      {
+        "id": "viewpoint-blender-outliner-first-check",
+        "category": "AI 实用技巧",
+        "evidence": "Blender 大纲视图官方手册",
+        "title": "收到 AI 生成的 Blender 文件，先点这里判断还能不能改",
+        "claim": "从大纲视图找对象、相机和灯光，再试改一项并保存副本。",
+        "fact": "Blender 官方文档说明大纲视图展示场景数据与层次；近期实测有可拆的生成素材。",
+        "angle": "第一镜隐藏一盏灯，确认画面变化后恢复。",
+        "limit": "不同版本和文件结构有差异，部分输出可能只有烘焙结果。",
+        "links": [
+          {
+            "label": "Blender 大纲视图官方手册",
+            "url": "https://docs.blender.org/manual/en/latest/editors/outliner/introduction.html"
+          },
+          {
+            "label": "Simon Willison 原始实测",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+          }
+        ],
+        "tryIt": "在自己有权使用的 Blender 文件副本打开大纲视图，隐藏一盏灯并看预览，再恢复并保存。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "summary": "今天入选 22 条观点、4 条 AI 实用技巧。其中 2 条有可回查的高互动历史图文参照，小红书和 X 各 1 条。公众号与微博本轮未找到同时满足图文、单帖指标和当下改编题的候选。互动采用有日期的第三方快照，原评论未能逐条复核。",
     "items": [

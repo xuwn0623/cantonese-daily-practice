@@ -5176,5 +5176,331 @@ window.RADAR_BRIEFS = {
     "summary": "仓库简介称可对比控制回路并复用仿真实验。",
     "check": "要拍就挑一个具体控制任务，记录版本和同场景对比。",
     "basis": "listing"
+  },
+  "x.com/status/2132068267481075890": {
+    "title": "有帖称阿尔茨海默病研究图像存在异常",
+    "summary": "这是网上的学术质疑，尚不能由转述判断图像来源、解释或期刊结论。",
+    "check": "回原论文、作者声明和期刊状态，再决定能说到哪。",
+    "basis": "listing"
+  },
+  "x.com/status/2132075563032388072": {
+    "title": "Kalshi 发帖谈科技高管建避难设施的说法",
+    "summary": "热榜是社媒转述，未提供高管范围、采购记录或独立核实。",
+    "check": "暂留观察。",
+    "basis": "listing"
+  },
+  "x.com/status/2132101083484811518": {
+    "title": "X 转述有关阿尔茨海默病论文的图像审查",
+    "summary": "聚合标题未讲清相关机构的实际角色，也未给出审查结论。",
+    "check": "先核哪些论文被质疑、是谁审查、期刊有没有处理。",
+    "basis": "listing"
+  },
+  "x.com/status/2131979592072147158": {
+    "title": "X 有作者回顾 AI 应用于生物学的十二个案例",
+    "summary": "当前只知是回顾，入选依据与各案例证据等级仍需回文章。",
+    "check": "可解释计算发现和实验确认的区别，先核实际复现材料。",
+    "basis": "listing"
+  },
+  "x.com/status/2132202069406994826": {
+    "title": "X 有开发者讨论多步代理任务怎样收尾",
+    "summary": "聚合标题提到单步交付，具体建议需回作者的上下文。",
+    "check": "用低风险测试任务逐步检查完成证据与退出条件。",
+    "basis": "listing"
+  },
+  "sid.ai/research/llm-output-vs-human-text": {
+    "title": "有人估算 AI 每十五天生成的文本量接近公开互联网",
+    "summary": "这是文章提出的量级比喻，需查 AI 输出、公开文本和去重的估算口径。",
+    "check": "把总字符、重复内容和可访问网页分别画出来。",
+    "basis": "listing"
+  },
+  "x.com/status/2131960602813747691": {
+    "title": "Tim Sweeney 评论 Anthropic 对密码学研究的访问限制",
+    "summary": "社媒转引是立场表达。两家公司此前公开说明采用受控披露和访问。",
+    "check": "从谁能独立审阅、怎样留下责任记录写治理议题。",
+    "basis": "listing"
+  },
+  "fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai": {
+    "title": "加州 Kaiser 护士工会通知拟就 AI 等议题举行两天罢工",
+    "summary": "工会 12 月 11 日通知拟于 21 日至 22 日行动，要求合同处理 AI 对护理工作的影响。",
+    "check": "查谈判文本，讲明谁能暂停、谁负责复核。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai",
+      "label": "工会公告"
+    }
+  },
+  "x.com/status/2132178314483867818": {
+    "title": "社媒有人把开放模型的发展归功于一位科技行业人士",
+    "summary": "榜单只有一句转引，没有说明看的是哪项工作与哪份证据。",
+    "check": "回当事人记录与产品发布时间线，避免用一句话归因。",
+    "basis": "listing"
+  },
+  "x.com/status/2131925198052180355": {
+    "title": "开发者谈 Claude Code 的终端交互体验",
+    "summary": "热榜仅概括讨论方向，交互版本与操作还待查。",
+    "check": "用两次相同操作看步骤、反馈和出错后的恢复。",
+    "basis": "listing"
+  },
+  "claude.ai/artifact/LFheRdvYsk5K48BocLPCSb": {
+    "title": "有人做了一个科幻奖项浏览器",
+    "summary": "Claude Artifact 链接指向网格浏览页面，奖项数据与更新频率要回作者说明。",
+    "check": "第一镜切年份，核对一本书的入围和得奖出处。",
+    "basis": "listing"
+  },
+  "cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative": {
+    "title": "欧洲机构联合为项目和知识管理推进开放替代",
+    "summary": "Cigref 12 月 8 日发布，多个机构希望共同资助基于 OpenProject 和 XWiki 的方案。",
+    "check": "关注旧文档和审批能否迁移，以及哪方承担维护。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative",
+      "label": "联合公告原文"
+    }
+  },
+  "stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students": {
+    "title": "斯坦福一位老师反思 AI 改变了他怎么判断学生理解",
+    "summary": "经济学讲师 Christopher Makler 写了让学生自编题目的经历，以及学生说明如何使用 AI。",
+    "check": "拿一道自编题示范作答和命题过程能提供哪些不同证据。",
+    "basis": "source",
+    "source": {
+      "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
+      "label": "教师本人文章"
+    }
+  },
+  "simonwillison.net/2026/Dec/13/astra-is-a-beast": {
+    "title": "Simon Willison 拆开 Astra 做的动画，里面有六张图和程序",
+    "summary": "作者在 iOS ChatGPT Work 测试并公开素材与代码，拆解展示了如何用程序把参考图合成动画。",
+    "check": "先放作者的拆解样片，再现场指出哪一部分可单独改。",
+    "basis": "source",
+    "source": {
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "label": "Simon Willison 实测"
+    },
+    "media": [
+      {
+        "kind": "video",
+        "source": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "url": "https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.mp4",
+        "poster": "https://static.simonwillison.net/static/2026/Zero-Likes-breakdown.jpg",
+        "label": "Simon Willison 公开的动画拆解",
+        "alt": "参考图到程序动画的拆解画面"
+      }
+    ]
+  },
+  "news.ycombinator.com/item?id=50879332": {
+    "title": "HN 有工程师问怎么应对做 AI 的信息过载",
+    "summary": "论坛是经验征集，发帖者的岗位与具体应对方法需看正文。",
+    "check": "从一周固定追两个与工作相关的来源切入，询问节省了什么。",
+    "basis": "listing"
+  },
+  "x.com/status/2132266255516405842": {
+    "title": "社媒讨论 AI 拒绝处理一项数字资产安全请求",
+    "summary": "聚合标题给不出资产归属、具体事实或平台是否介入。",
+    "check": "只讨论面向本人账户的正当支持流程和人工复核。",
+    "basis": "listing"
+  },
+  "technomachina.surge.sh": {
+    "title": "Technomachina 把电子鼓点编排放进网页",
+    "summary": "作者页面提供播放、随机、调速和撤销。页面称随机时节拍会继续。",
+    "check": "先播放八拍，截一段按随机与撤销的同屏。",
+    "basis": "source",
+    "source": {
+      "url": "https://technomachina.surge.sh/",
+      "label": "原作者可操作页面"
+    }
+  },
+  "californiareliefmaps.com": {
+    "title": "加州旧地图被叠上今天的海拔，纸上的山脉立起来了",
+    "summary": "作者用 1892 至 1962 年历史测绘图覆盖在当代 USGS 高程上，并允许倾斜和缩放。",
+    "check": "第一镜压低视角看纸面抬起，同时标注旧图与高程各自的年代。",
+    "basis": "source",
+    "source": {
+      "url": "https://californiareliefmaps.com/",
+      "label": "作者互动地图"
+    }
+  },
+  "github.com/subsidy2032/mythra": {
+    "title": "Mythra 在 GitHub 展示 AI 制作工作流",
+    "summary": "Show HN 标题称是制作工作室，支持哪些输入和导出要看项目。",
+    "check": "从一次素材替换到最终导出跑一遍。",
+    "basis": "listing"
+  },
+  "superglass.dev": {
+    "title": "Superglass 探索可给人和 AI 一起用的二维与三维图",
+    "summary": "Show HN 介绍它为制作流程提供图示工具，编辑和格式支持待确认。",
+    "check": "第一镜移动两个节点，查旁边的连线和导出能否跟上。",
+    "basis": "listing"
+  },
+  "claude.ai/artifact/4JmXSm8Cbwfmy4X5rr6H3B": {
+    "title": "Seedfarer 地图解释辣椒如何来到四川",
+    "summary": "Claude Artifact 提供一项历史路线演示入口，地理和日期需要可回查来源。",
+    "check": "点一个停靠地，核对故事材料与图上时间。",
+    "basis": "listing"
+  },
+  "github.com/cilesizemre/ai-orchestrator": {
+    "title": "AI-Orchestrator 展示一个助手编排项目",
+    "summary": "Show HN 链到代码，流程存储与失败恢复的具体范围待读。",
+    "check": "拿一条可以人工复查的短流程验证重跑。",
+    "basis": "listing"
+  },
+  "synapace.net?skipOnboarding=1&try=1": {
+    "title": "Synapace 希望把阅读、卡片、测验放在一个工作区",
+    "summary": "生产者介绍了测验、闪卡与标注，学习效果仍需独立测试。",
+    "check": "用同一篇材料比较有提示和关屏复述的结果。",
+    "basis": "listing"
+  },
+  "tryponter.com": {
+    "title": "Ponter 为 macOS 做了一款全局 AI 助手",
+    "summary": "Show HN 作者自述定位是桌面层助手，系统版本、数据和权限要依实际应用。",
+    "check": "先固定一个操作，记录弹出入口和授予的权限。",
+    "basis": "listing"
+  },
+  "github.com/afnan-ghoni-brinto/ai-personal-assistant": {
+    "title": "一个个人助理仓库列出聊天和效率工具",
+    "summary": "作者简介给出 React、FastAPI 与 PostgreSQL，支持流程要看运行说明。",
+    "check": "找仓库样例确认两项功能能否同一次运行。",
+    "basis": "listing"
+  },
+  "github.com/taha4ed/hybridvision": {
+    "title": "HybridVision 原型探索摄像头的身份与活体判断",
+    "summary": "仓库称是原型，准确率、测试人口和隐私数据处理未独立验证。",
+    "check": "只考虑公开知情样本，先明确误判会由谁处理。",
+    "basis": "listing"
+  },
+  "github.com/alfaifilena/alinma-ai": {
+    "title": "Alinma AI 仓库展示一个数字应用概念",
+    "summary": "项目简介的能力比较笼统，部署阶段和独立性尚待查。",
+    "check": "先看可运行版本与真实操作路径。",
+    "basis": "listing"
+  },
+  "github.com/devsdaddy/hibelon-ai": {
+    "title": "Hibelon AI 提出可组合模型与工具的平台构想",
+    "summary": "仓库自述动态接入模型、算法和工具，实际支持范围需从代码和例子核实。",
+    "check": "以一个需要人工确认的小流程检查能力。",
+    "basis": "listing"
+  },
+  "github.com/theprabir/novellire": {
+    "title": "Novellire 出现在 GitHub 新仓库列表",
+    "summary": "目前未得到支持设定具体选题的作者说明。",
+    "check": "等可读的 README、版本或明确样片。",
+    "basis": "listing"
+  },
+  "x.com/status/2132253505356472810": {
+    "title": "有帖子讨论 AI 短剧植入广告的商业方式",
+    "summary": "榜单提到品牌关联，品牌授权、广告标识和投放数据尚未核。",
+    "check": "回公开广告或品牌资料，区分作者案例与行业收入。",
+    "basis": "listing"
+  },
+  "x.com/status/2132226340535631948": {
+    "title": "X 有帖引用 Dan Koe 的创作者观点",
+    "summary": "目前只有名字与转引标签，观点、出处和语境不明。",
+    "check": "读到完整文字，再判断能否翻成观众可验的问题。",
+    "basis": "listing"
+  },
+  "x.com/status/2132257257404748227": {
+    "title": "有作者谈 AI 模型能力与视频制作的关系",
+    "summary": "聚合标题是能力判断，尚未说明模型、功能与演示可用范围。",
+    "check": "找前后端素材，区分生成图、生成动画和渲染。",
+    "basis": "listing"
+  },
+  "github.com/kavalan-whisky/snake-ai": {
+    "title": "开源站点用贪食蛇演示 AI",
+    "summary": "仓库介绍是教学项目，可以对照游戏策略和路径。",
+    "check": "让同一局面跑两种策略，用屏幕操作看何时撞墙。",
+    "basis": "listing"
+  },
+  "github.com/taiwannazim1-bot/nakla-games": {
+    "title": "Nakla Games 公开棋类策略游戏平台线索",
+    "summary": "作者介绍包含国际象棋、跳棋和自定义对手，功能待实际试玩。",
+    "check": "只测能否开局、走棋和重来。",
+    "basis": "listing"
+  },
+  "github.com/lszoszk/amu-ihrl": {
+    "title": "一个大学课程网站把数字权利议题画成地图",
+    "summary": "仓库把课程单元做成交互入口，适合作为课程组织样例。",
+    "check": "点开一个主题展示章节与原资料怎样关联。",
+    "basis": "listing"
+  },
+  "github.com/srujanvn/srujanvn-portfolio": {
+    "title": "一位开发者公开机器学习项目作品集",
+    "summary": "当前信源是作品集入口，尚没有可单独确认的新发布。",
+    "check": "优先找附数据协议和复现实验的公开项目。",
+    "basis": "listing"
+  },
+  "arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers": {
+    "title": "美国商业无人机配送扩大，监管噪声记录引发讨论",
+    "summary": "Ars 采访监管与运营方，FAA 数据覆盖各种无人机并单列重复件。",
+    "check": "拍出每次声音、多次重复与投诉口径的差异。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.faa.gov/noise/inquiries/noise-complaint-inquiry-policy",
+      "label": "FAA 投诉报告入口"
+    }
+  },
+  "github.com/lazy-robotics/rss-stage1-audit": {
+    "title": "RSS Stage1 Audit 尝试给机器人研究假设做审查",
+    "summary": "仓库简介谈初审、证据与样本，实际评审者与结果边界待核。",
+    "check": "找一项可验证的论断，按材料核它的假设。",
+    "basis": "listing"
+  },
+  "github.com/ossa-org/open-robot": {
+    "title": "Open Robot 尝试在本机用地图管理清扫机器人",
+    "summary": "作者仓库称可在自家网络控制 Roomba 和 Braava 并看清扫地图。",
+    "check": "先核机型和本地网络要求，再用自己的设备演示。",
+    "basis": "listing"
+  },
+  "github.com/tarun-sane/no-smoke-mcu": {
+    "title": "有人做了一份嵌入式项目的 AI 指令集",
+    "summary": "仓库定位是提醒 AI 检查 ESP32 或 Arduino 接线的限制。",
+    "check": "只用断电台架核原厂规格与检查清单，不以提示代替验收。",
+    "basis": "listing"
+  },
+  "github.com/jasperjonkhans/isaac-modal-bridge": {
+    "title": "Isaac Modal Bridge 想把远端机器人仿真画面传到本机",
+    "summary": "仓库提到 Modal GPU 与浏览器视频播放，也可导出 USD 场景图。",
+    "check": "量同一场景的画面延迟，标清本地看到的是远程仿真。",
+    "basis": "listing"
+  },
+  "github.com/ghhezal/library-robot-krr": {
+    "title": "有人用知识规则给图书馆机器人安排动作",
+    "summary": "仓库介绍结合本体、规则与优先级，功能仍需看原实验。",
+    "check": "拍同一空间有两种请求时系统如何排先后。",
+    "basis": "listing"
+  },
+  "github.com/simsi2027/stm32-balance-control": {
+    "title": "STM32 自平衡机器人项目提供电脑观察工具",
+    "summary": "仓库简介称包含蓝牙观察和控制的工具，真机覆盖仍要查。",
+    "check": "先核设备与防倒条件，小范围录正常动作。",
+    "basis": "listing"
+  },
+  "github.com/gbesse/robot-contact-interval-agreement": {
+    "title": "机器人研究项目比较两个人对接触时段的标注",
+    "summary": "仓库介绍提供窗口标注对比，可用来检查一致性。",
+    "check": "给同一条视频各标开始和结束，再解释时差。",
+    "basis": "listing"
+  },
+  "github.com/kevinwdt/myportfolio": {
+    "title": "个人作品集汇总机器学习和机器人项目",
+    "summary": "仓库是作品目录，列表不足以确认新实验。",
+    "check": "回附演示和数据的具体项目。",
+    "basis": "listing"
+  },
+  "github.com/couplet-physical-ai/jane-library": {
+    "title": "Jane 项目公开了一份机器人技能目录",
+    "summary": "仓库称按来源标记分支，具体硬件和验收基准有待回查。",
+    "check": "先找一个可在同环境复跑的技能。",
+    "basis": "listing"
+  },
+  "github.com/ekzeybek/cizgi-izleyen-robot-pid": {
+    "title": "网页教学模拟器演示循迹机器人如何转向",
+    "summary": "仓库介绍五传感器路径与 PID 调整，面向教育。",
+    "check": "用同一条虚拟路线改变一个参数，观察过弯是否摆动。",
+    "basis": "listing"
+  },
+  "x.com/status/2132098717851513034": {
+    "title": "X 有人谈 AI 助手会否改变企业用人",
+    "summary": "聚合标题表意有限，缺少地理和职业范围。",
+    "check": "结合公开职位变化及雇主解释，再判断冲击。",
+    "basis": "listing"
   }
 };
