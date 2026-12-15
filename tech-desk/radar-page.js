@@ -28,7 +28,20 @@
     document.head.append(script);
   }
   const hasChinese = (value) => /\p{Script=Han}/u.test(value ?? '');
-  let lane = 24;
+  const dayInput = document.querySelector('#radar-day');
+  const query = document.querySelector('#radar-search');
+  const more = document.querySelector('#radar-more');
+  const archiveStatus = document.querySelector('#archive-status');
+  const beijingDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai' });
+  const pageSize = 24;
+  const pending = new Map();
+  window.RADAR_HISTORY ??= {};
+  let lane = '24';
+  let shown = pageSize;
+  let revision = 0;
+  let loadingArchive = false;
+  let failedArchive = false;
+  let historyRows = [];
   let batches = window.RADAR_BATCHES ?? [];
   let channel = document.body.dataset.channel || 'ai';
   const sidebarSources = {
@@ -75,7 +88,7 @@
       element('time', timeLabel + format.format(new Date(item.publishedAt)), 'meta'));
     head.lastChild.dateTime = item.publishedAt;
     if (item.metric) head.append(element('span', item.metric, 'meta'));
-    const change = collector.changeFor(item);
+    const change = item.change ?? collector.changeFor(item);
     if (change) head.append(element('span', change.label + ' +' + change.amount + ' · ' +
       format.format(new Date(change.from)) + ' 至 ' + format.format(new Date(change.to)), 'tag'));
     header.append(head, bookmarkButton(brief ? { ...item, brief } : item, area, 'radar'));
@@ -113,16 +126,139 @@
   }
   globalThis.buildRadarCard = buildRadarCard;
 
+  function loadScript(path) {
+    if (pending.has(path)) return pending.get(path);
+    const task = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = path;
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.append(script);
+    }).finally(() => pending.delete(path));
+    pending.set(path, task);
+    return task;
+  }
+
+  const isHistory = () => lane !== '24' && lane !== '6';
+
+  async function loadArchive() {
+    const request = ++revision;
+    historyRows = [];
+    failedArchive = false;
+    loadingArchive = isHistory();
+    render();
+    if (!loadingArchive) return;
+    try {
+      if (!window.RADAR_ARCHIVE) await loadScript('./radar-history/index.js');
+      if (request !== revision) return;
+      const today = beijingDay.format(Date.now());
+      const last = dayInput.value || today;
+      let first = dayInput.value;
+      if (lane === '7d' || lane === '30d') {
+        first = beijingDay.format(Date.now() - (parseInt(lane, 10) - 1) * 86400000);
+      }
+      const months = Object.entries(window.RADAR_ARCHIVE)
+        .filter(([id, entry]) => id.endsWith('-' + channel) &&
+          entry.days.some(day => day >= first && day <= last));
+      const results = await Promise.allSettled(months.map(async ([id, entry]) => {
+        if (!window.RADAR_HISTORY[id]) {
+          await loadScript('./radar-history/' + id + '.js?v=' + entry.version);
+        }
+        return Object.entries(window.RADAR_HISTORY[id])
+          .filter(([day]) => day >= first && day <= last)
+          .flatMap(([day, entries]) => Object.entries(entries).map(([key, item]) => ({ ...item, key, day })));
+      }));
+      if (request !== revision) return;
+      failedArchive = results.some(part => part.status === 'rejected');
+      historyRows = results.flatMap(part => part.value ?? [])
+        .sort((a, b) => b.observed.localeCompare(a.observed) || b.publishedAt.localeCompare(a.publishedAt));
+    } catch {
+      if (request === revision) failedArchive = true;
+    } finally {
+      if (request === revision) {
+        loadingArchive = false;
+        render();
+      }
+    }
+  }
+
+  function matchingItems() {
+    const rows = isHistory() ? historyRows : collector.shortlist(batches, Number(lane), Date.now(), view.value, channel);
+    const keywords = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const matches = new Map();
+    for (const row of rows) {
+      if (matches.has(row.key)) continue;
+      if (isHistory() && view.value !== 'all' && !row.filters.includes(view.value)) continue;
+      if (keywords.length) {
+        const brief = window.RADAR_BRIEFS?.[row.key];
+        const text = [row.title, row.description, row.source, row.url, row.project,
+          brief?.title, brief?.summary, brief?.check, brief?.source?.label, brief?.source?.url,
+          brief?.demo?.label].join(' ').toLowerCase();
+        if (!keywords.every(word => text.includes(word))) continue;
+      }
+      matches.set(row.key, row);
+    }
+    return [...matches.values()];
+  }
+
+  function selectRange(value, day = '', updateUrl = true) {
+    lane = value;
+    shown = pageSize;
+    dayInput.value = day;
+    for (const option of buttons) option.setAttribute('aria-pressed', String(option.dataset.lane === lane));
+    refresh.hidden = isHistory();
+    if (updateUrl) {
+      const url = new URL(location.href);
+      url.searchParams.delete('range');
+      url.searchParams.delete('day');
+      if (day) url.searchParams.set('day', day);
+      else if (lane !== '24') url.searchParams.set('range', lane);
+      history.replaceState(null, '', url);
+      for (const link of document.querySelectorAll('a[data-channel], a[data-view="radar"]')) {
+        link.href = routeHref(link.dataset.channel ?? channel, 'radar');
+      }
+    }
+    loadArchive();
+  }
+
+  function showCards(items) {
+    const list = document.createDocumentFragment();
+    let day;
+    for (const item of items.slice(0, shown)) {
+      if (item.day && day !== item.day) {
+        day = item.day;
+        list.append(element('h2', formatDate(day) + ' 收录', 'archive-day'));
+      }
+      list.append(buildRadarCard(item, channel));
+    }
+    cards.replaceChildren(list);
+    more.hidden = items.length <= shown;
+    more.textContent = '加载更多（还剩 ' + Math.max(0, items.length - shown) + ' 条）';
+  }
+
   function render() {
     if (panel.hidden) return;
     const feeds = batches.filter(({ id }) => scopedFeeds[channel].has(id) || id === 'sources-' + channel);
     const last = feeds.map(({ attemptedAt }) => attemptedAt).sort().at(-1);
     time.textContent = last ? '最近扫描 ' + format.format(new Date(last)) : '';
-    const items = collector.shortlist(batches, lane, Date.now(), view.value, channel);
+    const items = matchingItems();
+    archiveStatus.hidden = !failedArchive;
+    if (failedArchive) {
+      archiveStatus.textContent = '部分归档未能加载，搜索结果可能不完整。';
+      const retry = element('button', '重试', 'quiet');
+      retry.addEventListener('click', loadArchive);
+      archiveStatus.append(retry);
+    }
+    if (isHistory() && historyRows.length) {
+      const oldest = historyRows.at(-1).day;
+      const newest = historyRows[0].day;
+      time.textContent = oldest === newest ? oldest + ' 收录' : oldest + ' 至 ' + newest;
+    } else if (isHistory()) time.textContent = '';
     const summarized = items.filter((item) => window.RADAR_BRIEFS?.[item.key]?.summary).length;
-    result.textContent = refresh.disabled ? '正在扫描公开信源…' : items.length + ' 条候选' +
+    result.textContent = loadingArchive ? '正在加载历史线索…' :
+      !isHistory() && refresh.disabled ? '正在扫描公开信源…' : items.length + ' 条候选' +
       (items.length ? ' · ' + summarized + ' 条有中文摘要' : '');
-    if (!refresh.disabled && items.length && !window.RADAR_BRIEFS) {
+    if (!loadingArchive && !refresh.disabled && !window.RADAR_BRIEFS) {
       result.textContent = items.length + ' 条候选 · ';
       if (loadingBriefs) {
         result.append('正在加载中文摘要…');
@@ -136,12 +272,19 @@
         result.append(retry);
       }
     }
-    cards.replaceChildren(...items.map((item) => buildRadarCard(item, channel)));
+    if (query.value.trim() && lane !== 'all') {
+      const expand = element('button', '搜全部历史', 'quiet');
+      expand.addEventListener('click', () => selectRange('all'));
+      result.append(expand);
+    }
+    showCards(items);
     coverage.replaceChildren();
     sourceLinks.replaceChildren();
 
-    if (items.length === 0) {
-      const message = view.value === 'change' ? '需要两次间隔至少 10 分钟的有效快照，才会显示同一条线索的互动增量。' :
+    if (!items.length && !loadingArchive && !failedArchive && !loadingBriefs) {
+      const message = query.value.trim() ? '没有匹配的线索，试试其他关键词或扩大时间范围。' :
+        isHistory() ? '这段时间没有符合条件的归档，可调整日期或线索类型。' :
+        view.value === 'change' ? '需要两次间隔至少 10 分钟的有效快照，才会显示同一条线索的互动增量。' :
         '当前时段没有符合条件的线索。可以切换时间范围，或打开本频道信源。';
       cards.append(element('p', message, 'empty'));
     }
@@ -200,14 +343,23 @@
   }
 
   for (const button of buttons) {
-    button.addEventListener('click', () => {
-      lane = Number(button.dataset.lane);
-      for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
-      render();
-    });
+    button.addEventListener('click', () => selectRange(button.dataset.lane));
   }
+  dayInput.max = beijingDay.format(Date.now());
+  dayInput.addEventListener('change', () => {
+    if (dayInput.reportValidity()) selectRange(dayInput.value ? 'day' : 'all', dayInput.value);
+  });
+  more.addEventListener('click', () => {
+    shown += pageSize;
+    showCards(matchingItems());
+  });
+  function filterRows() {
+    shown = pageSize;
+    render();
+  }
+  query.addEventListener('input', filterRows);
   refresh.addEventListener('click', refreshPublic);
-  view.addEventListener('change', render);
+  view.addEventListener('change', filterRows);
   if (location.protocol === 'file:') {
     const editorial = document.createElement('script');
     editorial.src = './radar-editorial.js';
@@ -225,9 +377,15 @@
     if (!Object.hasOwn(scopedFeeds, next)) return;
     if (next !== channel) {
       view.value = 'all';
+      query.value = '';
       channel = next;
     }
-    render();
+    if (event.detail.view !== 'radar') return;
+    const params = new URLSearchParams(location.search);
+    dayInput.value = params.get('day') || '';
+    const selected = [...buttons].find(button => button.dataset.lane === params.get('range'));
+    if (dayInput.value && dayInput.validity.valid) selectRange('day', dayInput.value, false);
+    else selectRange(selected?.dataset.lane ?? '24', '', false);
   });
   render();
 })();

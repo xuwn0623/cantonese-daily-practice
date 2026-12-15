@@ -449,7 +449,13 @@ function routeHref(key, view) {
   if (view === 'saved') return './index.html?view=saved';
   const params = new URLSearchParams();
   if (key !== 'ai') params.set('topic', key);
-  if (view === 'radar' && channels[key].radar !== false) params.set('view', 'radar');
+  if (view === 'radar' && channels[key].radar !== false) {
+    params.set('view', 'radar');
+    const current = new URLSearchParams(location.search);
+    for (const filter of ['range', 'day']) {
+      if (current.has(filter)) params.set(filter, current.get(filter));
+    }
+  }
   return './index.html' + (params.size ? '?' + params : '');
 }
 
@@ -485,7 +491,7 @@ function renderRoute() {
   const description = byId('view-description');
   description.hidden = viewingSaved || channel.radar === false;
   description.textContent = activeView === 'radar'
-    ? '先看中文摘要、演示入口和选题判断。即时扫描找到的新线索会在下一轮整理补上摘要。'
+    ? '按北京时间的收录日期回看。跨天重复的线索合并显示，卡片保留原帖或信源时间。'
     : '已核查出处，附可拍角度、素材和已知限制。';
   for (const link of document.querySelectorAll('a[data-channel], a[data-view]')) {
     const selected = link.dataset.channel ? !viewingSaved && link.dataset.channel === channelId : link.dataset.view === activeView;

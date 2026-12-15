@@ -5,7 +5,7 @@
   <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>每日科技溯源台</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
   <script defer src="editions.js"></script>
   <script defer src="companies.js"></script>
   <script defer src="viewpoints.js"></script>
@@ -13,8 +13,8 @@
   <script defer src="sources.js"></script>
   <script defer src="radar-data.js"></script>
   <script defer src="radar-collector.js"></script>
-  <script defer src="radar-page.js?v=2"></script>
-  <script defer src="app.js"></script>
+  <script defer src="radar-page.js?v=3"></script>
+  <script defer src="app.js?v=3"></script>
 </head>
 <body>
   <header class="top"><div class="shell top-inner">
@@ -60,7 +60,14 @@
         <div class="filters" aria-label="雷达时间范围">
           <button class="filter" type="button" data-lane="24" aria-pressed="true">近 24 小时</button>
           <button class="filter" type="button" data-lane="6" aria-pressed="false">近 6 小时</button>
+          <button class="filter" type="button" data-lane="7d" aria-pressed="false">近 7 天</button>
+          <button class="filter" type="button" data-lane="30d" aria-pressed="false">近 30 天</button>
+          <button class="filter" type="button" data-lane="all" aria-pressed="false">全部历史</button>
         </div>
+        <label class="compact-control">按天回看 <input id="radar-day" type="date" aria-label="按收录日期回看"></label>
+      </div>
+      <div class="toolbar radar-controls">
+        <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="radar-search" placeholder="搜索标题、摘要、作者或来源" aria-label="搜索雷达线索"></label>
         <div class="toolbar-controls">
           <label class="compact-control">线索
             <select id="radar-view">
@@ -74,8 +81,12 @@
         </div>
       </div>
       <div class="results"><p id="radar-result" role="status"></p><p id="radar-time" class="meta"></p></div>
+      <div id="archive-status" role="status" hidden></div>
       <div class="radar-layout">
-        <div id="radar-cards" aria-label="选题线索"></div>
+        <div>
+          <div id="radar-cards" aria-label="选题线索"></div>
+          <button type="button" class="quiet" id="radar-more" hidden>加载更多</button>
+        </div>
         <aside class="card radar-sidebar">
           <h2>关注的信源</h2>
           <ul id="radar-source-links"></ul>

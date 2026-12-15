@@ -135,6 +135,17 @@ dialog::backdrop { background: #171f1890; }
 .radar-sidebar li:last-child { border-bottom: 0; }
 .radar-sidebar small { display: block; color: var(--muted); margin-top: 3px; }
 #radar-result { margin: 0; }
+#radar-day { padding: 7px 10px; border: 1px solid #b5c2ac; color: var(--ink); background: white; border-radius: 6px; font: inherit; }
+#radar-day:focus { border-color: var(--accent); }
+.radar-toolbar .filter { font-size: .92rem; padding: 7px 10px; }
+.radar-controls .search { flex: 1 1 260px; max-width: 32em; }
+#radar-search { width: 100%; }
+#radar-more { display: block; margin: 8px auto 20px; }
+#archive-status { padding: 10px 0; color: var(--muted); }
+#archive-status button, #radar-result button { margin-left: 8px; }
+#radar-panel .results { flex-wrap: wrap; padding-block: 8px; gap: 6px; }
+.archive-day { font-size: 1rem; margin: 8px 0 12px; color: var(--accent); }
+.archive-day:first-child { margin-top: 0; }
 @media (min-width: 840px) {
   .with-media { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 46%); column-gap: 24px; align-items: start; }
   .with-media .fact, .with-media .angle, .with-media .card-actions, .with-media .company-analysis { grid-column: 1; }
@@ -147,6 +158,9 @@ dialog::backdrop { background: #171f1890; }
   .radar-layout { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
+  .radar-toolbar .filters { gap: 4px; }
+  .radar-toolbar .filter { font-size: .85rem; padding-inline: 7px; }
+  .radar-controls .toolbar-controls { width: 100%; justify-content: space-between; }
   .shell { width: calc(100% - 28px); }
   .desk-heading { padding-top: 28px; }
   .search { width: 100%; }

@@ -6792,5 +6792,230 @@ window.RADAR_BRIEFS = {
       "label": "404 Media 原采与文件截图",
       "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
     }
+  },
+  "x.com/status/2129494369015153107": {
+    "title": "Gemini Ultra 的月费值不值？",
+    "summary": "X 热榜收录了 DHH 对订阅价值的个人评价。想验证回报，可以看一个月里省下了几次外包。",
+    "basis": "listing"
+  },
+  "x.com/status/2129630448490025127": {
+    "title": "Anthropic 遭遇外部压力的说法从哪来？",
+    "summary": "榜单引用帖提到美国国家安全局，涉及的时间、具体诉求和双方回应都需回查。",
+    "basis": "listing"
+  },
+  "x.com/status/2129781666050916442": {
+    "title": "多花算力能补上多少工程短板？",
+    "summary": "作者观点指向算力与工程投入的取舍。可用同一任务比较多次尝试和改进流程的成本。",
+    "basis": "listing"
+  },
+  "x.com/status/2129791287549431949": {
+    "title": "对 Anthropic 管理层的争论",
+    "summary": "热榜摘录只呈现评论者的态度，尚缺引发争论的原话和上下文。",
+    "basis": "listing"
+  },
+  "x.com/status/2129777767105618183": {
+    "title": "用 AI 做网页上的焦点虚化动画",
+    "summary": "热榜提到一个 Next.js 动画示例。可对照鼠标移动前后的景深，并核实手机上是否流畅。",
+    "basis": "listing"
+  },
+  "x.com/status/2129770602819211386": {
+    "title": "TermiX 用户报告资产异常",
+    "summary": "榜单转述的钱包数量及损失均待官方调查确认，先回查公告和受影响范围。",
+    "basis": "listing"
+  },
+  "x.com/status/2129778587469582640": {
+    "title": "七种支付卡的 AI 服务返现怎么比？",
+    "summary": "热榜收录了一份比较，需核对地区、费用、封顶金额和优惠期限。",
+    "basis": "listing"
+  },
+  "x.com/status/2129810072532660526": {
+    "title": "PopAgent 创始版亮相",
+    "summary": "榜单提到编号 0051 的展示，是否开放购买、具备什么功能仍需原帖确认。",
+    "basis": "listing"
+  },
+  "x.com/status/2129788435544350819": {
+    "title": "用 Black Falcon 做赛博朋克动画",
+    "summary": "发布线索来自中文热榜，值得看连续运动时人物造型和背景是否稳定。",
+    "basis": "listing"
+  },
+  "x.com/status/2129769273547444446": {
+    "title": "Gemini 缓存引发用户质疑",
+    "summary": "热榜摘录未给出复现条件。可对照相同提示下的用量记录和响应时间。",
+    "basis": "listing"
+  },
+  "github.com/skyxu-001/agent-keyring": {
+    "title": "AI 助手碰生产环境前，谁来确认？",
+    "summary": "作者在 Show HN 介绍了需要人手输入同意的审批工具，实际适用范围以项目说明为准。",
+    "basis": "listing"
+  },
+  "reddit.com/r/shadcn/s/AjELaHCMjs": {
+    "title": "开源表格库 Shadcn-table",
+    "summary": "Show HN 标题介绍了一个数据表格组件库，适合先查大数据量下的排序和筛选体验。",
+    "basis": "listing"
+  },
+  "elyro.ai": {
+    "title": "让 AI 到一家有五个月记录的虚拟公司上班",
+    "summary": "作者发布帖介绍了一个模拟企业环境。适合观察助手能否从历史材料里追到业务决策。",
+    "basis": "listing"
+  },
+  "facescanlab.com": {
+    "title": "浏览器能在本地定位多少面部特征点？",
+    "summary": "Show HN 作者称 FaceScan Lab 在浏览器里处理 478 个标志点，实际数据去向仍需检查。",
+    "basis": "listing"
+  },
+  "github.com/xorl/makermon": {
+    "title": "桌面上看多台制造设备的状态",
+    "summary": "MakerMon 的发布标题提到数控设备和 3D 打印机，支持型号与告警能力待核。",
+    "basis": "listing"
+  },
+  "github.com/danielyj147/imgpeek": {
+    "title": "终端里也能预览视频帧",
+    "summary": "Imgpeek 的作者称可以在终端和 Claude Code 中查看图片和视频帧，可用一段自摄素材试验。",
+    "basis": "listing"
+  },
+  "github.com/chafian/splitnest": {
+    "title": "Windows 上给多个编程助手分工作区",
+    "summary": "SplitNest 的发布介绍面向多终端协作，重点可看切换任务时如何找回上次进度。",
+    "basis": "listing"
+  },
+  "hackthenews.app": {
+    "title": "HackTheNews 第三版整理新闻和论文摘要",
+    "summary": "作者发布帖称 AI 能概括新闻和论文，适合抽查数字、引用及原文链接是否对得上。",
+    "basis": "listing"
+  },
+  "github.com/nuhaaedh15/madar-smart-parking-ai": {
+    "title": "无人机视角寻找停车位",
+    "summary": "MADAR 项目简介提到从空中画面识别车辆，是否已在真实停车场投入使用仍需核对。",
+    "basis": "listing"
+  },
+  "github.com/ichaima/clarifai": {
+    "title": "面向突尼斯办事流程的 AI 助手",
+    "summary": "ClarifAI 项目简介称通过检索材料回答行政手续问题，值得查看原始文件的更新日期。",
+    "basis": "listing"
+  },
+  "github.com/hamids-ai-automations/marvis-ai-erp": {
+    "title": "把报价到收款交给企业管理助手",
+    "summary": "Marvis 项目介绍将业务流程与复式记账结合，可用一笔退货检查账目能否对应。",
+    "basis": "listing"
+  },
+  "github.com/soushiyanspro/video_generator_from_scratch": {
+    "title": "从头搭一个简易视频生成器",
+    "summary": "仓库简介将它定位为入门项目，训练条件与样片质量仍待查看。",
+    "basis": "listing"
+  },
+  "github.com/ar-naresh/skillatlas-ai": {
+    "title": "SkillAtlas 收集 AI 助手工具",
+    "summary": "仓库自述整理了数百项技能、工具和服务，核验范围与更新时间要看具体条目。",
+    "basis": "listing"
+  },
+  "x.com/status/2129804337454944741": {
+    "title": "Gemini 4 Argon 的弃用传闻",
+    "summary": "用户帖子提及版本变动，准确下线时间和替代版本需查官方通知。",
+    "basis": "listing"
+  },
+  "x.com/status/2129781981584248870": {
+    "title": "国产模型何时用上更多国产芯片？",
+    "summary": "热榜转述对 2027 年的预测，须分别核实训练、推理和采购承诺。",
+    "basis": "listing"
+  },
+  "github.com/sergiudanstan/press-leak-cell": {
+    "title": "在浏览器里看虚拟产线做密封测试",
+    "summary": "项目简介描述压装和气密检测流程，画面属于仿真演示。",
+    "basis": "listing"
+  },
+  "github.com/fitzyracing1/universal-adapter": {
+    "title": "同一个 AI 能控制不同类型的界面吗？",
+    "summary": "作者提出用适配器连接软件和硬件，具体完成度需看跨设备演示。",
+    "basis": "listing"
+  },
+  "github.com/glsyg666-wq/microduck-ft-description": {
+    "title": "MicroDuck 机器人的模型文件公开",
+    "summary": "仓库简介包含参数化建模和仿真描述，实机动作仍待确认。",
+    "basis": "listing"
+  },
+  "github.com/manavv5647-rgb/balloon-tracking-camera": {
+    "title": "一台会跟着气球转动的相机",
+    "summary": "仓库介绍利用程序与双轴云台跟踪气球，可观察遮挡后能否重新对准。",
+    "basis": "listing"
+  },
+  "github.com/amarnath3003/kotta-mini": {
+    "title": "自己打印一只八自由度机器狗",
+    "summary": "KOTTA Mini 简介列出可打印结构和设计文件，实机步态要看连续录像。",
+    "basis": "listing"
+  },
+  "github.com/saeidabdollahi/embedded-linux-systems": {
+    "title": "用嵌入式 Linux 理解机器内部的多任务",
+    "summary": "仓库简介覆盖进程和内存管理，适合从一台设备同时做几件事切入。",
+    "basis": "listing"
+  },
+  "github.com/hoar012/hsr": {
+    "title": "HSR 项目代码进入机器人榜单",
+    "summary": "仓库自称官方实现，简介尚未说明对应论文和硬件，等演示补齐再评估。",
+    "basis": "listing"
+  },
+  "x.com/status/2129457635930124301": {
+    "title": "Greg Brockman 如何拆解 AI 能力？",
+    "summary": "热榜摘要提到四个维度，具体定义待回查原帖，适合对照真实任务检验。",
+    "basis": "listing"
+  },
+  "x.com/status/2129458926328639587": {
+    "title": "衣物模拟能迁移到物体破碎吗？",
+    "summary": "榜单提到 NeDO 在单卡上训练的说法，硬件成本和跨场景效果需回到论文核实。",
+    "basis": "listing"
+  },
+  "x.com/status/2129763911553724814": {
+    "title": "Nowledge Mem 的记忆演示",
+    "summary": "榜单收录了 TJ 的使用展示，可用一条后来更正过的偏好验证记忆能否更新。",
+    "basis": "listing"
+  },
+  "x.com/status/2129760481577755019": {
+    "title": "部分团队是否转向更具体的 AI 应用？",
+    "summary": "热榜引用了关于企业调整通用人工智能目标的判断，需逐家核对预算和招聘变化。",
+    "basis": "listing"
+  },
+  "github.com/andronaft/fileforge": {
+    "title": "FileForge 把文件处理工具搬进浏览器",
+    "summary": "作者称收录了 85 种工具，先试一次断网后还能否处理自有文件。",
+    "basis": "listing"
+  },
+  "github.com/tksuns12/maac": {
+    "title": "用文字描述音乐的数字音频工作站",
+    "summary": "MaaC 的发布帖称支持文本音乐语言与音频插件，可演示改一个节拍后听感怎样变化。",
+    "basis": "listing"
+  },
+  "github.com/qaml-ai/run": {
+    "title": "在云端运行托管式 AI 助手",
+    "summary": "Show HN 作者介绍基于 Cloudflare Workers 的开源实现，需核实与官方服务的功能差别。",
+    "basis": "listing"
+  },
+  "x.com/status/2129755437335826566": {
+    "title": "谁来评估 AI 公司自己销售的安全服务？",
+    "summary": "榜单转述一则关于利益冲突的批评，原话和适用情境仍待核实。",
+    "basis": "listing"
+  },
+  "github.com/hedy23/so101-noise-to-policy": {
+    "title": "从零开始训练机械臂动作策略",
+    "summary": "项目自述展示 SO-101 机械臂的视觉学习实验，成功次数需结合测试物体和环境解读。",
+    "basis": "listing"
+  },
+  "x.com/status/2129756931795353737": {
+    "title": "Cindy 展示多个助手同时写代码",
+    "summary": "热榜提到并行编程，适合比较节约的开发时间与额外的合并、查错时间。",
+    "basis": "listing"
+  },
+  "kevinmunger.substack.com/p/editors-should-reject-bad-ai-written": {
+    "title": "论文该按质量还是按 AI 使用情况评审？",
+    "summary": "文章标题主张编辑依据文章本身的缺陷作判断，可以从引文和证据能否复核切入。",
+    "basis": "listing"
+  },
+  "github.com/ramazansancar/component-markets-api": {
+    "title": "跨商家搜索电子元件的比价接口",
+    "summary": "项目简介称可同时查多家经销商，比较前需要统一货币、起订量和运费。",
+    "basis": "listing"
+  },
+  "github.com/sajjad-shahali/adaptive-embodied-ai-agent-showcase": {
+    "title": "服务机器人怎样按场景调整行为？",
+    "summary": "作者介绍了硕士论文中的服务机器人展示，结合语言模型和检索，需确认演示环境及干预程度。",
+    "basis": "listing"
   }
 };
