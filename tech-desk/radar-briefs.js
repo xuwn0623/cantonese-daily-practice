@@ -5871,5 +5871,408 @@ window.RADAR_BRIEFS = {
     "summary": "仓库提供法规导航和整理后的材料，版本与法规效力以官方文本为准。",
     "check": "挑单条记录核生效日期及原网页。",
     "basis": "listing"
+  },
+  "openai.com/index/meet-skydive": {
+    "title": "OpenAI 推出能实时看屏幕和操作鼠标的 Skydive",
+    "summary": "官方称 macOS ChatGPT 桌面端可用语音、文字控制，首发按套餐和地区开放。",
+    "check": "录一项可恢复的操作，分别看首次响应、整项完成和中途能否接管。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/meet-skydive/",
+      "label": "OpenAI 发布与演示"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=1080&q=90&fm=webp",
+        "source": "https://openai.com/index/meet-skydive/",
+        "label": "OpenAI 公布的 Skydive 入口截图",
+        "alt": "ChatGPT 桌面客户端里用于启动 Skydive 的入口"
+      }
+    ]
+  },
+  "x.com/status/2132557293476823050": {
+    "title": "OpenAI 说明 ChatGPT 桌面端新增 Skydive",
+    "summary": "官方的桌面操作能力当前从 macOS 开始，既能控制也能在屏幕画标记。",
+    "check": "核系统和计划，做一轮可中止的自有文件实验。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/meet-skydive/",
+      "label": "官方发布"
+    }
+  },
+  "x.com/status/2132452693746864478": {
+    "title": "DeepSeek 更新 V4.1 Flash 的长流程能力",
+    "summary": "官方网页、App 和 API 已切换至 1214 版，API 调用方式和价格延续。",
+    "check": "留存同任务的旧结果，再对比用时和漏项。",
+    "basis": "source",
+    "source": {
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "label": "官方更新日志"
+    }
+  },
+  "x.com/status/2132608977876001078": {
+    "title": "有帖子判断 OpenAI 新功能会挤压一批创业公司",
+    "summary": "社媒转述是市场判断，企业数量与受影响范围均没有公开依据。",
+    "check": "比较具体产品是否被替代、客户为何续费与团队有哪些不同收入。",
+    "basis": "listing"
+  },
+  "x.com/status/2132578911775252854": {
+    "title": "有人分享新版 Siri 的 iPhone 体验",
+    "summary": "聚合标题是一位用户的个人评价，实际支持地区、语言和操作系统版本须回 Apple。",
+    "check": "演示一条具体请求，保留走到结果所用的步骤。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "label": "Apple 发布说明"
+    }
+  },
+  "x.com/status/2132534213522149429": {
+    "title": "Claude 在社媒发布桌面小组件消息",
+    "summary": "榜单标题指向官方账号，但操作系统、可用套餐和组件范围需读实际发布。",
+    "check": "第一镜打开组件，试一项能验收的动作。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50890747": {
+    "title": "HN 读者交流如何面对 AI 带来的焦虑",
+    "summary": "这是社区问答，回复反映参与者经验。",
+    "check": "挑一个跟工作直接有关的担忧，把消息、行动和期限分开讲。",
+    "basis": "listing"
+  },
+  "gemini.google/overview/agent": {
+    "title": "Google 公开连续对话的 Gemini Agent",
+    "summary": "官方页面介绍对话中交付背景任务，并显示可用国家与确认要求。",
+    "check": "看普通用户从需求、后台进度到付款前确认走了几步。",
+    "basis": "source",
+    "source": {
+      "url": "https://gemini.google/overview/agent/",
+      "label": "Gemini 官方页面"
+    }
+  },
+  "openrouter.ai/deepseek/deepseek-v4.1-flash-1214": {
+    "title": "有人用了一小时后谈 DeepSeek 1214",
+    "summary": "引用链接到路由平台的模型入口，体验时间和作者样本需另查。",
+    "check": "把体验和官方评测并列，挑自己的可核任务。",
+    "basis": "source",
+    "source": {
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "label": "DeepSeek 更新记录"
+    }
+  },
+  "news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans": {
+    "title": "医学研究报道讨论历史暴露与血液疾病关联",
+    "summary": "面向科学传播的医院报道，研究设计、对照组与统计限制需回论文。",
+    "check": "只在科学核查语境讨论关联，不用报道判断个人健康风险。",
+    "basis": "listing"
+  },
+  "github.com/gradiated/grad": {
+    "title": "Grad 推出开源模型后训练工具",
+    "summary": "Show HN 作者给出工具栈入口，内存要求、模型支持和独立运行范围待读。",
+    "check": "先验证小规模公开示例能否跑完。",
+    "basis": "listing"
+  },
+  "wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa": {
+    "title": "媒体报道 AI 进入哈佛数学课程",
+    "summary": "文章讨论一门课程的变化，具体作业规则和学生经验要看报道全文。",
+    "check": "同题分别对照人写过程和 AI 辅助后可解释的步骤。",
+    "basis": "listing"
+  },
+  "antcolonysimulation.com": {
+    "title": "作者做了一个蚁群的交互模拟",
+    "summary": "候选指向可操作网页；具体行为规则与参数范围需回作者。",
+    "check": "先看改变食物位置后路径如何重新形成。",
+    "basis": "listing"
+  },
+  "x.com/status/2132548735767036077": {
+    "title": "OpenAI 社媒发布品牌文案",
+    "summary": "聚合标题谈品牌措辞，没有明确产品、价格或政策变化。",
+    "check": "有正式公告或功能交付时再展开。",
+    "basis": "listing"
+  },
+  "github.com/skillland-io/skill-validator": {
+    "title": "开源工具检查 SKILL.md 是否符合公开指南",
+    "summary": "作者称规则会带文档引用，支持范围与误报需实际核。",
+    "check": "用一份测试文件验证规则能否回看、是否标错。",
+    "basis": "listing"
+  },
+  "openai.com/index/norad-tracks-santa-2026": {
+    "title": "OpenAI 与 NORAD 宣布节日追踪项目合作",
+    "summary": "公告是面向节日互动内容的合作。具体开放时段和使用方式以活动说明为准。",
+    "check": "如拍节日内容，回原活动页核儿童可见内容与日期。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/norad-tracks-santa-2026/",
+      "label": "OpenAI 活动公告"
+    }
+  },
+  "openai.com/index/is-insurance-the-answer": {
+    "title": "OpenAI 讨论保险在 AI 风险治理中的作用",
+    "summary": "公司发表政策讨论，思考保险与其他制度如何组合，尚无产品成交的含义。",
+    "check": "问保单由谁买、损害由谁界定、理赔依据是什么。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/is-insurance-the-answer/",
+      "label": "OpenAI 原文"
+    }
+  },
+  "github.com/remotion-dev/remotion/releases/tag/v4.0.550": {
+    "title": "Remotion 公开 v4.0.550 版本",
+    "summary": "GitHub 发布记录是版本出处，变更点和升级影响要逐项核对。",
+    "check": "用小型测试合成验证升级前后的渲染。",
+    "basis": "listing"
+  },
+  "openai.com/index/preserving-human-understanding": {
+    "title": "OpenAI 发布关于保留人类理解的文章",
+    "summary": "公司讨论 AI 深度参与后人怎样验收和保留理解。",
+    "check": "用人能否复述前提与找到原证据的实验讲清区别。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "label": "OpenAI 原文"
+    }
+  },
+  "interconnects.ai/p/latest-open-artifacts-26-new-deepseek": {
+    "title": "研究作者周报追踪 DeepSeek、Thinking Machines 和 Qwen",
+    "summary": "这是开源领域报道入口，单项的发布时间和开放条件仍回各项目。",
+    "check": "按权重、代码、工具和可用入口分别核查。",
+    "basis": "listing"
+  },
+  "youtube.com/watch?v=QWewooUXMIA": {
+    "title": "作者演示用 CH559 USB 芯片做电视画面实验",
+    "summary": "Show HN 链接到演示，实际输出电路与显示效果需回原视频。",
+    "check": "先放信号到屏幕的测试，标清硬件条件。",
+    "basis": "listing"
+  },
+  "github.com/immane/nxa": {
+    "title": "用一张软盘做尺寸参照的 Rust 编程客户端",
+    "summary": "Nxa 是客户端项目，作者文档展示小体积可执行文件和不同模型后端。",
+    "check": "把客户端体积与模型、运行时、网络依赖分开。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/immane/nxa",
+      "label": "Nxa 作者仓库"
+    }
+  },
+  "ownbarcode.com": {
+    "title": "OwnBarcode 在浏览器排版条码标签",
+    "summary": "Show HN 提到 A4、50×25 mm 和多种打印协议，实际兼容需试。",
+    "check": "用自有样本打印一次，检查尺寸、扫描和打印机型号。",
+    "basis": "listing"
+  },
+  "nfoldai.com": {
+    "title": "N-fold 想让多个 AI 助手在群组里协作",
+    "summary": "作者将产品定位为 MCP 群聊，工具调用范围与完工条件待核。",
+    "check": "用一个无外发的小任务检查分工和错误能否追溯。",
+    "basis": "listing"
+  },
+  "ledachat.com": {
+    "title": "LedaChat 公开一个聊天自动化项目",
+    "summary": "作者称它是 ManyChat 的开源替代，功能和接入条件需要逐项确认。",
+    "check": "用测试渠道检查能否预览回复和手动接管。",
+    "basis": "listing"
+  },
+  "github.com/macvxace/ubm-stroke-audit": {
+    "title": "有人公开脑电研究评测的预注册资料",
+    "summary": "项目说明拟验证指定任务。预注册说明计划，实际结论以研究结果及同行核查为准。",
+    "check": "只从研究流程讲事前定义如何减少结果偏差。",
+    "basis": "listing"
+  },
+  "kineticad.ai": {
+    "title": "KinetiCAD 介绍上传 STEP 获机加工报价的流程",
+    "summary": "作者称很快给价格估算，尺寸、公差与地区会影响结果。",
+    "check": "上传自己有权使用的样例，一次改公差，看估价变化。",
+    "basis": "listing"
+  },
+  "x.com/status/2132513502808182876": {
+    "title": "OpenAI 社媒预告产品直播",
+    "summary": "时间是预告，真正开放范围以之后的公告为准。",
+    "check": "已找到官宣时直接回放正式演示。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/meet-skydive/",
+      "label": "OpenAI 发布页"
+    }
+  },
+  "x.com/status/2132604636586729598": {
+    "title": "X 转述 Skydive 的桌面演示",
+    "summary": "官方说明语音或文字输入转成桌面操作，可中途接管。",
+    "check": "第一镜拍同一个按钮怎样被点到，再演示停下。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/meet-skydive/",
+      "label": "产品官方说明"
+    }
+  },
+  "x.com/status/2132521556450701476": {
+    "title": "Google 宣传 Gemini Agent 的连续对话方式",
+    "summary": "官方 FAQ 给出首批地区、账户与需确认的动作。",
+    "check": "展示从语音提出任务到后台结果的过程。",
+    "basis": "source",
+    "source": {
+      "url": "https://gemini.google/overview/agent/",
+      "label": "官方 FAQ"
+    }
+  },
+  "x.com/status/2132273031494197470": {
+    "title": "有人展示 AI 识别路边车辆并估价的想法",
+    "summary": "社媒声称结合视觉和价格，车况、车型和报价依据尚未复核。",
+    "check": "使用有权用的公开样本，分开看识别对不对和价格准不准。",
+    "basis": "listing"
+  },
+  "x.com/status/2132516213628584143": {
+    "title": "X 转述韩国面向公众提供 AI 助手的说法",
+    "summary": "榜单未给主管部门公告、免费范围和访问条件。",
+    "check": "先核正式政策、何时生效、谁能领用。",
+    "basis": "listing"
+  },
+  "x.com/status/2132573888852918683": {
+    "title": "开发者分享四天用大量 token 写原型的说法",
+    "summary": "数字是社媒自述，模型、重复调用与计算区间待核。",
+    "check": "区分反馈迭代、花费和人工验收。",
+    "basis": "listing"
+  },
+  "aikeyboard.in": {
+    "title": "AI Keyboard for Android 作为新键盘项目公开",
+    "summary": "Show HN 出现项目入口，离线能力、输入权限和数据处理要读说明。",
+    "check": "用无隐私文本查看提示能否关闭。",
+    "basis": "listing"
+  },
+  "github.com/batterseapark-uk/nodmate": {
+    "title": "Nodmate 公开一个开源 AI 工作区",
+    "summary": "作者给出代码入口，可用工具组与本地权限待查。",
+    "check": "先核能否在无外发的测试任务上看到完整进度。",
+    "basis": "listing"
+  },
+  "yara-x.com/extension": {
+    "title": "网站推出浏览器扩展行为查看工具",
+    "summary": "作者把它定位为为用户检查扩展的公开权限和行为。",
+    "check": "用自己安装的开源扩展核对公开权限与实际解释，避免凭名称判断。",
+    "basis": "listing"
+  },
+  "github.com/sam-blakeman/retrotv": {
+    "title": "RetroTV 用复古外壳包住 Android 视频播放器",
+    "summary": "仓库介绍支持视频与不同老电视边框，播放来源需逐项核授权。",
+    "check": "用自己的公开视频拍切换屏幕造型。",
+    "basis": "listing"
+  },
+  "github.com/ravenscroftzero/aurex": {
+    "title": "AUREX 开发者公开可验证计算研究入口",
+    "summary": "简介提到可靠数值计算与 AI 验证，方法、数据和结果需回原文。",
+    "check": "挑一个可用高精度参考值复查的例子。",
+    "basis": "listing"
+  },
+  "github.com/okyssta/opendive": {
+    "title": "OpenDive 公开一个语音操作桌面的项目",
+    "summary": "新仓库称面向通用桌面协助，操作系统、权限和交付能力待实测。",
+    "check": "只选用户授权的无敏感样例，检查中途怎样接管。",
+    "basis": "listing"
+  },
+  "github.com/thaylamaciel/ai-integration-r-public-policy": {
+    "title": "开发者把 R 和 AI 用于公共政策资料分析",
+    "summary": "仓库只有方向性简介，数据许可、来源和复现程度需核。",
+    "check": "回一张实际图表检查分析如何从原始数据生成。",
+    "basis": "listing"
+  },
+  "uplumo.com": {
+    "title": "Uplumo 探索网站搜索表现的工具入口",
+    "summary": "作者介绍涉及 SEO 与 AI 搜索，评分和实际流量提升需分开。",
+    "check": "用两页自己维护的内容追踪可观察差异。",
+    "basis": "listing"
+  },
+  "jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery": {
+    "title": "Jeff Geerling 拆开旧 Xserve RAID，发现了笔记本电池",
+    "summary": "作者报告拆机所见，适用型号与安全状态需以样机证明。",
+    "check": "先看内外部标签再比零件；旧电池不宜以外形判断安全。",
+    "basis": "listing"
+  },
+  "github.com/novicebulwark/ai-text-to-cad-generator": {
+    "title": "有人尝试从文字提示生成 CAD",
+    "summary": "GitHub 简介为自然语言设计，输出尺寸与生产适配条件待核。",
+    "check": "用简单立方体核长度和实际导出格式。",
+    "basis": "listing"
+  },
+  "raspberrypi.com/news/make-a-raspberry-pi-powered-cyberdeck": {
+    "title": "树莓派作者项目展示可携带的桌面终端",
+    "summary": "树莓派官方页面介绍 DIY cyberdeck，具体配件与操作需回原文。",
+    "check": "第一镜看开机和输入，再问续航及日常负载。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.raspberrypi.com/news/make-a-raspberry-pi-powered-cyberdeck/",
+      "label": "树莓派官方项目页"
+    }
+  },
+  "cnx-software.com/2026/12/14/ronetix-osm-v1-2-carrier-board-with-lga662-socket-enables-module-switching-without-soldering": {
+    "title": "厂商推出支持更换计算模块的载板",
+    "summary": "报道称 Ronetix 载板使用插座以便换模块。型号、可替换范围和连接寿命待核。",
+    "check": "回厂商文档看安装前后尺寸和兼容列表。",
+    "basis": "listing"
+  },
+  "github.com/bruz-z/bio-inspired-cognitive-navigation-for-robots": {
+    "title": "一项研究讨论借鉴动物行为的机器人导航",
+    "summary": "仓库指向综述或论文，结论与可运行内容需回正文。",
+    "check": "区分研究设想、纯仿真与实际机身实验。",
+    "basis": "listing"
+  },
+  "github.com/eufat/sarama": {
+    "title": "Sarama 公开一款可打印四足机器人设计",
+    "summary": "仓库描述 12 自由度机架、舵机与控制板，可靠性需实机测试。",
+    "check": "实拍先从平地稳定站立开始。",
+    "basis": "listing"
+  },
+  "github.com/wargodakj/plc-automated-production-line": {
+    "title": "开发者展示 PLC 协调的生产线仿真",
+    "summary": "作者介绍打孔、转运与颜色分拣几个步骤，用多个软 PLC 通信。",
+    "check": "把工件经过三站的状态显示出来，核确实是仿真还是线体。",
+    "basis": "listing"
+  },
+  "github.com/sangameshsk3712/edgeassist-robotics": {
+    "title": "有项目探索辅助机器人怎样表达眼动意图",
+    "summary": "作者说明属于低成本原型。是否适用于照护场景需要专门验证。",
+    "check": "选择自愿参加的测试者，对照系统判断和本人确认。",
+    "basis": "listing"
+  },
+  "github.com/sinasadeghipour/mdp-drone-ai": {
+    "title": "一项无人机代码仓库介绍模拟航路决策",
+    "summary": "项目是导航算法入口，现场部署和公开测试未核。",
+    "check": "以模拟环境核成功率和错误停止，标清范围。",
+    "basis": "listing"
+  },
+  "github.com/zaaynn123/two_link_robot_arm": {
+    "title": "两关节机械臂项目在 MATLAB 中复现动力学",
+    "summary": "作者简介给出运动学、动力学和控制对照。",
+    "check": "画目标位置与模拟轨迹，标所用参数。",
+    "basis": "listing"
+  },
+  "apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates": {
+    "title": "Apple 宣布 27.3 软件更新扩展一部分 Siri 能力",
+    "summary": "Apple 新闻稿列出新能力。实际可用还受设备、地区和语言限制。",
+    "check": "逐项对照官方发布与手机里真正出现的菜单。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "label": "Apple 发行说明"
+    }
+  },
+  "sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap": {
+    "title": "记者核对 27.3 版本，手表两项回听功能未随版本上线",
+    "summary": "Six Colors 列出新版本及缺席功能。用户可核可用按钮和更新说明。",
+    "check": "问发布过与实际交付相差哪一步，避免推测具体发布日期。",
+    "basis": "source",
+    "source": {
+      "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/",
+      "label": "Six Colors 版本核查"
+    }
+  },
+  "tinyhand.app": {
+    "title": "TinyHand 作为新产品链接出现",
+    "summary": "候选标题只有名称，解释用途前需读作者站与发布记录。",
+    "check": "等能确认用户拿到什么再考虑首发。",
+    "basis": "listing"
+  },
+  "blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism": {
+    "title": "互联网档案馆宣布保存 Salon 的长期新闻档案",
+    "summary": "原文是 11 月公告，在本轮再受到关注。访问范围、更新机制与版权来自双方说明。",
+    "check": "用一篇历史报道演示能找到哪一版。",
+    "basis": "listing"
   }
 };

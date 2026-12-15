@@ -1,5 +1,149 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-15",
+    "summary": "今天看语音怎么变成桌面操作，试一试 AI 生成模型的门盖能否打开，再看机器人断电后用什么撑住。",
+    "items": [
+      {
+        "id": "openai-skydive-first-release-dec14",
+        "category": "产品更新",
+        "eventDate": "2026-12-14",
+        "foundDate": "2026-12-15",
+        "title": "你话还没说完，AI 已经替你点了第一下",
+        "fact": "OpenAI 公布 Skydive，给 macOS 的 ChatGPT 桌面端增加语音、文字指令和屏幕内操作。它能用屏幕上的图形指给人看，也可以实际点按。",
+        "angle": "在测试文档里开一个简单操作，中途改口，拍清鼠标停在哪、有没有撤回已做的动作。",
+        "limit": "首批按 Pro 地区和 Business Premium 套餐分批开放。17 倍是厂商测视觉到点击反应的默认档结果，整项任务还会等网页、程序和人工确认。",
+        "evidence": "OpenAI 的 Skydive 官宣",
+        "heat": "暂无两次同口径公开互动快照。",
+        "links": [
+          {
+            "label": "OpenAI 的 Skydive 官宣",
+            "url": "https://openai.com/index/meet-skydive/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=1080&q=90&fm=webp",
+            "source": "https://openai.com/index/meet-skydive/",
+            "label": "OpenAI 公布的 Skydive 入口截图",
+            "alt": "ChatGPT 桌面客户端里用于启动 Skydive 的入口"
+          }
+        ]
+      },
+      {
+        "id": "seed3d-editable-hinges-dec14",
+        "category": "创意演示",
+        "eventDate": "2026-12-14",
+        "foundDate": "2026-12-15",
+        "title": "AI 生成一个微波炉，门真能打开吗？",
+        "fact": "字节 Seed3D 3.0 公布多角度参考和部件级编辑。项目发布页演示分离的微波炉门与瓶盖，并展示如何制备模拟资产。",
+        "angle": "先放整体转向，然后只拖动门，让观众看门后是否有模型。对比彩色贴图和白模轮廓。",
+        "limit": "五档几何分辨率及纹理规格来自厂商。动画中的关节和物理参数需要后续设置。开放范围回官方入口。",
+        "evidence": "字节 Seed 正式发布与官方样片",
+        "heat": "暂无两次同口径公开互动快照。",
+        "links": [
+          {
+            "label": "字节 Seed 正式发布与官方样片",
+            "url": "https://seed.bytedance.com/zh/seed3d_3_0"
+          }
+        ]
+      },
+      {
+        "id": "deepseek-flash1214-real-tasks-dec14",
+        "category": "产品更新",
+        "eventDate": "2026-12-14",
+        "foundDate": "2026-12-15",
+        "title": "DeepSeek 不用换模型名，原来的任务会做得一样吗？",
+        "fact": "官方说明网页、App 和 API 已换到 V4.1 Flash-1214，仍沿用同一个 API 名称与原价。发布方公布一组长任务与工具使用结果。",
+        "angle": "用自己可公开的样本交三个步骤，保留新旧版本的输出、执行时间与漏项，最后只比人要补哪些工作。",
+        "limit": "跑分受工具框架与任务设置影响。已经自动更新的入口未必能现场调回旧版，需用合规留存的旧结果比较。",
+        "evidence": "DeepSeek API 更新日志",
+        "heat": "暂无两次同口径公开互动快照。",
+        "links": [
+          {
+            "label": "DeepSeek API 更新日志",
+            "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+          }
+        ]
+      },
+      {
+        "id": "nxa-floppy-code-dec14",
+        "category": "创意演示",
+        "eventDate": "2026-12-14",
+        "foundDate": "2026-12-15",
+        "title": "一个能装进软盘的编程助手，究竟省掉了什么？",
+        "fact": "Nxa 作者把 Rust 编写的编程客户端做成很小的可执行程序，并展示了不同后端与终端界面。",
+        "angle": "先拿一张 1.44 MB 软盘做尺寸参照，再画开客户端体积、推理模型和运行时三份账。",
+        "limit": "标题谈客户端。能否离线取决于是否已有本地模型及适配后端，大小也随平台和构建变化。",
+        "evidence": "Nxa 原作者仓库",
+        "heat": "暂无两次同口径公开互动快照。",
+        "links": [
+          {
+            "label": "Nxa 原作者仓库",
+            "url": "https://github.com/immane/nxa"
+          }
+        ]
+      },
+      {
+        "id": "allex02-mechanical-gravity-dec14",
+        "category": "硬科技",
+        "eventDate": "2026-12-14",
+        "foundDate": "2026-12-15",
+        "title": "机器人突然断电，凭什么还能撑住自己？",
+        "fact": "WIRobotics 预告 CES 2027 展示带轮式底座的 ALLEX-02，称颈部、腰部和下部采用机械重力补偿，可在失电时维持姿态。",
+        "angle": "用手抬起一个带弹簧的简单杆作示意，再圈出厂商图中的关节。到 CES 核静止承重与实际停机动作。",
+        "limit": "这是展前预告。旧款有公开演示，新款断电时的实机表现及现场认证仍待核。",
+        "evidence": "WIRobotics 展前公告",
+        "heat": "暂无两次同口径公开互动快照。",
+        "links": [
+          {
+            "label": "WIRobotics 展前公告",
+            "url": "https://www.prnewswire.com/news-releases/wirobotics-to-debut-allex-02-mobile-humanoid-at-ces-2027-302966177.html"
+          },
+          {
+            "label": "上一代 ALLEX 官方演示",
+            "url": "https://www.wirobotics.com/media/newsDetail?idx=75&pageType=01"
+          }
+        ],
+        "topic": "机器人",
+        "stage": "厂商预告，首次公开实机展示计划在 CES 2027",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://mmx.prnewswire.com/media/MS2052916/photo.jpg?id=OA3128610&p=publish",
+            "source": "https://www.prnewswire.com/news-releases/wirobotics-to-debut-allex-02-mobile-humanoid-at-ces-2027-302966177.html",
+            "label": "WIRobotics 提供的 ALLEX-02 产品图",
+            "alt": "带双臂和轮式底座的 ALLEX-02 移动平台"
+          }
+        ]
+      },
+      {
+        "id": "physiclaw-desk-phone-dec14",
+        "category": "硬科技",
+        "eventDate": "2026-12-14",
+        "foundDate": "2026-12-15",
+        "title": "机械臂会给 iPhone 翻页，弹窗出现会发生什么？",
+        "fact": "PhysiClaw 的 GitHub 说明与中英文演示入口公开。项目用相机看屏幕，以实体触控笔完成点按和滑动。",
+        "angle": "用自己有权操作的测试机演示打开相册、翻一张公开样片，再加一个普通对话框，拍它如何确认操作结果。",
+        "limit": "作者演示和开源资料可见，不能据此认定可靠完成涉及账户、金钱等重要动作。",
+        "evidence": "PhysiClaw 作者的原仓库",
+        "heat": "暂无两次同口径公开互动快照。",
+        "links": [
+          {
+            "label": "PhysiClaw 作者的原仓库",
+            "url": "https://github.com/physiclaw/PhysiClaw"
+          },
+          {
+            "label": "作者发的中文演示入口",
+            "url": "https://b23.tv/jnegfgC"
+          }
+        ],
+        "topic": "机器人",
+        "stage": "公开代码与作者样机演示"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "summary": "今天看静态图怎么被代码拼成动画、老纸地图怎样叠上当代地形，以及机器人脸部屏幕的展前预告与无人机配送的噪声账。",
     "items": [

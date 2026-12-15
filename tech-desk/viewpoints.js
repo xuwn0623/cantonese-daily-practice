@@ -1,5 +1,501 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-15",
+    "summary": "本期核实 20 条观点、5 条 AI 实用技巧。高互动历史图文 2 条，小红书和 X 各 1 条。微信和微博轮查尚未找到同时能回到原文、独立互动与当下改编依据的合适选题。",
+    "items": [
+      {
+        "id": "viewpoint-agent-first-five-minutes",
+        "category": "职场与创作",
+        "title": "第一次让 AI 动你的电脑，拿什么任务练最值？",
+        "claim": "首个任务用可以低成本复原的材料，检查中途能不能接管。",
+        "fact": "阿川旧长文从装好后怎样用起来切入。Skydive 新公告提供桌面输入和即时停止。",
+        "angle": "用空白测试目录做三个文件的改名，要求先复述范围，执行中改口一次。",
+        "limit": "只适用于有相应权限和入口的设备。实验无需读取私人内容。",
+        "links": [
+          {
+            "label": "阿川原长文",
+            "url": "https://x.com/AI_jacksaku/status/2028642341234282614"
+          },
+          {
+            "label": "BlewUp 单帖互动快照",
+            "url": "https://blewup.co/zh/cases/achuan/"
+          },
+          {
+            "label": "OpenAI 的 Skydive 官宣",
+            "url": "https://openai.com/index/meet-skydive/"
+          }
+        ],
+        "evidence": "阿川原长文",
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "阿川",
+          "title": "装了 OpenClaw 只会聊天？",
+          "url": "https://x.com/AI_jacksaku/status/2028642341234282614",
+          "metricsUrl": "https://blewup.co/zh/cases/achuan/",
+          "published": "2026-03-03",
+          "observed": "2026-11-25",
+          "metric": "收藏",
+          "count": 11900,
+          "qualifier": "approximate",
+          "pattern": "原长文面向零代码读者，围绕安装后怎样实际使用。BlewUp 快照另列 237.9 万浏览与 6,606 点赞，原评论未能逐条读到。",
+          "whyNow": "Skydive 直接在桌面执行，可以用一项可恢复的小操作验收『第一次真正用起来』。"
+        }
+      },
+      {
+        "id": "viewpoint-read-paper-with-a-check",
+        "category": "学习与生活",
+        "title": "让 AI 读论文，它能指出哪里只是作者猜的？",
+        "claim": "解释图表后再要求回到原图，指出明确的数据和被解释出来的部分。",
+        "fact": "靠岸学术旧图文把难段落和图表放在 AI 读论文的重点。OpenAI 新文章讨论独立理解如何被保留。",
+        "angle": "用一张自己的图，在图注里埋一个可检验的条件，请 AI 指出证据再由你讲回。",
+        "limit": "一次对照衡量可回查性。研究可信度还要看方法、样本和评审。",
+        "links": [
+          {
+            "label": "靠岸学术的小红书原帖",
+            "url": "https://www.xiaohongshu.com/explore/68e78a7a000000000402a737"
+          },
+          {
+            "label": "NewMax 单篇记录与图文拆解",
+            "url": "https://newmax.cc/share/xiaohongshu-software-share-top20.html"
+          },
+          {
+            "label": "OpenAI 人类理解与技术验证文章",
+            "url": "https://openai.com/index/preserving-human-understanding/"
+          }
+        ],
+        "evidence": "靠岸学术的小红书原帖",
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "Scholaread 靠岸学术",
+          "title": "所有研究生都去下啊啊啊啊啊啊！！！！",
+          "url": "https://www.xiaohongshu.com/explore/68e78a7a000000000402a737",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2025-10-10",
+          "observed": "2026-10-23",
+          "metric": "评论",
+          "count": 389,
+          "pattern": "这是品牌账号的九图笔记。NewMax 还记录约 2.5 万点赞、1.6 万收藏和 756 分享。它用截图展示对难段落和图表的 AI 解释，评论未能逐条读取。",
+          "whyNow": "新发布的理解文章给出追问。可以把同一张图分别交给 AI 解释和人闭屏复述，看看证据到底留在谁手里。"
+        }
+      },
+      {
+        "id": "viewpoint-watch-ai-who-hears",
+        "category": "公司与组织",
+        "title": "手表在听的时候，旁边的人看得见吗？",
+        "claim": "语音型设备要让周边人知道什么时候开始与结束。",
+        "fact": "Apple 公布 27.3 更新，两项手表回听功能未出现在实际发布报道。",
+        "angle": "自己戴表和朋友对话，模拟两种清晰度不同的状态提示，请朋友猜什么时候开始。",
+        "limit": "以测试界面讲交互。延后的具体原因和正式实现需另核。",
+        "links": [
+          {
+            "label": "Apple 软件更新公告",
+            "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+          },
+          {
+            "label": "Six Colors 对实际版本的核查",
+            "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/"
+          }
+        ],
+        "evidence": "Apple 软件更新公告"
+      },
+      {
+        "id": "viewpoint-agent-latency-which-timer",
+        "category": "职场与创作",
+        "title": "一句话说完到 AI 点下去，和一件活做完，各要多久？",
+        "claim": "速度对照应同时测首个动作、总完成与返工。",
+        "fact": "OpenAI 对 Skydive 分别报反应时间和 OSWorld 任务时间。",
+        "angle": "画三条计时线，用同一个文件操作看三个时点。",
+        "limit": "厂商对照限制在其测试模型、档位和任务。",
+        "links": [
+          {
+            "label": "OpenAI 的 Skydive 官宣",
+            "url": "https://openai.com/index/meet-skydive/"
+          }
+        ],
+        "evidence": "OpenAI 的 Skydive 官宣"
+      },
+      {
+        "id": "viewpoint-gemini-finish-button",
+        "category": "学习与生活",
+        "title": "让 Gemini 帮忙比价，它会在哪一步停下来问你？",
+        "claim": "普通人的购买助手应该显示准备做的动作与最终确认。",
+        "fact": "Gemini Agent 官方页把电话联系、结算和地区分开说明，并要求确认敏感动作。",
+        "angle": "模拟同一件商品从比较到下单前，拍出信息确认的那一屏。",
+        "limit": "没有把候选国家以外的购买或代打电话功能视为可用。",
+        "links": [
+          {
+            "label": "Google 的 Gemini Agent 产品页",
+            "url": "https://gemini.google/overview/agent/"
+          }
+        ],
+        "evidence": "Google 的 Gemini Agent 产品页"
+      },
+      {
+        "id": "viewpoint-geometry-not-paint",
+        "category": "职场与创作",
+        "title": "3D 模型看着很精细，怎么判断是贴图还是形状？",
+        "claim": "关闭材质再看轮廓、凹槽与小文字边缘。",
+        "fact": "Seed3D 发布页区分五档几何和 4K、8K 纹理档位。",
+        "angle": "先侧光看凸字，再切白模与线框。",
+        "limit": "分辨率数字由厂商定义。实际尺寸要单独验。",
+        "links": [
+          {
+            "label": "字节 Seed 正式发布与官方样片",
+            "url": "https://seed.bytedance.com/zh/seed3d_3_0"
+          },
+          {
+            "label": "Blender 线框显示手册",
+            "url": "https://docs.blender.org/manual/en/latest/editors/3dview/display/overlays.html"
+          }
+        ],
+        "evidence": "字节 Seed 正式发布与官方样片"
+      },
+      {
+        "id": "viewpoint-one-part-change-output",
+        "category": "职场与创作",
+        "title": "AI 做了一个物件，换盖子会不会把整个瓶身也重画？",
+        "claim": "把局部修改的副作用纳入验收。",
+        "fact": "Seed3D 3.0 公布部件级精修和瓶盖等可拆场景。",
+        "angle": "在自有或官方允许使用的样例里只修改盖子，分屏看瓶身轮廓和纹理是否变了。",
+        "limit": "以同样输出格式和版本比较，物理参数不随产品演示自动确认。",
+        "links": [
+          {
+            "label": "字节 Seed 正式发布与官方样片",
+            "url": "https://seed.bytedance.com/zh/seed3d_3_0"
+          }
+        ],
+        "evidence": "字节 Seed 正式发布与官方样片"
+      },
+      {
+        "id": "viewpoint-upgrade-same-endpoint",
+        "category": "公司与组织",
+        "title": "API 没改名，团队怎么知道 AI 已经变了？",
+        "claim": "运行同一批典型请求并记录版本、日期和差异。",
+        "fact": "DeepSeek 官方说明 1214 版在同 API 名称下替换。",
+        "angle": "在一个固定文档任务里圈出之前会填错的字段，让新版本复做。",
+        "limit": "没有旧快照时只能报告当前版本；不要自行归因。",
+        "links": [
+          {
+            "label": "DeepSeek API 更新日志",
+            "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+          }
+        ],
+        "evidence": "DeepSeek API 更新日志"
+      },
+      {
+        "id": "viewpoint-codec-classroom-how-explain",
+        "category": "学习与生活",
+        "title": "AI 解出了题，学生能不能独立指出第一处假设？",
+        "claim": "保留人在读完答案后复查前提的环节。",
+        "fact": "OpenAI 人类理解的文章讨论 AI 参与后的验证和理解。",
+        "angle": "展示两道同样答案但前提不同的题，关掉工具后请同学圈条件。",
+        "limit": "短演示无法证明长期学习成效。",
+        "links": [
+          {
+            "label": "OpenAI 人类理解与技术验证文章",
+            "url": "https://openai.com/index/preserving-human-understanding/"
+          }
+        ],
+        "evidence": "OpenAI 人类理解与技术验证文章"
+      },
+      {
+        "id": "viewpoint-what-makes-local",
+        "category": "职场与创作",
+        "title": "一个 1.44 MB 的 AI 工具到底装进了什么？",
+        "claim": "盘点本地运行时也要看模型、缓存与必要服务。",
+        "fact": "Nxa 项目主打小体积客户端并支持不同后端。",
+        "angle": "一张软盘旁摆三个大小标签，再断网判断哪一步需要远端。",
+        "limit": "客户端大小会随系统和构建变化。",
+        "links": [
+          {
+            "label": "Nxa 原作者仓库",
+            "url": "https://github.com/immane/nxa"
+          }
+        ],
+        "evidence": "Nxa 原作者仓库"
+      },
+      {
+        "id": "viewpoint-body-force-when-power-off",
+        "category": "硬科技与社会",
+        "title": "机器人断电后能站住，能不能还托着手里的东西？",
+        "claim": "站姿与负载保持应分开测，关节静态支持也要问覆盖范围。",
+        "fact": "ALLEX-02 展前材料称重力补偿作用在颈部、腰部和下部。",
+        "angle": "在桌上用自制弹簧与轻物示意两类负载，再标将来需要的实测。",
+        "limit": "厂商预告，尚无独立真机复核。",
+        "links": [
+          {
+            "label": "WIRobotics 展前公告",
+            "url": "https://www.prnewswire.com/news-releases/wirobotics-to-debut-allex-02-mobile-humanoid-at-ces-2027-302966177.html"
+          },
+          {
+            "label": "上一代 ALLEX 官方演示",
+            "url": "https://www.wirobotics.com/media/newsDetail?idx=75&pageType=01"
+          }
+        ],
+        "evidence": "WIRobotics 展前公告"
+      },
+      {
+        "id": "viewpoint-wheelbase-robot-home",
+        "category": "硬科技与社会",
+        "title": "机器人学会横着走，进家门先卡在哪？",
+        "claim": "从通道宽度、门槛和转角去看底盘选择。",
+        "fact": "WIRobotics 公布轮式底盘与示例通过条件。",
+        "angle": "拿纸胶带划门框和小转角，按公开外形画一个占地轮廓。",
+        "limit": "家用适配与公布的实验参数需分别测。",
+        "links": [
+          {
+            "label": "WIRobotics 展前公告",
+            "url": "https://www.prnewswire.com/news-releases/wirobotics-to-debut-allex-02-mobile-humanoid-at-ces-2027-302966177.html"
+          }
+        ],
+        "evidence": "WIRobotics 展前公告"
+      },
+      {
+        "id": "viewpoint-camera-vs-mouse-input",
+        "category": "硬科技与社会",
+        "title": "一个 AI 用鼠标，另一个伸手点手机，哪个环节更容易失手？",
+        "claim": "区分感知错误、点击偏位和忽略结果。",
+        "fact": "Skydive 在桌面用软件输入，PhysiClaw 公开实体点触示例。",
+        "angle": "分屏各做一次翻页，加入同样的普通弹窗，记走错了几次。",
+        "limit": "两套硬件、模型与用法不能直接推出普遍优劣。",
+        "links": [
+          {
+            "label": "OpenAI 的 Skydive 官宣",
+            "url": "https://openai.com/index/meet-skydive/"
+          },
+          {
+            "label": "PhysiClaw 作者的原仓库",
+            "url": "https://github.com/physiclaw/PhysiClaw"
+          }
+        ],
+        "evidence": "OpenAI 的 Skydive 官宣"
+      },
+      {
+        "id": "viewpoint-chip-sample-validates",
+        "category": "公司与组织",
+        "title": "企业说收到芯片样品，一次验收其实在验什么？",
+        "claim": "把能启动、回归稳定和交付服务拆成独立条件。",
+        "fact": "公告显示深算四号仍处于送样及适配阶段。",
+        "angle": "用三份样例记录展示测试机日志、业务指标和采购签字各自的范围。",
+        "limit": "没有客户公开材料时，不把企业自述推成既定订单。",
+        "links": [
+          {
+            "label": "海光信息公告全文",
+            "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12760441&stockid=688041"
+          },
+          {
+            "label": "上交所 12 月 15 日公司公告目录",
+            "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688041"
+          }
+        ],
+        "evidence": "海光信息公告全文"
+      },
+      {
+        "id": "viewpoint-driver-app-list-vs-access",
+        "category": "硬科技与社会",
+        "title": "车主看到地区名单后，在哪一屏才能确认真的开通？",
+        "claim": "同时核支持名单、结算页面和车端版本。",
+        "fact": "英文特斯拉支持页与中国本地页面的可见信息有差别。",
+        "angle": "录三屏并在关键按钮下面标具体地区和时点。",
+        "limit": "没有报未经核实的国内本地月费，也不推断其他车辆可用。",
+        "links": [
+          {
+            "label": "特斯拉 FSD 监督版支持页",
+            "url": "https://www.tesla.com/support/full-self-driving-subscriptions?redirect=no"
+          },
+          {
+            "label": "CnEVPost 两地网页对照",
+            "url": "https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/"
+          }
+        ],
+        "evidence": "特斯拉 FSD 监督版支持页"
+      },
+      {
+        "id": "viewpoint-telecom-live-translation-errors",
+        "category": "学习与生活",
+        "title": "AI 在电话里做翻译，报错一个门牌号谁先发现？",
+        "claim": "重要名词、数值和地名要能回读给对方确认。",
+        "fact": "德国电信公布 17 种语言的实时通话翻译。",
+        "angle": "用合意参与的双语测试通话说两段虚构地址，逐字比最后留下的数字。",
+        "limit": "上线与国家、客户条件有关，一次测试无法给算法可靠度定论。",
+        "links": [
+          {
+            "label": "德国电信服务公告",
+            "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls"
+          }
+        ],
+        "evidence": "德国电信服务公告"
+      },
+      {
+        "id": "viewpoint-approval-moment-purchase",
+        "category": "公司与组织",
+        "title": "浏览器里 AI 帮公司办事，确认按钮应该在什么时候出现？",
+        "claim": "把准备、提交和交付的对应权限写进流程。",
+        "fact": "Skydive 公告和 Gemini Agent 产品页分别描述发送或支付等操作的人工控制。",
+        "angle": "画同一采购流程，故意把确认放在不同位置，在本地样例展示后果。",
+        "limit": "仅对照两家的公开规则，企业账号配置可能不同。",
+        "links": [
+          {
+            "label": "OpenAI 的 Skydive 官宣",
+            "url": "https://openai.com/index/meet-skydive/"
+          },
+          {
+            "label": "Google 的 Gemini Agent 产品页",
+            "url": "https://gemini.google/overview/agent/"
+          }
+        ],
+        "evidence": "OpenAI 的 Skydive 官宣"
+      },
+      {
+        "id": "viewpoint-insurance-what-we-cover",
+        "category": "公司与组织",
+        "title": "AI 做错了有保险，谁说得清到底赔哪一段？",
+        "claim": "应先定可记录的损害和保单适用范围，再谈把风险转给谁。",
+        "fact": "OpenAI 公开讨论用保险和其他手段分担 AI 风险，属于政策观点。",
+        "angle": "用虚构的三张订单区分做错、发现错误与品牌承担赔偿的三个时点。",
+        "limit": "这是对制度的分析，无具体保险产品或适用法域判断。",
+        "links": [
+          {
+            "label": "OpenAI 关于保险的讨论",
+            "url": "https://openai.com/index/is-insurance-the-answer/"
+          }
+        ],
+        "evidence": "OpenAI 关于保险的讨论"
+      },
+      {
+        "id": "viewpoint-funding-receive-vs-charge",
+        "category": "公司与组织",
+        "title": "有人给开源项目打钱，开发者为什么还可能收不到？",
+        "claim": "在平台上赞助项目要区分承诺、扣款、结算和到账。",
+        "fact": "有开发者公开讲述自己 GitHub Sponsors 的收款经历。",
+        "angle": "用模拟的三张记录拼一条付款时间线，让观众猜卡在哪。",
+        "limit": "个人个案。平台范围与发生频率需更多证据。",
+        "links": [
+          {
+            "label": "开源开发者收款经历",
+            "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
+          }
+        ],
+        "evidence": "开源开发者收款经历"
+      },
+      {
+        "id": "viewpoint-dialect-homophone-recognition",
+        "category": "学习与生活",
+        "title": "粤语转写最该测哪种错，语气词还是人名？",
+        "claim": "把测试分成语气、数字和专名，各按适当口径验收。",
+        "fact": "腾讯混元研究报告对粤语的语音识别设定有单独结果，并描述热词等上下文。",
+        "angle": "请两位愿意参与的人说三句虚构约见信息，手工标实际错项。",
+        "limit": "不同口音、背景声和版本都可能改变结果；不要外推所有用户。",
+        "links": [
+          {
+            "label": "混元语音识别团队技术报告",
+            "url": "https://arxiv.org/abs/2611.14908"
+          },
+          {
+            "label": "腾讯云预览版本迁移通知",
+            "url": "https://cloud.tencent.com/announce/detail/2616"
+          }
+        ],
+        "evidence": "混元语音识别团队技术报告"
+      },
+      {
+        "id": "viewpoint-first-capture-permissions",
+        "category": "AI 实用技巧",
+        "title": "Skydive 看得到整个屏幕，试用前先把哪些窗口收起来？",
+        "claim": "只留测试素材，再确认屏幕助理的启动和停止入口。",
+        "fact": "OpenAI 公告说明会流式处理整个屏幕，并提供现场停止控件。",
+        "angle": "先显示只有测试文件的一套工作区再开启 Skydive。",
+        "limit": "仅适用符合地区与套餐条件的 macOS 用户。",
+        "links": [
+          {
+            "label": "OpenAI 的 Skydive 官宣",
+            "url": "https://openai.com/index/meet-skydive/"
+          }
+        ],
+        "evidence": "OpenAI 的 Skydive 官宣",
+        "tryIt": "先显示只有测试文件的一套工作区再开启 Skydive。"
+      },
+      {
+        "id": "viewpoint-gemini-agent-plan-before-act",
+        "category": "AI 实用技巧",
+        "title": "刚看到 Gemini Agent，先让它比较三项东西再确认",
+        "claim": "用无私人账单的购物清单，检查比较结果与确认入口。",
+        "fact": "官方说明跨应用任务可回看进度，提交和购买需要确认。",
+        "angle": "给三条虚构商品要求，只让它做研究，不授权提交。",
+        "limit": "地区、个人账户和年满 18 岁条件影响可用性。",
+        "links": [
+          {
+            "label": "Google 的 Gemini Agent 产品页",
+            "url": "https://gemini.google/overview/agent/"
+          }
+        ],
+        "evidence": "Google 的 Gemini Agent 产品页",
+        "tryIt": "给三条虚构商品要求，只让它做研究，不授权提交。"
+      },
+      {
+        "id": "viewpoint-seed-clay-check",
+        "category": "AI 实用技巧",
+        "title": "即梦做出 3D 物件后，先用白模看一次背面",
+        "claim": "选一件自己拍了多角度照片的物体，把贴图与结构分别验。",
+        "fact": "Seed3D 发布说明多视角参考和部件编辑，Blender 文档有线框入口。",
+        "angle": "用同一物体先录带纹理版本，再切白模看背面和孔位。",
+        "limit": "几何可看不代表公差已达标，导入能力按自己版本核。",
+        "links": [
+          {
+            "label": "字节 Seed 正式发布与官方样片",
+            "url": "https://seed.bytedance.com/zh/seed3d_3_0"
+          },
+          {
+            "label": "Blender 线框显示手册",
+            "url": "https://docs.blender.org/manual/en/latest/editors/3dview/display/overlays.html"
+          }
+        ],
+        "evidence": "字节 Seed 正式发布与官方样片",
+        "tryIt": "用同一物体先录带纹理版本，再切白模看背面和孔位。"
+      },
+      {
+        "id": "viewpoint-api-date-specific-artifacts",
+        "category": "AI 实用技巧",
+        "title": "DeepSeek 同名更新，给复测表加一列实际日期",
+        "claim": "每次把运行时间、模型入口和最终输出放在同一条日志里。",
+        "fact": "DeepSeek 保留原有 API 模型名但更新背后版本。",
+        "angle": "先用三个公开样例各跑一次，把今天时间、官方变更页和结果前几行存入表。",
+        "limit": "不会自动找回旧模型，比较需要已有样本。",
+        "links": [
+          {
+            "label": "DeepSeek API 更新日志",
+            "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+          }
+        ],
+        "evidence": "DeepSeek API 更新日志",
+        "tryIt": "先用三个公开样例各跑一次，把今天时间、官方变更页和结果前几行存入表。"
+      },
+      {
+        "id": "viewpoint-hy-asr-preview-switchover",
+        "category": "AI 实用技巧",
+        "title": "还在用混元 ASR 的 preview？先核模型名再重跑一小段",
+        "claim": "检查旧参数是否仍用作生产，迁移前用自己可公开的词表测试。",
+        "fact": "腾讯云发布 preview 下线通知，正式版本的识别方法另有技术报告。",
+        "angle": "打开自有配置的模型字段，拿十秒非敏感样音对照数字和人名。",
+        "limit": "来自腾讯云产品通知，具体平台和生效时点按账号做复核。",
+        "links": [
+          {
+            "label": "腾讯云预览版本迁移通知",
+            "url": "https://cloud.tencent.com/announce/detail/2616"
+          },
+          {
+            "label": "混元语音识别团队技术报告",
+            "url": "https://arxiv.org/abs/2611.14908"
+          }
+        ],
+        "evidence": "腾讯云预览版本迁移通知",
+        "tryIt": "打开自有配置的模型字段，拿十秒非敏感样音对照数字和人名。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "summary": "核实 20 条观点和 4 条 AI 实用技巧。其中 2 条用可回查的 X 历史图文作参照，含读者点名的「大师的AI小灶」。小红书、公众号、微博轮查未补到同时满足单帖互动快照、图文格式和有新切口的先例。",
     "items": [

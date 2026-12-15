@@ -1,5 +1,92 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-15",
+    "summary": "今天看三种发布边界。苹果给尚未交付的手表功能留了什么闸门，国产芯片从送样到采购要过哪些验收，车主何时才能真正订阅功能。",
+    "items": [
+      {
+        "id": "apple-watch-siri-privacy-release-dec14",
+        "category": "经营与治理",
+        "eventDate": "2026-12-14",
+        "foundDate": "2026-12-15",
+        "title": "一块随身带的表开始回听，谁应该决定什么时候打开？",
+        "fact": "Apple 发布 27.3 软件更新并扩展部分 Siri 能力。Six Colors 核对实际版本，指出 Apple Watch 上的 Siri Recap 和 Live Rewind 未随该版本交付。",
+        "angle": "把发布会功能表、实际更新表与手表上能打开的按钮摆在一起，再问佩戴者与同场他人各能看见什么提示。",
+        "limit": "具体延期原因与下一次上线日期以公司说明为准。有关设置与权限须按实际版本核对。",
+        "evidence": "Apple 软件更新公告",
+        "heat": "暂无两次同口径公开互动快照。",
+        "links": [
+          {
+            "label": "Apple 软件更新公告",
+            "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+          },
+          {
+            "label": "Six Colors 对实际版本的核查",
+            "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/"
+          }
+        ],
+        "company": "Apple",
+        "region": "海外",
+        "analysis": "当语音功能从请求时运行转到更常驻的场景，佩戴者的便利、旁人的知情和厂商的上线决策同时发生变化。具体功能是否保留一个清楚的启停入口，可从真实版本测试。",
+        "impact": "使用者关心能否随时暂停与查看状态，同场的人关心怎样知道设备在处理声音。",
+        "watch": "追后续发布说明、启停提示、触发范围与谁可以清除记录。"
+      },
+      {
+        "id": "hygon-dcu4g-validation-dec15",
+        "category": "经营与治理",
+        "eventDate": "2026-12-15",
+        "foundDate": "2026-12-15",
+        "title": "国产芯片已经送样，客户为什么还没下大单？",
+        "fact": "海光信息自愿披露深算四号 DCU-4G，公告说明处于客户送样和生态适配阶段，尚未形成规模化销售收入。",
+        "angle": "把一块芯片、一台跑测试的机器和一份采购验收表排成三步，问每一步谁签字。",
+        "limit": "产品能力以公司披露为起点。送样、量产、订单与收入分别核对。",
+        "evidence": "海光信息公告全文",
+        "heat": "暂无两次同口径公开互动快照。",
+        "links": [
+          {
+            "label": "海光信息公告全文",
+            "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12760441&stockid=688041"
+          },
+          {
+            "label": "上交所 12 月 15 日公司公告目录",
+            "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688041"
+          }
+        ],
+        "company": "海光信息",
+        "region": "中国",
+        "analysis": "企业选算力要评估已有模型能否迁移，长期故障能否被支持。客户可能从风险小的负载起步，适配和采购预算由不同团队负责。",
+        "impact": "开发者在意兼容与值班责任，采购在意交付可用性、支持和总成本。",
+        "watch": "核后续公开发货、持续测试、规模收入与同任务运行成本。"
+      },
+      {
+        "id": "tesla-china-subscription-entry-dec14",
+        "category": "经营与治理",
+        "eventDate": "2026-12-14",
+        "foundDate": "2026-12-15",
+        "title": "车型页面写了中国，车主为什么还点不到订阅？",
+        "fact": "特斯拉的英文 FSD 监督版订阅支持页列出中国。CnEVPost 对照时看到中国本地网站仍展示一次性购买选项，未见月付开通入口。",
+        "angle": "录官网支持名单、国内配置页和车主实际入口三屏，先只比能按哪个按钮。",
+        "limit": "页面和账号可能分批变化。本文没有核到面向当地车主的月费、车型和开通时间。辅助驾驶仍需驾驶员监督。",
+        "evidence": "特斯拉 FSD 监督版支持页",
+        "heat": "暂无两次同口径公开互动快照。",
+        "links": [
+          {
+            "label": "特斯拉 FSD 监督版支持页",
+            "url": "https://www.tesla.com/support/full-self-driving-subscriptions?redirect=no"
+          },
+          {
+            "label": "CnEVPost 两地网页对照",
+            "url": "https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/"
+          }
+        ],
+        "company": "Tesla",
+        "region": "海外",
+        "analysis": "官网宣布市场范围、支付销售设计和车端开放条件由不同环节落实。对车主真正有意义的是当地账户能打开的权限及可退出条款。",
+        "impact": "车主能据此分辨年/月成本是否已有实际选项，也能知道功能名与实际可用版本要分开看。",
+        "watch": "查看本地 App、真实订单或官方月付条款，核车型和软件版本。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "summary": "公司题聚焦三种决定权。办公室提效由谁验收，芯片迁移成本由谁兜底，医院采购 AI 后谁能叫停。",
     "items": [
