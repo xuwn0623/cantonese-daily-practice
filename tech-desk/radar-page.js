@@ -13,7 +13,20 @@
     timeZone: 'Asia/Shanghai', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
   });
   const cacheKey = 'tech-source-desk-radar-v1';
-  const briefs = window.RADAR_BRIEFS ?? {};
+  let loadingBriefs = false;
+  function loadBriefs() {
+    if (window.RADAR_BRIEFS || loadingBriefs) return;
+    loadingBriefs = true;
+    const script = document.createElement('script');
+    script.src = './radar-briefs.js';
+    script.onload = script.onerror = () => {
+      loadingBriefs = false;
+      script.remove();
+      render();
+      if (!document.getElementById('saved-panel').hidden) updateSaved();
+    };
+    document.head.append(script);
+  }
   const hasChinese = (value) => /\p{Script=Han}/u.test(value ?? '');
   let lane = 24;
   let batches = window.RADAR_BATCHES ?? [];
@@ -48,7 +61,7 @@
   }
 
   function buildRadarCard(item, area, fromSaved = false) {
-    const brief = briefs[item.key] ?? item.brief;
+    const brief = window.RADAR_BRIEFS?.[item.key] ?? item.brief;
     const title = brief?.title ?? (hasChinese(item.title) ? item.title : '新线索，待整理中文标题');
     const description = hasChinese(item.description) && item.description !== item.title ? item.description : '';
     const card = element('article', '', 'card radar-card');
@@ -67,7 +80,9 @@
       format.format(new Date(change.from)) + ' 至 ' + format.format(new Date(change.to)), 'tag'));
     header.append(head, bookmarkButton(brief ? { ...item, brief } : item, area, 'radar'));
     card.append(header, element('h2', title));
-    card.append(element('p', brief?.summary || description || '这条线索刚收录，中文摘要待补。', 'radar-summary'));
+    const placeholder = loadingBriefs ? '正在加载中文摘要…' :
+      window.RADAR_BRIEFS ? '这条线索刚收录，中文摘要待补。' : '中文摘要暂时无法加载，可查看原文。';
+    card.append(element('p', brief?.summary || description || placeholder, 'radar-summary'));
     if (brief?.check) {
       const check = element('p', '', 'radar-check');
       check.append(element('strong', '选题判断'), brief.check);
@@ -104,9 +119,23 @@
     const last = feeds.map(({ attemptedAt }) => attemptedAt).sort().at(-1);
     time.textContent = last ? '最近扫描 ' + format.format(new Date(last)) : '';
     const items = collector.shortlist(batches, lane, Date.now(), view.value, channel);
-    const summarized = items.filter((item) => briefs[item.key]?.summary).length;
+    const summarized = items.filter((item) => window.RADAR_BRIEFS?.[item.key]?.summary).length;
     result.textContent = refresh.disabled ? '正在扫描公开信源…' : items.length + ' 条候选' +
       (items.length ? ' · ' + summarized + ' 条有中文摘要' : '');
+    if (!refresh.disabled && items.length && !window.RADAR_BRIEFS) {
+      result.textContent = items.length + ' 条候选 · ';
+      if (loadingBriefs) {
+        result.append('正在加载中文摘要…');
+      } else {
+        const retry = element('button', '重新加载中文摘要', 'quiet');
+        retry.type = 'button';
+        retry.addEventListener('click', () => {
+          loadBriefs();
+          render();
+        });
+        result.append(retry);
+      }
+    }
     cards.replaceChildren(...items.map((item) => buildRadarCard(item, channel)));
     coverage.replaceChildren();
     sourceLinks.replaceChildren();
@@ -191,6 +220,7 @@
   }
 
   document.addEventListener('desknavigate', (event) => {
+    if (event.detail.view === 'radar' || event.detail.view === 'saved') loadBriefs();
     const next = event.detail.channel;
     if (!Object.hasOwn(scopedFeeds, next)) return;
     if (next !== channel) {
