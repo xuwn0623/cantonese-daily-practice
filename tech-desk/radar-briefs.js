@@ -6460,5 +6460,337 @@ window.RADAR_BRIEFS = {
       "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
       "label": "苹果发布说明"
     }
+  },
+  "sebastianraschka.com/llm-architecture-gallery/memory-calculator": {
+    "title": "本地跑大模型，显存够不够？这张表可以先算一遍",
+    "summary": "Sebastian Raschka 做了一个推理内存估算器，可以根据显卡找模型，还公开了计算假设。",
+    "check": "用同一模型拉长上下文，对照估算值与实机峰值，留意运行框架的额外开销。",
+    "basis": "source",
+    "source": {
+      "label": "作者计算器",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+    }
+  },
+  "x.com/status/2132540236404273405": {
+    "title": "Gemini 4 Neon 会自己追问调查线索吗？",
+    "summary": "榜单只提到一次主动调查体验，尚缺原始任务、模型选项和完整记录。",
+    "check": "给它一份缺关键日期的材料，看它会找出处还是直接给结论。",
+    "basis": "listing"
+  },
+  "interconnects.ai/p/can-you-trust-hugging-face-downloads": {
+    "title": "Hugging Face 下载量能说明模型受欢迎吗？",
+    "summary": "Interconnects 的文章标题质疑用下载次数判断模型影响力，暂未读到全文。",
+    "check": "拿两个相近模型对照下载、实际使用案例和重复下载的统计规则。",
+    "basis": "listing"
+  },
+  "latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": {
+    "title": "Skydive 操作电脑快了多少，要看计时从哪一步开始",
+    "summary": "通讯标题给出不同倍数。OpenAI 发布页展示了从语音指令到桌面动作的过程，比较还要考虑任务能否完成。",
+    "check": "把第一次点击、全部做完和失败重试分开计时，别把标题倍数套到剪辑任务上。",
+    "basis": "source",
+    "source": {
+      "label": "OpenAI 官方演示",
+      "url": "https://openai.com/index/meet-skydive/"
+    }
+  },
+  "github.com/flatlogic/cadground": {
+    "title": "让 AI 飞进一间扫描出来的房子，把它量成能改的图纸",
+    "summary": "CADground 公开了让助手在实景扫描文件里移动视角、量尺寸和重建可编辑 CAD 的工具，飞行发生在虚拟场景中。",
+    "check": "从门框宽度入手，先让工具报数，再拿卷尺实测，观察遮挡处的误差。",
+    "basis": "source",
+    "source": {
+      "label": "作者仓库与示例",
+      "url": "https://github.com/flatlogic/cadground"
+    }
+  },
+  "youtube.com/watch?v=C06bkOuUMm8": {
+    "title": "Verity 展示观察 AI 助手工作的工具",
+    "summary": "Show HN 条目提供 Agent Watch 视频，当前只核到标题和视频入口。",
+    "check": "找出它能显示的具体动作、暂停方式和出错记录。",
+    "basis": "listing"
+  },
+  "swfactory.org": {
+    "title": "Swfactory 把编程助手的论文、版本和讨论放在一起",
+    "summary": "作者在 Show HN 推介了这个专题索引，更新频率和覆盖范围待查。",
+    "check": "抽一个已发布的模型版本，看看能否同时找到原文和复现讨论。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/beacon-station-144": {
+    "title": "Alan Vo 发布开发中的 Beacon Station 144 仓库",
+    "summary": "GitHub 简介把项目标为开发中，暂缺明确的功能和发行说明。",
+    "check": "等有演示或能运行的版本再判断用途。",
+    "basis": "listing"
+  },
+  "tapirscan.dev": {
+    "title": "Tapirscan 推出开源条码和二维码扫描器",
+    "summary": "作者发布帖将项目描述为开源扫码工具，尚缺速度和设备兼容数据。",
+    "check": "同一张码分别在反光和低亮度下测试，记录能否识别。",
+    "basis": "listing"
+  },
+  "zenvasko.ai/tools/product-photos": {
+    "title": "700 张商品照能在浏览器里批量改尺寸吗？",
+    "summary": "作者在 Show HN 标题中称工具可在浏览器本地处理图片，700 张是作者给出的数量。",
+    "check": "先拿一批自有照片断网测试，检查输出尺寸、清晰度和内存峰值。",
+    "basis": "listing"
+  },
+  "x.com/status/2132773288107782496": {
+    "title": "一段 4K 空中城市画面，真用掉了 23 亿个词元？",
+    "summary": "中文榜单转述创作者的消耗数字，项目时长、生成次数与计算范围待核。",
+    "check": "把成片、失败尝试和代码生成分开算，先看制作记录和原片。",
+    "basis": "listing"
+  },
+  "x.com/status/2132771940792139889": {
+    "title": "自然意志的“物理大脑”能感知和控制什么？",
+    "summary": "榜单转述 500 亿参数的说法，缺少对应的模型说明和实机任务记录。",
+    "check": "看同一台设备换到陌生场景后能否继续完成任务，以及人接管了几次。",
+    "basis": "listing"
+  },
+  "x.com/status/2132763228749042152": {
+    "title": "创业者为什么觉得旧的创业方法行不通了？",
+    "summary": "中文热榜收录了 NoaX 对传统创业方式的批评，目前只能确认这是一条观点线索。",
+    "check": "让同一款产品分别列出开发、获客和售后的成本，找出最先变化的一环。",
+    "basis": "listing"
+  },
+  "x.com/status/2132772954903826784": {
+    "title": "当 AI 让做产品更容易，用户会先认人吗？",
+    "summary": "热榜转述叶凡对个人影响力与产品价值的判断，未提供经营数据。",
+    "check": "把第一次购买和三个月后的续费分开看，比较创作者号召力能撑多久。",
+    "basis": "listing"
+  },
+  "x.com/status/2132767051697856609": {
+    "title": "一道长期无人解出的竞赛题引出 AI 时代的考核争议",
+    "summary": "热榜把旧题解答与 BUUCTF 归档放在一起，二者的日期与关联尚待主办方说明。",
+    "check": "优先查平台公告和比赛记录，关注考核设计，避免从单题推论整场竞赛。",
+    "basis": "listing"
+  },
+  "x.com/status/2132765655061721314": {
+    "title": "编码器尚未公开，社区在讨论怎样评估模型兼容性",
+    "summary": "榜单提及开源 VAE 的适配思路，具体模型、许可及可复现结果仍待核对。",
+    "check": "等作者公布相同输入下的画面对比，重点看细节损失。",
+    "basis": "listing"
+  },
+  "silentgaps.online/research/show-hn-ai-visibility": {
+    "title": "人能打开的网站，AI 搜索能读到多少？",
+    "summary": "SilentGaps 用模拟爬虫请求检查了 3000 个 Show HN 项目。作者所说的 63.6% 对应 Vite 或 React 站点子集。",
+    "check": "用同一页面比较初始 HTML 和浏览器渲染结果。模拟请求也无法直接证明搜索引擎是否收录。",
+    "basis": "source",
+    "source": {
+      "label": "研究说明与样本口径",
+      "url": "https://silentgaps.online/research/show-hn-ai-visibility"
+    }
+  },
+  "gradereform.org?s=hn-show": {
+    "title": "差一分就掉一档，改评分线会影响多少学生？",
+    "summary": "Show HN 作者称用浏览器模拟一万份成绩单，探讨大学评分临界点。",
+    "check": "先展示两份只差一分的模拟成绩单，写明成绩分布和评分规则均为假设。",
+    "basis": "listing"
+  },
+  "github.com/lalitofficial/cbse-ai-class-10-notes-worksheets": {
+    "title": "印度十年级 AI 课程有一套免费练习题",
+    "summary": "GitHub 简介称 AIforKids.in 分享了 CBSE 课程练习和答案，标注 CC BY 4.0。",
+    "check": "找一道日常判断题，先请观众作答，再核对课程标准和答案。",
+    "basis": "listing"
+  },
+  "postmote.com": {
+    "title": "Postmote 给 AI 助手单独开收件箱",
+    "summary": "作者在 Show HN 称助手可以自行创建并读取邮箱，现有信息来自发布标题。",
+    "check": "用测试邮箱演示任务结束后谁能接管邮件，核对数据保留规则。",
+    "basis": "listing"
+  },
+  "github.com/shakedbraimok/cubicle": {
+    "title": "把分散的 AI 对话搬进同一间虚拟办公室",
+    "summary": "Cubicle 的作者仓库以办公室的形式汇集 AI 对话和编程助手。",
+    "check": "同时让两个助手工作，看看能否一眼认出哪个正在等待确认。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/ShakedBraimok/cubicle"
+    }
+  },
+  "github.com/alphamoncif/knights-tour-ai-solvers": {
+    "title": "让两种算法比赛，谁先走遍棋盘的 64 格？",
+    "summary": "仓库简介介绍用 Python 比较遗传算法和带约束的回溯搜索，任务是让马走遍棋盘。",
+    "check": "固定起点，展示走过的路线和回退次数，多跑几轮再比较耗时。",
+    "basis": "listing"
+  },
+  "contextwaise.com/demo": {
+    "title": "把旧对话裁短，AI 助手能省多少钱？",
+    "summary": "Show HN 提供了管理上下文的演示入口，节省幅度只见作者描述。",
+    "check": "同一任务分别带完整记录和摘要，记录用量，再检查有没有遗漏要求。",
+    "basis": "listing"
+  },
+  "github.com/ramindu-v/palmsense": {
+    "title": "PalmSense 探索用掌纹做身份验证",
+    "summary": "项目简介称结合视觉处理和多种特征做掌纹分析，目前缺少公开的误识率与独立评测。",
+    "check": "先查样本来源、数据保存和撤回方式，再考虑是否值得介绍。",
+    "basis": "listing"
+  },
+  "x.com/status/2132761486321914076": {
+    "title": "机器人控制已经解决了吗？先把演示条件摊开看",
+    "summary": "榜单收录了一位博主的判断，现有信息没有列出机器人型号和测试标准。",
+    "check": "优先找连续录像和失败样本，分清仿真、遥控与自主执行。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster": {
+    "title": "12 千瓦的烤面包机，能把早餐缩短到几秒？",
+    "summary": "Hackaday 12 月 15 日报道 Asgeir Arnevik 的第二台原型。上一版遇到加热部件变形和内衬受损。",
+    "check": "看作者原片里的计时和切面，比较表面上色与内部受热。原型功率超出普通家用场景。",
+    "basis": "source",
+    "source": {
+      "label": "Hackaday 原型报道",
+      "url": "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/"
+    },
+    "demo": {
+      "label": "查看报道所附演示",
+      "url": "https://www.youtube.com/watch?v=GZvMxorQaM0"
+    }
+  },
+  "hackaday.com/2026/12/15/graphics-on-a-16x2-lcd": {
+    "title": "只能显示两行字的小屏，怎么画出图形？",
+    "summary": "Hackaday 介绍 tooltechgeek 的演示，用自定义字符拼出低分辨率图形，在普通 16×2 字符屏上显示。",
+    "check": "先拍整幅图形，再放大单个字符格，解释有限的字形怎么拼图。",
+    "basis": "source",
+    "source": {
+      "label": "Hackaday 演示报道",
+      "url": "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/"
+    },
+    "demo": {
+      "label": "查看报道所附演示",
+      "url": "https://www.youtube.com/watch?v=Pb7GnehR7pc"
+    }
+  },
+  "cnx-software.com/2026/12/15/agm-micro-ag32-a-248-mhz-risc-v-mcu-with-cpld-programmable-logic-optional-8mb-psram": {
+    "title": "AG32 把微控制器和可编程逻辑放在一起",
+    "summary": "CNX 标题列出 248 MHz RISC-V 核心、可编程逻辑及可选的 8 MB 扩展内存。",
+    "check": "优先找实物板卡的控制演示，按具体型号核对配置。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller": {
+    "title": "不用专门的视频芯片，老电视也能显示彩色画面？",
+    "summary": "Hackaday 介绍 Duke Dougal 的 Telly Boy 实验，借助显像管电视的电路特性把数字信号变成彩色画面。",
+    "check": "用屏摄片段展示颜色和稳定性，硬件兼容性需要按实际测试型号说明。",
+    "basis": "source",
+    "source": {
+      "label": "Hackaday 项目解析",
+      "url": "https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/"
+    },
+    "demo": {
+      "label": "查看报道所附演示",
+      "url": "https://www.youtube.com/watch?v=D9kGSuBCQdQ"
+    }
+  },
+  "hackaday.com/2026/12/14/voyager-1-lives-once-more": {
+    "title": "旅行者一号重新发回数据，为什么之前有信号却读不出内容？",
+    "summary": "NASA 12 月 10 日通报，探测器在 12 月 8 日恢复工程遥测。此前地面仍能接收到载波，故障根因仍在调查。",
+    "check": "把载波和能看懂的健康数据并排展示。此次回流的是旧通报，科学数据状态另查。",
+    "basis": "source",
+    "source": {
+      "label": "NASA 任务通报",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+    }
+  },
+  "github.com/kimiabahari/sh22-humanoid-mujoco": {
+    "title": "不用训练，仿真人形机器人也能跑步和跳舞？",
+    "summary": "作者在仓库简介中称，用模型控制一台 22 自由度的虚拟机器人，完成站立、跑步和编排动作。",
+    "check": "把预先编排的动作和遇到扰动后的恢复分开看，演示环境是 MuJoCo。",
+    "basis": "listing"
+  },
+  "github.com/ahmedyehia0906/reinforcement-learning-for-robotics": {
+    "title": "平衡机器人从仿真走到桌面，最容易在哪里摔倒？",
+    "summary": "仓库简介介绍围绕 BALA2 设计的强化学习实验，包含 MuJoCo 模拟和遥测面板。",
+    "check": "对照相同扰动下的仿真曲线与实机录像，先查有无完整实测。",
+    "basis": "listing"
+  },
+  "github.com/muqy1818/skydive-robot-use": {
+    "title": "让操作电脑的 AI 用屏幕按钮开微波炉门",
+    "summary": "作者公开两个 MuJoCo 仿真任务，分别是分拣方块和打开微波炉门，人和电脑助手都能使用同一套控制按钮。",
+    "check": "先拍夹爪碰到把手的瞬间，再比人和助手分别要点几次。仓库提供仿真环境，成功率需要另测。",
+    "basis": "source",
+    "source": {
+      "label": "作者代码与截图",
+      "url": "https://github.com/MuQY1818/Skydive-Robot-Use"
+    }
+  },
+  "github.com/asthanarht/telepack-c99": {
+    "title": "传感器持续吐数据，能无损压缩到多小？",
+    "summary": "GitHub 简介把 Telepack 描述为面向传感器数据的 C99 无损压缩工具。",
+    "check": "拿稳定读数与突变读数各测一段，展示压缩幅度和还原结果。",
+    "basis": "listing"
+  },
+  "github.com/619lyz/skydive-in-robotics": {
+    "title": "只看两路相机，Skydive 能在模拟器里操控机械臂吗？",
+    "summary": "仓库作者提出只给双路相机画面和屏幕控件的实验条件，简介未披露成功率。",
+    "check": "保留操作录像、失败次数和中途纠正，明确场景是模拟器。",
+    "basis": "listing"
+  },
+  "github.com/phymumyr/spatial-interaction-platform": {
+    "title": "浏览器里的三维场景能用来量距离、走巡检路线吗？",
+    "summary": "作者简介称该平台支持三维高斯场景和模型浏览、测量、标注及无人车模拟巡检。",
+    "check": "先找一段已知长度的路线，在网页与实地分别测量。",
+    "basis": "listing"
+  },
+  "github.com/tqtqtqqq/openarm-linkerhand-teleop": {
+    "title": "两条机械臂和两只灵巧手，怎样跟着手套一起动？",
+    "summary": "项目简介介绍用桌面控制台配合手套操作双臂，并提供离线模拟选项。",
+    "check": "把操作者与机械臂放在同一画面，分清遥控演示和自主动作。",
+    "basis": "listing"
+  },
+  "github.com/kekeke29341/biospatial-os": {
+    "title": "BioSpatial OS 把深度相机、机械臂与仿真放进一个项目",
+    "summary": "公开仓库简介列出 RGB-D 感知、机械臂操作和多种仿真环境，定位为参考实现。",
+    "check": "先看一个物体从识别到抓取能否完整复现，记录需要哪些硬件。",
+    "basis": "listing"
+  },
+  "x.com/status/2132776462126133535": {
+    "title": "OpenAI 与 Sky 的旧交易又被讨论",
+    "summary": "热榜引用了一则关于收购 Sky 的说法。原始交易时间、收购主体与这次转发的关系仍需核对。",
+    "check": "从团队原公告查起，再看当前桌面助手里哪些功能能够明确追溯到这支团队。",
+    "basis": "listing"
+  },
+  "stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout": {
+    "title": "湖人的地区转播协议，怎么影响球迷看球的价格？",
+    "summary": "Stratechery 本期标题并列讨论湖人队地区体育网络交易和美国职棒劳资争端，暂只核到标题。",
+    "check": "分别追踪联盟、球队和平台对转播权的控制，还要核对具体地区的订阅价格。",
+    "basis": "listing"
+  },
+  "404media.co/just-because-cops-explain-why-they-searched-thousands-of-flock-cameras": {
+    "title": "查车牌时只写一句“因为我想查”，谁来监督？",
+    "summary": "EFF 分析发现，美国多个城市的警员在 Flock 车牌查询记录中填入敷衍理由。404 Media 据此报道了审核问题。",
+    "check": "把一条填了理由的记录和可以事后追责的记录并排，追问谁会复核、谁能申诉。",
+    "basis": "source",
+    "source": {
+      "label": "EFF 原始分析",
+      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because"
+    }
+  },
+  "404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy": {
+    "title": "苹果推迟手表回听功能，旁人的声音谁来管？",
+    "summary": "404 Media 报道 Siri Recap 和 Live Rewind 延后推出，此前该媒体测试过未参与操作的旁人声音被收录的情况。",
+    "check": "与早间公司选题属于同一事件，等苹果公开新的提示或授权方案再跟进。",
+    "basis": "source",
+    "source": {
+      "label": "404 Media 追踪报道",
+      "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/"
+    }
+  },
+  "404media.co/meta-project-vellum": {
+    "title": "Meta 曾考虑找大量外包人员扫书，人工成本算给谁？",
+    "summary": "404 Media 从 Project Vellum 内部材料中读到采购和外包扫描设想。它和长篇报道源于同一批文件。",
+    "check": "合并到扫书项目主报道，区分采购计划、外包合同与实际投入。",
+    "basis": "source",
+    "source": {
+      "label": "记者的项目摘要",
+      "url": "https://www.404media.co/meta-project-vellum/"
+    }
+  },
+  "404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai": {
+    "title": "为了训练 AI，Meta 为什么考虑买下书店、拆掉书脊？",
+    "summary": "404 Media 12 月 14 日披露，Meta 内部曾讨论收购小型连锁书店或私人藏书，在得州集中扫描并销毁至少 300 万本书。数字是方案目标，实际完成量待查。",
+    "check": "拿一本纸书开场，追踪采购款流向谁、谁负责扫描、作者能否参与谈判。书籍采购与训练许可分开核实。",
+    "basis": "source",
+    "source": {
+      "label": "404 Media 原采与文件截图",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+    }
   }
 };
