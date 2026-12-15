@@ -453,6 +453,18 @@ function routeHref(key, view) {
   return './index.html' + (params.size ? '?' + params : '');
 }
 
+const shareDesk = byId('share-desk');
+shareDesk?.addEventListener('click', async () => {
+  const url = new URL('https://xuwn0623.github.io/cantonese-daily-practice/tech-desk/');
+  url.search = new URL(routeHref(channelId, activeView), url).search;
+  try {
+    await navigator.clipboard.writeText(url.href);
+    announce('已复制当前栏目的公开链接，朋友无需登录');
+  } catch {
+    window.prompt('请复制当前栏目的公开链接', url.href);
+  }
+});
+
 function renderRoute() {
   const params = new URLSearchParams(location.search);
   const requested = params.get('topic');
@@ -462,6 +474,7 @@ function renderRoute() {
   activeView = requestedView === 'saved' || (requestedView === 'radar' && channel.radar !== false)
     ? requestedView : 'picks';
   const viewingSaved = activeView === 'saved';
+  if (shareDesk) shareDesk.hidden = viewingSaved;
   const state = preferences[channelId];
   document.body.dataset.channel = channelId;
   const title = viewingSaved ? '我的收藏' : channel.label;
