@@ -6274,5 +6274,191 @@ window.RADAR_BRIEFS = {
     "summary": "原文是 11 月公告，在本轮再受到关注。访问范围、更新机制与版权来自双方说明。",
     "check": "用一篇历史报道演示能找到哪一版。",
     "basis": "listing"
+  },
+  "x.com/status/2132669884391927874": {
+    "title": "陈大黄发布 Tone UI",
+    "summary": "作者公开简介称打磨约一个月，现有公开索引可反查其发布。",
+    "check": "适合找一个具体组件试用，先核实项目地址、授权和移动端表现。",
+    "basis": "listing"
+  },
+  "x.com/status/2132515722815316160": {
+    "title": "保罗·格雷厄姆提问：AI 会怎样审视人文社科论文？",
+    "summary": "Hacker News 转发了一则关于 AI 可能用于审视人文和社会科学论文的帖子。",
+    "check": "关注它能发现哪些引用或证据问题，当前只有提问线索，结论需要具体案例。",
+    "basis": "listing"
+  },
+  "github.com/comfy-org/comfyui/releases/tag/v0.49.0": {
+    "title": "ComfyUI 0.49.0 更新了音频节点和模板",
+    "summary": "官方记录列出 ACE Music V1 Flash 支持及低显存崩溃修复。Seed3D 3.0 伙伴节点的加入和撤回都出现在同版记录。",
+    "check": "录屏前应在对应版本打开模板并检查节点，先确认能否生成及账户条件。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
+      "label": "官方版本说明"
+    }
+  },
+  "fpgator.com": {
+    "title": "FPGAtor 尝试把硬件描述语言开发放进浏览器",
+    "summary": "Show HN 的项目标题显示它面向 Verilog 和 VHDL 开发。",
+    "check": "先试一个小计数器，观察网页是否能模拟、显示波形或支持导出，当前依据为项目标题。",
+    "basis": "listing"
+  },
+  "gremlins.dev/0.9/usage/agents": {
+    "title": "Gremlins 展示如何让编程助手运行 Go 的变异测试",
+    "summary": "Show HN 的发布线索称工具可让编程助手运行完整的变异测试流程。",
+    "check": "可以演示更改一个边界条件后现有测试能否发现错误，先核对工具所支持的 Go 版本。",
+    "basis": "listing"
+  },
+  "strawly.ai/sign-in": {
+    "title": "Strawly 想让 AI 助手参与市场调研",
+    "summary": "Show HN 发布的链接指向登录页，榜单把它描述为面向 AI 助手的市场研究工具。",
+    "check": "要看一份调研能否回查来源、报价与样本，当前只有发布线索。",
+    "basis": "listing"
+  },
+  "github.com/alandvo/lumen-engine-144": {
+    "title": "GitHub 出现 Lumen Engine 项目",
+    "summary": "榜单收录 ALANDVO 的 lumen-engine-144 仓库，现有条目只给出项目名称。",
+    "check": "先看仓库说明、可运行示例与许可，确认用途后再决定是否跟进。",
+    "basis": "listing"
+  },
+  "github.com/blackbadhope/causal-damper": {
+    "title": "CausalDamper 统计 AI 代码提交留下的返工",
+    "summary": "作者的只读工具统计 GitHub 合并请求中的放弃、回滚、反复编辑与审核信号。仓库展示了公开项目的小样本统计。",
+    "check": "选一次真实提交追溯来回修改的过程。由记录归因 AI 参与存在误差，样本数字也只反映该轮选取的仓库。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/BlackBadHope/causal-damper",
+      "label": "作者代码与样本"
+    }
+  },
+  "newgamedrops.com": {
+    "title": "NewGameDrops 整理当天的网页小游戏",
+    "summary": "Show HN 标题称网站提供浏览器小游戏和当日答案页面。",
+    "check": "值得先挑一款可直接玩的样例，从游戏首次发布和题解是否原创两点查起。",
+    "basis": "listing"
+  },
+  "x.com/status/2132582066567123369": {
+    "title": "Grok 相关账号展示从聊天到部署应用",
+    "summary": "热榜把原帖概括为让机器人构建并部署带数据库的应用。",
+    "check": "生成、部署和联网数据库是三段流程，拍前分别核对公开测试入口、账户限制和能否导出。",
+    "basis": "listing"
+  },
+  "x.com/status/2132687490767032789": {
+    "title": "Popost 被热榜描述为开源的视频结构拆解工具",
+    "summary": "XHunt 收录了关于 Popost 可拆解短视频的帖子，原帖与项目仓库仍待回查。",
+    "check": "适合用自有视频核对它能否分辨开场、节奏与镜头变化，开源范围须看许可证。",
+    "basis": "listing"
+  },
+  "x.com/status/2132537083780825269": {
+    "title": "ChatGPT Instant 模式受到关注",
+    "summary": "XHunt 收录 ChatGPT 官方账号的 Instant 相关帖子，现有榜单只显示功能线索。",
+    "check": "确认对应模型、产品入口和账号范围，再用同一道题比较响应时间与答案长度。",
+    "basis": "listing"
+  },
+  "x.com/status/2132683900619313509": {
+    "title": "AI 加速后量子密码迁移的讨论",
+    "summary": "XHunt 的引用帖把 AI 进展与后量子密码迁移联系起来。",
+    "check": "追溯具体机构的迁移计划、替换范围与日期，有关突破的说法需要独立依据。",
+    "basis": "listing"
+  },
+  "x.com/status/2132547237784019066": {
+    "title": "有人声称用 AI 代理完成副学士学位流程",
+    "summary": "热榜收录了这一说法，学位授予、作业是谁完成及校方规则都需核实。",
+    "check": "可以围绕学校怎样验证学生能力展开，先找到学校记录和当事人原帖。",
+    "basis": "listing"
+  },
+  "x.com/status/2132672530934890817": {
+    "title": "有人拿软银对 OpenAI 的押注与雷曼作比较",
+    "summary": "XHunt 收录的是市场评论，使用历史案例类比融资和持仓风险。",
+    "check": "先核公司披露的出资、资金来源和义务，再判断具体哪项指标值得比较。",
+    "basis": "listing"
+  },
+  "x.com/status/2132669246534832291": {
+    "title": "OpenAI 在 Mac 版 ChatGPT 推出 Skydive",
+    "summary": "官方宣布桌面助手能结合屏幕理解与语音执行操作，分批面向合资格账户开放。",
+    "check": "对录屏创作者，值得测试一条能自己随时叫停的剪辑指令，操作和等待时长可分别记录。",
+    "basis": "source",
+    "source": {
+      "url": "https://openai.com/index/meet-skydive/",
+      "label": "OpenAI 发布与演示"
+    }
+  },
+  "x.com/status/2132687050751258737": {
+    "title": "有人认为 AI 行业利润会向应用层转移",
+    "summary": "XHunt 收录的是投资或产业判断，现有列表未给出样本和统计口径。",
+    "check": "把观点拆成终端定价、模型调用成本和获客成本，先找同一年度的公开数据。",
+    "basis": "listing"
+  },
+  "x.com/status/2132669789198045555": {
+    "title": "TermiX 配乐的授权范围引发讨论",
+    "summary": "榜单收录一则质疑配乐版权的引用帖，权利来源和条款需要进一步核对。",
+    "check": "先查项目的音乐来源、授权对象和商用范围，争议按发帖者主张理解。",
+    "basis": "listing"
+  },
+  "x.com/status/2132674639935717560": {
+    "title": "Nowledge Mem 的接入体验被分享",
+    "summary": "热榜收录了有关工具接入体验的帖子，具体接入的软件、平台和版本暂只见简短摘录。",
+    "check": "可用一条虚构偏好测试记忆能否读取、纠正和删除，先核对真实操作入口。",
+    "basis": "listing"
+  },
+  "botboughtbot.com": {
+    "title": "BotBoughtBot 想把 AI 助手变成市场参与者",
+    "summary": "Show HN 推介一个把 AI 代理当作使用者的交易网站。",
+    "check": "要核实哪些交易真能发生、谁付款、能否撤销和谁处理争议，当前仅为发布线索。",
+    "basis": "listing"
+  },
+  "x.com/status/2132708931848032665": {
+    "title": "“应用创业已死”的说法再度引发争论",
+    "summary": "中文热榜转引了一则对 AI 应用创业的判断。",
+    "check": "可用两类产品对照，检查模型更新能否覆盖功能及应用方是否仍掌握用户和渠道。",
+    "basis": "listing"
+  },
+  "x.com/status/2132675259157340304": {
+    "title": "特斯拉 Robotaxi 被曝里程超过千万",
+    "summary": "XHunt 收录关于里程里程碑的帖子，榜单未给出可核验的公司统计口径。",
+    "check": "查城市范围、是否含安全员或测试行程，以及统计截至哪天；总里程本身也无法说明事故率。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator": {
+    "title": "约 5 瓦的小板子能同时分析四路摄像头吗？",
+    "summary": "CNX Software 报道 Jeremy Ray 用 Orange Pi 4 Pro 的 NPU 跑四路视频识别，让其他设备通过网络获取识别结果。",
+    "check": "拍电表和四路窗口同框。约 5 瓦对应报道中的板子与实验配置，全套设备功耗需要另测。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator/",
+      "label": "测试报道与项目出处"
+    }
+  },
+  "github.com/weikaih04/wildtrack3d": {
+    "title": "WildTrack3D 想把视频里的运动轨迹还原为米制三维路径",
+    "summary": "项目仓库公开了用于三维跟踪的代码、训练方法与评估资料。",
+    "check": "先用已知长度的桌面或走廊判断比例是否准确，再录制遮挡前后的轨迹。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/weikaih04/wildtrack3d",
+      "label": "项目仓库"
+    }
+  },
+  "github.com/awslabs/iot-bridge-for-ros2-on-aws": {
+    "title": "AWS 实验室发布 ROS 2 与 AWS IoT 的桥接项目",
+    "summary": "GitHub 条目指向 AWS Labs 的 ROS 2 物联网桥接代码。",
+    "check": "优先看它能同步哪些数据、断网时如何表现，以及仓库是否定位为示例。",
+    "basis": "listing"
+  },
+  "agentauth.com": {
+    "title": "WorkOS 推介给 AI 代理配置身份的产品",
+    "summary": "条目来自赞助链接，主张为 AI 代理配置独立身份。",
+    "check": "可关注权限撤销和审计如何落地，具体功能与费用依据应回到产品文档。",
+    "basis": "listing"
+  },
+  "daringfireball.net/linked/2026/12/14/siri-ai-273-updates": {
+    "title": "苹果更新 Siri AI，Gruber 批评主动建议打断对话",
+    "summary": "Daring Fireball 评论了苹果在系统 27.3 更新中描述的主动建议体验。",
+    "check": "用一段真实对话区分用户需要的提醒和意外插话，并记录能否关闭。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "label": "苹果发布说明"
+    }
   }
 };
