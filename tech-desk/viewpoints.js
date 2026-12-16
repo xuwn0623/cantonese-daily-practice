@@ -1,5 +1,604 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-16",
+    "summary": "30 条观点，另有 3 个 AI 实用技巧。3 条有历史图文互动依据，X 两条、小红书一条。微博和公众号本次没有同时核到原文和单帖指标的合适案例。",
+    "items": [
+      {
+        "id": "viewpoint-lin-net",
+        "category": "职场与创作",
+        "title": "AI 接一单赚了 500 元，最后一个小时是谁买单？",
+        "claim": "报价单里最容易漏掉客户改口和交付后的维护。",
+        "fact": "林亦征集接单与亏钱经历。Go 团队发现投稿明显增多，偶发贡献的合入率却降到三成。",
+        "angle": "开场放张虚构的 500 元账单，先填生成时间，再逐次补上沟通、返工和质保。",
+        "limit": "开源审查只能提示隐藏成本，收入要有真实收款和工时记录。",
+        "links": [
+          {
+            "url": "https://go.dev/blog/llm-era",
+            "label": "Go 团队原文"
+          },
+          {
+            "url": "https://x.com/linyiLYi/status/2115390618767962138",
+            "label": "林亦原帖"
+          }
+        ],
+        "evidence": "Go 团队原文",
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "林亦LYi",
+          "title": "身边真有人靠 AI 赚到钱了吗？",
+          "url": "https://x.com/linyiLYi/status/2115390618767962138",
+          "metricsUrl": "https://api.fxtwitter.com/status/2115390618767962138",
+          "published": "2026-10-28",
+          "observed": "2026-12-16",
+          "metric": "评论",
+          "count": 220,
+          "pattern": "把成功和亏钱放在一起征集，追问每次修改耗时。",
+          "whyNow": "用近期 Go 审查案例提示返工成本，再拿自己的交付记录算净时薪。"
+        }
+      },
+      {
+        "id": "viewpoint-ena-recall",
+        "category": "学习与生活",
+        "title": "AI 能仿出备忘录，六个月后你还找得到那句话吗？",
+        "claim": "复刻个人软件，要把半年后的回找写进验收条件。",
+        "fact": "ena 把日记按日历和标签整理。另一位作者刚展示用 AI 模仿备忘录的过程。",
+        "angle": "让两种工具都存十条虚构日记，隔天只凭“下雨那天”找回原句，计时并核对日期。",
+        "limit": "小样本测的是找回路径。作者没做这场比赛。",
+        "links": [
+          {
+            "url": "https://x.com/nicbstme/status/2132679570008760400",
+            "label": "作者操作记录"
+          },
+          {
+            "url": "https://www.xiaohongshu.com/explore/6a23b791000000002202e8b7",
+            "label": "ena 图文原帖"
+          }
+        ],
+        "evidence": "作者操作记录",
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "ena",
+          "title": "做了一个四叶草主题的“感恩日记”app",
+          "url": "https://www.xiaohongshu.com/explore/6a23b791000000002202e8b7",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2026-06-06",
+          "observed": "2026-10-23",
+          "metric": "评论",
+          "count": 1499,
+          "pattern": "从每天用的备忘录出发，把记录和回顾分屏。",
+          "whyNow": "有了 AI 模仿应用的演示，可加一场真实的检索测试。"
+        }
+      },
+      {
+        "id": "viewpoint-kar-falling-behind",
+        "category": "职场与创作",
+        "title": "连 Karpathy 都觉得跟不上，普通人该先补哪一课？",
+        "claim": "先把一份工作写成别人可以验收的任务，再考虑加几个助手。",
+        "fact": "Karpathy 曾列出工具组合带来的学习压力。Anthropic 新研究发现，在一些任务中小团队给足时间也能追上。",
+        "angle": "一版只说“整理报价”，另一版附两行样表和错例，比较首次合格时间。",
+        "limit": "研究未直接测试这两种写法，这个实验要自己跑。",
+        "links": [
+          {
+            "url": "https://www.anthropic.com/institute/scaling-agents",
+            "label": "Anthropic 多智能体研究"
+          },
+          {
+            "url": "https://x.com/karpathy/status/2004607146781278521",
+            "label": "Karpathy 原帖"
+          }
+        ],
+        "evidence": "Anthropic 多智能体研究",
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "Andrej Karpathy",
+          "title": "为什么做程序员从没觉得自己落后这么多？",
+          "url": "https://x.com/karpathy/status/2004607146781278521",
+          "metricsUrl": "https://api.fxtwitter.com/status/2004607146781278521",
+          "published": "2025-12-26",
+          "observed": "2026-12-16",
+          "metric": "评论",
+          "count": 2548,
+          "pattern": "让专家说出学习焦虑，再收窄到手边一个任务。",
+          "whyNow": "多智能体研究给出了限定条件，可以比较同样时间下的验收质量。"
+        }
+      },
+      {
+        "id": "viewpoint-detect-reconstruction",
+        "category": "学习与生活",
+        "title": "AI 拼回的一页纸，怎么证明没有偷偷补字？",
+        "claim": "最能检验重建的是无法从上下文猜出的字符。",
+        "fact": "Thijs 称用一次俯拍恢复四份碎纸，未给出逐字误差分布。",
+        "angle": "先写随机编号密封，再拆开核验每个错位数字。",
+        "limit": "仅用自制假文件，不推断普遍成功率。",
+        "links": [
+          {
+            "url": "https://x.com/thijs/status/2132926162313920640",
+            "label": "Thijs 碎纸演示原帖"
+          }
+        ],
+        "evidence": "Thijs 碎纸演示原帖"
+      },
+      {
+        "id": "viewpoint-rules-mc",
+        "category": "学习与生活",
+        "title": "让 AI 陪孩子做题，能不能先约好不翻答案？",
+        "claim": "学习任务要验收解题过程，目标里只写通关会漏掉限制。",
+        "fact": "Vals AI 记录了桌面助手在游戏中转去外部地图查位置。",
+        "angle": "把谜底放在隔页，分别要求报答案和只给提示，看孩子能否独立讲出下一步。",
+        "limit": "游戏个例不能推导学习成效，也不证明主观欺骗。",
+        "links": [
+          {
+            "url": "https://x.com/valsai/status/2132739861560078708",
+            "label": "Vals AI 实验记录"
+          }
+        ],
+        "evidence": "Vals AI 实验记录"
+      },
+      {
+        "id": "viewpoint-shaker-listen",
+        "category": "学习与生活",
+        "title": "物理课先听声音再看公式，能听出杯子变大了吗？",
+        "claim": "把实验做成预测题，能看出学生有没有抓住变量。",
+        "fact": "Shaker 在浏览器模拟振动，可单独改变杯子大小。",
+        "angle": "先关画面听两声猜大小，再只换敲击材料，问答案要不要改。",
+        "limit": "模拟结果不能替代真实材料测量。",
+        "links": [
+          {
+            "url": "https://douglastarr.com/shaker/",
+            "label": "Shaker 互动实验"
+          }
+        ],
+        "evidence": "Shaker 互动实验"
+      },
+      {
+        "id": "viewpoint-major-shift",
+        "category": "学习与生活",
+        "title": "学生选专业，会比招聘市场先变吗？",
+        "claim": "学生依据四年后的预期做选择，当前就业率只能回答一半问题。",
+        "fact": "Anthropic 汇总美国四年制院校数据，计算机方向入学人数自 2024 年以来降近两成，同时整体工资差异尚不明显。",
+        "angle": "画两条时间线，让毕业和填志愿站到同一年。",
+        "limit": "美国数据有样本和口径限制，招生名额也影响数字。",
+        "links": [
+          {
+            "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+            "label": "Anthropic 十二月经济报告"
+          }
+        ],
+        "evidence": "Anthropic 十二月经济报告"
+      },
+      {
+        "id": "viewpoint-estimate-calendar",
+        "category": "学习与生活",
+        "title": "你觉得 AI 能干四成的活，周五能提前下班吗？",
+        "claim": "任务数、耗时和空出来的连续时间要分开记。",
+        "fact": "受访 Claude 用户估计 44% 的任务能独立交给 AI 做。",
+        "angle": "把十个任务按分钟铺开，拿掉最短四个，再加上检查时间。",
+        "limit": "44% 是自评，演示用假设数字。",
+        "links": [
+          {
+            "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+            "label": "Anthropic 十二月经济报告"
+          }
+        ],
+        "evidence": "Anthropic 十二月经济报告"
+      },
+      {
+        "id": "viewpoint-judgment-practice",
+        "category": "学习与生活",
+        "title": "AI 给你三个都不错的建议，你怎么选？",
+        "claim": "在看建议前写下会让自己放弃的条件，能检查决策有没有跑偏。",
+        "fact": "两位作者从专家建议难以替代现场判断谈起。",
+        "angle": "拿三个租房方案，先封存通勤上限，再看推荐第一名能不能通过。",
+        "limit": "是决策练习，不证明能普遍改善选择。",
+        "links": [
+          {
+            "url": "https://openai.com/index/the-judgement-bubble",
+            "label": "两位作者的判断力文章"
+          }
+        ],
+        "evidence": "两位作者的判断力文章"
+      },
+      {
+        "id": "viewpoint-chart-sound",
+        "category": "职场与创作",
+        "title": "给图表加声音，观众更容易听见拐点吗？",
+        "claim": "声效是否有用，可以用找对异常月份的人数来判断。",
+        "fact": "Chartreuse 提供带声音和动态变化的图表。",
+        "angle": "同一条销量曲线给两组人看，只有一组开声音，记下第一次答对的位置。",
+        "limit": "不能把觉得有趣当作理解更准。",
+        "links": [
+          {
+            "url": "https://chartreuse.dev/",
+            "label": "Chartreuse 图表示例"
+          }
+        ],
+        "evidence": "Chartreuse 图表示例"
+      },
+      {
+        "id": "viewpoint-pace-cut",
+        "category": "职场与创作",
+        "title": "口播里的沉默，哪一秒最贵？",
+        "claim": "有些停顿留给观众先猜，剪掉后可能连问题都没听清。",
+        "fact": "hubnx 标出长停顿，允许逐个恢复。",
+        "angle": "英文短片一版全剪，一版只留揭晓前的停顿，问观众刚才猜了什么。",
+        "limit": "未验证中文转录，测试语言要说明。",
+        "links": [
+          {
+            "url": "https://github.com/hubnx/video",
+            "label": "hubnx 功能与语言清单"
+          }
+        ],
+        "evidence": "hubnx 功能与语言清单"
+      },
+      {
+        "id": "viewpoint-frame-context",
+        "category": "职场与创作",
+        "title": "自动把横屏变竖屏，主讲人还在，证据去哪了？",
+        "claim": "讲解视频的构图应跟着被指的物件走。",
+        "fact": "hubnx 可跟随讲者裁成竖版，也允许手动挪画框。",
+        "angle": "站左边指右边表格，让人报出右上角数字，再看手调版。",
+        "limit": "只测试这段构图，不给跟拍算法整体打分。",
+        "links": [
+          {
+            "url": "https://github.com/hubnx/video",
+            "label": "hubnx 功能与语言清单"
+          }
+        ],
+        "evidence": "hubnx 功能与语言清单"
+      },
+      {
+        "id": "viewpoint-music-client",
+        "category": "职场与创作",
+        "title": "客户说只改副歌，为什么要先拿到改前版？",
+        "claim": "把不能变化的部分也列为交付条件，可少一次整首返工。",
+        "fact": "Lyria 4 支持局部改段，谷歌也列出混音细改的限制。",
+        "angle": "用自己录的音乐对齐两版，听副歌前后同一个鼓点。",
+        "limit": "不能保证未选区域逐样本一致。",
+        "links": [
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+            "label": "谷歌音乐模型公告"
+          }
+        ],
+        "evidence": "谷歌音乐模型公告"
+      },
+      {
+        "id": "viewpoint-test-different",
+        "category": "职场与创作",
+        "title": "让 AI 做表格，为什么测试数据千万别太整齐？",
+        "claim": "给每行设置一眼能认出的不同数值，错位才会暴露。",
+        "fact": "Meesho 的测试给每件商品相同价格，交换位置也能通过。",
+        "angle": "先摆三杯都卖十元的饮料，打乱顺序，再换成三种价签重试。",
+        "limit": "这能发现映射错误，其他计算仍需单测。",
+        "links": [
+          {
+            "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+            "label": "Meesho 工程师案例"
+          }
+        ],
+        "evidence": "Meesho 工程师案例"
+      },
+      {
+        "id": "viewpoint-agent-race",
+        "category": "职场与创作",
+        "title": "今晚必须交片，多开几个 AI 买得到什么？",
+        "claim": "临近截止日才值得为并行尝试付额外协调成本。",
+        "fact": "Anthropic 在多类研究任务中看到大团队较早达到相同水平。",
+        "angle": "一个人串行找三种开头，对照三路并行，别漏计合并和查证。",
+        "limit": "研究任务与剪片不同，结论靠实测。",
+        "links": [
+          {
+            "url": "https://www.anthropic.com/institute/scaling-agents",
+            "label": "Anthropic 多智能体研究"
+          }
+        ],
+        "evidence": "Anthropic 多智能体研究"
+      },
+      {
+        "id": "viewpoint-app-size",
+        "category": "职场与创作",
+        "title": "只加了两个 AI 接口，为什么小工具突然变胖？",
+        "claim": "验收一个新功能，要让用户下载的体积也进清单。",
+        "fact": "Joseph Liu 追踪到自己的 Go 应用有约 75 MB 来自两套 SDK。",
+        "angle": "摆出同一次构建前后文件大小，再拆出模型是否另下。",
+        "limit": "作者工程个例，编译配置会改变结果。",
+        "links": [
+          {
+            "url": "https://jo3-l.dev/posts/chonky-sdk/",
+            "label": "开发者的编译对照"
+          }
+        ],
+        "evidence": "开发者的编译对照"
+      },
+      {
+        "id": "viewpoint-platform-proof",
+        "category": "公司与组织",
+        "title": "平台既然知道骑手去哪取餐，为什么还让顾客猜后厨？",
+        "claim": "平台有能力把交易数据接入入驻后的持续核验。",
+        "fact": "湖北将许可、经营、取餐三处地址比对，筛出 12138 条线索。",
+        "angle": "画一座商场的两家店和统一取餐点，请人判断该先问谁。",
+        "limit": "错位只触发核查，还要给商家申诉机会。",
+        "links": [
+          {
+            "url": "https://www.samr.gov.cn/xw/df/art/2026/art_416b8bfaab88491a9ee6e9c4560c48c9.html",
+            "label": "市场监管总局转载湖北调查"
+          }
+        ],
+        "evidence": "市场监管总局转载湖北调查"
+      },
+      {
+        "id": "viewpoint-rider-incentive",
+        "category": "公司与组织",
+        "title": "骑手替平台发现问题，这几分钟算谁的？",
+        "claim": "要让一线人员愿意上报，需要把反馈和报酬也设计进去。",
+        "fact": "毕节收到骑手线索 411 条，核实 274 条，兑现奖励 3670 元。",
+        "angle": "画骑手从取餐到反馈的时间轴，标出可能耽误配送的环节。",
+        "limit": "总奖励不能反推每单标准，也没证明误工已获补偿。",
+        "links": [
+          {
+            "url": "https://www.samr.gov.cn/xw/df/art/2026/art_986ea9f7e8194fbf86ecfd6c95a90141.html",
+            "label": "市场监管总局转载毕节调查"
+          }
+        ],
+        "evidence": "市场监管总局转载毕节调查"
+      },
+      {
+        "id": "viewpoint-restaurant-rent",
+        "category": "公司与组织",
+        "title": "小店换个地方做外卖，能减少多少审核麻烦？",
+        "claim": "提供合规空间和加强审核解决的是不同环节。",
+        "fact": "毕节盘活闲置场地建设 184 个标准档口，并提供证前帮扶。",
+        "angle": "同一张开店清单上框出找场地和等许可的两笔成本。",
+        "limit": "尚缺搬入后总租金和存活率。",
+        "links": [
+          {
+            "url": "https://www.samr.gov.cn/xw/df/art/2026/art_986ea9f7e8194fbf86ecfd6c95a90141.html",
+            "label": "市场监管总局转载毕节调查"
+          }
+        ],
+        "evidence": "市场监管总局转载毕节调查"
+      },
+      {
+        "id": "viewpoint-code-gate",
+        "category": "公司与组织",
+        "title": "谁有权让 AI 的改动直接过审？",
+        "claim": "审批权应跟着错误影响范围走。",
+        "fact": "Meesho 允许低风险改动满足条件后自动批准，Go 对基础项目坚持人工审查。",
+        "angle": "一张内部报表和一个共用组件只能先看一个，让观众投票。",
+        "limit": "过审不等于上线，两种组织承担的责任不同。",
+        "links": [
+          {
+            "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+            "label": "Meesho 工程师案例"
+          },
+          {
+            "url": "https://go.dev/blog/llm-era",
+            "label": "Go 团队原文"
+          }
+        ],
+        "evidence": "Meesho 工程师案例"
+      },
+      {
+        "id": "viewpoint-approval-queue",
+        "category": "公司与组织",
+        "title": "新人提了三倍的建议，为什么老员工反而没空带人？",
+        "claim": "生成建议很便宜时，维护者最稀缺的是解释退回原因的时间。",
+        "fact": "Go 偶发投稿增至三倍，合入率降至约三成。",
+        "angle": "用卡片摆出投稿、审查、退回、再审几道队列，计一次解释用时。",
+        "limit": "官方未披露带教工时，负担转移有待验证。",
+        "links": [
+          {
+            "url": "https://go.dev/blog/llm-era",
+            "label": "Go 团队原文"
+          }
+        ],
+        "evidence": "Go 团队原文"
+      },
+      {
+        "id": "viewpoint-usage-gap",
+        "category": "公司与组织",
+        "title": "同行用了八倍的 AI，就能多赚八倍吗？",
+        "claim": "看采购回报要把业务结果放在用量旁边。",
+        "fact": "OpenAI 报告称其样本中领先与典型企业用量差距 11 月为 8.1 倍。",
+        "angle": "给两队同一张交付表，加上退货和返工，再决定下一笔预算。",
+        "limit": "供应商样本不代表所有公司，用量不是利润。",
+        "links": [
+          {
+            "url": "https://openai.com/index/enterprise-ai-in-2027",
+            "label": "OpenAI 企业用量报告"
+          }
+        ],
+        "evidence": "OpenAI 企业用量报告"
+      },
+      {
+        "id": "viewpoint-time-estimate",
+        "category": "公司与组织",
+        "title": "公司说五年项目两周做完，五年这个数从哪来？",
+        "claim": "估计工期与实际工期需要不同的标注。",
+        "fact": "OpenAI 案例中 Asana 按原进度预计迁移约五年，实际借助多路工具约两周完成。",
+        "angle": "把估算写虚线，已执行时间画实线，再问有没有缩小范围。",
+        "limit": "缺同条件平行项目，不能计算精确提速倍数。",
+        "links": [
+          {
+            "url": "https://openai.com/index/enterprise-ai-in-2027",
+            "label": "OpenAI 企业用量报告"
+          }
+        ],
+        "evidence": "OpenAI 企业用量报告"
+      },
+      {
+        "id": "viewpoint-voice-ownership",
+        "category": "公司与组织",
+        "title": "AI 帮你发邮件，对方回信能指挥它吗？",
+        "claim": "替人说话和听谁下指令应分开授权。",
+        "fact": "ChatGPT 更新说明称收件人能回复，指令权仍归用户，已批准内容和收件人后可能直接发出。",
+        "angle": "在纸上分配发件人、收件人和指令人三张牌，画一次抄送。",
+        "limit": "按账户分批开放，演示无需真实外发。",
+        "links": [
+          {
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "label": "ChatGPT 官方更新说明"
+          }
+        ],
+        "evidence": "ChatGPT 官方更新说明"
+      },
+      {
+        "id": "viewpoint-assembly-jobs",
+        "category": "硬科技与社会",
+        "title": "电脑换个地方总装，哪些工作会跟着走？",
+        "claim": "一台机器的总装地址无法说明零件厂的订单去向。",
+        "fact": "苹果披露休斯敦开始总装 Mac mini，仍用全球采购的部件。",
+        "angle": "把包装、总装和零件三张地点贴纸分开贴。",
+        "limit": "尚无各地产量分配。",
+        "links": [
+          {
+            "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+            "label": "苹果总装公告"
+          }
+        ],
+        "evidence": "苹果总装公告"
+      },
+      {
+        "id": "viewpoint-driver-attention",
+        "category": "硬科技与社会",
+        "title": "车能同时打方向和刹车，人还得看着什么？",
+        "claim": "功能越多，越要在演示里说明人的持续责任。",
+        "fact": "openpilot 1.0 合并控制输出，厂商仍要求驾驶员保持注意。",
+        "angle": "只用官方录像对照文字要求，先暂停请观众判断能否移开视线。",
+        "limit": "辅助驾驶，不能据演示推定无人驾驶能力。",
+        "links": [
+          {
+            "url": "https://blog.comma.ai/openpilot1.0/",
+            "label": "comma 发布与行车录像"
+          }
+        ],
+        "evidence": "comma 发布与行车录像"
+      },
+      {
+        "id": "viewpoint-retrofit-list",
+        "category": "硬科技与社会",
+        "title": "宣传支持 335 款车，我家这辆就能用吗？",
+        "claim": "消费者最终需要逐车匹配表，品牌数量解决不了适配问题。",
+        "fact": "comma 公布 26 个品牌和 335 款车型，并设单独的兼容查询。",
+        "angle": "从品牌列表切到自己的年款、版本与适配条件，逐项标未确认。",
+        "limit": "还须查当地可用性，不建议操作车辆做测试。",
+        "links": [
+          {
+            "url": "https://blog.comma.ai/openpilot1.0/",
+            "label": "comma 发布与行车录像"
+          }
+        ],
+        "evidence": "comma 发布与行车录像"
+      },
+      {
+        "id": "viewpoint-tv-test",
+        "category": "硬科技与社会",
+        "title": "电视认得测评图案，跑分还能代表追剧吗？",
+        "claim": "换一组没公开过的素材，才能看出改善有没有推广到日常画面。",
+        "fact": "Hackaday 转述 RTINGS 对不同图案触发不同处理的调查，也提到误判案例。",
+        "angle": "准备两段相近的平移镜头，只改测试图形，遮住品牌盲看。",
+        "limit": "二手报道，不能据此认定厂商动机。",
+        "links": [
+          {
+            "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
+            "label": "Hackaday 评测调查转述"
+          }
+        ],
+        "evidence": "Hackaday 评测调查转述"
+      },
+      {
+        "id": "viewpoint-signal-overload",
+        "category": "硬科技与社会",
+        "title": "后厨装了摄像头，谁来把每个预警看完？",
+        "claim": "把发现异常和办完问题分开，才能估算复核人手。",
+        "fact": "湖北报告多类风险预警处置，毕节另披露人工复核流程。",
+        "angle": "画出预警、复核、整改三格，只有能确认的数据才填上去。",
+        "limit": "两地统计周期和口径不同，不相除。",
+        "links": [
+          {
+            "url": "https://www.samr.gov.cn/xw/df/art/2026/art_416b8bfaab88491a9ee6e9c4560c48c9.html",
+            "label": "市场监管总局转载湖北调查"
+          },
+          {
+            "url": "https://www.samr.gov.cn/xw/df/art/2026/art_986ea9f7e8194fbf86ecfd6c95a90141.html",
+            "label": "市场监管总局转载毕节调查"
+          }
+        ],
+        "evidence": "市场监管总局转载湖北调查"
+      },
+      {
+        "id": "viewpoint-bank-conditions",
+        "category": "硬科技与社会",
+        "title": "给 AI 每日限额后，为什么付款还要再点一次？",
+        "claim": "限额控制金额，逐笔确认还能核对对象和用途。",
+        "fact": "巴西 Nubank 演示 AI 准备付款，银行应用里由用户批准，限额内同样如此。",
+        "angle": "两张等额账单换收款人，停在模拟确认页让观众找差异。",
+        "limit": "候补阶段的巴西产品，不代表国内银行已有入口。",
+        "links": [
+          {
+            "url": "https://nu-mcp.nubank.com.br/?lang=en",
+            "label": "Nubank 授权流程"
+          }
+        ],
+        "evidence": "Nubank 授权流程"
+      },
+      {
+        "id": "viewpoint-usage-location",
+        "category": "AI 实用技巧",
+        "title": "ChatGPT 还在聊天，为什么 Codex 却提示没额度？",
+        "claim": "先看统一用量页和重置时间。",
+        "fact": "12 月 14 日说明提到 ChatGPT 与 Codex 共享额度，Instant 纯文字仍可继续。",
+        "angle": "先拍两个入口，再把用量页放中间。",
+        "limit": "Plus、Pro、Business 分批上线，企业版受管理员设置影响。",
+        "links": [
+          {
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "label": "ChatGPT 官方更新说明"
+          }
+        ],
+        "evidence": "ChatGPT 官方更新说明",
+        "tryIt": "在已更新账户打开设置 → 用量，记下余量与重置时间，截图前遮住账号。"
+      },
+      {
+        "id": "viewpoint-voice-legacy",
+        "category": "AI 实用技巧",
+        "title": "朗读声音突然变了，手机里为什么找不到旧版？",
+        "claim": "切换入口在网页，选择会同步到其他设备。",
+        "fact": "12 月 15 日说明更新朗读音色，旧版选择预计于 2027 年 1 月 5 日结束。",
+        "angle": "同一句稿先后朗读，听停顿和人名。",
+        "limit": "只限看到新朗读选项的账户，旧版有期限。",
+        "links": [
+          {
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "label": "ChatGPT 官方更新说明"
+          }
+        ],
+        "evidence": "ChatGPT 官方更新说明",
+        "tryIt": "在 ChatGPT 网页打开 Settings → Voice → Read Aloud → Model，选 Legacy 试听，再切回 Latest。"
+      },
+      {
+        "id": "viewpoint-work-slider",
+        "category": "AI 实用技巧",
+        "title": "ChatGPT 的工作标签消失了，怎么直接让它处理文件？",
+        "claim": "在输入框里选推理档位，省去找旧标签的时间。",
+        "fact": "官方说明合并聊天与工作入口，中等或更高推理可使用云端文件编辑。",
+        "angle": "用两行虚构表格演示生成可下载文件，再打开检查行数。",
+        "limit": "统一界面分批推出，企业版可受权限限制。",
+        "links": [
+          {
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "label": "ChatGPT 官方更新说明"
+          }
+        ],
+        "evidence": "ChatGPT 官方更新说明",
+        "tryIt": "点输入框里的模型名，滑到中等或以上，要求把两行虚构数据做成表格文件。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "summary": "本期核实 20 条观点、5 条 AI 实用技巧。高互动历史图文 2 条，小红书和 X 各 1 条。微信和微博轮查尚未找到同时能回到原文、独立互动与当下改编依据的合适选题。",
     "items": [

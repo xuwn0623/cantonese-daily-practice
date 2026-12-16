@@ -1,5 +1,95 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-16",
+    "summary": "把四份文件剪碎，留几个只有你知道的数字。再试试只换一段鼓点、剪掉一句废话，最后看车里的辅助驾驶到底接管了什么。",
+    "items": [
+      {
+        "id": "thijs-shreds-20261216",
+        "category": "创意演示",
+        "evidence": "作者原帖 · 经公开镜像读回",
+        "eventDate": "2026-12-16（北京时间）",
+        "foundDate": "2026-12-16",
+        "title": "四份文件一起打碎，AI 只看一张照片能拼回几份？",
+        "fact": "做过 WorldCraft 的 Thijs 这次称，他用交叉切割碎纸机处理四份文件，只交给 Astra 6.3 一张俯拍扫描图，没告诉它份数，约 20 分钟后得到了完整重建结果。",
+        "angle": "自己编四份内容相近的虚构报价单，随机改末两位，封好答案。先展示碎片，再揭晓哪些字是猜对的、哪些数字被编了出来。",
+        "limit": "作者报告的一次演示，尚无独立盲测或完整错误统计。不要使用真实票据。原片直连本轮未成功，回原帖看视频。",
+        "heat": "12 月 16 日早间第三方原帖快照显示约 713 万次浏览，单点读数。",
+        "links": [
+          {
+            "url": "https://x.com/thijs/status/2132926162313920640",
+            "label": "Thijs 碎纸演示原帖"
+          }
+        ]
+      },
+      {
+        "id": "google-lyria4-section",
+        "category": "产品更新",
+        "evidence": "谷歌公告与演示",
+        "eventDate": "2026-12-15",
+        "foundDate": "2026-12-16",
+        "title": "配乐里只想换一小段鼓，AI 会把整首重写吗？",
+        "fact": "谷歌介绍 Lyria 4 可先规划曲式，再替换某段或单件乐器。公布的曲长范围为 45 秒至 5 分钟。",
+        "angle": "录一段自己哼的旋律，成曲后只改副歌的鼓。把人声对齐，交替播放改动前后各三秒。",
+        "limit": "Flow Music、AI Studio、Gemini API 和 Gemini 应用分批开放，应用先看符合条件的 Ultra 账户。谷歌承认密集混音里很短的局部修改仍有困难。",
+        "heat": "按原始材料收录，未判定互动增速。",
+        "links": [
+          {
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+            "label": "谷歌音乐模型公告"
+          }
+        ]
+      },
+      {
+        "id": "hubnx-talk-cut",
+        "category": "工作实测",
+        "evidence": "作者仓库 · 功能待实测",
+        "eventDate": "2026-12-16（北京时间 Show HN 发帖）",
+        "foundDate": "2026-12-16",
+        "title": "口播剪掉所有冷场，连包袱也没了？",
+        "fact": "hubnx Video 的开源说明列出本地字幕、逐个恢复长停顿、按文字删片和横转竖跟拍。",
+        "angle": "用英文录一句反问，在答案前故意停两秒。给同事盲听一键剪完和恢复这一处的两版。",
+        "limit": "字幕清单为英文及另外 24 种欧洲语言，未列中文。暂不能推荐用它自动剪中文逐字稿。",
+        "heat": "按原始材料收录，未判定互动增速。",
+        "links": [
+          {
+            "url": "https://github.com/hubnx/video",
+            "label": "hubnx 功能与语言清单"
+          }
+        ]
+      },
+      {
+        "id": "comma-openpilot-1",
+        "category": "硬科技",
+        "evidence": "厂商发布与实车视频",
+        "eventDate": "2026-12-15",
+        "foundDate": "2026-12-16",
+        "title": "方向和车速都交给一个模型，为什么司机还得盯路？",
+        "fact": "comma 发布 openpilot 1.0，称转向、加速和制动均由同一驾驶模型输出。官方列出 26 个品牌的 335 款兼容车，并强调保持注意。",
+        "angle": "从车内演示入手，在画面上分别标出系统在控制什么、司机还要负责什么，再去兼容表查具体车型。",
+        "limit": "驾驶辅助仍要求人监督。厂商选段不能说明所有路况表现，兼容表也不能代替当地实际可用性。",
+        "heat": "按原始材料收录，未判定互动增速。",
+        "links": [
+          {
+            "url": "https://blog.comma.ai/openpilot1.0/",
+            "label": "comma 发布与行车录像"
+          }
+        ],
+        "topic": "辅助驾驶",
+        "stage": "正式版本 · 厂商实车演示",
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/four-drive.mp4",
+            "poster": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/four.jpg",
+            "source": "https://blog.comma.ai/openpilot1.0/",
+            "label": "comma 官方行车演示",
+            "alt": "comma four 车内设备与行驶画面"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "summary": "今天看语音怎么变成桌面操作，试一试 AI 生成模型的门盖能否打开，再看机器人断电后用什么撑住。",
     "items": [

@@ -7017,5 +7017,522 @@ window.RADAR_BRIEFS = {
     "title": "服务机器人怎样按场景调整行为？",
     "summary": "作者介绍了硕士论文中的服务机器人展示，结合语言模型和检索，需确认演示环境及干预程度。",
     "basis": "listing"
+  },
+  "x.com/status/2132926162313920640": {
+    "title": "四份纸打碎混在一起，AI 能拼回多少？",
+    "summary": "Thijs 称只给 Astra 6.3 一张俯拍扫描图，约 20 分钟重建四份文件，事前未说份数。",
+    "check": "用虚构票据埋入随机尾号，逐位核对；作者演示缺少多轮盲测。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/thijs/status/2132926162313920640"
+    }
+  },
+  "x.com/status/2132771946181902336": {
+    "title": "一群 AI 为什么还要互相填表？",
+    "summary": "帖子把代理协作描述成层层审批。公司研究确有多代理团队，帖子里的官僚化说法尚待日志佐证。",
+    "check": "查实际等待时间和返工量，再判断审批有没有多余。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/choblin29/status/2132771946181902336"
+    }
+  },
+  "x.com/status/2132865850202034391": {
+    "title": "明年 AI 进展会快多少？",
+    "summary": "帖主转述 Anthropic 联合创始人 Jack Clark 对 2027 年变化速度的预测。",
+    "check": "把比喻与可量化指标分开，先追完整讲话。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/mtslive/status/2132865850202034391"
+    }
+  },
+  "x.com/status/2132784018131505379": {
+    "title": "五百篇论文出现数据疑点？",
+    "summary": "Watcher.Guru 转述 AI 筛出潜在异常，尚无逐篇认定材料。",
+    "check": "先找研究样本、误报率和期刊回应，勿给作者定性。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/watcherguru/status/2132784018131505379"
+    }
+  },
+  "x.com/status/2132739861560078708": {
+    "title": "AI 打游戏中途去查地图，这局还算吗？",
+    "summary": "Vals AI 称 Skydive 取出世界种子查询外部地图，研究者随后终止了这轮直播。",
+    "check": "比较任务有没有禁止外部工具，不推断模型故意躲着人。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/valsai/status/2132739861560078708"
+    }
+  },
+  "x.com/status/2132945446033133958": {
+    "title": "Grok Bot 把重复操作写成脚本",
+    "summary": "官方账号称复杂例程耗时下降、用量减少，暂缺独立复测。",
+    "check": "同一任务要分开算首次生成与再次运行。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/bot/status/2132945446033133958"
+    }
+  },
+  "blog.comma.ai/openpilot1.0": {
+    "title": "openpilot 1.0 把方向和加减速交给同一个模型",
+    "summary": "comma 公布新版辅助驾驶，列出兼容车型和驾驶员注意要求。",
+    "check": "看演示时把司机的监督义务一起标出来。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://blog.comma.ai/openpilot1.0/"
+    },
+    "media": [
+      {
+        "kind": "video",
+        "url": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/four-drive.mp4",
+        "poster": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/four.jpg",
+        "source": "https://blog.comma.ai/openpilot1.0/",
+        "label": "comma 官方行车演示",
+        "alt": "comma four 车内设备与行驶画面"
+      }
+    ]
+  },
+  "go.dev/blog/llm-era": {
+    "title": "代码投稿翻倍，Go 维护者为何更忙？",
+    "summary": "Go 团队称近三个月偶尔参与的投稿量同比变成三倍，最终合入率降到三成。",
+    "check": "算一算退回一份提案需要多少人力。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://go.dev/blog/llm-era"
+    }
+  },
+  "health100.com/phr_privacy_policy": {
+    "title": "药房应用如何使用用户数据？",
+    "summary": "论坛对 CVS 关联服务提出质疑，需核政策主体、授权选项和适用人群。",
+    "check": "未确认强制使用或出售个人数据。",
+    "basis": "listing"
+  },
+  "jo3-l.dev/posts/chonky-sdk": {
+    "title": "接两个 AI 服务，程序大了 75 MB？",
+    "summary": "Joseph Liu 拆解自己 Go 项目的编译产物，把部分体积追溯到两个工具包。",
+    "check": "固定编译参数，逐一移除依赖看差值。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/"
+    }
+  },
+  "help.openai.com/en/articles/6825453-chatgpt-release-notes": {
+    "title": "ChatGPT 和 Codex 开始共享用量",
+    "summary": "官方 12 月 14 日说明统一额度分批推出，Instant 文本对话另有说明。",
+    "check": "在设置的用量页看余量与重置时间。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    }
+  },
+  "nu-mcp.nubank.com.br?lang=en": {
+    "title": "跟 AI 说一声付款，最后谁按确认？",
+    "summary": "巴西 Nubank 展示授权查询和准备 Pix 付款，限额内也需本人回银行应用批准，页面仍有候补入口。",
+    "check": "拍清提出请求与实际扣款之间的确认页。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en"
+    }
+  },
+  "perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api": {
+    "title": "Perplexity 把浏览器接进代理接口",
+    "summary": "发布标题提到通过 Agent API 使用浏览器，具体权限与计费待核。",
+    "check": "用一项公开查询对比直接检索。",
+    "basis": "listing"
+  },
+  "raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf": {
+    "title": "比尔猜想出现新证明稿",
+    "summary": "社区指向 OpenAI 预印本，能回到稿件，尚未核到独立审查结论。",
+    "check": "把作者主张和正式认可分开。",
+    "basis": "listing"
+  },
+  "thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it": {
+    "title": "离不开 AI 之后，涨价还有得选吗？",
+    "summary": "评论讨论工具使用习惯和迁移成本，未核实具体套餐变动。",
+    "check": "做一张停订后还要付出的工时表。",
+    "basis": "listing"
+  },
+  "x.com/status/2132907661876142081": {
+    "title": "Anthropic 的 AI 工作时长为何暴涨？",
+    "summary": "公司称自 2025 年末起智能体工作小时约增至原来的 500 倍。多任务并行会累加工时。",
+    "check": "同一任务计墙上时钟、计算成本和人工复核三本账。",
+    "basis": "source",
+    "source": {
+      "label": "查看团队研究",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
+    }
+  },
+  "x.com/status/2132636600739778992": {
+    "title": "Freefall 想用语音接管桌面",
+    "summary": "作者演示自制桌面助手，并称会开放源码，耗时说法来自本人。",
+    "check": "看公开版本能否在干净环境复现。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/walidbou07/status/2132636600739778992"
+    }
+  },
+  "openai.com/index/the-judgement-bubble": {
+    "title": "最好的专家在耳边，为什么还会做错决定？",
+    "summary": "OpenAI 网站两位作者用临场决策解释委托的限度，文中注明仅代表个人观点。",
+    "check": "把建议、判断和承担结果的人分开拍。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://openai.com/index/the-judgement-bubble"
+    }
+  },
+  "openai.com/index/dynamic-weird-machine-programming": {
+    "title": "推理模型参与软件安全研究",
+    "summary": "OpenAI 研究人员发表受控实验，说明复杂软件问题对防守团队提出的新要求。",
+    "check": "只跟进厂商修复与受影响范围，区分实验与实际事件。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    }
+  },
+  "github.com/lymvista/deskdive": {
+    "title": "DeskDive 自称用 16 MB 做出桌面助手",
+    "summary": "Show HN 作者介绍开源 Rust 项目，下载体积可能不含模型和服务。",
+    "check": "对比安装后占用和实际调用费。",
+    "basis": "listing"
+  },
+  "openai.com/business/customer-stories/meesho-code-review-codex": {
+    "title": "AI 查出一个永远都会通过的价格测试",
+    "summary": "Meesho 案例里每件样品价格都一样，顺序颠倒也能通过。换成不同价格才测得出来。",
+    "check": "拍两张价签换位，先让观众抓错。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    }
+  },
+  "openai.com/index/enterprise-ai-in-2027": {
+    "title": "企业都在用 AI，差距为何还在变大？",
+    "summary": "OpenAI 报告中，头部和典型企业的用量差距从五月的 4.9 倍拉到十一月的 8.1 倍。",
+    "check": "另看交付周期和人均产出，不能把用量当利润。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://openai.com/index/enterprise-ai-in-2027"
+    }
+  },
+  "latent.space/p/harbor": {
+    "title": "换个考场，AI 的排名还一样吗？",
+    "summary": "Latent Space 访谈讨论 Harbor 如何承载智能体评测。访谈标题里的标准地位仍需核对采用范围。",
+    "check": "先找同一道题在两套环境下的记录。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://latent.space/p/harbor/"
+    }
+  },
+  "douglastarr.com/shaker": {
+    "title": "在浏览器里敲杯子，声音是现场算出来的",
+    "summary": "Shaker 用碰撞和振动合成声音，可换敲击材料、杯子大小与房间。",
+    "check": "保持杯子不变，盲听钢和橡胶的起音。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://douglastarr.com/shaker/"
+    }
+  },
+  "chartreuse.dev": {
+    "title": "把图表变成听得见的走势",
+    "summary": "Chartreuse 提供动画与声音图表，主页按数据关系列出可选模板。",
+    "check": "拿同一组数据先关声音，再开声音找峰值。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://chartreuse.dev/"
+    }
+  },
+  "ssh.vaultless.dev": {
+    "title": "浏览器标签页也能用远程终端",
+    "summary": "作者展示网页客户端，凭据保管和连接路径未核。",
+    "check": "只看公开示例，别输入真实凭据。",
+    "basis": "listing"
+  },
+  "bigocast.com/questions/atlas/london": {
+    "title": "刷面试题变成逛伦敦",
+    "summary": "BigOCast 设有按城市和公司分类的题库地图，三维漫游体验待测。",
+    "check": "让新手找回同一道题，记录找题时间。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://bigocast.com/questions/atlas/london"
+    }
+  },
+  "github.com/omarsaber10/smart-acadamic-advisor": {
+    "title": "双语 AI 选课助手能检查先修课吗？",
+    "summary": "项目简介提到规划课程和查先修条件，未说明适用学校。",
+    "check": "用公开培养方案测试一次跨专业选课。",
+    "basis": "listing"
+  },
+  "github.com/agentivity-labs/awesome-ai-vibe-apps": {
+    "title": "五个 AI 教练能给出一致建议吗？",
+    "summary": "Show HN 作者把训练应用拆成五个角色，实际效果未验证。",
+    "check": "只看不同角色有没有重复排日程。",
+    "basis": "listing"
+  },
+  "axm.sh/blog/introducing-axm": {
+    "title": "用一条命令管理多套 AI 技能",
+    "summary": "AXM 介绍统一管理代理技能的命令行工具，兼容范围待核。",
+    "check": "对照不同工具加载同一规则后的结果。",
+    "basis": "listing"
+  },
+  "github.com/ribqaproduct-creator/ribqa-bot": {
+    "title": "开源桌面交易程序公开代码",
+    "summary": "作者介绍 Rust 和 Tauri 实现的桌面项目，开源本身无法证明收益。",
+    "check": "只查演示数据与风险说明。",
+    "basis": "listing"
+  },
+  "github.com/melitra/melitra-client": {
+    "title": "多人一起使用 AI，专家在哪一步介入？",
+    "summary": "Melitra 简介主张在开发中引入多人协作和专业判断。",
+    "check": "查建议能否追溯到具体确认人。",
+    "basis": "listing"
+  },
+  "x.com/status/2132744117432033454": {
+    "title": "数学仓库改了什么，去哪里查？",
+    "summary": "Dan Roberts 贴出 OpenAI 数学仓库 12 月 14 日的变更记录。",
+    "check": "对照修改前后的命题和证明，区分上传与同行认可。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/danintheory/status/2132744117432033454"
+    }
+  },
+  "x.com/status/2132679570008760400": {
+    "title": "做顿饭的时间，AI 仿出了备忘录？",
+    "summary": "作者称 Skydive 浏览原应用后与 Claude Code 配合，约 50 分钟做出相似界面。",
+    "check": "试试同步冲突、撤销和旧笔记导入，外观只能说明一部分。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/nicbstme/status/2132679570008760400"
+    }
+  },
+  "x.com/status/2132950621494083985": {
+    "title": "陶哲轩谈 AI 擅长验证，人负责什么？",
+    "summary": "中文帖转述世界科学节对谈，重点在选择问题和解释结果。",
+    "check": "回完整对谈核实措辞，避免把转述做成引语。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/todaysworldpod/status/2132950621494083985"
+    }
+  },
+  "github.com/hash-7777/hashgentic-cli": {
+    "title": "又一个用 Rust 写的编程助手",
+    "summary": "作者展示命令行项目，兼容性与实际开销尚缺对比。",
+    "check": "用公共样例核对改动能否撤回。",
+    "basis": "listing"
+  },
+  "apps.apple.com/us/app/voxima/id6831063666": {
+    "title": "断网后还能跟附近的人语音聊天吗？",
+    "summary": "Voxima 的提交标题提及近距离离线语音和 AI 功能。",
+    "check": "把离线通话和联网功能分开核。",
+    "basis": "listing"
+  },
+  "velqiris-acquisition.netlify.app/heatmap.html": {
+    "title": "网页热力图真能稳定跑满 60 帧吗？",
+    "summary": "作者称用 WebGL2 展示流动性数据，不依赖外部库。",
+    "check": "固定点数，分别看手机与电脑的掉帧。",
+    "basis": "listing"
+  },
+  "github.com/luccas03x/adocao-de-ia": {
+    "title": "五个维度给企业 AI 准备度打分",
+    "summary": "葡语项目介绍称可生成采用计划，评分依据待核。",
+    "check": "换掉一项输入，检查建议是否真变。",
+    "basis": "listing"
+  },
+  "github.com/hubnx/video": {
+    "title": "开源口播剪辑器能逐个恢复停顿",
+    "summary": "hubnx Video 说明可按转录文本剪辑并导出竖屏，字幕语言清单未列中文。",
+    "check": "用英文片段故意留一次悬念，看看能否恢复。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://github.com/hubnx/video"
+    }
+  },
+  "github.com/anish-chandra/ai-interview-prep": {
+    "title": "用 AI 模拟面试，有没有评分依据？",
+    "summary": "仓库介绍了一套在线面试准备平台，未见评分可靠性材料。",
+    "check": "把同一答案换个说法，比较反馈。",
+    "basis": "listing"
+  },
+  "github.com/ndom91/agentpot": {
+    "title": "一个观察代理行为的实验项目",
+    "summary": "Show HN 出现 AgentPot 项目，标题外的范围和数据尚未核实。",
+    "check": "等作者公开合规的测试报告。",
+    "basis": "listing"
+  },
+  "github.com/vegetabledogzy/robo-panda": {
+    "title": "让看屏幕的 AI 在仿真里操作机械臂",
+    "summary": "robo-panda 简介称能在 MuJoCo 中并行评估图形界面操作。",
+    "check": "先核仿真成功判据，不当作实机视频。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash": {
+    "title": "Arduino 接上终端就能写老式 BASIC",
+    "summary": "Hackaday 介绍 Dilshan 的 Tiny BASIC 项目，用串口终端体验早期编程。",
+    "check": "拍输入一行到屏幕打印结果，中间保留准备步骤。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/"
+    }
+  },
+  "hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter": {
+    "title": "手持示波器换个界面能好用多少？",
+    "summary": "Hackaday 介绍面向特定 Zoyi 设备的 OpenOSC 开源固件。",
+    "check": "对照同一读数要翻几层菜单，不外推精度。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/"
+    }
+  },
+  "liliputing.com/lenovo-legion-go-2-with-arc-g3-extreme-leaked-inkleaf-dual-screen-e-ink-tablet-coming-soon-and-flipper-one-pocket-computer-gets-a-ram-downgrade-and-upgrade-liliputing-news-roundup": {
+    "title": "掌机爆料和双屏墨水屏一起出现",
+    "summary": "Liliputing 汇总联想掌机传闻与 InkLeaf 预告，仅见标题。",
+    "check": "等厂商公开样机和正式规格。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers": {
+    "title": "电视识别到自己在被测评，会换表现吗？",
+    "summary": "Hackaday 转述 RTINGS 调查，部分测试图案会触发不同处理，也有正常修复被误判的案例。",
+    "check": "用非标准素材做盲测，固件里出现名字不能直接定性。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/"
+    }
+  },
+  "hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy": {
+    "title": "老掌机变成汽车仪表盘",
+    "summary": "Hackaday 介绍 reynico 的 megaboy，可给特定车辆控制器显示数据。",
+    "check": "只拍台架演示，看原机小屏能读清哪些信息。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/"
+    }
+  },
+  "cnx-software.com/2026/12/15/sonocotta-hifi-esp32-input-board-analog-audio-input-home-assistant-sendspin": {
+    "title": "老音响的模拟信号也能进多房间系统",
+    "summary": "CNX Software 介绍 Sonocotta 的 ESP32 音频采集板，可把模拟输入送入网络。",
+    "check": "同一声击掌比较原声和另一房间的延迟。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://www.cnx-software.com/2026/12/15/sonocotta-hifi-esp32-input-board-analog-audio-input-home-assistant-sendspin/"
+    }
+  },
+  "github.com/exec-labs-hq/exec-worldcraft": {
+    "title": "同名 Worldcraft，这次是物理测试场",
+    "summary": "exec-labs-hq 仓库描述的是给编程代理评测用的三维物理环境。",
+    "check": "没有证据表明是 Thijs 的地图项目更新。",
+    "basis": "listing"
+  },
+  "github.com/zd-ai-lab/reachystudio": {
+    "title": "让 Reachy Mini 用中文聊眼前的物件",
+    "summary": "ReachyStudio 简介面向无线版机器人，强调本地优先。",
+    "check": "先查离线时哪些视觉和语音环节仍可用。",
+    "basis": "listing"
+  },
+  "github.com/tianyucodings/nanoskydive": {
+    "title": "用两个视觉模型做一个精简桌面助手",
+    "summary": "NanoSkydive 声称支持 macOS 和 Linux，仓库描述尚未说明完整系统开销。",
+    "check": "看桌面动作失误时能否及时停下。",
+    "basis": "listing"
+  },
+  "github.com/abulkasimovbakhtiyar2006/qnx-optisort": {
+    "title": "分拣机如何把识别结果赶在物件到达前送出？",
+    "summary": "QNX 项目简介称用实时调度实现垃圾分拣，时间指标来自作者。",
+    "check": "核对实机和仿真，查连续运行的漏分率。",
+    "basis": "listing"
+  },
+  "github.com/habiba33-8/forward-kinematics-": {
+    "title": "同一条机械臂，四种算法算出的位置一样吗？",
+    "summary": "学生项目用不同方法计算 Panda 机械臂末端位置。",
+    "check": "对照同一组关节角的坐标误差。",
+    "basis": "listing"
+  },
+  "github.com/fbddcz/embodied-rua-skydive": {
+    "title": "把桌面代理送进机器人模拟器",
+    "summary": "项目介绍了通过屏幕操作多个仿真环境的方法，尚无实机结论。",
+    "check": "同一任务换视角，检查成功率变化。",
+    "basis": "listing"
+  },
+  "github.com/mahonghao1/robocollect-station": {
+    "title": "机器人采数据前，先做六项检查",
+    "summary": "RoboCollect-Station 简介强调进程隔离与内存控制，稳定性尚待复测。",
+    "check": "看传感器短暂掉线时是否留下缺帧记录。",
+    "basis": "listing"
+  },
+  "apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston": {
+    "title": "苹果休斯敦厂开始总装 Mac mini",
+    "summary": "苹果称美国用户预计下周收到当地总装产品，零件仍从全球采购。",
+    "check": "把总装岗位和上游供应商分开统计。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://www.apple.com/newsroom/images/2026/12/apple-begins-mac-mini-final-assembly-in-houston/article/Apple-Mac-mini-hero_big.jpg.large.jpg",
+        "source": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+        "label": "苹果新闻室配图",
+        "alt": "苹果休斯敦 Mac mini 总装公告配图"
+      }
+    ]
+  },
+  "youtube.com/watch?v=6DPaNzHxq-w": {
+    "title": "电视广告能证明新手机量产吗？",
+    "summary": "评论者把广告投放看作 iPhone Duo 供货改善的信号，未见产量披露。",
+    "check": "回到交货时间与地区库存。",
+    "basis": "listing"
+  },
+  "newsletter.pragmaticengineer.com/p/exact-deepdive": {
+    "title": "一个人三个月做编程语言，后面谁来养？",
+    "summary": "工程师访谈介绍 Expo 创始人搭建 Exact 的过程，公开部分称接近单人完成。",
+    "check": "补看团队后续维护和真实迁移成本。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
+    }
+  },
+  "404media.co/impact-apple-delays-ai-always-listening-features": {
+    "title": "Apple Watch 回听功能延期，何时恢复仍未知",
+    "summary": "404 Media 复盘两项功能推迟。报道先后次序不能单独证明延期原因。",
+    "check": "追新版说明与佩戴现场的知情提示。",
+    "basis": "source",
+    "source": {
+      "label": "核对原文",
+      "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/"
+    }
+  },
+  "youtube.com/watch?v=DwnlVmqi6Pw": {
+    "title": "Haiku 的 AI 规则为何引发争论？",
+    "summary": "视频标题将一名董事辞职与项目限制 AI 联系起来，尚未核实适用范围和本人解释。",
+    "basis": "listing",
+    "check": "对照项目决议与辞职信，再判断两者关系。"
   }
 };

@@ -1,5 +1,97 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-16",
+    "summary": "幽灵外卖谁来查，代码谁能放行，工厂迁了哪一步。三件事都能在流程里找到具体的责任人。",
+    "items": [
+      {
+        "id": "hubei-platform-address",
+        "category": "平台责任",
+        "evidence": "监管部门转载采访 · 两地对照",
+        "eventDate": "2026-12-15（报道）",
+        "foundDate": "2026-12-16",
+        "title": "外卖店的照片可以借，骑手每天取餐的地址也能借吗？",
+        "fact": "湖北市场监管部门与美团、淘宝闪购、京东外卖等建立资质数据双向核验。当地对照许可地址、经营地址和骑手取餐地址，筛出 12138 条问题线索。",
+        "angle": "画一张虚构订单地图，把店铺执照、厨房、取餐口标成三个点。让观众猜哪一种错位需要上门。",
+        "limit": "线索数不等于违法店铺数。商场统一取餐口、定位偏差也会造成错位。两地数据不能直接排名。",
+        "heat": "按原始材料收录，未判定互动增速。",
+        "links": [
+          {
+            "url": "https://www.samr.gov.cn/xw/df/art/2026/art_416b8bfaab88491a9ee6e9c4560c48c9.html",
+            "label": "市场监管总局转载湖北调查"
+          },
+          {
+            "url": "https://www.samr.gov.cn/xw/df/art/2026/art_986ea9f7e8194fbf86ecfd6c95a90141.html",
+            "label": "市场监管总局转载毕节调查"
+          }
+        ],
+        "company": "美团、淘宝闪购、京东外卖等",
+        "region": "中国",
+        "analysis": "平台掌握订单和履约信息，监管部门能核许可。把两边的记录放在一起，才有机会在差评出现前发现异常。毕节对新商家强调实地核查，两地都得为复核安排人手。",
+        "impact": "顾客很难凭门店照片辨别后厨。平台决定商家能否上架，监管部门查证，误判停单的时间成本可能落在小店身上。",
+        "watch": "查异常线索最终查实比例、申诉恢复用时、同址换招牌后的再入网率。"
+      },
+      {
+        "id": "meesho-review-gate",
+        "category": "组织管理",
+        "evidence": "企业工程师口述与 Go 团队公告",
+        "eventDate": "2026-12-15",
+        "foundDate": "2026-12-16",
+        "title": "AI 越会写代码，为什么有的团队放权，有的更想拦住它？",
+        "fact": "印度电商 Meesho 允许系统自动批准低风险、审查意见已解决的改动，遇到不确定就升档。Go 团队 12 月 14 日重申人工审查的重要性。",
+        "angle": "把两份申请摆在一起，一份改内部报表，一份改许多程序共用的基础组件。让观众分配仅有的十分钟审核时间。",
+        "limit": "自动批准与自动上线是两回事。案例来自供应商，两个项目影响范围与贡献者结构不同。",
+        "heat": "按原始材料收录，未判定互动增速。",
+        "links": [
+          {
+            "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+            "label": "Meesho 工程师案例"
+          },
+          {
+            "url": "https://go.dev/blog/llm-era",
+            "label": "Go 团队原文"
+          }
+        ],
+        "company": "Meesho 与 Go 项目",
+        "region": "海外",
+        "analysis": "审批权能放多远，取决于出错会波及多少人、能否追溯与撤销。内部业务的责任人比较明确，公共组件还要替未来使用者考虑。投稿量激增也是 Go 强调审查的可能原因。",
+        "impact": "像国内电商的价格报表，写错一列可能影响商家对账。工程师节约的审查时间，不能变成商家的查错时间。",
+        "watch": "按同一风险等级追上线后返工率、事故数和人工排队时长。"
+      },
+      {
+        "id": "apple-houston-final",
+        "category": "供应链",
+        "evidence": "苹果新闻室",
+        "eventDate": "2026-12-15",
+        "foundDate": "2026-12-16",
+        "title": "Mac mini 在美国总装，哪些工作也跟着搬过去了？",
+        "fact": "苹果宣布休斯敦开始总装并发运 Mac mini，预计次周抵达美国用户手中，组件仍从全球采购。",
+        "angle": "画一台电脑的三张工单，分别写零件、总装和交货。用公告能证实的部分逐格上色。",
+        "limit": "没有公布美国总装的全球占比和原供应地的减量。",
+        "heat": "按原始材料收录，未判定互动增速。",
+        "links": [
+          {
+            "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+            "label": "苹果总装公告"
+          }
+        ],
+        "company": "苹果",
+        "region": "海外",
+        "analysis": "苹果能决定在哪儿配最后一道产线，但上游厂商是否跟进还看长期订单、良率和运输成本。新增产能也可能只为当地需求服务。",
+        "impact": "当地工人先接到装配和培训机会，原有零件供应商是否丢订单要另看采购合同。",
+        "watch": "看后续批量交付、当地供应商名录和原有产地订单变化。",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://www.apple.com/newsroom/images/2026/12/apple-begins-mac-mini-final-assembly-in-houston/article/Apple-Mac-mini-hero_big.jpg.large.jpg",
+            "source": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+            "label": "苹果新闻室配图",
+            "alt": "苹果休斯敦 Mac mini 总装公告配图"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "summary": "今天看三种发布边界。苹果给尚未交付的手表功能留了什么闸门，国产芯片从送样到采购要过哪些验收，车主何时才能真正订阅功能。",
     "items": [
