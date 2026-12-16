@@ -2,55 +2,78 @@ window.RADAR_BATCHES = [
   {
     "id": "hn-hot",
     "label": "Hacker News · 24 小时热门",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
     "scanned": 80,
     "capped": true,
     "items": [
-      {
-        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-        "source": "Hacker News",
-        "sourceLabel": "讨论所附出处",
-        "publishedAt": "2026-12-15T00:41:50Z",
-        "score": 1324,
-        "metric": "899 HN 分 · 425 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50899404",
-          "label": "HN 评论",
-          "value": 425
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50899404",
-        "primary": false,
-        "rank": 1,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 425
-          }
-        ]
-      },
       {
         "url": "https://blog.comma.ai/openpilot1.0/",
         "title": "OpenPilot 1.0",
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T19:14:36Z",
-        "score": 724,
-        "metric": "530 HN 分 · 194 条评论",
+        "score": 1033,
+        "metric": "748 HN 分 · 285 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50909348",
           "label": "HN 评论",
-          "value": 194
+          "value": 285
         },
         "discussion": "https://news.ycombinator.com/item?id=50909348",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 194
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 285
+          }
+        ]
+      },
+      {
+        "url": "https://openintelligence.foundation/protect-open-models/",
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "source": "Hacker News",
+        "sourceLabel": "讨论所附出处",
+        "publishedAt": "2026-12-16T00:36:57Z",
+        "score": 875,
+        "metric": "635 HN 分 · 240 条评论",
+        "counter": {
+          "id": "https://news.ycombinator.com/item?id=50913048",
+          "label": "HN 评论",
+          "value": 240
+        },
+        "discussion": "https://news.ycombinator.com/item?id=50913048",
+        "primary": false,
+        "rank": 1,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 240
+          }
+        ]
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "source": "Hacker News",
+        "sourceLabel": "讨论所附出处",
+        "publishedAt": "2026-12-16T00:26:59Z",
+        "score": 575,
+        "metric": "481 HN 分 · 94 条评论",
+        "counter": {
+          "id": "https://news.ycombinator.com/item?id=50912948",
+          "label": "HN 评论",
+          "value": 94
+        },
+        "discussion": "https://news.ycombinator.com/item?id=50912948",
+        "primary": false,
+        "rank": 1,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 94
           }
         ]
       },
@@ -60,43 +83,20 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T14:53:47Z",
-        "score": 404,
-        "metric": "305 HN 分 · 99 条评论",
+        "score": 525,
+        "metric": "390 HN 分 · 135 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50905666",
           "label": "HN 评论",
-          "value": 99
+          "value": 135
         },
         "discussion": "https://news.ycombinator.com/item?id=50905666",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 99
-          }
-        ]
-      },
-      {
-        "url": "https://www.health100.com/phr_privacy_policy",
-        "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-        "source": "Hacker News",
-        "sourceLabel": "讨论所附出处",
-        "publishedAt": "2026-12-15T20:48:44Z",
-        "score": 381,
-        "metric": "291 HN 分 · 90 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50910525",
-          "label": "HN 评论",
-          "value": 90
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50910525",
-        "primary": false,
-        "rank": 1,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 90
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 135
           }
         ]
       },
@@ -106,20 +106,43 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T16:19:24Z",
-        "score": 257,
-        "metric": "158 HN 分 · 99 条评论",
+        "score": 309,
+        "metric": "196 HN 分 · 113 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50906767",
           "label": "HN 评论",
-          "value": 99
+          "value": 113
         },
         "discussion": "https://news.ycombinator.com/item?id=50906767",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 99
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 113
+          }
+        ]
+      },
+      {
+        "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+        "title": "AI was cheap until we couldn't work without it",
+        "source": "Hacker News",
+        "sourceLabel": "讨论所附出处",
+        "publishedAt": "2026-12-15T21:57:34Z",
+        "score": 380,
+        "metric": "171 HN 分 · 209 条评论",
+        "counter": {
+          "id": "https://news.ycombinator.com/item?id=50911359",
+          "label": "HN 评论",
+          "value": 209
+        },
+        "discussion": "https://news.ycombinator.com/item?id=50911359",
+        "primary": false,
+        "rank": 1,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 209
           }
         ]
       },
@@ -129,43 +152,43 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T16:30:49Z",
-        "score": 240,
-        "metric": "143 HN 分 · 97 条评论",
+        "score": 250,
+        "metric": "148 HN 分 · 102 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50906936",
           "label": "HN 评论",
-          "value": 97
+          "value": 102
         },
         "discussion": "https://news.ycombinator.com/item?id=50906936",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 97
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 102
           }
         ]
       },
       {
-        "url": "https://nu-mcp.nubank.com.br/?lang=en",
-        "title": "Brazil's Nubank will provide an MCP server for AI agents",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "title": "AI attack tools are making margin calls on tech debt",
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
-        "publishedAt": "2026-12-15T01:24:02Z",
-        "score": 185,
-        "metric": "125 HN 分 · 60 条评论",
+        "publishedAt": "2026-12-16T03:26:39Z",
+        "score": 189,
+        "metric": "115 HN 分 · 74 条评论",
         "counter": {
-          "id": "https://news.ycombinator.com/item?id=50899739",
+          "id": "https://news.ycombinator.com/item?id=50914441",
           "label": "HN 评论",
-          "value": 60
+          "value": 74
         },
-        "discussion": "https://news.ycombinator.com/item?id=50899739",
+        "discussion": "https://news.ycombinator.com/item?id=50914441",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 60
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 74
           }
         ]
       },
@@ -175,20 +198,20 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T15:13:59Z",
-        "score": 143,
-        "metric": "90 HN 分 · 53 条评论",
+        "score": 148,
+        "metric": "91 HN 分 · 57 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50905922",
           "label": "HN 评论",
-          "value": 53
+          "value": 57
         },
         "discussion": "https://news.ycombinator.com/item?id=50905922",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 53
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 57
           }
         ]
       },
@@ -198,20 +221,20 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T15:15:41Z",
-        "score": 140,
-        "metric": "89 HN 分 · 51 条评论",
+        "score": 100,
+        "metric": "91 HN 分 · 9 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50905945",
           "label": "HN 评论",
-          "value": 51
+          "value": 9
         },
         "discussion": "https://news.ycombinator.com/item?id=50905945",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 51
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 9
           }
         ]
       },
@@ -221,8 +244,8 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T15:44:26Z",
-        "score": 55,
-        "metric": "52 HN 分 · 3 条评论",
+        "score": 56,
+        "metric": "53 HN 分 · 3 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50906326",
           "label": "HN 评论",
@@ -233,8 +256,31 @@ window.RADAR_BATCHES = [
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 3
+          }
+        ]
+      },
+      {
+        "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+        "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+        "source": "Hacker News",
+        "sourceLabel": "讨论所附出处",
+        "publishedAt": "2026-12-16T01:02:34Z",
+        "score": 90,
+        "metric": "47 HN 分 · 43 条评论",
+        "counter": {
+          "id": "https://news.ycombinator.com/item?id=50913292",
+          "label": "HN 评论",
+          "value": 43
+        },
+        "discussion": "https://news.ycombinator.com/item?id=50913292",
+        "primary": false,
+        "rank": 1,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 43
           }
         ]
       },
@@ -244,8 +290,8 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T07:26:51Z",
-        "score": 54,
-        "metric": "43 HN 分 · 11 条评论",
+        "score": 57,
+        "metric": "46 HN 分 · 11 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50901955",
           "label": "HN 评论",
@@ -256,7 +302,7 @@ window.RADAR_BATCHES = [
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 11
           }
         ]
@@ -267,43 +313,20 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T17:29:55Z",
-        "score": 46,
-        "metric": "41 HN 分 · 5 条评论",
+        "score": 51,
+        "metric": "43 HN 分 · 8 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50907830",
           "label": "HN 评论",
-          "value": 5
+          "value": 8
         },
         "discussion": "https://news.ycombinator.com/item?id=50907830",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 5
-          }
-        ]
-      },
-      {
-        "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-        "title": "AI was cheap until we couldn't work without it",
-        "source": "Hacker News",
-        "sourceLabel": "讨论所附出处",
-        "publishedAt": "2026-12-15T21:57:34Z",
-        "score": 110,
-        "metric": "38 HN 分 · 72 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50911359",
-          "label": "HN 评论",
-          "value": 72
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50911359",
-        "primary": false,
-        "rank": 1,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 72
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 8
           }
         ]
       },
@@ -313,20 +336,20 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "看 HN 原帖",
         "publishedAt": "2026-12-15T10:40:41Z",
-        "score": 66,
-        "metric": "36 HN 分 · 30 条评论",
+        "score": 72,
+        "metric": "41 HN 分 · 31 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50903238",
           "label": "HN 评论",
-          "value": 30
+          "value": 31
         },
         "discussion": "https://news.ycombinator.com/item?id=50903238",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 30
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 31
           }
         ]
       },
@@ -336,8 +359,8 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T08:52:19Z",
-        "score": 40,
-        "metric": "32 HN 分 · 8 条评论",
+        "score": 42,
+        "metric": "34 HN 分 · 8 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50902486",
           "label": "HN 评论",
@@ -348,8 +371,31 @@ window.RADAR_BATCHES = [
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 8
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/lymvista/DeskDive",
+        "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+        "source": "Show HN",
+        "sourceLabel": "提交的项目链接",
+        "publishedAt": "2026-12-15T14:07:37Z",
+        "score": 29,
+        "metric": "24 HN 分 · 5 条评论",
+        "counter": {
+          "id": "https://news.ycombinator.com/item?id=50905062",
+          "label": "HN 评论",
+          "value": 5
+        },
+        "discussion": "https://news.ycombinator.com/item?id=50905062",
+        "primary": true,
+        "rank": 2,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 5
           }
         ]
       },
@@ -359,8 +405,8 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
         "publishedAt": "2026-12-15T16:32:14Z",
-        "score": 30,
-        "metric": "21 HN 分 · 9 条评论",
+        "score": 31,
+        "metric": "22 HN 分 · 9 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50906959",
           "label": "HN 评论",
@@ -371,77 +417,54 @@ window.RADAR_BATCHES = [
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 9
           }
         ]
       },
       {
-        "url": "https://github.com/lymvista/DeskDive",
-        "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T14:07:37Z",
-        "score": 25,
-        "metric": "21 HN 分 · 4 条评论",
+        "url": "https://www.youtube.com/watch?v=z8LU6oyhloM",
+        "title": "Alpöge's Behavior [video]",
+        "source": "Hacker News",
+        "sourceLabel": "讨论所附出处",
+        "publishedAt": "2026-12-16T01:41:47Z",
+        "score": 20,
+        "metric": "16 HN 分 · 4 条评论",
         "counter": {
-          "id": "https://news.ycombinator.com/item?id=50905062",
+          "id": "https://news.ycombinator.com/item?id=50913657",
           "label": "HN 评论",
           "value": 4
         },
-        "discussion": "https://news.ycombinator.com/item?id=50905062",
-        "primary": true,
-        "rank": 2,
+        "discussion": "https://news.ycombinator.com/item?id=50913657",
+        "primary": false,
+        "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 4
           }
         ]
       },
       {
-        "url": "https://go.dev/blog/llm-era",
-        "title": "Go Contributions in the LLM Era",
+        "url": "https://arxiv.org/abs/2612.15100",
+        "title": "Constant-Time Dynamic Dictionaries Need Randomness",
         "source": "Hacker News",
         "sourceLabel": "讨论所附出处",
-        "publishedAt": "2026-12-15T06:18:45Z",
-        "score": 19,
-        "metric": "18 HN 分 · 1 条评论",
+        "publishedAt": "2026-12-15T19:50:42Z",
+        "score": 16,
+        "metric": "16 HN 分 · 0 条评论",
         "counter": {
-          "id": "https://news.ycombinator.com/item?id=50901564",
+          "id": "https://news.ycombinator.com/item?id=50909787",
           "label": "HN 评论",
-          "value": 1
+          "value": 0
         },
-        "discussion": "https://news.ycombinator.com/item?id=50901564",
+        "discussion": "https://news.ycombinator.com/item?id=50909787",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=DwnlVmqi6Pw",
-        "title": "Haiku OS Bans AI, Prompting Board Member Resignation [video]",
-        "source": "Hacker News",
-        "sourceLabel": "讨论所附出处",
-        "publishedAt": "2026-12-15T01:27:32Z",
-        "score": 20,
-        "metric": "17 HN 分 · 3 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50899768",
-          "label": "HN 评论",
-          "value": 3
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50899768",
-        "primary": false,
-        "rank": 1,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 3
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 0
           }
         ]
       },
@@ -451,20 +474,20 @@ window.RADAR_BATCHES = [
         "source": "Hacker News",
         "sourceLabel": "看 HN 原帖",
         "publishedAt": "2026-12-15T20:55:03Z",
-        "score": 17,
-        "metric": "11 HN 分 · 6 条评论",
+        "score": 21,
+        "metric": "14 HN 分 · 7 条评论",
         "counter": {
           "id": "https://news.ycombinator.com/item?id=50910593",
           "label": "HN 评论",
-          "value": 6
+          "value": 7
         },
         "discussion": "https://news.ycombinator.com/item?id=50910593",
         "primary": false,
         "rank": 1,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 6
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 7
           }
         ]
       }
@@ -473,308 +496,55 @@ window.RADAR_BATCHES = [
   {
     "id": "hn-new",
     "label": "Show HN · 近 6 小时首发",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
-    "scanned": 47,
+    "scanned": 12,
     "capped": false,
     "items": [
       {
-        "url": "https://bigocast.com/questions/atlas/london",
-        "title": "Show HN: I turned coding interview prep into a 3D sightseeing tour of London",
+        "url": "https://github.com/MatteoRaso/Vibesweighting/tree/master",
+        "title": "Show HN: I vibesweighted an AI with GPT-6.3 Astra",
         "source": "Show HN",
         "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-16T00:22:44Z",
+        "publishedAt": "2026-12-16T03:44:03Z",
         "score": 2,
-        "metric": "2 HN 分 · 0 条评论",
+        "metric": "1 HN 分 · 1 条评论",
         "counter": {
-          "id": "https://news.ycombinator.com/item?id=50912917",
+          "id": "https://news.ycombinator.com/item?id=50914565",
           "label": "HN 评论",
-          "value": 0
+          "value": 1
         },
-        "discussion": "https://news.ycombinator.com/item?id=50912917",
+        "discussion": "https://news.ycombinator.com/item?id=50914565",
         "primary": true,
         "rank": 2,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
           }
         ]
       },
       {
-        "url": "https://github.com/Hash-7777/HashGentic-CLI",
-        "title": "Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama",
+        "url": "https://ballistik.io/",
+        "title": "Show HN: Ballistik – multiplayer football with ball physics, in the browser",
         "source": "Show HN",
         "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T23:53:58Z",
-        "score": 1,
-        "metric": "1 HN 分 · 0 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50912641",
-          "label": "HN 评论",
-          "value": 0
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50912641",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://ssh.vaultless.dev/",
-        "title": "Show HN: SSH Client in a Browser Tab",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T22:24:55Z",
-        "score": 3,
-        "metric": "1 HN 分 · 2 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50911702",
-          "label": "HN 评论",
-          "value": 2
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50911702",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 2
-          }
-        ]
-      },
-      {
-        "url": "https://apps.apple.com/us/app/voxima/id6831063666",
-        "title": "Show HN: Voxima- offline proximity voice chat, with AI agents (iOS)",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T21:27:26Z",
-        "score": 1,
-        "metric": "1 HN 分 · 0 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50910989",
-          "label": "HN 评论",
-          "value": 0
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50910989",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://velqiris-acquisition.netlify.app/heatmap.html",
-        "title": "Show HN: Zero-Dependency 60 FPS WebGL2 GPU Liquidity Heatmap for Hyperliquid L2",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T21:21:01Z",
-        "score": 1,
-        "metric": "1 HN 分 · 0 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50910894",
-          "label": "HN 评论",
-          "value": 0
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50910894",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/agentivity-labs/awesome-ai-vibe-apps/tree/main/health_and_fitness/momentum",
-        "title": "Show HN: Momentum – a training app run by a team of five AI coaches (MIT)",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T20:56:14Z",
+        "publishedAt": "2026-12-16T02:45:13Z",
         "score": 2,
-        "metric": "2 HN 分 · 0 条评论",
+        "metric": "1 HN 分 · 1 条评论",
         "counter": {
-          "id": "https://news.ycombinator.com/item?id=50910607",
+          "id": "https://news.ycombinator.com/item?id=50914146",
           "label": "HN 评论",
-          "value": 0
+          "value": 1
         },
-        "discussion": "https://news.ycombinator.com/item?id=50910607",
+        "discussion": "https://news.ycombinator.com/item?id=50914146",
         "primary": true,
         "rank": 2,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/hubnx/video",
-        "title": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T19:41:30Z",
-        "score": 1,
-        "metric": "1 HN 分 · 0 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50909662",
-          "label": "HN 评论",
-          "value": 0
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50909662",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://axm.sh/blog/introducing-axm",
-        "title": "Show HN: AXM – The Universal CLI for Managing Agent Skills and Extensions",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T19:22:13Z",
-        "score": 2,
-        "metric": "2 HN 分 · 0 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50909430",
-          "label": "HN 评论",
-          "value": 0
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50909430",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/ndom91/AgentPot",
-        "title": "Show HN: Agent Honeypot",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T18:58:55Z",
-        "score": 1,
-        "metric": "1 HN 分 · 0 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50909140",
-          "label": "HN 评论",
-          "value": 0
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50909140",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://douglastarr.com/shaker/",
-        "title": "Show HN: Simulate Physical Sound in Browser",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T18:52:23Z",
-        "score": 8,
-        "metric": "5 HN 分 · 3 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50909065",
-          "label": "HN 评论",
-          "value": 3
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50909065",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 3
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/ribqaproduct-creator/ribqa-bot",
-        "title": "Show HN: Rust Tauri v2, open source Auto trade bot",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T18:45:14Z",
-        "score": 2,
-        "metric": "2 HN 分 · 0 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50908962",
-          "label": "HN 评论",
-          "value": 0
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50908962",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://chartreuse.dev/",
-        "title": "Show HN: Chartreuse – Open-source charts with motion and sound",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T18:44:56Z",
-        "score": 4,
-        "metric": "2 HN 分 · 2 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50908957",
-          "label": "HN 评论",
-          "value": 2
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50908957",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 2
-          }
-        ]
-      },
-      {
-        "url": "https://lazybuild.xyz/human",
-        "title": "Show HN: Still Human? A one-minute game about judging what AI agents ship",
-        "source": "Show HN",
-        "sourceLabel": "提交的项目链接",
-        "publishedAt": "2026-12-15T18:36:51Z",
-        "score": 1,
-        "metric": "1 HN 分 · 0 条评论",
-        "counter": {
-          "id": "https://news.ycombinator.com/item?id=50908827",
-          "label": "HN 评论",
-          "value": 0
-        },
-        "discussion": "https://news.ycombinator.com/item?id=50908827",
-        "primary": true,
-        "rank": 2,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
           }
         ]
       }
@@ -783,8 +553,8 @@ window.RADAR_BATCHES = [
   {
     "id": "github-ai",
     "label": "GitHub · 人工智能新仓库",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
     "scanned": 20,
     "capped": true,
@@ -796,42 +566,19 @@ window.RADAR_BATCHES = [
         "source": "GitHub",
         "sourceLabel": "仓库与 README",
         "publishedAt": "2026-12-15T12:01:29Z",
-        "score": 2,
-        "metric": "2 ★",
+        "score": 4,
+        "metric": "4 ★",
         "counter": {
           "id": "1497723075",
           "label": "GitHub 星标",
-          "value": 2
+          "value": 4
         },
         "primary": true,
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 2
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/ALANDVO/lumen-engine-144",
-        "title": "ALANDVO/lumen-engine-144",
-        "description": "Alan Vo | Work in progress: lumen-engine-144",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T01:06:29Z",
-        "score": 2,
-        "metric": "2 ★",
-        "counter": {
-          "id": "1497098111",
-          "label": "GitHub 星标",
-          "value": 2
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 2
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 4
           }
         ]
       },
@@ -853,7 +600,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 2
           }
         ]
@@ -876,31 +623,8 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 2
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/luccas03x/Vitrine",
-        "title": "luccas03x/Vitrine",
-        "description": "Painel de vendas para quem vende no Mercado Livre: envie o relatório e veja faturamento, receita líquida, gastos com tarifas e frete, produtos campeões e alertas. Com chat de IA opcional.",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T03:00:52Z",
-        "score": 1,
-        "metric": "1 ★",
-        "counter": {
-          "id": "1497189444",
-          "label": "GitHub 星标",
-          "value": 1
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 1
           }
         ]
       },
@@ -922,30 +646,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/keremcandemirci/GezAI",
-        "title": "keremcandemirci/GezAI",
-        "description": "Yapay zekâ destekli kişiselleştirilmiş seyahat önerileri ve genetik algoritma tabanlı akıllı rota optimizasyonu sunan web platformu.",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T15:59:39Z",
-        "score": 1,
-        "metric": "1 ★",
-        "counter": {
-          "id": "1498018166",
-          "label": "GitHub 星标",
-          "value": 1
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
@@ -968,22 +669,22 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
       },
       {
-        "url": "https://github.com/imdevshah/safety-alignment-across-agent-roles",
-        "title": "imdevshah/safety-alignment-across-agent-roles",
-        "description": "Evaluating Supervised Fine-Tuning (SFT) and Direct Preference Optimization (DPO) for healthcare information-sharing safety across three simulated agent roles using Qwen2.5-1.5B-Instruct, LoRA, and synthetic Synthea records.",
+        "url": "https://github.com/zzzerokyute/kashi",
+        "title": "zzzerokyute/kashi",
+        "description": "Music Player: Paste any song link and listen with animated line-by-line lyrics, romaji, IPA, translations, and stem-mixed karaoke.",
         "source": "GitHub",
         "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T03:00:07Z",
+        "publishedAt": "2026-12-16T01:34:36Z",
         "score": 1,
         "metric": "1 ★",
         "counter": {
-          "id": "1497188718",
+          "id": "1498576098",
           "label": "GitHub 星标",
           "value": 1
         },
@@ -991,7 +692,53 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/ilangranot/theboringcode-dev",
+        "title": "ilangranot/theboringcode-dev",
+        "description": "If code should be only one thing, then it should be boring.",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-16T01:56:16Z",
+        "score": 1,
+        "metric": "1 ★",
+        "counter": {
+          "id": "1498593072",
+          "label": "GitHub 星标",
+          "value": 1
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/keremcandemirci/GezAI",
+        "title": "keremcandemirci/GezAI",
+        "description": "Yapay zekâ destekli kişiselleştirilmiş seyahat önerileri ve genetik algoritma tabanlı akıllı rota optimizasyonu sunan web platformu.",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-15T15:59:39Z",
+        "score": 1,
+        "metric": "1 ★",
+        "counter": {
+          "id": "1498018166",
+          "label": "GitHub 星标",
+          "value": 1
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
@@ -1014,7 +761,30 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/letenkov/ai-revenue-recovery-starter",
+        "title": "letenkov/ai-revenue-recovery-starter",
+        "description": "AI-powered revenue assurance platform for detecting unbilled services, revenue leakage and contract discrepancies.",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-15T15:04:54Z",
+        "score": 1,
+        "metric": "1 ★",
+        "counter": {
+          "id": "1497947753",
+          "label": "GitHub 星标",
+          "value": 1
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
@@ -1037,7 +807,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
@@ -1060,7 +830,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
@@ -1083,7 +853,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
@@ -1106,7 +876,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 0
           }
         ]
@@ -1129,7 +899,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 0
           }
         ]
@@ -1152,30 +922,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/DigitalArchivst/DigitalArchivst",
-        "title": "DigitalArchivst/DigitalArchivst",
-        "description": "Steve Little · AI tools, evidence and practical examples for family historians",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T01:16:03Z",
-        "score": 0,
-        "metric": "0 ★",
-        "counter": {
-          "id": "1497105584",
-          "label": "GitHub 星标",
-          "value": 0
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 0
           }
         ]
@@ -1198,22 +945,22 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 0
           }
         ]
       },
       {
-        "url": "https://github.com/maavu/INSTINX",
-        "title": "maavu/INSTINX",
-        "description": "Don't generate. Decide. An open-source 48M System One decision model for AI agents — tool routing, intent classification and verification in ~50ms on a laptop CPU. Zero autoregressive decoding.",
+        "url": "https://github.com/rPrashik/TenderLens",
+        "title": "rPrashik/TenderLens",
+        "description": "Local-first AI-powered tender intelligence platform with evidence-backed eligibility assessment, amendment tracking and document readiness.",
         "source": "GitHub",
         "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T02:59:58Z",
+        "publishedAt": "2026-12-15T19:37:56Z",
         "score": 0,
         "metric": "0 ★",
         "counter": {
-          "id": "1497188590",
+          "id": "1498273637",
           "label": "GitHub 星标",
           "value": 0
         },
@@ -1221,7 +968,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 0
           }
         ]
@@ -1244,7 +991,30 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/nerdyagamia/Sudoku-CSP-Solver",
+        "title": "nerdyagamia/Sudoku-CSP-Solver",
+        "description": "Sudoku generator and animated solver using AC-3 and backtracking",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-16T03:22:16Z",
+        "score": 0,
+        "metric": "0 ★",
+        "counter": {
+          "id": "1498661948",
+          "label": "GitHub 星标",
+          "value": 0
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 0
           }
         ]
@@ -1254,12 +1024,35 @@ window.RADAR_BATCHES = [
   {
     "id": "github-robotics",
     "label": "GitHub · 机器人新仓库",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
     "scanned": 20,
     "capped": true,
     "items": [
+      {
+        "url": "https://github.com/TianyuCodings/NanoSkydive",
+        "title": "TianyuCodings/NanoSkydive",
+        "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-15T22:21:09Z",
+        "score": 105,
+        "metric": "105 ★",
+        "counter": {
+          "id": "1498429244",
+          "label": "GitHub 星标",
+          "value": 105
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 105
+          }
+        ]
+      },
       {
         "url": "https://github.com/vegetabledogzy/robo-panda",
         "title": "vegetabledogzy/robo-panda",
@@ -1267,19 +1060,19 @@ window.RADAR_BATCHES = [
         "source": "GitHub",
         "sourceLabel": "仓库与 README",
         "publishedAt": "2026-12-15T06:59:05Z",
-        "score": 9,
-        "metric": "9 ★",
+        "score": 13,
+        "metric": "13 ★",
         "counter": {
           "id": "1497392082",
           "label": "GitHub 星标",
-          "value": 9
+          "value": 13
         },
         "primary": true,
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 9
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 13
           }
         ]
       },
@@ -1290,19 +1083,65 @@ window.RADAR_BATCHES = [
         "source": "GitHub",
         "sourceLabel": "仓库与 README",
         "publishedAt": "2026-12-15T10:59:15Z",
-        "score": 4,
-        "metric": "4 ★",
+        "score": 6,
+        "metric": "6 ★",
         "counter": {
           "id": "1497654426",
           "label": "GitHub 星标",
-          "value": 4
+          "value": 6
         },
         "primary": true,
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 4
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/sangcheol618-hash/radar-doppler-lidar-prior-map-localization",
+        "title": "sangcheol618-hash/radar-doppler-lidar-prior-map-localization",
+        "description": "Radar Doppler-aided LiDAR prior-map localization in smoke-degraded environments (ICROS-KROS 2026)",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-15T11:21:06Z",
+        "score": 3,
+        "metric": "3 ★",
+        "counter": {
+          "id": "1497677796",
+          "label": "GitHub 星标",
+          "value": 3
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/Thrivima-Labs/thrivima",
+        "title": "Thrivima-Labs/thrivima",
+        "description": "Open-source AI-native parametric 3D CAD for browser & desktop — B-rep modeling, OpenSCAD, assemblies, drawings, CAM, FEA & MCP.",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-15T12:52:06Z",
+        "score": 3,
+        "metric": "3 ★",
+        "counter": {
+          "id": "1497780774",
+          "label": "GitHub 星标",
+          "value": 3
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 3
           }
         ]
       },
@@ -1324,30 +1163,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 2
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/ZD-AI-Lab/ReachyStudio",
-        "title": "ZD-AI-Lab/ReachyStudio",
-        "description": "A local-first AI companion for Reachy Mini Wireless. Talk in Chinese, ask about objects in view, and control gestures and voice cloning from a web console. Mix local and cloud models or connect your own agent via MCP. Tested on NVIDIA DGX Spark.",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T11:20:19Z",
-        "score": 2,
-        "metric": "2 ★",
-        "counter": {
-          "id": "1497677021",
-          "label": "GitHub 星标",
-          "value": 2
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 2
           }
         ]
@@ -1370,8 +1186,54 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 2
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/Santi4216/Robot-Arm-6DOF-ESP32",
+        "title": "Santi4216/Robot-Arm-6DOF-ESP32",
+        "description": "6-DOF robot arm: trajectory planning GUI (PySide6) and ESP32 firmware with trapezoidal profiles",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-16T02:26:50Z",
+        "score": 1,
+        "metric": "1 ★",
+        "counter": {
+          "id": "1498616803",
+          "label": "GitHub 星标",
+          "value": 1
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/Argo-RUA/RUA-JEV",
+        "title": "Argo-RUA/RUA-JEV",
+        "description": "Talk to a robot arm. OnePass-RUA decides a block of actions in one VLM forward pass, with zero decoded tokens (~75 ms).",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-15T15:48:30Z",
+        "score": 1,
+        "metric": "1 ★",
+        "counter": {
+          "id": "1498004028",
+          "label": "GitHub 星标",
+          "value": 1
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
           }
         ]
       },
@@ -1393,7 +1255,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
@@ -1416,7 +1278,30 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/Aryankashyapnit/Aura-Robotics",
+        "title": "Aryankashyapnit/Aura-Robotics",
+        "description": "Interactive 3D humanoid robotics workstation (AURA MK-01) with 35-DOF articulation, DLS inverse kinematics, Rapier 3D physics, exploded CAD view, synthetic vision, and MuJoCo bridge.",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-15T07:35:00Z",
+        "score": 1,
+        "metric": "1 ★",
+        "counter": {
+          "id": "1497428388",
+          "label": "GitHub 星标",
+          "value": 1
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
@@ -1424,7 +1309,7 @@ window.RADAR_BATCHES = [
       {
         "url": "https://github.com/MAHONGHAO1/RoboCollect-Station",
         "title": "MAHONGHAO1/RoboCollect-Station",
-        "description": "Process-isolated, bounded-memory embodied AI edge data collector with 6-point preflight, chaos sandbox, MuJoCo physics, native LeRobot v2.1 & MCP server — upstream sister to RoboData Workbench.",
+        "description": "Process-isolated, bounded-memory embodied AI edge data collector with 8-point preflight, chaos sandbox, MuJoCo physics, native LeRobot v2.1 & MCP server — upstream sister to RoboData Workbench.",
         "source": "GitHub",
         "sourceLabel": "仓库与 README",
         "publishedAt": "2026-12-15T14:00:05Z",
@@ -1439,53 +1324,7 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/Thrivima-Labs/thrivima",
-        "title": "Thrivima-Labs/thrivima",
-        "description": "Open-source AI-native parametric 3D CAD for browser & desktop — B-rep modeling, OpenSCAD, assemblies, drawings, CAM, FEA & MCP.",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T12:52:06Z",
-        "score": 1,
-        "metric": "1 ★",
-        "counter": {
-          "id": "1497780774",
-          "label": "GitHub 星标",
-          "value": 1
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/ahmedyehia0906/reinforcement-learning-for-robotics",
-        "title": "ahmedyehia0906/reinforcement-learning-for-robotics",
-        "description": "Sim-to-real asymmetric (privileged-critic) PPO on the M5Stack BALA2 ESP32 balancing robot in MuJoCo, with live 921600-baud telemetry dashboard and encoder quantization analysis",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T10:32:24Z",
-        "score": 1,
-        "metric": "1 ★",
-        "counter": {
-          "id": "1497624410",
-          "label": "GitHub 星标",
-          "value": 1
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
@@ -1508,7 +1347,76 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/amirh8951/hierarchical-rl-quadruped-locomotion",
+        "title": "amirh8951/hierarchical-rl-quadruped-locomotion",
+        "description": "Hierarchical residual RL for quadruped locomotion on uneven terrain (Unitree A1, PyBullet): a gait-parameter manager over a residual joint policy over an analytic trajectory generator. Code, evaluation data and trained policies.",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-15T17:57:50Z",
+        "score": 1,
+        "metric": "1 ★",
+        "counter": {
+          "id": "1498163926",
+          "label": "GitHub 星标",
+          "value": 1
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/cyanseek/OpenSkydive-Windows",
+        "title": "cyanseek/OpenSkydive-Windows",
+        "description": "OpenSkydive for Windows. An independent open-source alternative to OpenAI Skydive. Use voice or text to guide desktop apps, interrupt actions and steer a simulated robot arm.",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-16T06:00:13Z",
+        "score": 1,
+        "metric": "1 ★",
+        "counter": {
+          "id": "1498794347",
+          "label": "GitHub 星标",
+          "value": 1
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/ahmedyehia0906/reinforcement-learning-for-robotics",
+        "title": "ahmedyehia0906/reinforcement-learning-for-robotics",
+        "description": "Sim-to-real asymmetric (privileged-critic) PPO on the M5Stack BALA2 ESP32 balancing robot in MuJoCo, with live 921600-baud telemetry dashboard and encoder quantization analysis",
+        "source": "GitHub",
+        "sourceLabel": "仓库与 README",
+        "publishedAt": "2026-12-15T10:32:24Z",
+        "score": 1,
+        "metric": "1 ★",
+        "counter": {
+          "id": "1497624410",
+          "label": "GitHub 星标",
+          "value": 1
+        },
+        "primary": true,
+        "rank": 3,
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
@@ -1531,22 +1439,22 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
       },
       {
-        "url": "https://github.com/TianyuCodings/NanoSkydive",
-        "title": "TianyuCodings/NanoSkydive",
-        "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+        "url": "https://github.com/l-Android-l/susu-practice-dobot",
+        "title": "l-Android-l/susu-practice-dobot",
+        "description": "Практика в ЮУрГУ: управление двумя Dobot Magician через COM-порт на Python, отчёты и дневник практики.",
         "source": "GitHub",
         "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T22:21:09Z",
+        "publishedAt": "2026-12-15T17:32:03Z",
         "score": 1,
         "metric": "1 ★",
         "counter": {
-          "id": "1498429244",
+          "id": "1498133929",
           "label": "GitHub 星标",
           "value": 1
         },
@@ -1554,22 +1462,22 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
           }
         ]
       },
       {
-        "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
-        "title": "MuQY1818/Skydive-Robot-Use",
-        "description": "Two MuJoCo Panda tasks for humans and computer-use agents. Sort blocks or open a microwave door with relative moves, wrist rotations and gripper controls. 方块分拣与微波炉开门，纯仿真。Quick start and screenshots in Releases.",
+        "url": "https://github.com/ZD-AI-Lab/ReachyStudio",
+        "title": "ZD-AI-Lab/ReachyStudio",
+        "description": "A local-first AI companion for Reachy Mini Wireless. Talk in Chinese, ask about objects in view, and control gestures and voice cloning from a web console. Mix local and cloud models or connect your own agent via MCP. Tested on NVIDIA DGX Spark.",
         "source": "GitHub",
         "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T04:14:01Z",
+        "publishedAt": "2026-12-16T05:55:58Z",
         "score": 1,
         "metric": "1 ★",
         "counter": {
-          "id": "1497247949",
+          "id": "1498790528",
           "label": "GitHub 星标",
           "value": 1
         },
@@ -1577,146 +1485,8 @@ window.RADAR_BATCHES = [
         "rank": 3,
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
+            "at": "2026-12-16T06:34:19.965Z",
             "count": 1
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/tqtqtqqq/OpenArm-LinkerHand-Teleop",
-        "title": "tqtqtqqq/OpenArm-LinkerHand-Teleop",
-        "description": "A Python desktop console for two OpenArm 2.0 arms and Linker Hand O6 dexterous hands. Teleoperate with TA leader arms and FFG gloves, or try offline simulation. No ROS 2 required.",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T08:39:03Z",
-        "score": 0,
-        "metric": "0 ★",
-        "counter": {
-          "id": "1497495331",
-          "label": "GitHub 星标",
-          "value": 0
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/PHYMUMYR/spatial-interaction-platform",
-        "title": "PHYMUMYR/spatial-interaction-platform",
-        "description": "三维空间交互平台 · 用浏览器或 Windows 桌面端浏览 3DGS 场景与三维模型，进行测量、标注、数字人漫游和无人车模拟巡检。",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T10:40:27Z",
-        "score": 0,
-        "metric": "0 ★",
-        "counter": {
-          "id": "1497633462",
-          "label": "GitHub 星标",
-          "value": 0
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/kekeke29341/biospatial-os",
-        "title": "kekeke29341/biospatial-os",
-        "description": "BioSpatial OS（公開版）: RGB-D 知覚、ロボットアーム操作、PyBullet / MuJoCo / Isaac Sim のシミュレーション、学習・監査の参照実装",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T08:04:59Z",
-        "score": 0,
-        "metric": "0 ★",
-        "counter": {
-          "id": "1497459229",
-          "label": "GitHub 星标",
-          "value": 0
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/1c99/gr00t-h-p150",
-        "title": "1c99/gr00t-h-p150",
-        "description": "Unofficial port of GR00T-H (surgical robot policy) to a Tenstorrent Blackhole p150a with TTNN. Research use only; not for robot control on patients.",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T01:40:09Z",
-        "score": 0,
-        "metric": "0 ★",
-        "counter": {
-          "id": "1497123831",
-          "label": "GitHub 星标",
-          "value": 0
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/alihuss134/Stereo-Visual-Inertial-SLAM",
-        "title": "alihuss134/Stereo-Visual-Inertial-SLAM",
-        "description": "Stereo visual-inertial odometry and EKF sensor fusion using Python, OpenCV, and the EuRoC MAV dataset.",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T14:09:15Z",
-        "score": 0,
-        "metric": "0 ★",
-        "counter": {
-          "id": "1497876476",
-          "label": "GitHub 星标",
-          "value": 0
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "url": "https://github.com/at0941/carla-autonomous-driving",
-        "title": "at0941/carla-autonomous-driving",
-        "description": "Mapless self-driving stack for the CARLA simulator: perception, tracking, planning and control, with a remote inference service and CI-backed evidence. University team project.",
-        "source": "GitHub",
-        "sourceLabel": "仓库与 README",
-        "publishedAt": "2026-12-15T05:24:27Z",
-        "score": 0,
-        "metric": "0 ★",
-        "counter": {
-          "id": "1497305257",
-          "label": "GitHub 星标",
-          "value": 0
-        },
-        "primary": true,
-        "rank": 3,
-        "samples": [
-          {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 0
           }
         ]
       }
@@ -1725,31 +1495,18 @@ window.RADAR_BATCHES = [
   {
     "id": "releases",
     "label": "GitHub · 关注项目的官方版本",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
-    "items": [
-      {
-        "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
-        "title": "ComfyUI · v0.49.0",
-        "source": "GitHub 官方版本",
-        "sourceLabel": "原始发布说明",
-        "publishedAt": "2026-12-15T01:20:26Z",
-        "metric": "正式版本",
-        "score": 25,
-        "primary": true,
-        "direct": true,
-        "rank": 5
-      }
-    ],
+    "items": [],
     "scanned": 15,
     "detail": "读取 4/4 个项目"
   },
   {
     "id": "simon",
     "label": "Simon Willison · 作者文章",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
     "scanned": 15,
     "items": []
@@ -1757,8 +1514,8 @@ window.RADAR_BATCHES = [
   {
     "id": "sources-ai",
     "label": "AI 前沿 · 信源订阅",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
     "scanned": 309,
     "items": [
@@ -1768,6 +1525,18 @@ window.RADAR_BATCHES = [
         "source": "Nathan Lambert",
         "sourceLabel": "看发布原文",
         "publishedAt": "2026-12-15T12:02:51.000Z",
+        "score": 8,
+        "primary": true,
+        "direct": false,
+        "rank": 5,
+        "channel": "ai"
+      },
+      {
+        "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+        "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+        "source": "Swyx 与 Alessio Fanelli · Latent Space",
+        "sourceLabel": "看发布原文",
+        "publishedAt": "2026-12-16T05:10:37.000Z",
         "score": 8,
         "primary": true,
         "direct": false,
@@ -1804,11 +1573,47 @@ window.RADAR_BATCHES = [
   {
     "id": "sources-hardware",
     "label": "硬科技 · 信源订阅",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
     "scanned": 208,
     "items": [
+      {
+        "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
+        "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+        "source": "Jeff Geerling",
+        "sourceLabel": "看发布原文",
+        "publishedAt": "2026-12-16T03:50:00.000Z",
+        "score": 8,
+        "primary": true,
+        "direct": false,
+        "rank": 5,
+        "channel": "hardware"
+      },
+      {
+        "title": "Take a Sip Coaster Gently Reminds You to Hydrate",
+        "url": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
+        "source": "Hackaday",
+        "sourceLabel": "看发布原文",
+        "publishedAt": "2026-12-16T06:00:42.000Z",
+        "score": 8,
+        "primary": true,
+        "direct": false,
+        "rank": 5,
+        "channel": "hardware"
+      },
+      {
+        "title": "RNGesus Takes The Wheel In A Surprising Number of Papers",
+        "url": "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/",
+        "source": "Hackaday",
+        "sourceLabel": "看发布原文",
+        "publishedAt": "2026-12-16T03:00:59.000Z",
+        "score": 8,
+        "primary": true,
+        "direct": false,
+        "rank": 5,
+        "channel": "hardware"
+      },
       {
         "title": "Tiny BASIC For Arduino Goes To ‘Hello World’ in a Flash",
         "url": "https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/",
@@ -1834,23 +1639,11 @@ window.RADAR_BATCHES = [
         "channel": "hardware"
       },
       {
-        "title": "How TV Manufacturers are Detecting TV Reviewers",
-        "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
-        "source": "Hackaday",
+        "title": "RPINOW implements the ESP-NOW protocol on Raspberry Pi SBCs (with a Wi-Fi module)",
+        "url": "https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/",
+        "source": "CNX Software",
         "sourceLabel": "看发布原文",
-        "publishedAt": "2026-12-15T18:00:00.000Z",
-        "score": 8,
-        "primary": true,
-        "direct": false,
-        "rank": 5,
-        "channel": "hardware"
-      },
-      {
-        "title": "Engine Tuning and Digital Dash on the Game Boy",
-        "url": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
-        "source": "Hackaday",
-        "sourceLabel": "看发布原文",
-        "publishedAt": "2026-12-15T16:30:00.000Z",
+        "publishedAt": "2026-12-16T04:44:49.000Z",
         "score": 8,
         "primary": true,
         "direct": false,
@@ -1882,18 +1675,6 @@ window.RADAR_BATCHES = [
         "channel": "hardware"
       },
       {
-        "title": "Orange Pi 4 Pro SBC used as a ~5W network-connected AI accelerator",
-        "url": "https://www.cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator/",
-        "source": "CNX Software",
-        "sourceLabel": "看发布原文",
-        "publishedAt": "2026-12-15T03:04:56.000Z",
-        "score": 8,
-        "primary": true,
-        "direct": false,
-        "rank": 5,
-        "channel": "hardware"
-      },
-      {
         "title": "Lenovo Legion Go 2 with Arc G3 Extreme leaked, InkLeaf Dual Screen E-ink Tablet coming soon, and Flipper One pocket computer gets a RAM downgrade (and upgrade): Liliputing News Roundup",
         "url": "https://liliputing.com/lenovo-legion-go-2-with-arc-g3-extreme-leaked-inkleaf-dual-screen-e-ink-tablet-coming-soon-and-flipper-one-pocket-computer-gets-a-ram-downgrade-and-upgrade-liliputing-news-roundup/",
         "source": "Liliputing · Brad Linder",
@@ -1911,8 +1692,8 @@ window.RADAR_BATCHES = [
   {
     "id": "sources-companies",
     "label": "公司大事 · 信源订阅",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
     "scanned": 128,
     "items": [
@@ -1922,6 +1703,18 @@ window.RADAR_BATCHES = [
         "source": "Ben Thompson · Stratechery",
         "sourceLabel": "看发布原文",
         "publishedAt": "2026-12-15T11:00:00.000Z",
+        "score": 8,
+        "primary": true,
+        "direct": false,
+        "rank": 5,
+        "channel": "companies"
+      },
+      {
+        "title": "OpenAI's Skydive feels like the future",
+        "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+        "source": "Casey Newton · Platformer",
+        "sourceLabel": "看发布原文",
+        "publishedAt": "2026-12-16T01:45:46.000Z",
         "score": 8,
         "primary": true,
         "direct": false,
@@ -1965,30 +1758,6 @@ window.RADAR_BATCHES = [
         "channel": "companies"
       },
       {
-        "title": "[Sponsor] WorkOS: Give AI Agents Their Own Identity",
-        "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
-        "source": "John Gruber · Daring Fireball",
-        "sourceLabel": "看发布原文",
-        "publishedAt": "2026-12-15T01:14:14.000Z",
-        "score": 8,
-        "primary": true,
-        "direct": false,
-        "rank": 5,
-        "channel": "companies"
-      },
-      {
-        "title": "By the Way, Those Siri AI By-the-Way’s Suck",
-        "url": "https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates",
-        "source": "John Gruber · Daring Fireball",
-        "sourceLabel": "看发布原文",
-        "publishedAt": "2026-12-15T01:05:24.000Z",
-        "score": 8,
-        "primary": true,
-        "direct": false,
-        "rank": 5,
-        "channel": "companies"
-      },
-      {
         "title": "Impact: Apple Delays AI Always Listening Features",
         "url": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
         "source": "404 Media",
@@ -2006,10 +1775,10 @@ window.RADAR_BATCHES = [
   {
     "id": "xhunt-global",
     "label": "XHunt · 全球 AI 24 小时榜",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
-    "scanned": 39,
+    "scanned": 45,
     "items": [
       {
         "url": "https://x.com/thijs/status/2132926162313920640",
@@ -2017,21 +1786,9 @@ window.RADAR_BATCHES = [
         "source": "XHunt · 全球热榜",
         "sourceLabel": "看 X 原帖",
         "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
-        "metric": "XHunt 显示 7.0M 浏览",
+        "metric": "XHunt 显示 20.3M 浏览",
         "publishedAt": "2026-12-15T19:49:59.604Z",
-        "score": 78,
-        "xLead": true,
-        "rank": 2
-      },
-      {
-        "url": "https://x.com/choblin29/status/2132771946181902336",
-        "title": "Anthropic AI官僚",
-        "source": "XHunt · 全球热榜",
-        "sourceLabel": "看 X 原帖",
-        "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
-        "metric": "XHunt 显示 1.9M 浏览",
-        "publishedAt": "2026-12-15T09:37:11.613Z",
-        "score": 59,
+        "score": 98,
         "xLead": true,
         "rank": 2
       },
@@ -2041,21 +1798,57 @@ window.RADAR_BATCHES = [
         "source": "XHunt · 全球热榜",
         "sourceLabel": "看 X 原帖",
         "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
-        "metric": "XHunt 显示 2.0M 浏览",
+        "metric": "XHunt 显示 4.0M 浏览",
         "publishedAt": "2026-12-15T15:50:20.076Z",
+        "score": 64,
+        "xLead": true,
+        "rank": 2
+      },
+      {
+        "url": "https://x.com/intelligence_ai/status/2132995321836052915",
+        "title": "GPT-6.3 Astra视频猜锁码",
+        "source": "XHunt · 全球热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
+        "metric": "XHunt 显示 2.2M 浏览",
+        "publishedAt": "2026-12-16T00:24:48.519Z",
+        "score": 60,
+        "xLead": true,
+        "rank": 2
+      },
+      {
+        "url": "https://x.com/choblin29/status/2132771946181902336",
+        "title": "Anthropic AI官僚",
+        "source": "XHunt · 全球热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
+        "metric": "XHunt 显示 2.3M 浏览",
+        "publishedAt": "2026-12-15T09:37:11.613Z",
+        "score": 59,
+        "xLead": true,
+        "rank": 2
+      },
+      {
+        "url": "https://x.com/watcherguru/status/2132993350043066517",
+        "title": "《纽时报》称黄仁勋承认涉外情",
+        "source": "XHunt · 全球热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
+        "metric": "XHunt 显示 2.0M 浏览",
+        "publishedAt": "2026-12-16T00:16:58.407Z",
         "score": 57.99999999999999,
         "xLead": true,
         "rank": 2
       },
       {
-        "url": "https://x.com/valsai/status/2132739861560078708",
-        "title": "[引用]AI玩MC偷查地图致直播中断",
+        "url": "https://x.com/watcherguru/status/2132960939938894127",
+        "title": "Astra 6.3可重建碎纸文档",
         "source": "XHunt · 全球热榜",
         "sourceLabel": "看 X 原帖",
         "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
-        "metric": "XHunt 显示 1.6M 浏览",
-        "publishedAt": "2026-12-15T07:29:42.043Z",
-        "score": 53,
+        "metric": "XHunt 显示 2.6M 浏览",
+        "publishedAt": "2026-12-15T22:08:11.236Z",
+        "score": 55.00000000000001,
         "xLead": true,
         "rank": 2
       },
@@ -2065,33 +1858,9 @@ window.RADAR_BATCHES = [
         "source": "XHunt · 全球热榜",
         "sourceLabel": "看 X 原帖",
         "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
-        "metric": "XHunt 显示 1.5M 浏览",
+        "metric": "XHunt 显示 1.7M 浏览",
         "publishedAt": "2026-12-15T10:25:09.790Z",
-        "score": 53,
-        "xLead": true,
-        "rank": 2
-      },
-      {
-        "url": "https://x.com/walidbou07/status/2132636600739778992",
-        "title": "开源AI代理Freefall",
-        "source": "XHunt · 全球热榜",
-        "sourceLabel": "看 X 原帖",
-        "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
-        "metric": "XHunt 显示 1.3M 浏览",
-        "publishedAt": "2026-12-15T00:39:22.745Z",
-        "score": 50,
-        "xLead": true,
-        "rank": 2
-      },
-      {
-        "url": "https://x.com/anthropicai/status/2132907661876142081",
-        "title": "Anthropic称AI工时增500倍",
-        "source": "XHunt · 全球热榜",
-        "sourceLabel": "看 X 原帖",
-        "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
-        "metric": "XHunt 显示 600.2K 浏览",
-        "publishedAt": "2026-12-15T18:36:28.756Z",
-        "score": 50,
+        "score": 54,
         "xLead": true,
         "rank": 2
       },
@@ -2101,78 +1870,285 @@ window.RADAR_BATCHES = [
         "source": "XHunt · 全球热榜",
         "sourceLabel": "看 X 原帖",
         "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
-        "metric": "XHunt 显示 718.8K 浏览",
+        "metric": "XHunt 显示 1.8M 浏览",
         "publishedAt": "2026-12-15T21:06:37.201Z",
-        "score": 50,
+        "score": 54,
         "xLead": true,
         "rank": 2
       },
       {
-        "url": "https://x.com/nicbstme/status/2132679570008760400",
-        "title": "AI50分复刻Apple Notes",
+        "url": "https://x.com/valsai/status/2132739861560078708",
+        "title": "[引用]AI玩MC偷查地图致直播中断",
         "source": "XHunt · 全球热榜",
         "sourceLabel": "看 X 原帖",
         "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
-        "metric": "XHunt 显示 1.3M 浏览",
-        "publishedAt": "2026-12-15T03:30:07.417Z",
-        "score": 49,
+        "metric": "XHunt 显示 1.7M 浏览",
+        "publishedAt": "2026-12-15T07:29:42.043Z",
+        "score": 53,
         "xLead": true,
         "rank": 2
       },
       {
-        "url": "https://x.com/danintheory/status/2132744117432033454",
-        "title": "Dan Roberts:数学仓库微调更新",
+        "url": "https://x.com/anthropicai/status/2132933588140392879",
+        "title": "Anthropic等联合揭露俄虚假招聘网",
         "source": "XHunt · 全球热榜",
         "sourceLabel": "看 X 原帖",
         "via": "https://trends.xhunt.ai/zh/tweets?group=global&hours=24&tag=ai",
-        "metric": "XHunt 显示 910.3K 浏览",
-        "publishedAt": "2026-12-15T07:46:36.722Z",
-        "score": 49,
+        "metric": "XHunt 显示 1.8M 浏览",
+        "publishedAt": "2026-12-15T20:19:30.059Z",
+        "score": 52,
         "xLead": true,
         "rank": 2
       }
     ],
-    "detail": "其中 39 条原帖发于近 24 小时"
+    "detail": "其中 45 条原帖发于近 24 小时"
   },
   {
     "id": "xhunt-cn",
     "label": "XHunt · 中文 AI 4 小时榜",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
-    "scanned": 1,
+    "scanned": 30,
     "items": [
       {
-        "url": "https://x.com/todaysworldpod/status/2132950621494083985",
-        "title": "陶哲轩：人类需定方向并解释AI",
+        "url": "https://x.com/cuimao/status/2133032879622156750",
+        "title": "梁汝波：视频生成算力占1.4%",
         "source": "XHunt · 中文热榜",
         "sourceLabel": "看 X 原帖",
         "via": "https://trends.xhunt.ai/zh/tweets?group=cn&hours=4&tag=ai",
-        "metric": "XHunt 显示 563 浏览",
-        "publishedAt": "2026-12-15T21:27:11.127Z",
-        "score": 39,
+        "metric": "XHunt 显示 41.8K 浏览",
+        "publishedAt": "2026-12-16T02:54:02.993Z",
+        "score": 67,
         "xLead": true,
         "rank": 2,
         "counter": {
-          "id": "2132950621494083985",
+          "id": "2133032879622156750",
           "label": "X 点赞（XHunt）",
-          "value": 3
+          "value": 145
         },
         "samples": [
           {
-            "at": "2026-12-16T00:32:02.142Z",
-            "count": 3
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 145
+          }
+        ]
+      },
+      {
+        "url": "https://x.com/dontbesilent/status/2133040055581278561",
+        "title": "AI二创混剪自动化运营公众号",
+        "source": "XHunt · 中文热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=cn&hours=4&tag=ai",
+        "metric": "XHunt 显示 9.6K 浏览",
+        "publishedAt": "2026-12-16T03:22:33.875Z",
+        "score": 51,
+        "xLead": true,
+        "rank": 2,
+        "counter": {
+          "id": "2133040055581278561",
+          "label": "X 点赞（XHunt）",
+          "value": 101
+        },
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 101
+          }
+        ]
+      },
+      {
+        "url": "https://x.com/qinbafrank/status/2133038537331417096",
+        "title": "从分治到混战，科技巨头军阀化",
+        "source": "XHunt · 中文热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=cn&hours=4&tag=ai",
+        "metric": "XHunt 显示 16.4K 浏览",
+        "publishedAt": "2026-12-16T03:16:31.896Z",
+        "score": 49,
+        "xLead": true,
+        "rank": 2,
+        "counter": {
+          "id": "2133038537331417096",
+          "label": "X 点赞（XHunt）",
+          "value": 27
+        },
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 27
+          }
+        ]
+      },
+      {
+        "url": "https://x.com/0xcryptowizard/status/2133049461073179029",
+        "title": "Wizard论AI繁荣与现实困境",
+        "source": "XHunt · 中文热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=cn&hours=4&tag=ai",
+        "metric": "XHunt 显示 17.8K 浏览",
+        "publishedAt": "2026-12-16T03:59:56.319Z",
+        "score": 49,
+        "xLead": true,
+        "rank": 2,
+        "counter": {
+          "id": "2133049461073179029",
+          "label": "X 点赞（XHunt）",
+          "value": 120
+        },
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 120
+          }
+        ]
+      },
+      {
+        "url": "https://x.com/cellinlab/status/2133025777029623876",
+        "title": "Cell 细胞：AI未替代基础工程能力",
+        "source": "XHunt · 中文热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=cn&hours=4&tag=ai",
+        "metric": "XHunt 显示 8.0K 浏览",
+        "publishedAt": "2026-12-16T02:25:49.603Z",
+        "score": 44,
+        "xLead": true,
+        "rank": 2,
+        "counter": {
+          "id": "2133025777029623876",
+          "label": "X 点赞（XHunt）",
+          "value": 24
+        },
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 24
+          }
+        ]
+      },
+      {
+        "url": "https://x.com/techflowpost/status/2133049874199503137",
+        "title": "[引用]清华AI论文称新算法攻BTC",
+        "source": "XHunt · 中文热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=cn&hours=4&tag=ai",
+        "metric": "XHunt 显示 8.2K 浏览",
+        "publishedAt": "2026-12-16T04:01:34.816Z",
+        "score": 41,
+        "xLead": true,
+        "rank": 2,
+        "counter": {
+          "id": "2133049874199503137",
+          "label": "X 点赞（XHunt）",
+          "value": 13
+        },
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 13
+          }
+        ]
+      },
+      {
+        "url": "https://x.com/panewscn/status/2133046837506720044",
+        "title": "[引用] GPT-6.3可还原碎纸与打码",
+        "source": "XHunt · 中文热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=cn&hours=4&tag=ai",
+        "metric": "XHunt 显示 6.2K 浏览",
+        "publishedAt": "2026-12-16T03:49:30.812Z",
+        "score": 40,
+        "xLead": true,
+        "rank": 2,
+        "counter": {
+          "id": "2133046837506720044",
+          "label": "X 点赞（XHunt）",
+          "value": 19
+        },
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 19
+          }
+        ]
+      },
+      {
+        "url": "https://x.com/oragnes/status/2133026014318227548",
+        "title": "[引用] 2027AI将10倍",
+        "source": "XHunt · 中文热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=cn&hours=4&tag=ai",
+        "metric": "XHunt 显示 23.9K 浏览",
+        "publishedAt": "2026-12-16T02:26:46.177Z",
+        "score": 37,
+        "xLead": true,
+        "rank": 2,
+        "counter": {
+          "id": "2133026014318227548",
+          "label": "X 点赞（XHunt）",
+          "value": 82
+        },
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 82
+          }
+        ]
+      },
+      {
+        "url": "https://x.com/blankwonder/status/2133048754999792022",
+        "title": "国行Siri存在MITM风险",
+        "source": "XHunt · 中文热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=cn&hours=4&tag=ai",
+        "metric": "XHunt 显示 28.9K 浏览",
+        "publishedAt": "2026-12-16T03:57:07.978Z",
+        "score": 37,
+        "xLead": true,
+        "rank": 2,
+        "counter": {
+          "id": "2133048754999792022",
+          "label": "X 点赞（XHunt）",
+          "value": 157
+        },
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 157
+          }
+        ]
+      },
+      {
+        "url": "https://x.com/0xbeyondlee/status/2133048683558228348",
+        "title": "[引用] GenLayer TGE",
+        "source": "XHunt · 中文热榜",
+        "sourceLabel": "看 X 原帖",
+        "via": "https://trends.xhunt.ai/zh/tweets?group=cn&hours=4&tag=ai",
+        "metric": "XHunt 显示 1.5K 浏览",
+        "publishedAt": "2026-12-16T03:56:50.945Z",
+        "score": 34,
+        "xLead": true,
+        "rank": 2,
+        "counter": {
+          "id": "2133048683558228348",
+          "label": "X 点赞（XHunt）",
+          "value": 51
+        },
+        "samples": [
+          {
+            "at": "2026-12-16T06:34:19.965Z",
+            "count": 51
           }
         ]
       }
     ],
-    "detail": "其中 1 条原帖发于近 24 小时"
+    "detail": "其中 30 条原帖发于近 24 小时"
   },
   {
     "id": "openai-rss",
     "label": "OpenAI · 官方发布",
-    "attemptedAt": "2026-12-16T00:32:02.142Z",
-    "observedAt": "2026-12-16T00:32:02.142Z",
+    "attemptedAt": "2026-12-16T06:34:19.965Z",
+    "observedAt": "2026-12-16T06:34:19.965Z",
     "state": "ok",
     "scanned": 1470,
     "items": [
@@ -2193,17 +2169,6 @@ window.RADAR_BATCHES = [
         "source": "OpenAI",
         "sourceLabel": "官方发布原文",
         "publishedAt": "2026-12-15T18:00:00.000Z",
-        "score": 25,
-        "primary": true,
-        "direct": true,
-        "rank": 5
-      },
-      {
-        "title": "AI use is accelerating. So is the gap between companies.",
-        "url": "https://openai.com/index/enterprise-ai-in-2027",
-        "source": "OpenAI",
-        "sourceLabel": "官方发布原文",
-        "publishedAt": "2026-12-15T06:00:00.000Z",
         "score": 25,
         "primary": true,
         "direct": true,

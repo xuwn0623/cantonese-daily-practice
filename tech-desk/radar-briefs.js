@@ -7534,5 +7534,314 @@ window.RADAR_BRIEFS = {
     "summary": "视频标题将一名董事辞职与项目限制 AI 联系起来，尚未核实适用范围和本人解释。",
     "basis": "listing",
     "check": "对照项目决议与辞职信，再判断两者关系。"
+  },
+  "x.com/status/2133032879622156750": {
+    "title": "字节的视频生成只占 1.4%，分母是什么？",
+    "summary": "CuiMao 转述梁汝波的说法，视频生成占字节推理 Token 总量的 1.4%。这里统计的是 Token 数，无法直接换算成算力成本。",
+    "check": "把推理量、芯片成本、用户播放次数分三栏，先找大会原话。",
+    "basis": "source",
+    "source": {
+      "url": "https://x.com/cuimao/status/2133032879622156750",
+      "label": "原帖"
+    }
+  },
+  "x.com/status/2132995321836052915": {
+    "title": "视频能泄露输入信息吗？",
+    "summary": "热榜称模型可从视频推断敏感输入，尚未核到样本、失败次数和对照。",
+    "check": "仅讨论拍摄时的隐私保护，避免展示真实信息。",
+    "basis": "listing"
+  },
+  "x.com/status/2132993350043066517": {
+    "title": "英伟达高管相关报道待核",
+    "summary": "聚合标题提到私人生活，未核到原始报道和当事人完整回应。",
+    "check": "无经营影响证据，不建议选作公司新闻。",
+    "basis": "listing"
+  },
+  "openintelligence.foundation/protect-open-models": {
+    "title": "开放权重会受哪些规则影响？",
+    "summary": "开放智能基金会发布致美国国会的公开信，呼吁保护开源与开放权重模型。",
+    "check": "先看请愿提出什么诉求，再查是否进入立法程序。",
+    "basis": "source",
+    "source": {
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "label": "公开信"
+    }
+  },
+  "krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt": {
+    "title": "AI 时代，旧软件欠下的维护账谁来还？",
+    "summary": "安全专栏标题把自动化带来的压力与长期未处理的技术债联系起来。",
+    "check": "只读到标题，先看厂商维护周期和公开修复记录。",
+    "basis": "listing"
+  },
+  "simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out": {
+    "title": "把宇宙规则改掉，AI 还能发现物理定律吗？",
+    "summary": "西蒙斯基金会介绍一组模拟宇宙实验。研究者改变运行规律，当关键维度被隐藏时，表现靠前的模型也遇到了困难。",
+    "check": "先给观众看一段轨迹，让大家猜规则，再揭开缺失的那一维。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "label": "基金会研究介绍"
+    }
+  },
+  "x.com/status/2132960939938894127": {
+    "title": "碎纸重建演示再次流传",
+    "summary": "Watcher.Guru 转述 Astra 重建碎纸的演示。原作者 Thijs 的同一组样本已在今日精选收录。",
+    "check": "合并回作者原帖，转述数量不能当作复现实验次数。",
+    "basis": "source",
+    "source": {
+      "url": "https://x.com/thijs/status/2132926162313920640",
+      "label": "作者视频"
+    }
+  },
+  "latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": {
+    "title": "AI 拼碎纸引起讨论，有人独立复现了吗？",
+    "summary": "Latent Space 的资讯标题提及这场演示，目前没有从标题确认新的实验材料。",
+    "check": "回看作者原片，等不同切割方式或盲测结果。",
+    "basis": "listing"
+  },
+  "github.com/matteoraso/vibesweighting": {
+    "title": "让模型直接写出另一个模型的权重？",
+    "summary": "Matteo Raso 的仓库标题称，Vibesweighting 的权重由 Astra 直接写出。",
+    "check": "还缺训练对照与未见过的测试题，先确认模型解决的是哪类问题。",
+    "basis": "listing"
+  },
+  "ballistik.io": {
+    "title": "在浏览器里踢球，球的落点能预判吗？",
+    "summary": "Ballistik 官网提供一对一到三对三的网页足球玩法，列出移动、踢球、加速和跳跃四个动作。",
+    "check": "固定起点连续踢三次，比较弹地和碰撞轨迹，物理真实性待实测。",
+    "basis": "source",
+    "source": {
+      "url": "https://ballistik.io/",
+      "label": "游戏主页"
+    }
+  },
+  "github.com/ilangranot/theboringcode-dev": {
+    "title": "开发者为什么提倡把代码写得无聊？",
+    "summary": "新仓库用一句口号强调朴素写法，简介没有展示具体实现。",
+    "check": "等作者给出同一功能修改前后的例子。",
+    "basis": "listing"
+  },
+  "github.com/zzzerokyute/kashi": {
+    "title": "粘贴歌曲链接就能看逐行动画歌词？",
+    "summary": "Kashi 仓库简介介绍播放器和逐行动画，未确认支持哪些音乐服务。",
+    "check": "用自有音频验证歌词时间轴和授权条件。",
+    "basis": "listing"
+  },
+  "github.com/abdullahguch/chatistory": {
+    "title": "换了 AI 工具，以前改过的对话还能找回来吗？",
+    "summary": "Chatistory 的说明称可在本机归档多个助手的对话，在同一处搜全文，还把编辑与重新生成保留为分支。",
+    "check": "用虚构对话改两次问题，导入后分别搜索旧答案和新答案。项目对隐私的承诺尚未独立审计。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/abdullahguch/chatistory",
+      "label": "项目说明"
+    }
+  },
+  "x.com/status/2132933588140392879": {
+    "title": "三家平台如何发现同一场虚假招聘？",
+    "summary": "Anthropic 披露与 OpenAI、Meta 共同处置的一次欺骗性招募活动，涉及诱导外国人参与俄乌战争。",
+    "check": "对照各平台公开披露的处置范围，避免推断所有受害者都已获助。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "label": "联合调查说明"
+    }
+  },
+  "x.com/status/2133040055581278561": {
+    "title": "日更五到十篇，他把 AI 限制在了哪一步？",
+    "summary": "作者 dontbesilent 自述将上万条自己的旧帖按话题整理，选两条同题材料，只让 Claude Code 补衔接。发文频次为本人说法。",
+    "check": "拿两条旧稿试一次，把新增句子标黄，看 AI 有没有悄悄改掉原来的立场。",
+    "basis": "source",
+    "source": {
+      "url": "https://x.com/dontbesilent/status/2133040055581278561",
+      "label": "作者原帖"
+    }
+  },
+  "x.com/status/2133049461073179029": {
+    "title": "AI 越来越强，生活压力为什么没跟着小？",
+    "summary": "作者把技术进步的长期承诺与当下生活开支放在一起讨论，属于个人观察。",
+    "check": "用一个具体家庭的支出和节省的时间拆开讲，不代替总体调查。",
+    "basis": "source",
+    "source": {
+      "url": "https://x.com/0xcryptowizard/status/2133049461073179029",
+      "label": "作者原帖"
+    }
+  },
+  "x.com/status/2133038537331417096": {
+    "title": "科技巨头开始跨界竞争了吗？",
+    "summary": "帖子指向一篇讨论行业竞争格局的长文，本次只读到跳转链接和榜单标题。",
+    "check": "要比较同一业务的客户、投入和收入，暂不沿用标题里的激烈判断。",
+    "basis": "listing"
+  },
+  "x.com/status/2133025777029623876": {
+    "title": "AI 会写代码，面试为什么还要讲登录流程？",
+    "summary": "Cell 用面试中解释基础流程的例子质疑工程能力，属于个人用人观察。",
+    "check": "请候选人用一张图解释用户遇到的问题，不能靠单例判断就业市场。",
+    "basis": "source",
+    "source": {
+      "url": "https://x.com/cellinlab/status/2133025777029623876",
+      "label": "作者观点"
+    }
+  },
+  "x.com/status/2133049874199503137": {
+    "title": "有关比特币的算法研究引发讨论",
+    "summary": "榜单只有对论文的转述，尚未核对论文对象与作者结论。",
+    "check": "避免用未经核实的标题推断现实影响。",
+    "basis": "listing"
+  },
+  "x.com/status/2133046837506720044": {
+    "title": "碎纸和马赛克，能用同一场演示来证明吗？",
+    "summary": "PANews 把两类还原说法放在一起。可回查的碎纸演示并不能证明任意遮挡都能还原。",
+    "check": "只用自制虚构材料，分别核对两类实验的输入和标准答案。",
+    "basis": "source",
+    "source": {
+      "url": "https://x.com/panewscn/status/2133046837506720044",
+      "label": "转述原帖"
+    }
+  },
+  "x.com/status/2133048754999792022": {
+    "title": "国行 Siri 的隐私争议还缺哪些证据？",
+    "summary": "榜单出现网络安全相关说法，还未核到厂商公告和适用系统版本。",
+    "check": "先找官方说明，不能把一条帖子扩大成全部设备的结论。",
+    "basis": "listing"
+  },
+  "github.com/nerdyagamia/sudoku-csp-solver": {
+    "title": "数独求解过程也能做成动画",
+    "summary": "项目简介称能生成数独，并把排除候选和回溯的过程画出来。",
+    "check": "挑一道必须回退的题，暂停猜它会改哪格，演示效果待核。",
+    "basis": "listing"
+  },
+  "x.com/status/2133048683558228348": {
+    "title": "代币发行消息待核",
+    "summary": "榜单收录了一则 GenLayer 相关转帖，缺少项目正式时间表和适用说明。",
+    "check": "等项目方原始披露，不从转帖推断市场表现。",
+    "basis": "listing"
+  },
+  "x.com/status/2133026014318227548": {
+    "title": "明年 AI 会快十倍？",
+    "summary": "中文转帖引用对未来变化速度的预测，没有提供可衡量的具体指标。",
+    "check": "先核原始发言，区分个人担忧与公司公开计划。",
+    "basis": "source",
+    "source": {
+      "url": "https://x.com/oragnes/status/2133026014318227548",
+      "label": "转述原帖"
+    }
+  },
+  "youtube.com/watch?v=1Lka-hNXP74": {
+    "title": "电视认出评测画面，会临时改变表现吗？",
+    "summary": "社区链接指向 RTINGS 相关视频，本次未能读回原片。固件提到测评机构的名字，单凭这一点不足以判断动机。",
+    "check": "把同规格的普通画面和标准图案交替播放，再核画面差异。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate": {
+    "title": "忘了喝水，杯垫自己亮起来了",
+    "summary": "Alain 为自己的办公桌做了 T.A.S.C.。Hackaday 介绍它用红外元件判断杯子是否在位，再用渐变灯光和振动提醒。",
+    "check": "拍杯子放着、拿走、放回三个动作。设备能感应杯子，不知道人喝了几口。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/awall9999/T.A.S.C.",
+      "label": "作者项目"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png",
+        "source": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
+        "label": "Hackaday · Alain 杯垫演示",
+        "alt": "Take A Sip 发光杯垫视频截图",
+        "embed": "https://www.youtube-nocookie.com/embed/irlbQyxfxQA"
+      }
+    ],
+    "demo": {
+      "label": "查看原始视频",
+      "url": "https://www.youtube.com/watch?v=irlbQyxfxQA"
+    }
+  },
+  "cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi": {
+    "title": "树莓派也能和 ESP 设备直接传消息？",
+    "summary": "CNX Software 介绍 RPINOW，借助特定无线模块和驱动，让树莓派兼容 ESP-NOW 通信。",
+    "check": "对照支持列表演示两个设备互发简单读数，不能推及所有无线网卡。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/",
+      "label": "技术报道"
+    }
+  },
+  "jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5": {
+    "title": "树莓派 5 启动了 macOS，拖个窗口有多慢？",
+    "summary": "Jeff Geerling 在 12 月 15 日记录了用 ProjectMalum 原生启动 macOS 27.2 的过程。他测到桌面约每秒 1 到 2 帧，另提到后续优化，两个数字出自不同条件。",
+    "check": "直接看原片的窗口移动。把能启动、能交互和能日用分开判断。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+      "label": "作者实测"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/pi-5-macos-malum.jpg",
+        "source": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+        "label": "Jeff Geerling 实测照片",
+        "alt": "树莓派 5 运行 macOS 27.2 的桌面画面"
+      }
+    ],
+    "demo": {
+      "label": "查看原始视频",
+      "url": "https://www.youtube.com/watch?v=d2FmeQkUqtc"
+    }
+  },
+  "hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers": {
+    "title": "研究人员如何从数据里发现随机数的痕迹？",
+    "summary": "Hackaday 介绍 Blacklight.Science 利用算法留下的统计特征筛查论文数据。只能覆盖能拿到数据的样本。",
+    "check": "先确认数据的用途和作者解释，统计异常本身不足以认定学术不端。",
+    "basis": "source",
+    "source": {
+      "url": "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/",
+      "label": "报道原文"
+    }
+  },
+  "github.com/thrivima-labs/thrivima": {
+    "title": "让 AI 改一个零件，还能回到前一个版本吗？",
+    "summary": "Thrivima 在项目页介绍浏览器和桌面端的参数化建模，可保留设计修改历史、比较和合并分支。",
+    "check": "从同一个零件分出两版孔距，再回退一版，看装配关系是否保留。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/Thrivima-Labs/thrivima",
+      "label": "作者仓库"
+    }
+  },
+  "github.com/sangcheol618-hash/radar-doppler-lidar-prior-map-localization": {
+    "title": "定位时加上雷达速度，能否减少地图漂移？",
+    "summary": "新仓库简介把雷达测速和激光雷达地图定位结合起来，未核到实车数据。",
+    "check": "先查是否有相同路线、相同天气下的轨迹对照。",
+    "basis": "listing"
+  },
+  "github.com/cyanseek/openskydive-windows": {
+    "title": "Windows 上出现独立开发的桌面助手",
+    "summary": "OpenSkydive-Windows 的作者将其称为开源替代项目，尚未验证功能范围和系统要求。",
+    "check": "只在空白测试目录比较操作是否可中断，不把同名称作官方版本。",
+    "basis": "listing"
+  },
+  "github.com/santi4216/robot-arm-6dof-esp32": {
+    "title": "屏幕规划的机械臂轨迹，实物能跟得上吗？",
+    "summary": "仓库介绍了六自由度机械臂的轨迹规划界面和 ESP32 控制部分，尚未确认有完整实机录像。",
+    "check": "先找轨迹回放与实机运动同屏的片段。",
+    "basis": "listing"
+  },
+  "platformer.news/openais-skydive-feels-like-the-future": {
+    "title": "亲眼看完 Skydive 演示，记者看到了什么？",
+    "summary": "Casey Newton 记录了在 OpenAI 办公室观看产品人员操作桌面助手的经历。文章同时披露了作者与行业的关系。",
+    "check": "标清哪些动作由厂商演示，另找无人指导的上手记录。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+      "label": "记者现场记录"
+    }
+  },
+  "github.com/letenkov/ai-revenue-recovery-starter": {
+    "title": "企业的钱漏在了哪张账单上？",
+    "summary": "项目简介称能查找已提供却未结算的服务，暂未看到独立效果数据。",
+    "check": "用虚构的合同和账单各放一处漏项与重复项，统计误报。",
+    "basis": "listing"
   }
 };
