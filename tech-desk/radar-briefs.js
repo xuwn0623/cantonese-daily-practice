@@ -7843,5 +7843,344 @@ window.RADAR_BRIEFS = {
     "summary": "项目简介称能查找已提供却未结算的服务，暂未看到独立效果数据。",
     "check": "用虚构的合同和账单各放一处漏项与重复项，统计误报。",
     "basis": "listing"
+  },
+  "x.com/status/2133121936276275512": {
+    "title": "DeepSeek 正在接触网易团队？",
+    "summary": "MinLiBuilds 在原帖将消息标为传闻，仅提到接触 LobsterAI 团队。",
+    "check": "先等双方回应，不能写成收购、入职或集体跳槽。",
+    "basis": "source",
+    "source": {
+      "label": "原帖",
+      "url": "https://x.com/minlibuilds/status/2133121936276275512"
+    }
+  },
+  "radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports": {
+    "title": "AI 会答看片选择题，写整份报告还准吗？",
+    "summary": "RadAIBench 作者用同一批 70 例 CT 对比限定问题和完整报告，报告由另一模型参照医生原文评判。",
+    "check": "两项用的指标不同，论坛标题里的百分比不能当作临床误诊率。",
+    "basis": "source",
+    "source": {
+      "label": "作者测试方法",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+    }
+  },
+  "github.com/yazinsai/localgpt": {
+    "title": "手机连上自己的模型，聊天记录还能怎么用？",
+    "summary": "LocalGPT 的仓库介绍了手机端连接自有模型服务、对文件提问和搜索聊天记录，记忆与引用旧对话默认关闭。",
+    "check": "断开服务器后试着找回旧聊天，再试发新问题，区分记录在哪和推理在哪。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/yazinsai/localgpt"
+    }
+  },
+  "openai.com/business/customer-stories/deutsche-telekom-iaw": {
+    "title": "打电话时，翻译能直接放进运营商网络吗？",
+    "summary": "OpenAI 的客户案例称，德国电信 12 月上线网络侧实时通话翻译，无需另装应用或换专用手机。",
+    "check": "对照开通条件和支持的语言，实测两个人同时说话时的延迟。",
+    "basis": "source",
+    "source": {
+      "label": "客户案例",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    }
+  },
+  "goldfish.getalby.com": {
+    "title": "约 20 美元的开源签名器，成本怎么算？",
+    "summary": "Goldfish 项目方给出了使用现成部件的估价，价格是作者口径。",
+    "check": "对照清单区分零件、工具与运费，低成本并不能证明安全性。",
+    "basis": "source",
+    "source": {
+      "label": "项目主页",
+      "url": "https://goldfish.getalby.com/"
+    }
+  },
+  "eloovor.com/tools/resume-keyword-checker": {
+    "title": "简历里漏了哪些职位关键词？",
+    "summary": "Eloovor 提供简历和岗位描述对照，页面称匹配在浏览器中完成，并有内置示例。",
+    "check": "用虚构简历把同一技能换个说法，检查它能否认出同义词。关键词数不能预测录用。",
+    "basis": "source",
+    "source": {
+      "label": "试用入口",
+      "url": "https://www.eloovor.com/tools/resume-keyword-checker"
+    }
+  },
+  "github.com/rainer-sharp/ai-swarms.net": {
+    "title": "几台电脑上的本地模型能分工答题吗？",
+    "summary": "AI-Swarms 介绍跨设备选模型、并行生成后汇总、由另一模型复核等模式，可查看参与回答的模型。",
+    "check": "用相同任务对照一台和多台的总耗时，别漏记传输与合并时间。",
+    "basis": "source",
+    "source": {
+      "label": "作者仓库",
+      "url": "https://github.com/rainer-sharp/Ai-Swarms.net"
+    }
+  },
+  "github.com/bzdvdn/reactifact": {
+    "title": "AI 交付一份结果，能不能附上过程记录？",
+    "summary": "Reactifact 的项目说明提供会话和运行历史接口，方便开发者回查任务。",
+    "check": "挑一次失败运行，看能否追到输入和中间产物。有记录也不代表结论正确。",
+    "basis": "source",
+    "source": {
+      "label": "项目文档",
+      "url": "https://github.com/bzdvdn/reactifact"
+    }
+  },
+  "ichinaski.com/blog/chordwave-and-chordsheet": {
+    "title": "一段弹唱怎么整理成能分享的和弦谱？",
+    "summary": "Iñigo 在 12 月 15 日介绍了两个自制工具。ChordWave 用浏览器的 WebGPU 辅助扒谱，ChordSheet 负责编辑和分享。",
+    "check": "用自录的四个和弦盲测，先数需要手改几处，再看换一台设备能否运行。",
+    "basis": "source",
+    "source": {
+      "label": "作者制作笔记",
+      "url": "https://ichinaski.com/blog/chordwave-and-chordsheet/"
+    }
+  },
+  "kjarni.ai/speech-demo": {
+    "title": "AI 口播重音放错了，能用鼠标拖回来吗？",
+    "summary": "Kjarni 演示页提供音高和响度曲线，能对照原声并导出 WAV。页面提示先加载约 153 MB 的模型。",
+    "check": "只调整一句话里的一个词，盲听语气变化。已读页面说明，浏览器复测超时，未验证听感。",
+    "basis": "source",
+    "source": {
+      "label": "交互演示",
+      "url": "https://kjarni.ai/speech-demo/"
+    }
+  },
+  "github.com/demartinogiuseppe/loopwise": {
+    "title": "让模型重复跑几层，训练前能预判效果吗？",
+    "summary": "Loopwise 尝试估算开放模型重复利用部分网络层的质量代价，并列出了可测试的适配器。",
+    "check": "用同一批题比较预测和实测差距，同时记录生成时间。",
+    "basis": "source",
+    "source": {
+      "label": "作者仓库",
+      "url": "https://github.com/demartinogiuseppe/loopwise"
+    }
+  },
+  "arc53.github.io/arc-decide": {
+    "title": "四亿参数的决策模型能在网页里跑吗？",
+    "summary": "arc-decide 有在线实验入口，参数量和浏览器运行方式来自作者提交标题，尚未完成推理测试。",
+    "check": "记录首次加载、重复运行和断网后的差别。",
+    "basis": "listing"
+  },
+  "qmetrics.net": {
+    "title": "开源平替名单里，谁说自己能替代谁？",
+    "summary": "Qmetrics 在软件目录中标注项目方如何描述替代关系，页面也列出许可与活跃度信息。",
+    "check": "挑一款常用工具，核对原仓库说法和旧文件导入效果。",
+    "basis": "source",
+    "source": {
+      "label": "目录主页",
+      "url": "https://qmetrics.net/"
+    }
+  },
+  "flowbite.com/docs/getting-started/ui-sdk": {
+    "title": "网页上的按钮和折叠栏能跨项目复用吗？",
+    "summary": "Flowbite 文档用测试版 UI SDK 示范注册网页自定义组件，把外观和交互行为分开。",
+    "check": "同一折叠栏放进两个项目，试键盘导航和样式冲突。",
+    "basis": "source",
+    "source": {
+      "label": "官方示例",
+      "url": "https://flowbite.com/docs/getting-started/ui-sdk/"
+    }
+  },
+  "x.com/status/2133134916833693966": {
+    "title": "AI 说得很肯定时，你还会查原文吗？",
+    "summary": "Blanker 发帖追问大家是否越来越少讨论模型编造信息。它提出了问题，未提供用户行为统计。",
+    "check": "给三条相似引用混入一个虚构页码，观察第一处被核查的细节。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/0xblanker/status/2133134916833693966"
+    }
+  },
+  "x.com/status/2133136271757459526": {
+    "title": "说起 JEPA，你先想到研究者还是讲解者？",
+    "summary": "发帖人用个人联想评论技术概念的传播，不能据此判断公众认知或研究归属。",
+    "check": "把研究首发和传播节点画在同一条时间轴上。",
+    "basis": "source",
+    "source": {
+      "label": "原帖",
+      "url": "https://x.com/leothehorseman/status/2133136271757459526"
+    }
+  },
+  "x.com/status/2132863502402330933": {
+    "title": "科研数据异常，能直接认定作者造假吗？",
+    "summary": "社交媒体把 AI 筛查论文的结果写成定论，本轮未核到逐篇调查结论。",
+    "check": "回查论文更正、期刊回应和独立复核，不点名指控个人。",
+    "basis": "listing"
+  },
+  "x.com/status/2132859833208434885": {
+    "title": "天气预报模型也能像语言模型一样调用？",
+    "summary": "Hugging Face 联合创始人称 WeatherNext 2 已进入 Transformers，并以此讨论通用工具库的用途。",
+    "check": "先核模型版本、气象输入和硬件需求，进入库不等于普通电脑可以实时跑。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/clementdelangue/status/2132859833208434885"
+    }
+  },
+  "x.com/status/2133160175536374106": {
+    "title": "拍视频时，画面之外还有哪些隐私风险？",
+    "summary": "榜单声称能从动作推断输入，尚缺样本规模和独立验证。",
+    "check": "只作隐私提醒，拍摄时避开真实密码和私人操作画面。",
+    "basis": "listing"
+  },
+  "x.com/status/2133118243757851035": {
+    "title": "一条“第二次入职”的动态能说明什么？",
+    "summary": "宝玉梳理 Claude Code 团队人员流动，其中部分去向来自爆料。回到原团队的表述不能证明中间任职经历。",
+    "check": "把本人确认、雇主公告和第三方推测分列，再讨论人才回流。",
+    "basis": "source",
+    "source": {
+      "label": "作者梳理",
+      "url": "https://x.com/dotey/status/2133118243757851035"
+    }
+  },
+  "x.com/status/2133127633256993167": {
+    "title": "做一条雨后夜赛道，AI 最需要哪张参考图？",
+    "summary": "ZhanweiC 公开《滨海湾·最后三圈》制作过程。作者先用 Three.js 搭驾驶原型，再从夜景素材抽帧，逐项调整灯光、反射与抓地力。 桌面 Chrome 已实测可以进入比赛。",
+    "check": "从同一个弯道切入，先看湿路面，再看制动距离。作者自述采样约五千帧，未独立复现制作过程。",
+    "basis": "source",
+    "source": {
+      "label": "作者教程",
+      "url": "https://x.com/zhanweic/status/2133127633256993167"
+    },
+    "demo": {
+      "url": "https://marina-bay-gp.pages.dev/",
+      "label": "进入作者试玩页"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://marina-bay-gp.pages.dev/cover.jpg",
+        "source": "https://marina-bay-gp.pages.dev/",
+        "label": "ZhanweiC · 试玩页封面",
+        "alt": "《滨海湾·最后三圈》作者发布的游戏封面"
+      }
+    ]
+  },
+  "x.com/status/2133142399950225649": {
+    "title": "硬件厂商用上 AI，最先补齐哪块软件短板？",
+    "summary": "发帖人认为中国制造团队的软件迭代速度被低估，观点尚无跨企业统计支持。",
+    "check": "选一款持续更新的产品，用同一功能从反馈到修复的天数检验。",
+    "basis": "source",
+    "source": {
+      "label": "作者观点",
+      "url": "https://x.com/ryanhingshing/status/2133142399950225649"
+    }
+  },
+  "x.com/status/2133138803682595254": {
+    "title": "AI 生成的品牌视频能解释平台规则吗？",
+    "summary": "聚合标题提到一段生成视频和对去中心化的争议，未核到原片和官方说明。",
+    "check": "先核对发布主体和平台实际规则，画面不作事实证据。",
+    "basis": "listing"
+  },
+  "github.com/nkieth79/sortingagent": {
+    "title": "让虚拟分拣员学会分类，换件物品还行吗？",
+    "summary": "SortingAgent 的仓库简介称在 Unity 中用强化学习训练分拣任务，目前未核到实机演示。",
+    "check": "换颜色、换位置分别测，观察模型究竟学到了什么。",
+    "basis": "listing"
+  },
+  "scalix.world/desktop": {
+    "title": "桌面 AI 把聊天和浏览器放在一起，什么时候需要人接手？",
+    "summary": "Scalix Desktop 主页列出多模型聊天、内置浏览器和常驻助手，提供多个桌面系统版本。",
+    "check": "看接手后能否从同一页面继续，切换期间用虚构数据做测试。",
+    "basis": "source",
+    "source": {
+      "label": "产品主页",
+      "url": "https://scalix.world/desktop"
+    }
+  },
+  "github.com/noorfatima2107/socialsense-ai": {
+    "title": "AI 读完客户留言，能认出一句反话吗？",
+    "summary": "SocialSense-AI 简介称用自然语言处理分析情绪与用户反馈，尚未核到中文样本。",
+    "check": "拿同一句“真快”搭配好评和延误投诉，检查前后文是否改变结果。",
+    "basis": "listing"
+  },
+  "x.com/status/2133120798592565466": {
+    "title": "微信里发指令，究竟是哪台电脑在执行？",
+    "summary": "博主演示将聊天入口、第三方插件和桌面工具串起来。可用额度和运行设备条件尚待独立验证。",
+    "check": "先核官方授权和权限范围，不把个人试用额度写成长期免费。",
+    "basis": "source",
+    "source": {
+      "label": "博主原帖",
+      "url": "https://x.com/wangtuai888/status/2133120798592565466"
+    }
+  },
+  "x.com/status/2133117430272782820": {
+    "title": "“给我一个计划”为什么经常只换来套话？",
+    "summary": "老白在串帖开头提出用更具体的任务替代泛泛提问。本次只读到首帖，未核全套例子。",
+    "check": "用同一份材料，一次只问计划，另一次补预算、截止日和验收条件，比较可执行步骤。",
+    "basis": "source",
+    "source": {
+      "label": "串帖入口",
+      "url": "https://x.com/laobaishare/status/2133117430272782820"
+    }
+  },
+  "hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr": {
+    "title": "老式电视棒有了新的开源替代方案？",
+    "summary": "Hackaday 介绍 SDR32 接收器项目及其硬件选型，目前能确认的是作者设计和技术报道。",
+    "check": "比较价格、兼容软件与成品可购性，不把原型当成熟产品。",
+    "basis": "source",
+    "source": {
+      "label": "项目报道",
+      "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/"
+    }
+  },
+  "hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast": {
+    "title": "列车上的老标语，为什么和今天的乘车体验不一样？",
+    "summary": "Hackaday 引用 Marc Flint 的交通史视频，追溯英国列车乘客求助设施的演变。",
+    "check": "用不同年代的车厢照片讲设计变化，旧标语不作今天的乘车指引。",
+    "basis": "source",
+    "source": {
+      "label": "技术史文章",
+      "url": "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/"
+    }
+  },
+  "cnx-software.com/2026/12/16/onlogic-fanless-wildcat-lake-hardware-helix-hx430-industrial-pc-tacton-tc300-panel-pc": {
+    "title": "一台没风扇的工控机能连续跑多久？",
+    "summary": "CNX Software 报道 OnLogic 推出 Helix HX430 工控机和 Tacton TC300 一体机，两者采用英特尔 Core Series 3 平台。",
+    "check": "核对散热环境和持续负载，峰值算力说明不了长时间表现。",
+    "basis": "source",
+    "source": {
+      "label": "硬件报道",
+      "url": "https://www.cnx-software.com/2026/12/16/onlogic-fanless-wildcat-lake-hardware-helix-hx430-industrial-pc-tacton-tc300-panel-pc/"
+    }
+  },
+  "github.com/amirh8951/hierarchical-rl-quadruped-locomotion": {
+    "title": "四足机器人走路，分层控制能帮它纠偏吗？",
+    "summary": "新项目简介提到分层强化学习和残差控制，当前没有核实实机测试条件。",
+    "check": "先找同一段地面上开启和关闭纠偏的连续对照。",
+    "basis": "listing"
+  },
+  "github.com/l-android-l/susu-practice-dobot": {
+    "title": "两台桌面机械臂怎样配合搬东西？",
+    "summary": "俄文仓库简介提到学生团队控制两台 Dobot Magician，尚未确认是否有同步协作录像。",
+    "check": "先核一台放下、另一台接手的连续动作，再看失败重试。",
+    "basis": "listing"
+  },
+  "github.com/luchuan1/twinpin": {
+    "title": "手机边框双销装配，差一点点会怎样？",
+    "summary": "TwinPin 用仿真学习对齐双销并提供同步回放，仓库简介没有给出量产线良率。",
+    "check": "把成功与卡住的两次回放对齐，看最早从哪一帧开始偏移。",
+    "basis": "listing"
+  },
+  "github.com/cyanseek/roboshift": {
+    "title": "系统显示“已签收”，机器人真把东西送对了吗？",
+    "summary": "RoboShift 让代理处理工单和配送，再把签收记录与实际交付比对。机械臂、配送和接收端都是独立仿真，尚未接实机。",
+    "check": "把工单和回放并排，先遮住目的地请观众判断，最后揭晓送到哪一站。",
+    "basis": "source",
+    "source": {
+      "label": "作者评测与回放",
+      "url": "https://github.com/cyanseek/RoboShift"
+    }
+  },
+  "github.com/bturkoglu/gemstone-io": {
+    "title": "开发板上的传感器能少写多少代码？",
+    "summary": "Gemstone O1 的 Python 库列出惯性测量、串口等接口，支持范围目前以仓库简介为准。",
+    "check": "先核具体板卡版本，再看读回第一条传感器数据需要几步。",
+    "basis": "listing"
+  },
+  "stratechery.com/2026/skydive-the-transition-period-claude-widgets": {
+    "title": "从聊天框到桌面助手，谁掌握用户入口？",
+    "summary": "Ben Thompson 的专栏将 Skydive 和 Claude 小组件放在一起讨论，本次仅核到文章标题与订阅入口。",
+    "check": "对照两款工具由谁发起、谁确认、谁保留记录，不把猜测归给作者。",
+    "basis": "listing"
   }
 };
