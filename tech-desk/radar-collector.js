@@ -3,7 +3,7 @@
   const technology = /\b(ai|llm|agent|model|robot\w*|autonom\w*|vision|render\w*|video|image|3d|open.source|hardware|drone\w*|simulation|browser|gpu|chip\w*|self.driving|arxiv|deepmind|waymo|anthropic|openai)\b/i;
   const firstHandHost = /(^|\.)(github\.com|arxiv\.org|huggingface\.co|youtube\.com|youtu\.be|vimeo\.com)$/i;
   const companyEvent = /\b(antitrust|acquisition|acquires|merger|layoff\w*|resign\w*|restructur\w*|executive succession|earnings|sec filing|regulat\w*|lawsuit|cfo|revenue)\b|反垄断|收购|并购|裁员|卸任|离职|换帅|接任|组织调整|财报|营收|监管|听证|诉讼|董事会/iu;
-  const hardwareEvent = /\b(robotics|robot(?:s|axi|ic)?|humanoid|robot arm|self.driving|autonomous (?:vehicle|car|driving)|drone\w*|wearable\w*|crowdfund\w*|kickstarter|raspberry pi|firmware|handheld|semiconductor)\b|机器人|机器狗|实机|无人驾驶|自动驾驶|概念车|座舱|众筹|硬件|芯片/iu;
+  const hardwareEvent = /\b(robotics|robot(?:s|axi|ic)?|humanoid|robot arm|self.driving|autonomous (?:vehicle|car|driving)|drone\w*|wearable\w*|crowdfund\w*|kickstarter|raspberry pi|firmware|handheld|semiconductor)\b|机器人|机器狗|灵巧手|机械臂|扑翼飞行器|仿生机械|实机|无人驾驶|自动驾驶|概念车|座舱|众筹|硬件|芯片/iu;
   const newest = (a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
   const strongest = (a, b) => b.score - a.score || newest(a, b);
 
@@ -147,20 +147,22 @@
       });
   }
 
-  async function publishedFeed(url, source, sourceLabel, now) {
+  async function publishedFeed(url, source, sourceLabel, now, hours = 24) {
     const xml = await text(url);
-    if (!/<(?:feed|rss)\b/i.test(xml)) throw new Error('Unrecognized feed');
+    if (!/<(?:feed|rss|rdf:RDF)\b/i.test(xml)) throw new Error('Unrecognized feed');
     const entries = [...xml.matchAll(/<(entry|item)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)];
     const items = entries.flatMap(([, , entry]) => {
       const title = xmlText(entry.match(/<title(?:\s[^>]*)?>([\s\S]*?)<\/title>/i)?.[1]);
       const url = publicUrl(xmlText(entry.match(/<link>([\s\S]*?)<\/link>/i)?.[1] ??
         entry.match(/<link\b[^>]*\bhref=["']([^"']+)["']/i)?.[1]));
-      const published = entry.match(/<(published|pubDate)>([^<]+)<\/\1>/i)?.[2];
+      const published = entry.match(/<(published|pubDate|dc:date)>([^<]+)<\/\1>/i)?.[2];
       const timestamp = Date.parse(published);
-      if (!title || !url || !Number.isFinite(timestamp) || timestamp < now - 24 * hour) return [];
+      if (!title || !url || !Number.isFinite(timestamp) || timestamp < now - hours * hour || timestamp > now) return [];
       return [{ title, url: url.href, source, sourceLabel, publishedAt: new Date(timestamp).toISOString(),
+        ...(/youtube(?:-nocookie)?\.com\/(?:embed|watch)|youtu\.be\/|vimeo\.com\/\d|\.mp4\b|\.webm\b|<video\b/i.test(entry) && { mediaHint: true }),
         score: 25, primary: true, direct: true, rank: 5 }];
     });
+    if (entries.length && !entries.some(([, , entry]) => /<(published|pubDate|dc:date)>/i.test(entry))) throw new Error('Missing dates');
     return { scanned: entries.length, items };
   }
 
@@ -245,6 +247,7 @@
         }
       }
     }
+    const robotFirst = (a, b) => Number(!!b.demoHint) - Number(!!a.demoHint) || newest(a, b);
     for (const batch of batches) {
       const active = (batch.items ?? []).filter((item) => {
         const age = now - Date.parse(item.publishedAt);
@@ -257,7 +260,7 @@
         if (view === 'change') return Boolean(changeFor(item));
         return lane === 6 ? item.primary : item.score > 1 || item.direct || item.xLead;
       });
-      const selected = active.sort(lane === 6 ? newest : strongest).slice(0, 10);
+      const selected = active.sort(batch.id === 'sources-robots' ? robotFirst : lane === 6 ? newest : strongest).slice(0, 10);
       for (const item of selected) {
         const key = canonical(item.url);
         const matches = groups.get(key) ?? [];
@@ -274,8 +277,9 @@
       };
     });
     const sorted = cards.sort(lane === 6 ? newest : strongest);
-    if (view !== 'all' || lane !== 24) return sorted.slice(0, 18);
-    const priority = sorted.filter((item) => item.direct || item.xLead).slice(0, 6);
+    if (view !== 'all') return sorted.slice(0, 18);
+    const priority = channel === 'hardware' ? sorted.filter(item => item.robotLead).sort(robotFirst).slice(0, 3) : [];
+    if (lane === 24) priority.push(...sorted.filter(item => !priority.includes(item) && (item.direct || item.xLead)).slice(0, 6));
     const chosen = new Set(priority.map((item) => item.key));
     return [...priority, ...sorted.filter((item) => !chosen.has(item.key))].slice(0, 18);
   }

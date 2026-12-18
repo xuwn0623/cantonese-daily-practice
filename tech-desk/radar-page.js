@@ -238,7 +238,8 @@
 
   function render() {
     if (panel.hidden) return;
-    const feeds = batches.filter(({ id }) => scopedFeeds[channel].has(id) || id === 'sources-' + channel);
+    const feeds = batches.filter(({ id }) => scopedFeeds[channel].has(id) || id === 'sources-' + channel ||
+      (channel === 'hardware' && id === 'sources-robots'));
     const last = feeds.map(({ attemptedAt }) => attemptedAt).sort().at(-1);
     time.textContent = last ? '最近扫描 ' + format.format(new Date(last)) : '';
     const items = matchingItems();

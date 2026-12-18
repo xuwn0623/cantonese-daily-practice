@@ -1,5 +1,343 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-18",
+    "summary": "从爬行的手、能自己接上的三角板到山路上没人骑的自行车，回看机器人实拍。",
+    "items": [
+      {
+        "id": "robot-hand-20261218",
+        "category": "硬科技",
+        "topic": "灵巧手",
+        "robotDemo": true,
+        "stage": "原片回看",
+        "evidence": "EPFL 与作者原片",
+        "eventDate": "2026-01-21 · 校方发布",
+        "foundDate": "2026-12-18",
+        "title": "这只机械手把手腕一松，自己爬出去拿东西了",
+        "fact": "看它从机械臂上脱开，几根手指轮流撑桌面。拿到东西后，手里已经攥着一件，还能腾出手指接着拿。研究团队把手掌两面都做成了抓取面。",
+        "angle": "第一遍只放爬行，让人猜它有几条腿。第二遍从脱腕前开始放，暂停数一数，哪几根手指在走，哪几根在搬货？",
+        "limit": "脱离机械臂不代表没有供电线，也不能据此判断能自主找物。留意原片速度标注。",
+        "heat": "按演示画面与可核实程度入选，未以转载播放量判断热度。",
+        "links": [
+          {
+            "label": "作者实验合集",
+            "url": "https://kunpengyao.github.io/"
+          },
+          {
+            "label": "EPFL 研究说明",
+            "url": "https://actu.epfl.ch/news/reversible-detachable-robotic-hand-redefines-dexte/"
+          },
+          {
+            "label": "团队视频",
+            "url": "https://www.youtube.com/watch?v=5WtqwaqAKJ4"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://kunpengyao.github.io/assets/videos/crawling-hand.mp4",
+            "source": "https://kunpengyao.github.io/",
+            "label": "脱腕、爬行与抓握",
+            "alt": "脱腕、爬行与抓握"
+          },
+          {
+            "kind": "video",
+            "url": "https://kunpengyao.github.io/assets/videos/crawling-hand-three-object-retrieval.mp4",
+            "source": "https://kunpengyao.github.io/",
+            "label": "连续取回三个物体",
+            "alt": "连续取回三个物体"
+          }
+        ]
+      },
+      {
+        "id": "robot-smash-20261218",
+        "category": "硬科技",
+        "topic": "运动机器人",
+        "robotDemo": true,
+        "stage": "近期报道 · 实验演示",
+        "evidence": "港大 MMLab · SMASH",
+        "eventDate": "2026-12-16 · IEEE 再报道，项目更早公开",
+        "foundDate": "2026-12-18",
+        "title": "球朝镜头飞过来，你来得及挥拍吗？先看机器人的第一视角",
+        "fact": "港大和 KinetixAI 把摄像头装到了人形机器人身上。项目页把第一视角和不同场地的对打分开给你看，可以直接比较球在镜头里有多小、机器人要移动多远。",
+        "angle": "先遮住机器人全身，只留来球，让观众猜落点。再切场边机位，看看它为了这一拍挪了几步。两段是不同回合。",
+        "limit": "研究演示仍有场地定位条件。精选回合不能用来计算胜率，近期报道日期也不等于首发。",
+        "heat": "按演示画面与可核实程度入选，未以转载播放量判断热度。",
+        "links": [
+          {
+            "label": "港大项目与完整演示",
+            "url": "https://mmlab.hk/Smash/"
+          },
+          {
+            "label": "IEEE 报道",
+            "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot"
+          },
+          {
+            "label": "研究论文",
+            "url": "https://arxiv.org/abs/2604.01158"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://assets.kinetixai.cn/202603262/fpv-6hits.mp4",
+            "source": "https://mmlab.hk/Smash/",
+            "label": "机器人视角 · 看来球",
+            "alt": "机器人视角 · 看来球",
+            "poster": "https://assets.kinetixai.cn/202603262/fpv.png"
+          },
+          {
+            "kind": "video",
+            "url": "https://assets.kinetixai.cn/20260326/3rd%20floor%20%E2%80%93%208%20hits.mp4",
+            "source": "https://mmlab.hk/Smash/",
+            "label": "场边视角 · 看脚步",
+            "alt": "场边视角 · 看脚步",
+            "poster": "https://assets.kinetixai.cn/202603262/3rdfloor.png"
+          }
+        ]
+      },
+      {
+        "id": "robot-mori-20261218",
+        "category": "硬科技",
+        "topic": "模块机器人",
+        "robotDemo": true,
+        "stage": "原片回看",
+        "evidence": "EPFL · Mori3 论文附片",
+        "eventDate": "2023-06-12 · 论文发表",
+        "foundDate": "2026-12-18",
+        "title": "两块三角板自己扣在一起，十块能撑起一只四足机器人",
+        "fact": "第一段盯着边缘的小锁扣，两个模块对准后自动接上。第二段换成十块拼好的模块，原本趴平的结构撑起身体，迈出第一步。",
+        "angle": "用纸三角形在桌上摆出一条腿，再放起身原片。请观众猜，膝盖藏在哪条边上？",
+        "limit": "对接与行走是两项分开拍的实验。不能剪成散件全程自动组装，也未在太空验证。",
+        "heat": "按演示画面与可核实程度入选，未以转载播放量判断热度。",
+        "links": [
+          {
+            "label": "实验室原片",
+            "url": "https://www.youtube.com/watch?v=QVqAVp-SgyQ"
+          },
+          {
+            "label": "论文附片 2、6",
+            "url": "https://www.nature.com/articles/s42256-023-00676-8"
+          },
+          {
+            "label": "实验室项目",
+            "url": "https://www.paikslab.com/rrl-projects/mori-3"
+          },
+          {
+            "label": "校方介绍",
+            "url": "https://actu.epfl.ch/news/mori3-a-polygon-shapeshifting-robot-for-space-trav/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42256-023-00676-8/MediaObjects/42256_2023_676_MOESM3_ESM.mp4",
+            "source": "https://www.nature.com/articles/s42256-023-00676-8",
+            "label": "附片 2 · 两块自动对接",
+            "alt": "附片 2 · 两块自动对接",
+            "poster": "https://actu.epfl.ch/image/133642/640x360.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42256-023-00676-8/MediaObjects/42256_2023_676_MOESM7_ESM.mp4",
+            "source": "https://www.nature.com/articles/s42256-023-00676-8",
+            "label": "附片 6 · 起身行走",
+            "alt": "附片 6 · 起身行走"
+          }
+        ]
+      },
+      {
+        "id": "robot-spirobs-20261218",
+        "category": "硬科技",
+        "topic": "软体机器人",
+        "robotDemo": true,
+        "stage": "原片回看",
+        "evidence": "中国科大 · SpiRobs",
+        "eventDate": "2024-12-21 · 校方发布",
+        "foundDate": "2026-12-18",
+        "title": "一根直条怎么知道，该卷几圈才能抓牢东西？",
+        "fact": "中国科大团队先画出触手卷到最紧时的螺旋线，再把它拆成一节节，反推伸直时每节的形状。拉索一收，触手就顺着物体外形卷起来。",
+        "angle": "先拿一条普通纸带试着兜住水杯，再看触手从细端开始弯。暂停到接触物体的一刻，看看还有几节能继续卷。",
+        "limit": "展示的是不同尺寸的多套样机。承重、精度和尺寸要逐项核对。",
+        "heat": "按演示画面与可核实程度入选，未以转载播放量判断热度。",
+        "links": [
+          {
+            "label": "哔哩哔哩演示",
+            "url": "https://www.bilibili.com/video/BV1YLAUz7EhJ/"
+          },
+          {
+            "label": "中国科大原文",
+            "url": "https://news.ustc.edu.cn/info/1001/90166.htm"
+          },
+          {
+            "label": "作者发布",
+            "url": "https://www.youtube.com/watch?v=2GFyFmMm9-A"
+          },
+          {
+            "label": "开源项目",
+            "url": "https://github.com/ZhanchiWang/Open-Spiral-Robots"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://news.ustc.edu.cn/__local/1/5A/49/42142C407CA5CDD7A132F21EA19_BD6AB1D3_1E0487.png",
+            "source": "https://www.bilibili.com/video/BV1YLAUz7EhJ/",
+            "label": "校方配图 · 点此看 B 站演示",
+            "alt": "校方配图 · 点此看 B 站演示",
+            "bvid": "BV1YLAUz7EhJ"
+          }
+        ]
+      },
+      {
+        "id": "robot-bike-20261218",
+        "category": "硬科技",
+        "topic": "运动机器人",
+        "robotDemo": true,
+        "stage": "原片回看",
+        "evidence": "RAI Institute × 苏黎世联邦理工",
+        "eventDate": "2026-12 · 团队发布",
+        "foundDate": "2026-12-18",
+        "title": "一辆没人骑的自行车，怎么在山路上下坡过弯？",
+        "fact": "看车轮前面那条窄土路。研究团队让双轮机器人靠车载感知和计算沿着山地车道骑行，报告的平均速度是每秒 3.26 米，约合每小时 11.7 公里。",
+        "angle": "在进弯前停住画面，让观众用手指划出会选的路线。再看车身什么时候开始倾斜，什么时候回正。",
+        "limit": "特定山地车道测试，不能外推到混合交通。项目页标注论文在审。",
+        "heat": "按演示画面与可核实程度入选，未以转载播放量判断热度。",
+        "links": [
+          {
+            "label": "团队实拍与路线回放",
+            "url": "https://pages.rai-inst.com/autonomous-trail-racing/"
+          },
+          {
+            "label": "研究所博客",
+            "url": "https://rai-inst.com/resources/blog/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://pages.rai-inst.com/autonomous-trail-racing/assets/video/hero_loop.mp4",
+            "source": "https://pages.rai-inst.com/autonomous-trail-racing/",
+            "label": "山道骑行",
+            "alt": "山道骑行",
+            "poster": "https://pages.rai-inst.com/autonomous-trail-racing/assets/brand/og-card.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://pages.rai-inst.com/autonomous-trail-racing/assets/rung/allmend.mp4",
+            "source": "https://pages.rai-inst.com/autonomous-trail-racing/",
+            "label": "Allmend 测试片段",
+            "alt": "Allmend 测试片段"
+          }
+        ]
+      },
+      {
+        "id": "robot-fly-20261218",
+        "category": "硬科技",
+        "topic": "仿生飞行",
+        "robotDemo": true,
+        "stage": "原片回看",
+        "evidence": "国防科大 · 论文附片",
+        "eventDate": "2026-10-22 · 论文发表",
+        "foundDate": "2026-12-18",
+        "title": "指尖上的小飞虫，能自己带着电池飞四分钟吗？",
+        "fact": "先分清两台样机。校方 4 月介绍的轻量样机只有 55 毫克、翼展 28 毫米。10 月论文里，带着电源无缆飞行超过 240 秒的整套系统重 984 毫克，翼展 68 毫米。",
+        "angle": "在尺子上划出 28 毫米和 68 毫米，先让观众选哪一台能带电飞，再放论文的续航实验。",
+        "limit": "没有证据能把截图中指尖上的特写认定为续航实验的样机。四分钟是论文报告的特定低功耗测试结果，附片 4 时长约 66 秒，并非四分钟不剪辑的录像。",
+        "heat": "按演示画面与可核实程度入选，未以转载播放量判断热度。",
+        "links": [
+          {
+            "label": "论文与附片 4",
+            "url": "https://www.nature.com/articles/s41467-026-78914-x"
+          },
+          {
+            "label": "55 毫克样机报道",
+            "url": "https://www.nudt.edu.cn/kxyj/kydt/41baad7d224a41caa6ec6604e79fb15d.htm"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-78914-x/MediaObjects/41467_2026_78914_MOESM6_ESM.mp4",
+            "source": "https://www.nature.com/articles/s41467-026-78914-x",
+            "label": "附片 4 · 无缆飞行实验",
+            "alt": "附片 4 · 无缆飞行实验",
+            "poster": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-78914-x/MediaObjects/41467_2026_78914_Fig1_HTML.png"
+          }
+        ]
+      },
+      {
+        "id": "robot-zip-20261218",
+        "category": "硬科技",
+        "topic": "模块机器人",
+        "robotDemo": true,
+        "stage": "原片回看",
+        "evidence": "MIT CSAIL · Y-zipper",
+        "eventDate": "2026 · CHI 会议",
+        "foundDate": "2026-12-18",
+        "title": "机器人收腿的时候，为什么能把腿卷起来？",
+        "fact": "这条腿由三条柔软的带子组成。穿过特制拉头，三边咬合成一根能支撑重量的杆。拉头反向移动，杆又能拆回软带。",
+        "angle": "先把普通拉链拉到头，试试它能不能立住。再切到团队的三面拉链，放大截面，让观众看第三条带子补上了哪里。",
+        "limit": "团队演示的是 3D 打印的特殊结构，普通衣服拉链不能直接替代。",
+        "heat": "按演示画面与可核实程度入选，未以转载播放量判断热度。",
+        "links": [
+          {
+            "label": "团队视频",
+            "url": "https://www.youtube.com/watch?v=AWig98GVIno"
+          },
+          {
+            "label": "项目图解与论文",
+            "url": "https://hcie.csail.mit.edu/research/y-zipper/y-zipper.html"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://hcie.csail.mit.edu/research/y-zipper/images/head.png",
+            "source": "https://www.youtube.com/watch?v=AWig98GVIno",
+            "label": "看三条软带合成一根杆",
+            "alt": "看三条软带合成一根杆",
+            "embed": "https://www.youtube-nocookie.com/embed/AWig98GVIno"
+          }
+        ]
+      },
+      {
+        "id": "robot-matrix-20261218",
+        "category": "硬科技",
+        "topic": "人形机器人",
+        "robotDemo": true,
+        "stage": "原片回看",
+        "evidence": "Matrix Robotics · MATRIX-3",
+        "eventDate": "2026-01-10 · 厂商发布",
+        "foundDate": "2026-12-18",
+        "title": "给机器人蒙上眼睛，它还能知道你碰了哪里吗？",
+        "fact": "MATRIX-3 的发布材料把仿生皮肤纹理和触觉感知放在一起介绍。视频里最值得找的是发生接触的瞬间，手指碰到东西之后，动作有没有跟着改变？",
+        "angle": "把问题拆成三步，能感觉到接触、能定位接触点、能改变力道。只给片中实际展示的步骤打勾。",
+        "limit": "这是厂商演示。蒙眼是可设计的验证问题，公开片段不能证明它已通过盲测。",
+        "heat": "按演示画面与可核实程度入选，未以转载播放量判断热度。",
+        "links": [
+          {
+            "label": "厂商产品页",
+            "url": "https://matrixrobotics.ai/zh-cn"
+          },
+          {
+            "label": "发布视频",
+            "url": "https://www.youtube.com/watch?v=dX1IG16Nr1E"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://matrixrobotics.ai/matrix-3/matrix-3-hero-video.jpg",
+            "source": "https://www.youtube.com/watch?v=dX1IG16Nr1E",
+            "label": "厂商展示 · MATRIX-3",
+            "alt": "厂商展示 · MATRIX-3",
+            "embed": "https://www.youtube-nocookie.com/embed/dX1IG16Nr1E"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "summary": "把四份文件剪碎，留几个只有你知道的数字。再试试只换一段鼓点、剪掉一句废话，最后看车里的辅助驾驶到底接管了什么。",
     "items": [

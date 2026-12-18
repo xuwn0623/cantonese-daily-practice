@@ -246,7 +246,10 @@ function buildMediaGallery(media) {
       asset.playsInline = true;
       asset.preload = 'metadata';
       asset.setAttribute('aria-label', preview.alt);
-      if (safeHttps(preview.poster)) asset.poster = preview.poster;
+      if (safeHttps(preview.poster)) {
+        asset.poster = preview.poster;
+        asset.preload = 'none';
+      }
     } else {
       asset.alt = preview.alt;
       asset.loading = 'lazy';
@@ -271,7 +274,8 @@ function buildMediaGallery(media) {
     frame.append(asset);
     asset.src = preview.url;
     const caption = element('figcaption');
-    if (location.protocol === 'https:' && canEmbed(preview.embed)) {
+    const bili = /^BV[0-9A-Za-z]{10}$/.test(preview.bvid ?? '');
+    if (location.protocol === 'https:' && (canEmbed(preview.embed) || bili)) {
       const play = element('button', '卡内播放', 'quiet preview-play');
       play.type = 'button';
       play.addEventListener('click', () => {
@@ -280,7 +284,7 @@ function buildMediaGallery(media) {
         player.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
         player.referrerPolicy = 'strict-origin-when-cross-origin';
         player.allowFullscreen = true;
-        player.src = `${preview.embed}?autoplay=1`;
+        player.src = bili ? 'https://player.bilibili.com/player.html?bvid=' + preview.bvid + '&autoplay=1' : preview.embed + '?autoplay=1';
         frame.replaceChildren(player);
         player.focus();
         play.remove();
@@ -407,7 +411,10 @@ function render() {
   const state = preferences[channelId];
   const { editions, field } = channel;
   const edition = editions.find(({ date }) => date === state.date);
-  const base = edition?.items ?? [];
+  const allRobots = channelId === 'hardware' && state.date === 'robots';
+  const base = allRobots ? [...new Map(editions.flatMap(e => e.items)
+    .filter(item => item.robotDemo || (/机器人|机械手|机械臂|机器狗/.test(item.topic + item.title) &&
+      item.media?.some(m => m.kind === 'video' || m.embed || m.bvid))).map(item => [item.id, item])).values()] : edition?.items ?? [];
   const isIdeas = channelId === 'ideas';
   if (isIdeas) {
     const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai' }).format();
@@ -431,7 +438,7 @@ function render() {
   const matches = base.filter((item) => (
     (!state.category || item[field] === state.category) &&
     (!onlyPrecedents || item.precedent) &&
-    [item.title, item.category, item.claim, item.fact, item.angle, item.tryIt, item.company, item.region, item.topic, item.stage, item.analysis, item.impact,
+    [item.title, item.category, item.evidence, item.eventDate, item.claim, item.fact, item.angle, item.tryIt, item.company, item.region, item.topic, item.stage, item.analysis, item.impact,
       item.precedent?.title, item.precedent?.creator, item.precedent?.whyNow, ...item.links.map(({ label }) => label)]
       .some((value) => typeof value === 'string' && value.toLowerCase().includes(query))
   ));
@@ -463,6 +470,7 @@ const shareDesk = byId('share-desk');
 shareDesk?.addEventListener('click', async () => {
   const url = new URL('https://xuwn0623.github.io/cantonese-daily-practice/tech-desk/');
   url.search = new URL(routeHref(channelId, activeView), url).search;
+  if (channelId === 'hardware' && activeView === 'picks' && preferences.hardware.date === 'robots') url.searchParams.set('archive', 'robots');
   try {
     await navigator.clipboard.writeText(url.href);
     announce('已复制当前栏目的公开链接，朋友无需登录');
@@ -482,6 +490,7 @@ function renderRoute() {
   const viewingSaved = activeView === 'saved';
   if (shareDesk) shareDesk.hidden = viewingSaved;
   const state = preferences[channelId];
+  if (channelId === 'hardware' && activeView === 'picks' && params.get('archive') === 'robots') state.date = 'robots';
   document.body.dataset.channel = channelId;
   const title = viewingSaved ? '我的收藏' : channel.label;
   document.title = title + (activeView === 'radar' ? ' · 热点雷达' : '') + ' · 每日科技溯源台';
@@ -493,6 +502,12 @@ function renderRoute() {
   description.textContent = activeView === 'radar'
     ? '按北京时间的收录日期回看。跨天重复的线索合并显示，卡片保留原帖或信源时间。'
     : '已核查出处，附可拍角度、素材和已知限制。';
+  if (activeView === 'picks' && channelId === 'hardware') {
+    description.textContent = '先看动作，再看实验条件。';
+    const see = element('a', '跨日期看机器人演示 →');
+    see.href = routeHref('hardware', 'picks') + '&archive=robots';
+    description.append(see);
+  }
   for (const link of document.querySelectorAll('a[data-channel], a[data-view]')) {
     const selected = link.dataset.channel ? !viewingSaved && link.dataset.channel === channelId : link.dataset.view === activeView;
     link.href = routeHref(link.dataset.channel ?? channelId, link.dataset.view ?? (viewingSaved ? 'picks' : activeView));
@@ -503,6 +518,7 @@ function renderRoute() {
   byId('radar-panel').hidden = activeView !== 'radar';
   byId('saved-panel').hidden = !viewingSaved;
   dateSelect.replaceChildren(...channel.editions.map(({ date }) => new Option(formatDate(date), date)));
+  if (channelId === 'hardware') dateSelect.prepend(new Option('机器人演示 · 跨日期', 'robots'));
   if (!channel.editions.length) dateSelect.append(new Option('暂无归档', ''));
   dateSelect.disabled = channel.editions.length === 0;
   dateSelect.value = state.date ?? '';
@@ -527,6 +543,12 @@ window.addEventListener('popstate', renderRoute);
 dateSelect.addEventListener('change', () => {
   const state = preferences[channelId];
   state.date = dateSelect.value;
+  if (channelId === 'hardware' && location.protocol === 'https:') {
+    const url = new URL(location.href);
+    if (state.date === 'robots') url.searchParams.set('archive', 'robots');
+    else url.searchParams.delete('archive');
+    history.replaceState(null, '', url);
+  }
   state.category = '';
   render();
 });
@@ -587,9 +609,10 @@ function renderSources() {
       groups.set(source.group, section);
     }
     const row = element('div', '', 'feed');
-    const mode = source.feed || source.watch === 'automatic' ? '自动订阅' :
+    const mode = source.channelSearch ? '视频号待核' : source.scan && !source.feed ? '自动查新' : source.feed || source.watch === 'automatic' ? '自动订阅' :
       source.watch === 'priority' ? '每轮核查' : source.watch === 'reference' ? '溯源资料' : '轮查';
-    row.append(externalLink(source.name, source.url), element('span', mode, 'source-mode'), element('p', source.purpose));
+    row.append(source.channelSearch ? element('strong', source.name) : externalLink(source.name, source.url), element('span', mode, 'source-mode'), element('p', source.purpose));
+    if (source.channelSearch) row.append(externalLink('检索同名图文 ↗', source.url));
     if (source.links?.length) {
       const links = element('div', '', 'source-links');
       for (const { label, url } of source.links) links.append(externalLink(label, url));
