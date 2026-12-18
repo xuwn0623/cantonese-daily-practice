@@ -8182,5 +8182,448 @@ window.RADAR_BRIEFS = {
     "summary": "Ben Thompson 的专栏将 Skydive 和 Claude 小组件放在一起讨论，本次仅核到文章标题与订阅入口。",
     "check": "对照两款工具由谁发起、谁确认、谁保留记录，不把猜测归给作者。",
     "basis": "listing"
+  },
+  "x.com/status/2133613460378243115": {
+    "title": "Claude 提出的科学猜想，谁来验证？",
+    "summary": "热帖讨论 Anthropic 提供的最高一亿美元研究资助。资助上限和已经发放的金额要分开看。",
+    "basis": "listing",
+    "check": "追踪第一批独立验证结果。"
+  },
+  "x.com/status/2133624240683589660": {
+    "title": "Claude 桌面端出现语音写作入口",
+    "summary": "用户称能开口起草文字。目前缺不同系统的开放范围和中文识别效果。",
+    "basis": "listing",
+    "check": "同一段带人名的口述，数数最后改了几个字。"
+  },
+  "x.com/status/2133743338071212488": {
+    "title": "马斯克预告 Grok 4.8 的发布时间",
+    "summary": "榜单转述马斯克称下周发布，具体日期和用户能用上的时间仍待官方确认。",
+    "basis": "listing"
+  },
+  "x.com/status/2133665154470683001": {
+    "title": "今年的十倍速，明年能再来一次吗？",
+    "summary": "Elad 对 2027 年 AI 进展作出乐观预测。帖子未说明十倍指算力、成本还是完成工作量，暂不作数量结论。",
+    "basis": "listing"
+  },
+  "x.com/status/2133656852638634030": {
+    "title": "AI 生成的研究猜想离结论有多远？",
+    "summary": "转帖关注 Anthropic 发布的生物学假设。关注独立证据和否定结果，候选数量不能直接代表科研成果。",
+    "basis": "listing"
+  },
+  "x.com/status/2133895050321178989": {
+    "title": "AI 猜中口罩下的痣，还是碰巧画对了？",
+    "summary": "发帖人称生成图还原了本人特征。缺少输入材料和全部生成结果，单张巧合不能证明能恢复遮挡信息。",
+    "basis": "listing"
+  },
+  "mistral.ai/news/mistral-5": {
+    "title": "Mistral 5 预览版发布，两款开放模型怎么选？",
+    "summary": "官方给出的 Nano 总参数为 950 亿，单次激活 70 亿。Flash 总参数为 4220 亿，激活 240 亿。",
+    "basis": "source",
+    "check": "分清模型总大小和每次计算量，实际部署还要看内存与延迟。"
+  },
+  "opencode.ai/changelog/v2.6.0": {
+    "title": "Rune 想让同一套界面跑在网页和桌面",
+    "summary": "作者提出用原生桌面与网页方案替代 Electron。值得测窗口启动、空闲内存和打包体积，标题没有交代迁移代价。",
+    "basis": "listing"
+  },
+  "anthropic.com/conjectures": {
+    "title": "Anthropic 给 Claude 的科研猜想找验证者",
+    "summary": "12 月 17 日，团队开放部分候选假设目录，并宣布最高一亿美元资助供科学家检验。目录中的想法仍需独立验证。",
+    "basis": "source",
+    "check": "选题落在谁来复核、失败结果能否公开。"
+  },
+  "github.com/jonathanmuller/nomodem": {
+    "title": "五美元开发板能接收 LTE 信号吗？",
+    "summary": "NoModem 项目宣称不用独立调制解调器或 SIM 卡就能在 ESP32-S3 上处理 LTE 信号。能接收信号不意味着能正常上网。",
+    "basis": "listing"
+  },
+  "coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud": {
+    "title": "AI 公司为什么既谈高速进步，又担心回不了本？",
+    "summary": "Cory Althoff 把多位高管的公开发言和巨额投入放在一起讨论。用户能在模型间切换，怎样留住付费客户是作者关注的问题。",
+    "basis": "source"
+  },
+  "hamel.dev/blog/posts/benchmarks": {
+    "title": "AI 做对一道题，评分器为什么会判错？",
+    "summary": "Hamel 试着从执行记录反看评测，举出题目与测量目标矛盾、有效答案被误判等问题。",
+    "basis": "source",
+    "check": "把题目、实际输出和判分规则放在同一屏，给观众一次改判机会。"
+  },
+  "github.com/web-casa/divemakeup": {
+    "title": "有人用 Go 做了约 30 MB 的 Skydive 替代工具",
+    "summary": "开源项目主打轻量。文件大小只说明分发成本，能否接手同一项工作，还得核对兼容范围和运行依赖。",
+    "basis": "listing"
+  },
+  "livingmechanisms.com/blog/piaf-in-shenzhen": {
+    "title": "软件作者到深圳做第一件硬件，谁来审电路板？",
+    "summary": "作者记录自己缺少审板经验，尝试让多个 AI 分工复核和模拟。真正值得追的是打样之后，哪些错误才暴露出来。",
+    "basis": "source"
+  },
+  "pi.website/blog/pi1": {
+    "title": "机器人会装箱了。真正难的那一步，是它怎么知道该封箱了？",
+    "summary": "桌上有几卷胶带，指令要它挑出黄色警示胶带和蓝胶带，平放进右边的高纸箱，最后折下箱盖。团队把约 48.5 秒的打包任务做成可暂停的演示，能切换到左右手腕的视角。",
+    "basis": "source",
+    "check": "团队公开的是演示样例。原页 TASK 区域切到 1×，比较两卷入箱前后的计划。",
+    "media": [
+      {
+        "kind": "video",
+        "url": "https://website.pi-asset.com/pi-1/release/adaptive-v1/pi1-main-preview-loop.mp4",
+        "source": "https://www.pi.website/blog/pi1",
+        "alt": "π₁ 机器人实验短片合集",
+        "label": "团队预告 · 约 10 秒"
+      },
+      {
+        "kind": "image",
+        "url": "https://website.pi-asset.com/pi-1/release/hierarchy-pack-and-close-box-v4.jpg",
+        "source": "https://www.pi.website/blog/pi1",
+        "alt": "机器人面前的胶带和纸箱，打开团队交互演示",
+        "label": "打包实验 · 原页查看双腕视角"
+      }
+    ],
+    "source": {
+      "label": "看打包任务与手腕视角",
+      "url": "https://www.pi.website/blog/pi1"
+    }
+  },
+  "cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc": {
+    "title": "36 美元扩展板给开发板加上室内定位",
+    "summary": "Arduino UNO UWB 扩展板面向 UNO Q。报价对应单块配件，部署一套室内定位还要核对基站数量和整体成本。",
+    "basis": "listing"
+  },
+  "x.com/status/2133594268275216750": {
+    "title": "OpenRouter 的调用量增长了多少？",
+    "summary": "帖子称年度处理量达 3.2 千万亿个词元、增至约 27 倍。需回看统计起止和平台覆盖范围，不能直接换算成付费人数。",
+    "basis": "listing"
+  },
+  "x.com/status/2133629266097066268": {
+    "title": "为什么有人怀念以前 AI 画的三文鱼？",
+    "summary": "Kevin 在帖子里回味早期生成图的风格。可以用同一句描述对照新旧模型画出的纹理和光线，审美偏好和模型能力分开讲。",
+    "basis": "listing"
+  },
+  "impulselabs.ai": {
+    "title": "自动做机器学习的智能体，自称登顶 MLE-bench",
+    "summary": "开发者展示自动完成竞赛任务的工具。名次需要对齐榜单版本、计算预算和重复次数，暂按作者自报处理。",
+    "basis": "listing"
+  },
+  "dotplane.ai/app": {
+    "title": "把数据分析直接放进 SQL 编辑器",
+    "summary": "Dotplane 将写查询和看分析结果放在一个工作区。拿月度销售表演示从提问到找到异常订单要切几次页面。",
+    "basis": "listing"
+  },
+  "openai.com/index/global-post-election-report": {
+    "title": "OpenAI 复盘 2026 年多国选举中的 AI 使用",
+    "summary": "12 月 17 日的报告介绍如何提供投票信息、处理滥用和帮助识别合成内容。属于平台自述，未衡量对选举结果的影响。",
+    "basis": "source"
+  },
+  "valuationvertigo.com": {
+    "title": "AI 行业的钱，最后又流回了谁手里？",
+    "summary": "交互地图把公司之间的资金往来画成关系网。沿一家公司的连线走一圈，区分股权投资、算力采购和未来承诺。",
+    "basis": "source"
+  },
+  "latent.space/p/ainews-claude-conjectures": {
+    "title": "从数百万条机器猜想到公开目录，中间筛了几轮？",
+    "summary": "通讯用 230 万条生成记录概括研究规模，官方公开的是筛选后的部分候选。需分清原始记录、入选数量与独立验证数。",
+    "basis": "listing"
+  },
+  "latent.space/p/top-5-ai-dev-trends-2026": {
+    "title": "回看 2026 年 AI 改写软件开发的五个趋势",
+    "summary": "年度盘点提出五个观察方向。只看到题目，先找团队实际缩短了哪个开发环节，再判断是否有普遍性。",
+    "basis": "listing"
+  },
+  "store.steampowered.com/app/4181990/The_Industrial_Council": {
+    "title": "把本地语言模型放进一款工业题材游戏",
+    "summary": "The Industrial Council 尝试在电脑本地运行模型参与游戏。可以让两个玩家做同一选择，观察剧情变化和等待时间。",
+    "basis": "listing"
+  },
+  "github.com/martian-707/full-stack-agentic-ai-for-aircraft-engine-selection-and-performance-optimisation": {
+    "title": "给飞机选发动机，AI 能帮忙筛选到哪一步？",
+    "summary": "项目自述把发动机选择和性能比较放在一起。适合作教学演示，模型推荐尚不能代替工程验证。",
+    "basis": "listing"
+  },
+  "lispm.ai": {
+    "title": "给 Emacs 做一台能调用 AI 的 Lisp 机器",
+    "summary": "作者在编辑器环境里尝试让 AI 操作 Lisp 程序。值得看每次修改是否可追溯，出错之后能否恢复。",
+    "basis": "listing"
+  },
+  "github.com/martian-707/wind-tunnel-time-saving-llm-707": {
+    "title": "让模型帮忙判断一座风洞能测什么",
+    "summary": "项目声称可辅助评估风洞能力。要核对它引用的设备参数和人工核算结果，再评价节省时间的幅度。",
+    "basis": "listing"
+  },
+  "dcut.studio": {
+    "title": "一句话能扩写成怎样的电影镜头？",
+    "summary": "dcut.studio 把短描述扩展为视频提示词。固定视频模型和随机种子，对照原句和扩写版，看看新增运镜是否反而冲淡主体。",
+    "basis": "listing"
+  },
+  "gridfinitygenerator.net/gridfinity-drawer-layout": {
+    "title": "抽屉太大，打印机太小，收纳格怎么分？",
+    "summary": "浏览器里的 Gridfinity 规划器尝试自动拆分打印批次。带着真实抽屉尺寸看接缝、余量和材料消耗。",
+    "basis": "listing"
+  },
+  "github.com/sl4m3/memroi": {
+    "title": "AI 长期记忆真的比粘贴聊天记录省钱吗？",
+    "summary": "MemROI 提出比较检索记忆与直接传入对话的成本。测试应把写入、检索、再次提问和漏答后重试一起计入。",
+    "basis": "listing"
+  },
+  "colorize.photos": {
+    "title": "黑白照片上色，一件衣服能变出几种颜色？",
+    "summary": "Colorize.photos 提供自动上色。用一张保留原色的照片做盲测，能看出哪些颜色只是合理猜测。",
+    "basis": "listing"
+  },
+  "thetribunl.com": {
+    "title": "AI 做完的工作，交给谁验收？",
+    "summary": "Tribunl 主打独立评估。可以先埋一个算错的数字，再看它能否给出具体证据，而非只报一个分数。",
+    "basis": "listing"
+  },
+  "github.com/nkopylov/hindsight-go-port": {
+    "title": "用 Go 重写智能体记忆，作者称只需 70 MB 内存",
+    "summary": "项目移植了 Hindsight 的部分思路。内存占用要跟数据规模、并发数和外部服务一起看。",
+    "basis": "listing"
+  },
+  "github.com/mmajoris/firma": {
+    "title": "给智能体接上自托管电子签署工具",
+    "summary": "Firma 提供开源签署流程与 MCP 接口。值得核查谁能发起、谁能确认，以及最终签署记录落在哪里。",
+    "basis": "listing"
+  },
+  "github.com/raigenlabs/customai": {
+    "title": "自带密钥的多模型工作台，数据经过哪里？",
+    "summary": "CustomAI 宣称支持用户自备密钥和零留存代理。先查代理是否转发原文、记录哪些日志，不能把简介当隐私审计。",
+    "basis": "listing"
+  },
+  "x.com/status/2133738102019489893": {
+    "title": "美国银行遭 AI 攻击的说法有何依据？",
+    "summary": "目前仅有转述，涉事机构、事件时间及 AI 所起作用均未核定。缺少机构公告前不作已证实事件传播。",
+    "basis": "listing"
+  },
+  "x.com/status/2133667529038168225": {
+    "title": "把 1915 年旧金山世博会变成可看的场景",
+    "summary": "作者称用 Astra 重建世博会。找一张同机位档案照，框出建筑轮廓和模型自行补出的细节。",
+    "basis": "listing"
+  },
+  "x.com/status/2133642782275235963": {
+    "title": "软件工程消失了吗？回看一位工程师的预言",
+    "summary": "热帖转述个人预测，不能代表 Meta 的用工决定。对照岗位描述里写代码、审代码和承担上线责任的变化。",
+    "basis": "listing"
+  },
+  "x.com/status/2133906524921897106": {
+    "title": "一晚做出上百款游戏，能玩完几款？",
+    "summary": "引用帖转述 Dash 的生成数量。建议随机抽三款，分别看开局、失败重来和通关，核查是否只是同模板换皮。",
+    "basis": "listing"
+  },
+  "x.com/status/2133896344322650144": {
+    "title": "可灵动漫打斗，动作怎么接得上？",
+    "summary": "Diko 分享战斗镜头制作心得。先核实是否公开了参考帧和参数，再逐帧看换镜后人物站位和武器方向。",
+    "basis": "listing"
+  },
+  "x.com/status/2133886236766974431": {
+    "title": "打码的聊天记录真能被 AI 还原吗？",
+    "summary": "帖子提出隐私风险，但没有可验证的原始对照。不要传播当事人信息，模型猜出通顺句子也不代表知道原文。",
+    "basis": "listing"
+  },
+  "x.com/status/2133895127278010575": {
+    "title": "TermiX 暂停募资的消息待核",
+    "summary": "帖子对资金管理提出疑问，未见可核对的公告与完整时间线。暂停原因和资金去向仍不能下结论。",
+    "basis": "listing"
+  },
+  "x.com/status/2133889148591456323": {
+    "title": "一条 Gemini 教程，适合什么任务？",
+    "summary": "当前索引没有说明具体功能、设备和版本。等拿到操作步骤与前后结果再判断是否值得复现。",
+    "basis": "listing"
+  },
+  "x.com/status/2133871904184467775": {
+    "title": "使用 Gemini 智能体时，哪些内容可能被它看见？",
+    "summary": "作者表达隐私顾虑。拍摄时用虚构资料演示授权界面，区分用户主动分享、连接器读取和数据留存。",
+    "basis": "listing"
+  },
+  "x.com/status/2133903361938448419": {
+    "title": "合成写真像真人，怎样让人一眼看出来源？",
+    "summary": "热帖讨论两位公众人物的合成写真。可聚焦转载时丢失的生成标识，不能拿合成图证明本人拍摄或代言。",
+    "basis": "listing"
+  },
+  "phototosticker.ai": {
+    "title": "在浏览器里把照片和动图做成贴纸",
+    "summary": "项目称通过 ONNX 在本机处理图片和动图。用自制动图观察边缘闪烁，再断网确认哪些步骤仍能完成。",
+    "basis": "listing"
+  },
+  "streetsiege-3d.beacon.host": {
+    "title": "把自己熟悉的街道变成三维塔防地图",
+    "summary": "StreetSiege 3D 让玩家输入街道并生成游戏场景。选一条公共商业街，看看弯道和路口是否真的影响玩法。",
+    "basis": "listing"
+  },
+  "iwantmy.ai/welcome": {
+    "title": "作者想要一百张机器人面孔",
+    "summary": "展示帖标题提到批量机器人头像，尚不清楚画面如何生成。要看多张并排的区别和素材授权。",
+    "basis": "listing"
+  },
+  "github.com/starovidiu/ai-comprehension-debt-lab": {
+    "title": "AI 写的代码，接手的人还能改吗？",
+    "summary": "项目用可执行练习讨论理解成本。让接手者先解释程序，再改一项需求，比只算首版生成时间更能看出维护负担。",
+    "basis": "listing"
+  },
+  "github.com/georgesung/minimum-viable-biology": {
+    "title": "给机器学习从业者的生物学入门项目",
+    "summary": "仓库以跨学科学习为主题。选题可关注如何读懂概念、识别证据边界，课程内容与专业审校情况仍待核对。",
+    "basis": "listing"
+  },
+  "x.com/status/2133903329420062918": {
+    "title": "强化学习基础设施，时间都花在哪里？",
+    "summary": "Jamlee 汇总强化学习工程资料。可先挑一个能复现的训练例子，把等待数据和真正计算的时间分开看。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor": {
+    "title": "让树莓派 CM0 穿上 3B 的外壳",
+    "summary": "SpotPear 推出采用 CM0 的单板机，板型接近树莓派 3B。旧机壳能否复用，还要对照接口位置和固定孔。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning": {
+    "title": "循迹小车总在直角弯冲出去，加点记忆有用吗？",
+    "summary": "Hackaday 12 月 18 日介绍一项仿真实验。控制器只看当前传感器读数时难过方形弯，加入历史状态后表现改善。",
+    "basis": "source",
+    "check": "这是模拟环境，适合并排看轨迹，不能说成真车路测。",
+    "demo": {
+      "label": "循迹仿真视频",
+      "url": "https://www.youtube.com/watch?v=RhOnt0F3FNQ"
+    }
+  },
+  "cnx-software.com/2026/12/18/m5stamp-stamp-c6-a-tiny-esp32-c6-usb-c-iot-board-with-8mb-flash-up-to-18x-gpio-pins-battery-support": {
+    "title": "一块带 USB-C 的微型联网开发板",
+    "summary": "M5Stamp Stamp-C6 采用 ESP32-C6，标称 8 MB 闪存。想做随身传感器，还要确认接口和休眠功耗。",
+    "basis": "listing"
+  },
+  "raspberrypi.com/news/raspberry-pi-pico-relay-choir": {
+    "title": "把一排继电器排成了合唱团",
+    "summary": "树莓派官方博客介绍 Pico 控制的继电器音乐项目。先听原声再揭开装置，核对响声究竟来自机械开合还是外接音源。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh": {
+    "title": "苹果旧机壳里装进了树莓派？",
+    "summary": "改造项目借用了 Hackintosh 的概念。标题没说系统和硬件如何搭配，需核对是模拟经典界面还是实际运行相应系统。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software": {
+    "title": "小批量做电路板，如何捡起米粒大的元件？",
+    "summary": "Pixel Pump 2 将真空吸笔、元件料盒和桌面软件组合起来，辅助小批量贴片。",
+    "basis": "source",
+    "check": "可以拍一次拿错料后的纠错流程，别与全自动贴片机混为一谈。"
+  },
+  "hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware": {
+    "title": "公司倒闭后，墙上的矿机还能干什么？",
+    "summary": "拆机者打开 Rowan Energy 的 SmartMiner，发现内部有树莓派 4 和显示模块。适合讲解联网服务消失后，硬件还剩哪些价值。",
+    "basis": "source"
+  },
+  "hackaday.com/2026/12/17/an-automated-wildfire-defense-system": {
+    "title": "澳大利亚屋主给自家搭了半自动防火系统",
+    "summary": "Hackaday 介绍维州居民 Jim Falk 的个人项目。仅凭装置演示无法证明面对真实山火的效果，选题要注明这是个案。",
+    "basis": "source"
+  },
+  "github.com/hooosberg/tedcub-robot": {
+    "title": "虚拟机器人能把上次操作记进说明书吗？",
+    "summary": "tedcub-robot 在 MuJoCo 中模拟物理交互，尝试把操作经验写成文件。重新启动后能否避开同一错误，是比宣传语更有用的测试。",
+    "basis": "listing"
+  },
+  "github.com/dovisya/rua": {
+    "title": "两台相机盯住一条机械臂，远端操作能看清吗？",
+    "summary": "rua 项目将 AUBO i5H 机械臂、两路相机和三维界面放在一起，另有离线演示。离线画面不能说明真机延迟。",
+    "basis": "listing"
+  },
+  "github.com/evophys-ai/lotustea": {
+    "title": "视频模型记得刚才是谁移动了杯子吗？",
+    "summary": "LotusTea-Bench 试图测量交互发生后，模型能否记住物体新状态。可跟踪被遮挡后重新出现的物体，检验前后是否一致。",
+    "basis": "listing"
+  },
+  "github.com/xiaohanlei/robot-agents.md": {
+    "title": "机器人开发也有专门给 AI 看的项目说明书了",
+    "summary": "robot-agents.md 用文件描述机器人代码编写和调试约定。可用同一项仿真修复任务，比较有无说明文件的差别。",
+    "basis": "listing"
+  },
+  "github.com/wethedarkness/robot-safety-kit": {
+    "title": "控制机械臂的 AI 遇到风险会停手吗？",
+    "summary": "robot-safety-kit 尝试提供可重复的安全测试。当前简介只说明初步场景，无法据此证明系统整体可靠。",
+    "basis": "listing"
+  },
+  "github.com/monroe-kk/wheelleg-ros2": {
+    "title": "两个轮足机器人能对接起来跨障碍吗？",
+    "summary": "WheelLeg-ROS2 仓库介绍视觉对接和协同越障，涉及 Gazebo 仿真。看到真机连续画面前，先按工程项目追踪。",
+    "basis": "listing"
+  },
+  "github.com/hagerhamddy/drone": {
+    "title": "自制四旋翼，把飞控装上 ESP32-S3",
+    "summary": "作者列出姿态控制和无线通信设计。目前缺完整飞行记录，不能只凭代码确定稳定性。",
+    "basis": "listing"
+  },
+  "github.com/mueenraza-10/ball-balancing-robot": {
+    "title": "平台只有两个动作方向，怎么让小球别滚下去？",
+    "summary": "项目介绍三腿并联的平衡平台。若能找到真机片段，先看小球偏离后平台如何反向倾斜，再看多久回稳。",
+    "basis": "listing"
+  },
+  "github.com/kabilankb/isaac-claw-perplexity": {
+    "title": "让智能体在模拟器里训练机器人的控制策略",
+    "summary": "项目把训练、调参和评估放进 Isaac Lab。标题提到向现实迁移，还要补同任务的实机对照。",
+    "basis": "listing"
+  },
+  "x.com/status/2133895473757094171": {
+    "title": "美光一个季度的收入为何接近上年同期的五倍？",
+    "summary": "美光披露 2027 财年第一季度营收 636.1 亿美元，上年同期为 136.4 亿美元，同比增长约 366%。相较上季度的 542.3 亿美元，增幅约 17%。",
+    "basis": "source",
+    "check": "把同比和环比放在一起，再分拆售价、出货和产品结构。",
+    "source": {
+      "label": "美光财报",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+    }
+  },
+  "stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats": {
+    "title": "电脑开始替你操作软件，谁掌握用户入口？",
+    "summary": "Sharp Tech 讨论新电脑、OpenAI 的 Skydive 和 Claude 小组件。可以拿发邮件这件事比较操作入口和最终确认权。",
+    "basis": "listing"
+  },
+  "platformer.news/7-predictions-for-2027": {
+    "title": "七个关于 2027 年的 AI 预测，哪些能在明年验证？",
+    "summary": "年度专栏回看今年并提出预测，作者同时披露与 Anthropic 的家庭关联。适合给预测加上期限和可观察的验证条件。",
+    "basis": "source"
+  },
+  "xkcd.com/3338": {
+    "title": "网络朋友算不算真的朋友？",
+    "summary": "漫画《互联网朋友》引起讨论。可从一起工作多年却从未见面的同事切入，原作属于个人表达，不能当成社会调查。",
+    "basis": "listing"
+  },
+  "eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4": {
+    "title": "苹果系统的版本号，为什么让人差一位？",
+    "summary": "讨论提醒读者注意系统 27 这一轮的编号方式。先把正式发布日、系统大版本和小版本并排，别把编号直接当升级次数。",
+    "basis": "listing"
+  },
+  "medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9": {
+    "title": "在店里觉得好用，为什么回家就闲置？",
+    "summary": "评论把门店展示体验和日常使用分开。可以用一件真实买过的设备，对照试用十分钟和每天收纳、充电的成本。",
+    "basis": "listing"
+  },
+  "daringfireball.net/2026/12/skydemo": {
+    "title": "动嘴让 Mac 替你工作，演示到底省了几步？",
+    "summary": "John Gruber 在 12 月 17 日评论 ChatGPT 的 Mac 操作模式 Skydive。值得把口述、等待和最后人工修正都算进实际耗时。",
+    "basis": "source"
+  },
+  "newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go": {
+    "title": "Outlook 邮件故障，为何影响能持续一天？",
+    "summary": "工程通讯回顾微软这次服务故障。当前可见内容只概述影响，根因和恢复节点还要对照微软事故复盘。",
+    "basis": "source",
+    "check": "可从公司只依赖一个沟通入口的代价切入。"
+  },
+  "404media.co/christmas-story-astronomical-objects-study": {
+    "title": "用数百万个天体的模拟重看圣诞故事",
+    "summary": "一名物理学家尝试用天文模拟研究历史叙述。模型能筛选可能看到的天象，不能独立证实故事细节。",
+    "basis": "listing"
+  },
+  "404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai": {
+    "title": "Meta 的 AI 训练资料从哪里来？",
+    "summary": "404 Media 播客讨论大规模图书处理计划。需要逐项核对文件所述计划、实际执行数量和版权许可，不能把标题当作已执行结果。",
+    "basis": "listing"
+  },
+  "404media.co/gift-subscription-discount-and-a-very-sloppy-doomsday": {
+    "title": "媒体年底如何卖出礼品订阅？",
+    "summary": "404 Media 的会员推广与编辑内容放在同一期。若讲媒体商业模式，可以看读者付费与节庆促销，新闻价值较低。",
+    "basis": "listing"
+  },
+  "arxiv.org/abs/2612.26424": {
+    "title": "Signal 的安全验证深入到机器码层面",
+    "summary": "研究标题指向对底层实现作形式化验证。需要核清验证覆盖哪些组件、假设和版本，不能概括成整款应用绝对安全。",
+    "basis": "listing"
   }
 };

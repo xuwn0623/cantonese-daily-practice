@@ -4,6 +4,47 @@ window.EDITIONS = [
     "summary": "从爬行的手、能自己接上的三角板到山路上没人骑的自行车，回看机器人实拍。",
     "items": [
       {
+        "id": "pi1-packing-20261218",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "robotDemo": true,
+        "stage": "团队实机演示",
+        "evidence": "Physical Intelligence · π₁",
+        "foundDate": "2026-12-18",
+        "eventDate": "2026-12-16 · 研究团队发布",
+        "title": "机器人会装箱了。真正难的那一步，是它怎么知道该封箱了？",
+        "fact": "桌上有几卷胶带，指令要它挑出黄色警示胶带和蓝胶带，平放进右边的高纸箱，最后折下箱盖。团队把约 48.5 秒的打包任务做成可暂停的演示，能切换到左右手腕的视角。",
+        "angle": "先停在第一卷入箱时，让观众猜它会接着拿另一卷，还是先去折盖子。再把画面拖到两卷都进箱的时刻，对照页面上它给出的下一步计划。",
+        "limit": "卡内短片是多任务预告，打包过程在原页的 TASK 区域。播放器可变速，选 1× 看动作。团队挑选的成功片段不能说明任意订单的成功率，也不能单凭它断定全程无人干预。",
+        "heat": "来自团队研究发布与本轮技术社区讨论，按动作可核验性入选。",
+        "links": [
+          {
+            "label": "看打包任务与手腕视角",
+            "url": "https://www.pi.website/blog/pi1"
+          },
+          {
+            "label": "团队论文",
+            "url": "https://www.pi.website/download/pi1.pdf"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://website.pi-asset.com/pi-1/release/adaptive-v1/pi1-main-preview-loop.mp4",
+            "source": "https://www.pi.website/blog/pi1",
+            "alt": "π₁ 机器人实验短片合集",
+            "label": "团队预告 · 约 10 秒"
+          },
+          {
+            "kind": "image",
+            "url": "https://website.pi-asset.com/pi-1/release/hierarchy-pack-and-close-box-v4.jpg",
+            "source": "https://www.pi.website/blog/pi1",
+            "alt": "机器人面前的胶带和纸箱，打开团队交互演示",
+            "label": "打包实验 · 原页查看双腕视角"
+          }
+        ]
+      },
+      {
         "id": "robot-hand-20261218",
         "category": "硬科技",
         "topic": "灵巧手",
