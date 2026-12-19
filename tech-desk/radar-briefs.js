@@ -9023,5 +9023,229 @@ window.RADAR_BRIEFS = {
       "url": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
       "label": "404 Media 当地报道"
     }
+  },
+  "anthropic.com/news/expanding-safeguards-ai-research": {
+    "title": "下一代 Opus 将限制哪些 AI 研究？",
+    "summary": "Anthropic 在 12 月 18 日宣布，计划从下一款 Opus 起限制模型协助预训练研究。这项安排有明确的模型和研究阶段范围。",
+    "basis": "source",
+    "check": "对照官方原文，别把未来计划说成所有 Claude 版本已经停用。",
+    "source": {
+      "label": "Anthropic 官方说明",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+  },
+  "modulovalue.com/blog/bugs-in-a-verified-parser": {
+    "title": "代码有形式化证明，为什么还会出现错误报告？",
+    "summary": "一篇文章称 Rattle 的解析器存在三处问题。尚未核实项目组的回应和证明覆盖范围，只适合作为软件质量讨论线索。",
+    "basis": "listing"
+  },
+  "apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc": {
+    "title": "会聊天的玩具谁来把关？美国零售商下架部分商品",
+    "summary": "美联社报道，消费者组织在测试中记录到不适合儿童的回答，多家零售商随后撤下部分商品。",
+    "basis": "source",
+    "check": "追问玩具背后的模型更新后，谁复测、谁处理已经卖出去的产品。下架与全面召回有区别。",
+    "source": {
+      "label": "美联社采访",
+      "url": "https://apnews.com/article/136f07eec327f3bedce3e30873ad2bfc"
+    }
+  },
+  "dev.meta.ai/models/muse-video": {
+    "title": "Meta 新视频模型能把客厅换成海面，还保留原来的运镜吗？",
+    "summary": "Muse Video 2 官方页面展示了保留镜头运动、修改环境的样例。产品支持带声音的 720p 片段，时长 4 至 30 秒。",
+    "basis": "source",
+    "check": "把前后画面的门框和桌角对齐，观察镜头转动时有没有漂移。官方样例不代表每次都能复现。",
+    "source": {
+      "label": "Meta 样片与规格",
+      "url": "https://dev.meta.ai/models/muse-video"
+    }
+  },
+  "x.com/status/2134053666172940345": {
+    "title": "28 小时优化 Kimi，究竟优化了哪一小段？",
+    "summary": "OpenAI 和 Etched 的实验针对 Kimi-K3 中的一项计算，在特定芯片上达到估算性能上限的 97%。这是单个计算模块的成绩。",
+    "basis": "source",
+    "check": "同一篇报告另列整机预填充吞吐的提升，两个百分比不能互换。",
+    "source": {
+      "label": "OpenAI 与 Etched 实验数据",
+      "url": "https://openai.com/index/faster-inference-with-etched/"
+    }
+  },
+  "x.com/status/2134118897267728668": {
+    "title": "Claude 限制预训练研究，普通用户会受影响吗？",
+    "summary": "帖子把政策浓缩成限制预训练。Anthropic 原文指向下一款 Opus 用于预训练研究的情形，不足以说明普通写作和现有产品都受限。",
+    "basis": "source",
+    "source": {
+      "label": "Anthropic 官方说明",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+  },
+  "latent.space/p/ainews-gpt-live-1-2": {
+    "title": "三家双向语音 AI 的价格，能直接和时薪比吗？",
+    "summary": "Latent Space 汇总多家实时语音发布，并在标题里对照最低工资。做客服成本题，还要把空等、误答和转人工的时间算进去。",
+    "basis": "source"
+  },
+  "git.exil.es/chaos/chaOS-sn-mc-blackwell": {
+    "title": "脱离常规操作系统，语言模型还能跑吗？",
+    "summary": "开发者称用 Rust 编写直接运行的推理引擎，项目页未能读取。先看完整演示和独立性能复测，再判断兼容性。",
+    "basis": "listing"
+  },
+  "agentsplit.net": {
+    "title": "让 AI 帮朋友分账，最难的是哪一笔？",
+    "summary": "AgentSplit 将分摊开支交给智能体。拿一张含免单、退款和代付的虚构账单，核对每个人最后应付多少。",
+    "basis": "listing"
+  },
+  "github.com/epoko77-ai/spec-hint": {
+    "title": "每次回复后，顺手告诉你下一步该用多大的模型",
+    "summary": "Spec Hint 在回答末尾附一行模型和推理强度建议。项目给出修改错别字与跨模块设计两类样例。",
+    "basis": "source",
+    "check": "比较同一批任务的总费用和返工次数，建议本身不代表节省。"
+  },
+  "hackwing.domij.info": {
+    "title": "黑客松开始前，AI 能替团队查漏补缺吗？",
+    "summary": "HackWing 展示赛前准备简报、团队协作和作品展示流程。可试着漏掉一项提交要求，看它是否提醒。",
+    "basis": "source"
+  },
+  "github.com/xagranda99/angular-ai-agent-starter": {
+    "title": "给 Angular 应用加助手，有哪些现成代码能用？",
+    "summary": "项目把流式输出、状态管理和工具调用放进同一套示例。值得试回答中断后再继续，检查界面有没有重复执行上一步。",
+    "basis": "source"
+  },
+  "github.com/gowthamkumar09/vyntrix": {
+    "title": "让多个 AI 像软件团队一样分工",
+    "summary": "VYNTRIX 仓库列出问题发现、模型调度和开发协作的框架。仅有架构说明，还缺一项从收到需求到通过验收的完整记录。",
+    "basis": "source"
+  },
+  "github.com/mosayed335/codeguard-ai": {
+    "title": "测试排不完，先查哪段代码？",
+    "summary": "CodeGuard AI 根据代码指标给模块排查错顺序，使用了 NASA KC1 数据。拿自己项目的历史问题验证排名，再决定是否采用。",
+    "basis": "source"
+  },
+  "github.com/rabindra5/opspilot-ai": {
+    "title": "AI 报告系统出故障，谁能确认已经恢复？",
+    "summary": "OpsPilot AI 演示从运行数据识别事件、查找证据和复核状态变更。作者注明使用模拟数据，不能当作真实企业事故记录。",
+    "basis": "source"
+  },
+  "x.com/status/2134114620940161508": {
+    "title": "利润率很高，股价为什么还会跌？",
+    "summary": "市场帖把美光利润率和股价变动并列，未说明价格时间和预期口径。先对照财报、指引与市场预期，再讨论变化原因。",
+    "basis": "listing"
+  },
+  "x.com/status/2134132627342868947": {
+    "title": "Opus 的研究限制已经生效了吗？",
+    "summary": "引用帖提及请求被拦截。官方公布的是下一款 Opus 的安排，单次问答无法证明拦截原因和实际覆盖面。",
+    "basis": "source",
+    "source": {
+      "label": "Anthropic 官方说明",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+  },
+  "x.com/status/2134128804440494569": {
+    "title": "Grok 能在 Mac 上打开一台虚拟电脑？",
+    "summary": "转帖声称出现虚拟机功能，缺少官方版本说明和完整演示。需先分清本机运行、远程桌面与模拟界面。",
+    "basis": "listing"
+  },
+  "x.com/status/2134143036670324868": {
+    "title": "行情图表多了 AI 解读，它引用的是哪根线？",
+    "summary": "用户分享 CMC 图表体验。可以遮住后续行情，核对解读是否准确引用当时的时间范围、价格和成交量。",
+    "basis": "listing"
+  },
+  "x.com/status/2134134033114161479": {
+    "title": "创作者提到用 AI 接手账号运营",
+    "summary": "帖子谈及运营设想，未见完整流程或上线时间。选题可以追问粉丝回复、内容审核与授权分别由谁负责。",
+    "basis": "listing"
+  },
+  "x.com/status/2134137054476853554": {
+    "title": "Creader 创始人回顾十年创业",
+    "summary": "个人复盘适合找关键转折，当前索引没有具体决策和业务数据。等原文再判断哪一段经验值得借鉴。",
+    "basis": "listing"
+  },
+  "x.com/status/2134141796397817993": {
+    "title": "一口气关掉二十多个网站，为什么决定只做长期项目？",
+    "summary": "作者自述从追新词转向持续经营。可以把流量峰值、半年后回访和每周维护工时画成三条曲线。",
+    "basis": "listing",
+    "check": "关站数量来自个人陈述，不能替代收入记录。"
+  },
+  "x.com/status/2134137131333566711": {
+    "title": "BiFu AI 比赛出现启动消息",
+    "summary": "目前只有转发信息。主办方、评分条件和结果是否可复核都待查，不依据宣传名次评价工具。",
+    "basis": "listing"
+  },
+  "theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths": {
+    "title": "军事系统使用 AI 与平民伤亡，有什么证据？",
+    "summary": "重新进入讨论的是 11 月 18 日的报道。标题将两者的时间变化并列，仍需核查统计范围、其他变化因素与独立来源，不能据此认定因果。",
+    "basis": "listing"
+  },
+  "arxiv.org/abs/2612.28930": {
+    "title": "一颗 CPU 核心，能在一毫秒内猜出下一个词元吗？",
+    "summary": "预印本把两种记忆方法与小型神经网络结合，单核实验报告每次预测 0.76 毫秒，准确率为 33.3%。",
+    "basis": "source",
+    "check": "研究测的是限定条件下的预测任务，不能换算成聊天模型的答题速度。",
+    "source": {
+      "label": "预印本摘要",
+      "url": "https://arxiv.org/abs/2612.28930"
+    }
+  },
+  "x.com/status/2134135579541446664": {
+    "title": "关于 Anthropic 员工购买避难设施的传闻待核",
+    "summary": "目前只有个人帖标题，缺少当事人的可核实表述。私人消费也不能代表公司的风险判断。",
+    "basis": "listing"
+  },
+  "x.com/status/2134134712021230074": {
+    "title": "微信的打码效果变了吗？",
+    "summary": "用户称动态马赛克有调整，缺正式更新说明和版本对照。即使画面更模糊，也不能据此保证隐私信息无法被识别。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry": {
+    "title": "三块树莓派计算模块，怎么装成一台小集群？",
+    "summary": "Hackaday 介绍 Weii Wang 的 Trilithon Magi，将三块 Compute Module 5 集中到专用底板。",
+    "basis": "source",
+    "check": "同一任务拆成三份，比较计算节省的时间与模块通信的开销。",
+    "source": {
+      "label": "Hackaday 项目介绍",
+      "url": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/"
+    }
+  },
+  "cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs": {
+    "title": "一块小板怎样同时接老设备和网线？",
+    "summary": "LILYGO 的 T-CAN485 C5 将 CAN、RS485、以太网和多类输入整合到 ESP32-C5 板上。先确认设备协议和电气要求，再判断能否复用。",
+    "basis": "source"
+  },
+  "hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work": {
+    "title": "光敏蛋白的动作，为什么能用晶体学来观察？",
+    "summary": "科学报道介绍观察光敏蛋白结构变化的研究。标题只给出研究方向，讲解前还要辨认哪些是测量图、哪些是示意动画。",
+    "basis": "listing"
+  },
+  "github.com/kucukdemiral/unitree-go2-srbd-qp-backflip": {
+    "title": "机器狗背着额外重量，还能完成后空翻吗？",
+    "summary": "项目作者在 MuJoCo 里模拟宇树 Go2 后空翻，对比不同负载的落地姿态。指标来自仿真，尚不能证明真机完成过同一动作。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明与实验条件",
+      "url": "https://github.com/kucukdemiral/unitree-go2-srbd-qp-backflip"
+    }
+  },
+  "github.com/abhistorm/solar-panel-dust-cleaning-robot-rl": {
+    "title": "清洁机器人为什么不该每天把光伏板刷一遍？",
+    "summary": "开发者用强化学习模拟积尘和清洁成本之间的取舍。清洁能恢复发电，也消耗水、电和刷头。作者注明没有使用真实电站数据。",
+    "basis": "source",
+    "check": "把电量收益和清洁成本并排画出来，观察什么时候值得出动。",
+    "source": {
+      "label": "项目说明与实验条件",
+      "url": "https://github.com/abhistorm/solar-panel-dust-cleaning-robot-rl"
+    }
+  },
+  "github.com/wangrui-robotics/so101-rua-agent": {
+    "title": "机器人抓方块，定位精确到毫米就能上岗吗？",
+    "summary": "SO-101 项目在固定相机、已知尺寸和三色方块的仿真环境中测试定位。作者明确没有验证真机或其他场景。",
+    "basis": "source",
+    "check": "优先看相机请求异常时的记录，别把实验误差说成机械臂通用精度。",
+    "source": {
+      "label": "项目说明与实验条件",
+      "url": "https://github.com/Wangrui-Robotics/so101-rua-agent"
+    }
+  },
+  "daringfireball.net/thetalkshow/2026/12/18/ep-460": {
+    "title": "两位科技媒体人回看 2026 年",
+    "summary": "John Gruber 邀请 Nilay Patel 回顾年度科技事件。节目是评论素材，引用具体事件前需要查回原始公告。",
+    "basis": "source"
   }
 };

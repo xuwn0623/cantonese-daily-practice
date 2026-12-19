@@ -3,6 +3,55 @@ window.EDITIONS = [
     "date": "2026-12-19",
     "items": [
       {
+        "id": "hangao-wire-dec19",
+        "category": "硬科技",
+        "topic": "飞行机器人",
+        "stage": "厂商案例 · 动画示意与现场图",
+        "robotDemo": true,
+        "evidence": "航奥智控官网 · 合肥日报现场报道",
+        "eventDate": "2026 年 12 月 3 日参展，12 月 18 日再报道",
+        "foundDate": "2026-12-19",
+        "title": "高压线上的螺栓松了，为什么这台无人机要先骑到线上？",
+        "fact": "靠镜头能查看线路，想把它拧紧，还得让工具能使上力。合肥航奥智控展示了能落在输电线上、沿线移动的飞行机器人。厂商列出了 WB-ME-25 在浙江电网紧固螺栓的案例。",
+        "angle": "先把现场图里的机器人圈出来，让观众猜它靠什么稳住。再看厂商动画第 13 至 18 秒，镜头从整机切到机械臂。扳手拧螺栓时，手也会感到反作用力，换成悬在空中的无人机呢？",
+        "limit": "视频是厂商动画，照片是厂商标注的浙江案例。未找到能连续看清紧固全过程的现场原片。现有资料也无法判断当次线路是否带电、是否全程自主。",
+        "heat": "12 月 18 日出现新报道，回溯到 12 月 3 日参展记录。按机械动作和画面入选，未核实传播增速。",
+        "links": [
+          {
+            "label": "厂商电网作业案例",
+            "url": "https://www.avirobot.com/application.html"
+          },
+          {
+            "label": "合肥日报 · 展会视频",
+            "url": "https://weibo.com/2/detail/5372127761143581"
+          },
+          {
+            "label": "航奥智控官网",
+            "url": "https://www.avirobot.com/"
+          },
+          {
+            "label": "12 月 18 日报道",
+            "url": "https://aiforefront.cn/article/42a681bc-1f90-4f28-a811-a6a22ef1a444-ec5303d4"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://www.avirobot.com/content/default/video/index-video.mp4#t=13",
+            "source": "https://www.avirobot.com/",
+            "label": "厂商动画 · 13 秒起看机臂",
+            "alt": "动画展示飞行器停在线路上，工具接近金具"
+          },
+          {
+            "kind": "image",
+            "url": "https://www.avirobot.com/UploadFiles/image/2026-10-12/170229229190070.jpg",
+            "source": "https://www.avirobot.com/application.html",
+            "label": "浙江电网 · 厂商案例图",
+            "alt": "厂商案例照片中，飞行机器人位于铁塔附近的输电线上"
+          }
+        ]
+      },
+      {
         "id": "dec19-gap",
         "category": "硬科技",
         "topic": "仿生与飞行",
