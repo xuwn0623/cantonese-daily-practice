@@ -1,5 +1,644 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-19",
+    "summary": "30 条观点和 3 个实用技巧。前三条附小红书图文的历史互动快照，公众号、微博和 X 本轮未核齐单帖数据。",
+    "items": [
+      {
+        "id": "viewpoint-1219-second",
+        "category": "职场与创作",
+        "title": "很多人花一晚搭完 AI 工作台，第二天为什么又打开了聊天框？",
+        "claim": "一套工作台值不值得留，看它能不能接着昨天没做完的决定往下走。",
+        "fact": "OpenAI 让研究者辨认近期会话里的重要决定，答对率为 51%。这给界面设计提了一个实际问题。",
+        "angle": "开场关掉聊天记录。只看工作台，你说得出昨天淘汰了哪条选题、理由是什么吗？展示一个保留否决理由的版本。",
+        "limit": "内部研究没有测工作台留存率，复用效果要自己对照。",
+        "links": [
+          {
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "label": "OpenAI · 人类监督研究"
+          },
+          {
+            "url": "https://openai.com/index/how-we-built-intelligent-ui",
+            "label": "OpenAI · 界面设计"
+          }
+        ],
+        "evidence": "OpenAI · 人类监督研究 · 第三方图文快照",
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "Crayon_",
+          "title": "workbuddy搭建个人工作台，一篇就够了",
+          "url": "https://www.xiaohongshu.com/explore/6a8a856b0000000025007fdd",
+          "metricsUrl": "https://vegaseek.com/20260905-xhs-ai-toufang/",
+          "published": "2026-08-23",
+          "observed": "2026-09-07",
+          "metric": "收藏",
+          "count": 2346,
+          "pattern": "教程把零散步骤变成一张能照着搭的工作台。 网页采样记录 51 条评论，未取得完整评论正文。",
+          "whyNow": "现在能直接测工作台隔天是否留下重要决定。"
+        }
+      },
+      {
+        "id": "viewpoint-1219-english",
+        "category": "学习与生活",
+        "title": "AI 口语陪练最该学会的，可能是晚两秒开口",
+        "claim": "学外语需要找词的时间。模型抢答越快，你自己说完一句话的机会可能越少。",
+        "fact": "OpenAI 与 Google 都公开了双向语音能力，用户可以在助手说话时插话。",
+        "angle": "开场用英文退订一间酒店，中途卡壳。第二轮要求停顿三秒再纠正，数一数两轮自己说完了几句。",
+        "limit": "三秒是实验要求，模型不一定能精确计时。一次对话也测不出长期进步。",
+        "links": [
+          {
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "label": "OpenAI · 实时视频"
+          },
+          {
+            "label": "Google · 双向语音",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+          }
+        ],
+        "evidence": "OpenAI · 实时视频 · 第三方图文快照",
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "老赵的AI提效社",
+          "title": "豆包教我练英语指令收藏！坚持✊",
+          "url": "https://www.xiaohongshu.com/explore/69c529990000000022001d79",
+          "metricsUrl": "https://vegaseek.com/20260905-xhs-ai-toufang/",
+          "published": "2026-03-26",
+          "observed": "2026-09-05",
+          "metric": "收藏",
+          "count": 1204,
+          "pattern": "把练习场景浓缩成一条可复制的指令。 网页采样记录 77 条评论，未取得完整评论正文。",
+          "whyNow": "双向语音升级后，可以实测 AI 接话太早时怎样改指令。"
+        }
+      },
+      {
+        "id": "viewpoint-1219-ask",
+        "category": "学习与生活",
+        "title": "AI 模拟面试，最有用的环节是追问第二句",
+        "claim": "背熟自我介绍容易，解释自己在团队里究竟做了什么更难。",
+        "fact": "Cuddle 团队公开了包括不理想样例在内的双向通话，可以听到插话和停顿怎样影响交流。",
+        "angle": "先说「我帮助团队提升了效率」。要求只追问数字从哪来、本人做了哪步。比较两版回答能否核实。",
+        "limit": "练习用虚构项目，模型给分不能预测录用。",
+        "links": [
+          {
+            "url": "https://taicu.org/cuddle",
+            "label": "Cuddle 团队样例"
+          },
+          {
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "label": "OpenAI · 实时视频"
+          }
+        ],
+        "evidence": "Cuddle 团队样例 · 第三方图文快照",
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "田睿安",
+          "title": "Lollipop 1.0 发布，你的 AI 面试官",
+          "url": "https://www.xiaohongshu.com/explore/69fc6b860000000035029b43",
+          "metricsUrl": "https://vegaseek.com/20260905-xhs-ai-toufang/",
+          "published": "2026-05-07",
+          "observed": "2026-09-07",
+          "metric": "收藏",
+          "count": 750,
+          "pattern": "产品作者从模拟面试场景介绍工具。 网页采样记录 47 条评论，未取得完整评论正文。",
+          "whyNow": "试一轮会随回答改变的追问，看看有没有识别空话。"
+        }
+      },
+      {
+        "id": "viewpoint-1219-tap",
+        "category": "学习与生活",
+        "title": "教爸妈用手机，为什么发十张截图还是会卡住？",
+        "claim": "远程教学最难的一刻，是对方和你已经不在同一页。",
+        "fact": "支持的手机端语音会话可共享屏幕，使用者能边操作边描述。",
+        "angle": "让两个人从不同一级菜单出发调大字体。一个用固定截图，一个用实时指路，比较走错后能否自己回来。",
+        "limit": "用无隐私的练习机，避开支付、密码与聊天页面。",
+        "links": [
+          {
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "label": "OpenAI · 实时视频"
+          },
+          {
+            "label": "ChatGPT 语音说明",
+            "url": "https://help.openai.com/en/articles/20001274-chatgpt-voice"
+          }
+        ],
+        "evidence": "OpenAI · 实时视频"
+      },
+      {
+        "id": "viewpoint-1219-guess",
+        "category": "学习与生活",
+        "title": "你让 AI 做的那份作业，合上电脑还能答对几题？",
+        "claim": "问学生当时为什么选这一步，有时比追问用了多少 AI 更有用。",
+        "fact": "OpenAI 用三选一回查研究人员是否知道智能体做了什么，最重要一组答对率为 51%。",
+        "angle": "用一个旅行预算表代替试卷，合上表格问汇率日期、退款条件和漏算费用。答完再打开核验。",
+        "limit": "原研究对象是员工，课堂效果仍需单独测试。",
+        "links": [
+          {
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "label": "OpenAI · 人类监督研究"
+          }
+        ],
+        "evidence": "OpenAI · 人类监督研究"
+      },
+      {
+        "id": "viewpoint-1219-silence",
+        "category": "学习与生活",
+        "title": "安静十秒，AI 就该主动来找你吗？",
+        "claim": "好的交谈需要分清思考、离开与需要帮助。",
+        "fact": "Cuddle 研究预览里，测试者短暂走开，语音助手多次出声询问。",
+        "angle": "同样沉默十秒，一次在看菜谱，一次在等回答。让观众选哪一回更希望它先说话。",
+        "limit": "团队样例不能代表所有语言和全部交互。",
+        "links": [
+          {
+            "url": "https://taicu.org/cuddle",
+            "label": "Cuddle 团队样例"
+          }
+        ],
+        "evidence": "Cuddle 团队样例"
+      },
+      {
+        "id": "viewpoint-1219-hats",
+        "category": "学习与生活",
+        "title": "看完一万张老照片，能说哪一年大家不戴帽子了吗？",
+        "claim": "样本越大，越要先看是谁有机会进入镜头。",
+        "fact": "Google 的 Helium 示例利用美国国家公园档案照片观察戴帽子的变化。",
+        "angle": "先给趋势图，再把样本分成游客合影和工作人员照片。问观众还愿不愿意把结论推到全国。",
+        "limit": "分组是复查方案，尚未证明原结果有偏差。",
+        "links": [
+          {
+            "label": "Google · Helium 案例",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          }
+        ],
+        "evidence": "Google · Helium 案例"
+      },
+      {
+        "id": "viewpoint-1219-voice",
+        "category": "学习与生活",
+        "title": "AI 多了普通话声音，能不能把你的名字念对？",
+        "claim": "试听一段标准文案，容易漏掉最影响使用的多音字和口音。",
+        "fact": "OpenAI 在这次更新里加入普通话等新声音。",
+        "angle": "用虚构姓名、地名和一句带数字的地址测试三种声音，记录错读与纠正后的下一次表现。",
+        "limit": "用自建词表，不给不同口音排高低。",
+        "links": [
+          {
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "label": "OpenAI · 实时视频"
+          }
+        ],
+        "evidence": "OpenAI · 实时视频"
+      },
+      {
+        "id": "viewpoint-1219-cut",
+        "category": "职场与创作",
+        "title": "敢把最差的两段也放出来，反而更容易让人相信产品吗？",
+        "claim": "视频评测最有用的镜头，往往是产品在哪一步接不住。",
+        "fact": "Cuddle 公开八段通话，团队特意把两段不理想的演示留到最后。",
+        "angle": "剪两版同样长的开头，一版连续成功，另一版先放误会再复盘。请盲测观众复述产品限制。",
+        "limit": "作者挑选的八段不能用来推算故障率。",
+        "links": [
+          {
+            "url": "https://taicu.org/cuddle",
+            "label": "Cuddle 团队样例"
+          }
+        ],
+        "evidence": "Cuddle 团队样例"
+      },
+      {
+        "id": "viewpoint-1219-proof",
+        "category": "职场与创作",
+        "title": "AI 在群里报了句「测试全过」，你还要再问哪一句？",
+        "claim": "让交付的人说清楚跑的是哪一版，能减少旧结果替新代码背书的机会。",
+        "fact": "Aitopsy 将会话里的完成声明和实际工具记录相对照。",
+        "angle": "先展示一张绿勾截图，再亮出时间线，最后一次修改发生在测试结束之后。",
+        "limit": "用演示仓库。会话以外的人工测试可能不在记录中。",
+        "links": [
+          {
+            "url": "https://github.com/jfmaes/aitopsy",
+            "label": "Aitopsy 项目"
+          }
+        ],
+        "evidence": "Aitopsy 项目"
+      },
+      {
+        "id": "viewpoint-1219-half",
+        "category": "职场与创作",
+        "title": "为什么 AI 答案还没写完，你就已经下决定了？",
+        "claim": "最先出现的内容会引导下一步操作，关键限制应该和建议一起出现。",
+        "fact": "OpenAI 介绍了让复杂回答在生成途中就能使用的界面设计。",
+        "angle": "用两张虚构报价，第一次先亮月费，五秒后补最低期限。第二次同时展示，记录选择有没有变化。",
+        "limit": "这是界面实验，不能断言所有用户都会受影响。",
+        "links": [
+          {
+            "url": "https://openai.com/index/how-we-built-intelligent-ui",
+            "label": "OpenAI · 界面设计"
+          }
+        ],
+        "evidence": "OpenAI · 界面设计"
+      },
+      {
+        "id": "viewpoint-1219-reuse",
+        "category": "职场与创作",
+        "title": "同一份资料，什么时候值得花时间做成交互图？",
+        "claim": "如果每个读者关心的筛选条件不同，能自己动手查就比长截图方便。",
+        "fact": "Google 用大量公共图片做可探索索引，OpenAI 介绍了交互回答的呈现方式。",
+        "angle": "让三个人分别找同年代、同颜色和同地点的照片，对比长文与筛选器花的时间。",
+        "limit": "一次性看结论的需求未必适合复杂界面。",
+        "links": [
+          {
+            "url": "https://openai.com/index/how-we-built-intelligent-ui",
+            "label": "OpenAI · 界面设计"
+          },
+          {
+            "label": "Google · Helium 案例",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          }
+        ],
+        "evidence": "OpenAI · 界面设计"
+      },
+      {
+        "id": "viewpoint-1219-clip",
+        "category": "职场与创作",
+        "title": "一段六秒的机器人视频，为什么值得多留碰撞前那一秒？",
+        "claim": "先剪掉接触瞬间，观众可能把机械变形看成主动决策。",
+        "fact": "团队说明窄缝边缘挤压机臂使之收拢，穿过后再展开。",
+        "angle": "同一段剪两遍，第一遍从门后开始；第二遍定格碰壁。请观众分别说出谁让机臂收起来。",
+        "limit": "重剪须有使用权，展示时保留原速与实验条件。",
+        "links": [
+          {
+            "label": "NTNU 团队实验页",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/"
+          },
+          {
+            "label": "从 1 分 48 秒看穿缝",
+            "url": "https://www.youtube.com/watch?v=xGkEtl6-vCA&t=108s"
+          }
+        ],
+        "evidence": "NTNU 团队实验页"
+      },
+      {
+        "id": "viewpoint-1219-local",
+        "category": "职场与创作",
+        "title": "电脑能装下一个大模型，就能拿它剪掉订阅费吗？",
+        "claim": "先看一周有多少常用任务能完全搬回来，再算回本时间。",
+        "fact": "Meta 为 Glimmer 1.5 列出本地运行所需的兼容设备，主打编程和智能体工作。",
+        "angle": "列十件上周真实任务，把仍需在线工具、超时和返工的划掉，再算每个有效任务的成本。",
+        "limit": "先核实许可证与设备兼容，硬件折旧也要计入。",
+        "links": [
+          {
+            "url": "https://dev.meta.ai/models/muse-glimmer",
+            "label": "Meta 模型页"
+          }
+        ],
+        "evidence": "Meta 模型页"
+      },
+      {
+        "id": "viewpoint-1219-instructions",
+        "category": "职场与创作",
+        "title": "会用鼠标的人，离教机器人干活还有多远？",
+        "claim": "熟悉的指令能降低上手门槛，但平面里一个点，到了空间里可能对应许多位置。",
+        "fact": "Solved-Dive 让智能体对着双视角画面操作虚拟机械臂。",
+        "angle": "用一台相机拍两个重叠纸杯，请观众选要夹哪只。再放侧面机位，看看第一次猜对没有。",
+        "limit": "该项目是仿真，不能当作工厂部署证据。",
+        "links": [
+          {
+            "url": "https://github.com/RoboXYZ/Solved-Dive",
+            "label": "Solved-Dive 团队仓库"
+          }
+        ],
+        "evidence": "Solved-Dive 团队仓库"
+      },
+      {
+        "id": "viewpoint-1219-unseen",
+        "category": "职场与创作",
+        "title": "AI 的工作日报漏了什么，可能比写了什么更值钱",
+        "claim": "给客户的进度报告应该交代改了哪些默认条件，以及哪些还没确认。",
+        "fact": "OpenAI 在内部研究中把注意力放到智能体替人做的决定，Aitopsy 则核对操作证据。",
+        "angle": "给同一份虚构合同做两版日报。一版列改了多少字，另一版写付款天数从哪天起算。",
+        "limit": "报告仍需回到原文核实，模型自述本身不算验收。",
+        "links": [
+          {
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "label": "OpenAI · 人类监督研究"
+          },
+          {
+            "url": "https://github.com/jfmaes/aitopsy",
+            "label": "Aitopsy 项目"
+          }
+        ],
+        "evidence": "OpenAI · 人类监督研究"
+      },
+      {
+        "id": "viewpoint-1219-meeting",
+        "category": "公司与组织",
+        "title": "让 AI 替你去开会，谁替你答应周五交付？",
+        "claim": "记录和承诺需要不同的权限。越像真人的助手越要把这条线写清。",
+        "fact": "豆包工作的 AI 同事可进入会议和工作群。Atlassian 访谈也讨论带助手参会与让它代自己出席的区别。",
+        "angle": "表演一句「周五应该可以」，在纪要上分别写成建议、待确认、已承诺，让观众选哪句可以直接发给客户。",
+        "limit": "场景是模拟的，不指称某款产品曾擅自承诺。",
+        "links": [
+          {
+            "label": "凤凰网科技 · 大会现场报道",
+            "url": "https://tech.ifeng.com/c/8ytlsQcvkhT"
+          },
+          {
+            "url": "https://latent.space/p/atlassian/",
+            "label": "Atlassian CEO 访谈"
+          }
+        ],
+        "evidence": "凤凰网科技 · 大会现场报道"
+      },
+      {
+        "id": "viewpoint-1219-stop",
+        "category": "公司与组织",
+        "title": "招一个敢说不的人，为什么还要给他一项权力？",
+        "claim": "管理者可以追问，风险意见能否触发有明确期限的复查。",
+        "fact": "Nanda 说明自己因行业发展速度而离开谷歌，同时明确并非在揭发谷歌秘密。",
+        "angle": "把新产品的发布审批单放大，谁负责按时上线，谁签字可以推迟？",
+        "limit": "不掌握其内部审批制度，离职不能证明没有否决权。",
+        "links": [
+          {
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+            "label": "Nanda 署名原文"
+          },
+          {
+            "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+            "label": "《卫报》采访"
+          }
+        ],
+        "evidence": "Nanda 署名原文"
+      },
+      {
+        "id": "viewpoint-1219-poach",
+        "category": "公司与组织",
+        "title": "老板和骨干都跳槽了，原公司的承诺谁来兑现？",
+        "claim": "判断一场人才交易，看看留下的人还有没有完成原来合同的能力。",
+        "fact": "美国两家机构的联合声明同时提到技术许可、关键员工和知识使用安排。",
+        "angle": "画出同样十人的团队，各划掉两人。一组失去同岗位员工，另一组失去唯一能交付关键部件的搭档。",
+        "limit": "假想组织图用于解释依赖关系，不判断交易是否合法。",
+        "links": [
+          {
+            "label": "美国联邦贸易委员会联合声明",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires"
+          }
+        ],
+        "evidence": "美国联邦贸易委员会联合声明"
+      },
+      {
+        "id": "viewpoint-1219-numbers",
+        "category": "公司与组织",
+        "title": "拿收入除以用户数，什么时候会算出一个根本不存在的客户？",
+        "claim": "同一个发布会里，两个都准确的数字也可能无法放在一道算式里。",
+        "fact": "字节披露了豆包工作的日活，同时给出飞书和豆包工作的合并年度经常性收入。",
+        "angle": "先遮住收入指标的主语，让大家按计算器。再把飞书露出来，请观众指出分子和分母差在哪。",
+        "limit": "企业客户与实际使用者也不能简单一一对应。",
+        "links": [
+          {
+            "label": "凤凰网科技 · 大会现场报道",
+            "url": "https://tech.ifeng.com/c/8ytlsQcvkhT"
+          }
+        ],
+        "evidence": "凤凰网科技 · 大会现场报道"
+      },
+      {
+        "id": "viewpoint-1219-seat",
+        "category": "公司与组织",
+        "title": "公司里的软件，为什么用得最勤的人可能没资格决定续费？",
+        "claim": "使用者、采购者和承担错误的人，常常关心三件不同的事。",
+        "fact": "字节在企业产品发布中同时披露个人使用与企业收入指标，Atlassian 讨论团队协同和上下文。",
+        "angle": "扮演员工、财务和部门主管，分别只许问供应商一个问题。",
+        "limit": "角色是举例，不代表特定公司的采购流程。",
+        "links": [
+          {
+            "label": "凤凰网科技 · 大会现场报道",
+            "url": "https://tech.ifeng.com/c/8ytlsQcvkhT"
+          },
+          {
+            "url": "https://latent.space/p/atlassian/",
+            "label": "Atlassian CEO 访谈"
+          }
+        ],
+        "evidence": "凤凰网科技 · 大会现场报道"
+      },
+      {
+        "id": "viewpoint-1219-blind",
+        "category": "公司与组织",
+        "title": "员工很少反对 AI 的决定，就代表他们认可吗？",
+        "claim": "如果员工没注意到决定已经发生，没举手反对就很难解释成满意。",
+        "fact": "OpenAI 研究把事后反对比例和是否知道具体选择分开衡量。",
+        "angle": "在虚构排班表里改一处默认值。第一轮问有没有意见，第二轮框出变化再问。",
+        "limit": "小实验只说明提问方式可能影响结果，不代替正式调查。",
+        "links": [
+          {
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "label": "OpenAI · 人类监督研究"
+          }
+        ],
+        "evidence": "OpenAI · 人类监督研究"
+      },
+      {
+        "id": "viewpoint-1219-launcher",
+        "category": "公司与组织",
+        "title": "大家都能做工作界面以后，谁最难被替换？",
+        "claim": "现成页面可以重画，但积累多年的规则例外和交接记录很难一起搬走。",
+        "fact": "OpenAI 展示按需呈现复杂答案，Atlassian 则谈到让不同编程工具读取团队决策。",
+        "angle": "给两组人完全相同的空白项目表，只给其中一组历史变更理由，比较接手后的追问次数。",
+        "limit": "结果也受团队经验影响，不能据此预测公司输赢。",
+        "links": [
+          {
+            "url": "https://openai.com/index/how-we-built-intelligent-ui",
+            "label": "OpenAI · 界面设计"
+          },
+          {
+            "url": "https://latent.space/p/atlassian/",
+            "label": "Atlassian CEO 访谈"
+          }
+        ],
+        "evidence": "OpenAI · 界面设计"
+      },
+      {
+        "id": "viewpoint-1219-squeeze",
+        "category": "硬科技与社会",
+        "title": "为什么会撞墙，反而是这架无人机的本事？",
+        "claim": "有时允许结构受控变形，就能让环境替机器完成一部分动作。",
+        "fact": "实验机展开 31.3 厘米，两侧机臂受挤后收至 14.1 厘米，团队展示通过 15 厘米开口。",
+        "angle": "拿两条带回弹的纸板模拟机臂，用书本做门框，一推就能看懂。",
+        "limit": "纸板只演示几何变化，飞行姿态恢复要另看团队实验。",
+        "links": [
+          {
+            "label": "NTNU 团队实验页",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/"
+          },
+          {
+            "label": "论文与版本记录",
+            "url": "https://arxiv.org/abs/2611.09272"
+          }
+        ],
+        "evidence": "NTNU 团队实验页"
+      },
+      {
+        "id": "viewpoint-1219-simulation",
+        "category": "硬科技与社会",
+        "title": "仿真里能钻出去，为什么还得盯着出门后的零点二秒？",
+        "claim": "刚过门槛时的晃动可能决定下一步能不能站稳。",
+        "fact": "研究团队在 20 厘米间隙上比较了 50 次仿真和 50 次实飞，检查穿过后最初 0.2 秒的角速度和倾斜。",
+        "angle": "停在刚穿过去的瞬间让大家投票。再放恢复过程，看穿过和稳住相隔多久。",
+        "limit": "这一组是 20 厘米对照，别跟 15 厘米窄缝展示混剪成同一项统计。",
+        "links": [
+          {
+            "label": "NTNU 团队实验页",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/"
+          }
+        ],
+        "evidence": "NTNU 团队实验页"
+      },
+      {
+        "id": "viewpoint-1219-motor",
+        "category": "硬科技与社会",
+        "title": "机械屏再宽一倍，成本也得跟着翻倍吗？",
+        "claim": "共享一套移动机构，能把一部分零件成本换成等待时间。",
+        "fact": "FlipTrack 用一列九个电磁铁扫过五十列翻点。",
+        "angle": "拿九个印章排成一列，在纸上挪五十次。再让观众选车站时刻表和体育计分牌哪种更适用。",
+        "limit": "没有实测更大版本的工时和寿命，不能报节省比例。",
+        "links": [
+          {
+            "url": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+            "label": "Hackaday 结构解析"
+          },
+          {
+            "label": "FlipTrack 源文件",
+            "url": "https://github.com/griffotron/FlipTrack"
+          }
+        ],
+        "evidence": "Hackaday 结构解析"
+      },
+      {
+        "id": "viewpoint-1219-price",
+        "category": "硬科技与社会",
+        "title": "29 美元的 AI 玩具，拆掉服务器以后还剩什么？",
+        "claim": "买联网设备前，应该问清设备、记忆文件和计算分别放在哪里。",
+        "fact": "Nora 作者说设备记忆保存在本地文件，也说明信息会交给用户选择的模型。",
+        "angle": "画出设备到模型之间的连线，再遮住网络，给每个功能贴上能用、待测、需要联网。",
+        "limit": "未做离线测试，不能提前宣布整机失效或全部可用。",
+        "links": [
+          {
+            "url": "https://bloodynora.ai/",
+            "label": "Nora 作者演示"
+          }
+        ],
+        "evidence": "Nora 作者演示"
+      },
+      {
+        "id": "viewpoint-1219-view",
+        "category": "硬科技与社会",
+        "title": "机器人打乒乓球，最值得看的为什么是它脑袋上的摄像头？",
+        "claim": "第三视角展示动作，第一视角才让观众体会判断来球有多难。",
+        "fact": "港大 SMASH 项目分别展示机载画面与不同场地对打。",
+        "angle": "先放第一视角，在击球前按暂停，让大家猜落点。再放另一回合的场外画面看步伐。",
+        "limit": "不同回合要标清，精选镜头不能代表胜率。",
+        "links": [
+          {
+            "label": "港大 SMASH 作者演示",
+            "url": "https://mmlab.hk/Smash/"
+          }
+        ],
+        "evidence": "港大 SMASH 作者演示"
+      },
+      {
+        "id": "viewpoint-1219-tape",
+        "category": "硬科技与社会",
+        "title": "机器人搬两卷胶带，怎么判断订单已经做完？",
+        "claim": "完成一件工作需要看最后的状态，动作清单打满勾仍可能缺件。",
+        "fact": "π₁ 演示要求两卷指定颜色的胶带平放进右侧高箱，随后折合箱盖。",
+        "angle": "用两张相同的封箱照片开场，倒带看哪一个箱子漏装了一卷。",
+        "limit": "假设的漏装由自己摆拍，不能剪成研究团队出错。",
+        "links": [
+          {
+            "label": "π₁ 任务回放",
+            "url": "https://www.pi.website/blog/pi1"
+          }
+        ],
+        "evidence": "π₁ 任务回放"
+      },
+      {
+        "id": "viewpoint-1219-audit",
+        "category": "硬科技与社会",
+        "title": "如果删除的是查询理由，保护了谁的隐私，又少了谁的监督？",
+        "claim": "保留多久之前，要分清被查询者的轨迹和查询者留下的审计记录。",
+        "fact": "404 Media 报道 Flock 的记录处理计划可能影响外界了解警方查询用途。",
+        "angle": "画两张假表，一张记车在哪里，一张记谁因为什么查过，分别盖住给观众看。",
+        "limit": "具体记录范围与保留期限仍需核对当地规则，勿展示真实车牌。",
+        "links": [
+          {
+            "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+            "label": "404 Media 调查"
+          }
+        ],
+        "evidence": "404 Media 调查"
+      },
+      {
+        "id": "viewpoint-1219-phone",
+        "category": "AI 实用技巧",
+        "title": "ChatGPT 能语音聊天，为什么还看不到共享屏幕？",
+        "claim": "先核对功能入口和账号开放情况，别急着重装。",
+        "fact": "官方说明部分手机账号的语音更新可能早于画面共享控件。",
+        "angle": "第一镜给出已有语音却还没找到共享的状态。",
+        "limit": "适用于已开放功能的 iOS 和安卓账号，演示用空白测试页，留意通知。",
+        "links": [
+          {
+            "label": "ChatGPT 语音说明",
+            "url": "https://help.openai.com/en/articles/20001274-chatgpt-voice"
+          },
+          {
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "label": "OpenAI · 实时视频"
+          }
+        ],
+        "evidence": "ChatGPT 语音说明",
+        "tryIt": "进入手机端语音，点加号再选更多，选择共享屏幕。让它只说下一步，完成后关闭共享。"
+      },
+      {
+        "id": "viewpoint-1219-back",
+        "category": "AI 实用技巧",
+        "title": "Claude Code 改错文件，先按两下 Esc 看能退到哪里",
+        "claim": "保留试错前的状态，比重新口述一遍原稿更容易恢复。",
+        "fact": "官方说明 Claude Code 会为自己编辑的文件建立检查点，终端支持双击 Esc 调出回退选择。",
+        "angle": "在副本里把一段标题改坏，镜头对准回退选择和恢复后的差异。",
+        "limit": "检查点不涵盖一切外部操作，不能用来撤回已发送的内容或替代版本管理。",
+        "links": [
+          {
+            "label": "Claude Code 官方文档",
+            "url": "https://code.claude.com/docs/en/how-claude-code-works"
+          }
+        ],
+        "evidence": "Claude Code 官方文档",
+        "tryIt": "用测试文件让 Claude 改一句。连续按两次 Esc，选改动前的位置，检查恢复范围后只恢复需要的文件。"
+      },
+      {
+        "id": "viewpoint-1219-pause",
+        "category": "AI 实用技巧",
+        "title": "用 AI 陪练口播，先约好一句「讲完了」",
+        "claim": "明确交接信号能帮你区分自然停顿和真的要它接话。",
+        "fact": "双向语音可在说话时接收输入，Cuddle 的样例也展示了沉默引起的追问。",
+        "angle": "故意停两次找词，比较两轮被打断的次数。",
+        "limit": "提示只能表达偏好，模型可能提前开口。不要把它说成固定的系统开关。",
+        "links": [
+          {
+            "url": "https://taicu.org/cuddle",
+            "label": "Cuddle 团队样例"
+          },
+          {
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "label": "OpenAI · 实时视频"
+          }
+        ],
+        "evidence": "Cuddle 团队样例",
+        "tryIt": "在 ChatGPT 语音里先说「我会停下来想词。听见我说讲完了，再指出一句最绕口的话」。读三十秒后给信号。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "summary": "30 条观点，另有 3 个 AI 实用技巧。3 条有历史图文互动依据，X 两条、小红书一条。微博和公众号本次没有同时核到原文和单帖指标的合适案例。",
     "items": [
@@ -2834,7 +3473,7 @@ window.VIEWPOINT_EDITIONS = [
           "format": "图文笔记",
           "creator": "ruha",
           "title": "上线了！可爱到上头的解压记录app🥹",
-          "url": "https://www.xiaohongshu.com/explore/6942b63c000000000d03dd50?xsec_token=YBOU9peDSHEus5CouscdG_2UVw4vfETlRIBHp7WA26qIg%3D",
+          "url": "https://www.xiaohongshu.com/explore/6942b63c000000000d03dd50",
           "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
           "published": "2025-12-17",
           "observed": "2026-10-23",
@@ -2868,7 +3507,7 @@ window.VIEWPOINT_EDITIONS = [
           "format": "图文笔记",
           "creator": "香蕉皮喵",
           "title": "为低精力女孩量身定制的一款app！",
-          "url": "https://www.xiaohongshu.com/explore/6aa78cde00000000260388c7?xsec_token=YBdFmQ96FNOyTcTMLNLVg3f9XCUoZsbn8tcyjhL4UPneg%3D",
+          "url": "https://www.xiaohongshu.com/explore/6aa78cde00000000260388c7",
           "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
           "published": "2026-09-14",
           "observed": "2026-10-23",
@@ -3516,7 +4155,7 @@ window.VIEWPOINT_EDITIONS = [
           "format": "图文笔记",
           "creator": "llkkxx在创造",
           "title": "厌倦下载各种APP，我做了款全能记录APP",
-          "url": "https://www.xiaohongshu.com/explore/68cb7068000000001301e8fe?xsec_token=YBS4E_K2eUoOUWvUMzBARd5hLS3horwKz0pFouUSxp4OA%3D",
+          "url": "https://www.xiaohongshu.com/explore/68cb7068000000001301e8fe",
           "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
           "published": "2025-09-18",
           "observed": "2026-10-23",
@@ -3546,7 +4185,7 @@ window.VIEWPOINT_EDITIONS = [
           "format": "图文笔记",
           "creator": "妮蔻三三",
           "title": "做了一个可以把oc变成桌宠的软件！",
-          "url": "https://www.xiaohongshu.com/explore/6ace05e7000000000a01e018?xsec_token=YBY5BCeswXA-xehLJ2tyIKnxC2leTuw4Gl9MLzd-AMKSI%3D",
+          "url": "https://www.xiaohongshu.com/explore/6ace05e7000000000a01e018",
           "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
           "published": "2026-10-13",
           "observed": "2026-10-23",
@@ -4203,7 +4842,7 @@ window.VIEWPOINT_EDITIONS = [
           "format": "图文笔记",
           "creator": "魚怒",
           "title": "提升幸福感的实用app合集",
-          "url": "https://www.xiaohongshu.com/explore/6a44b2a7000000001603f0a4?xsec_token=YBI5BtxvkJ1UltmEtWbpkxll0_mUGiabC1MdomfrcHNbk%3D",
+          "url": "https://www.xiaohongshu.com/explore/6a44b2a7000000001603f0a4",
           "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
           "published": "2026-07-01",
           "observed": "2026-10-23",
@@ -4241,7 +4880,7 @@ window.VIEWPOINT_EDITIONS = [
           "format": "图文笔记",
           "creator": "豆泡",
           "title": "年度爱用之拼贴和滤镜软件📷",
-          "url": "https://www.xiaohongshu.com/explore/694caeb8000000001e02c409?xsec_token=YBbd_NGuGbR0ejHPVrUpGYmy8HQ_yLeFwcPXxQVujAa1Y%3D",
+          "url": "https://www.xiaohongshu.com/explore/694caeb8000000001e02c409",
           "published": "2025-12-25",
           "observed": "2026-10-23",
           "metric": "收藏",

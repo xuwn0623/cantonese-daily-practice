@@ -1,5 +1,179 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-19",
+    "items": [
+      {
+        "id": "dec19-gap",
+        "category": "硬科技",
+        "topic": "仿生与飞行",
+        "stage": "原型机 · 实验回看",
+        "robotDemo": true,
+        "eventDate": "2026 年 11 月 6 日预印本，11 月 20 日 IEEE 视频周报",
+        "foundDate": "2026-12-19",
+        "evidence": "NTNU 团队实验页",
+        "title": "31.3 厘米宽的无人机，怎么穿过 15 厘米的缝？",
+        "fact": "先看两边机臂碰到门框的那一瞬间。边缘一挤，机臂就往里让，折起来只有 14.1 厘米宽。飞出去以后，机臂弹开，飞控再把机身稳住。",
+        "angle": "开场拿一把 30 厘米的尺子横在 15 厘米的纸缝前。切原片 1 分 48 秒附近，慢放碰壁、收臂、回弹三步，最后再看它过圆管。",
+        "limit": "这是团队在设定间隙中的实验，靠接触被动变形。通过直缝不代表能在废墟中自主找路。",
+        "heat": "按可核实的动作或实验设计入选，未用单次热榜排名推断增速。",
+        "links": [
+          {
+            "label": "从 1 分 48 秒看穿缝",
+            "url": "https://www.youtube.com/watch?v=xGkEtl6-vCA&t=108s"
+          },
+          {
+            "label": "NTNU 团队实验页",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/"
+          },
+          {
+            "label": "论文与版本记录",
+            "url": "https://arxiv.org/abs/2611.09272"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/assets/gap_photos.png",
+            "source": "https://www.youtube.com/watch?v=xGkEtl6-vCA&t=108s",
+            "label": "穿过 15 厘米窄缝 · 实验连拍",
+            "alt": "穿过 15 厘米窄缝 · 实验连拍",
+            "embed": "https://www.youtube-nocookie.com/embed/xGkEtl6-vCA"
+          },
+          {
+            "kind": "image",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/assets/tube_photos.png",
+            "source": "https://ntnu-arl.github.io/OptimizingSoftQuad/",
+            "label": "钻过圆管 · 实验连拍",
+            "alt": "钻过圆管 · 实验连拍"
+          }
+        ]
+      },
+      {
+        "id": "dec19-live",
+        "category": "工作实测",
+        "eventDate": "2026 年 12 月 18 日发布",
+        "foundDate": "2026-12-19",
+        "evidence": "OpenAI · 实时视频",
+        "title": "教爸妈用手机，AI 能看出他们刚刚点错了哪儿吗？",
+        "fact": "OpenAI 给 GPT-Live-1.2 增加了边听、边说、边看画面的能力。手机共享屏幕后，可以一边操作一边让它指路，途中还能改口。",
+        "angle": "拿一台没有个人消息的测试机，任务只设成调大字体。故意进错一级菜单，计时它多久能发现，别在旁边暗示答案。",
+        "limit": "发布页列出的完整版覆盖 Plus、Pro、Business 和 Enterprise 等方案，手机端支持 iOS 和 Android。免费和 Go 默认使用 Quip。界面指路和代替点击是两件事。",
+        "heat": "按可核实的动作或实验设计入选，未用单次热榜排名推断增速。",
+        "links": [
+          {
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "label": "OpenAI · 实时视频"
+          },
+          {
+            "label": "ChatGPT 语音说明",
+            "url": "https://help.openai.com/en/articles/20001274-chatgpt-voice"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://cdn.openai.com/ctf-cdn/874589d1-e325-4f8f-8abf-441f4aa827db/full-duplex-video-desktop-light-11274830804b.mp4",
+            "source": "https://openai.com/index/introducing-gpt-live-1-2",
+            "label": "官方演示 · 同时听说看",
+            "alt": "官方演示 · 同时听说看"
+          }
+        ]
+      },
+      {
+        "id": "dec19-flip",
+        "category": "硬科技",
+        "topic": "创客硬件",
+        "stage": "实物制作",
+        "robotDemo": false,
+        "eventDate": "2026 年 12 月 18 日媒体报道",
+        "foundDate": "2026-12-19",
+        "evidence": "Hackaday 结构解析",
+        "title": "450 个点的机械屏，背后怎么只有 9 个电磁铁？",
+        "fact": "FlipTrack 把 9 个电磁铁装在一条滑架上，用一台电机带着它走过 50 列。换一张图时，同一套机构沿途把点翻过来。作者也开放了图纸、电路和程序。",
+        "angle": "先从正面拍数字变了，再翻到背面看滑架跑一趟。让观众猜屏幕加宽一倍，需要加电磁铁还是多等一会儿。",
+        "limit": "这是 50×9 的个人项目。零件节省与刷新时间要一起比较，报道日期不等于作者第一次发布。",
+        "heat": "按可核实的动作或实验设计入选，未用单次热榜排名推断增速。",
+        "links": [
+          {
+            "label": "作者制作全过程",
+            "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
+          },
+          {
+            "label": "FlipTrack 源文件",
+            "url": "https://github.com/griffotron/FlipTrack"
+          },
+          {
+            "url": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+            "label": "Hackaday 结构解析"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800",
+            "source": "https://www.youtube.com/watch?v=t78lDbjub_c",
+            "label": "作者实拍 · 翻点屏背后的滑架",
+            "alt": "作者实拍 · 翻点屏背后的滑架",
+            "embed": "https://www.youtube-nocookie.com/embed/t78lDbjub_c"
+          }
+        ]
+      },
+      {
+        "id": "dec19-nora",
+        "category": "硬科技",
+        "topic": "消费硬件",
+        "stage": "作者样机",
+        "robotDemo": false,
+        "eventDate": "2026 年 12 月 19 日收录 · 首发日待核",
+        "foundDate": "2026-12-19",
+        "evidence": "Nora 作者演示",
+        "title": "一块没有摄像头的小圆屏，怎么把电话里说的东西画出来？",
+        "fact": "Bloody Nora 的制作者展示了一个带麦克风和扬声器的小圆屏。对着它描述画面，屏幕上就会出现画作。作者还展示了让它按要求制作小工具的用法。",
+        "angle": "先让观众找镜头，再揭晓它靠语音获取描述。复现时先要一个红杯子，再改成蓝色，看它能不能只改颜色。",
+        "limit": "29 美元是作者注明的硬件价格。记忆文件在本机，作者同时说明数据会送到选定的模型，并非全部离线。",
+        "heat": "按可核实的动作或实验设计入选，未用单次热榜排名推断增速。",
+        "links": [
+          {
+            "url": "https://bloodynora.ai/",
+            "label": "Nora 作者演示"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://bloodynora.ai/loop.mp4",
+            "source": "https://bloodynora.ai/",
+            "label": "作者原片 · 圆屏作画",
+            "alt": "作者原片 · 圆屏作画"
+          }
+        ]
+      },
+      {
+        "id": "dec19-choices",
+        "category": "前沿观察",
+        "eventDate": "2026 年 12 月 18 日论文介绍",
+        "foundDate": "2026-12-19",
+        "evidence": "OpenAI · 人类监督研究",
+        "title": "AI 替你改完了项目，你能答出它做过哪三个决定吗？",
+        "fact": "OpenAI 请研究人员回看自己近期使用 Codex 的经历。对于他们自己认为最重要的决定，三选一答对率为 51%，随机猜测基线约 33%。",
+        "angle": "请搭档把一次任务里的三处选择做成题。先不让你看记录，答完再对照实际改动。最值得拍的是你自信满满却选错的一题。",
+        "limit": "内部研究测试的是使用者知道多少。答错不等于模型故意隐瞒，也不能直接推算其他职业的表现。",
+        "heat": "按可核实的动作或实验设计入选，未用单次热榜排名推断增速。",
+        "links": [
+          {
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "label": "OpenAI · 人类监督研究"
+          },
+          {
+            "url": "https://github.com/jfmaes/aitopsy",
+            "label": "Aitopsy 项目"
+          }
+        ]
+      }
+    ],
+    "summary": "看机臂怎么折、机械屏如何逐列翻动，再试试 AI 能否看懂你点错的那一步。"
+  },
+  {
     "date": "2026-12-18",
     "summary": "从爬行的手、能自己接上的三角板到山路上没人骑的自行车，回看机器人实拍。",
     "items": [

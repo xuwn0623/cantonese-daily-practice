@@ -8625,5 +8625,403 @@ window.RADAR_BRIEFS = {
     "title": "Signal 的安全验证深入到机器码层面",
     "summary": "研究标题指向对底层实现作形式化验证。需要核清验证覆盖哪些组件、假设和版本，不能概括成整款应用绝对安全。",
     "basis": "listing"
+  },
+  "openai.com/index/introducing-gpt-live-1-2": {
+    "title": "ChatGPT 能一边看画面一边听你改口了",
+    "summary": "OpenAI 12 月 18 日发布 GPT-Live-1.2。部分付费方案在手机上支持实时视频和屏幕共享，免费版与 Go 默认使用 Quip。",
+    "basis": "source",
+    "check": "让它边看桌面边找物件，途中换目标，看看它何时跟上。",
+    "source": {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "label": "OpenAI · 实时视频"
+    },
+    "media": [
+      {
+        "kind": "video",
+        "url": "https://cdn.openai.com/ctf-cdn/874589d1-e325-4f8f-8abf-441f4aa827db/full-duplex-video-desktop-light-11274830804b.mp4",
+        "source": "https://openai.com/index/introducing-gpt-live-1-2",
+        "label": "官方演示 · 同时听说看",
+        "alt": "官方演示 · 同时听说看"
+      }
+    ]
+  },
+  "x.com/status/2134011578966216936": {
+    "title": "Neel Nanda 离开谷歌，他在担心什么？",
+    "summary": "热帖指向一位 AI 研究者的离职。他对整个行业推进速度的批评和谷歌内部具体决策应分开核对。",
+    "basis": "listing",
+    "source": {
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "label": "Nanda 署名原文"
+    }
+  },
+  "x.com/status/2133960979360985268": {
+    "title": "GPT-Live 新版来了，手机用户能用哪些功能？",
+    "summary": "转帖称 OpenAI 更新了语音模型。先核对账号套餐和客户端是否出现视频按钮，再录制体验。",
+    "basis": "listing",
+    "source": {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "label": "OpenAI · 实时视频"
+    }
+  },
+  "x.com/status/2133963958016999919": {
+    "title": "Gemini Helium 的跑分领先哪些任务？",
+    "summary": "榜单笼统提到多项领先，未附可比较的设置。做实测应固定样本量、输出长度和调用成本。",
+    "basis": "listing",
+    "source": {
+      "label": "Google · Helium 案例",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    }
+  },
+  "github.com/anthropics/rattle": {
+    "title": "Anthropic 做了一门要求程序给出证明的语言",
+    "summary": "Rattle 借鉴 Rust 的写法，把正确性要求纳入类型系统。仓库明确提醒尚未经过安全审计，属于研究探索。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/anthropics/rattle",
+      "label": "Rattle 官方仓库"
+    }
+  },
+  "dev.meta.ai/models/muse-glimmer": {
+    "title": "Meta 的 Glimmer 1.5 能在自己的电脑上用吗？",
+    "summary": "官方将这款 300 亿参数开放模型定位于本地编程和智能体任务，列出兼容的显卡和 Mac。",
+    "basis": "source",
+    "check": "先查设备支持表，再测内存峰值，不能只看参数量。",
+    "source": {
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "label": "Meta 模型页"
+    }
+  },
+  "news.ycombinator.com/item?id=50954030": {
+    "title": "AI 能写代码后，项目许可证还管什么？",
+    "summary": "开发者社区讨论代码出处与使用条件。适合对照两个仓库的许可文本，论坛观点不能代替具体的授权判断。",
+    "basis": "listing"
+  },
+  "x.com/status/2133975379274551591": {
+    "title": "Grok 可能进入 CarPlay，能在车里做什么？",
+    "summary": "热帖称已支持车载入口，尚需核实版本、地区和可用操作。语音应用接入不意味着获得车辆控制权。",
+    "basis": "listing"
+  },
+  "x.com/status/2133964274292982215": {
+    "title": "Gemini Helium 发布，批量任务值得测什么？",
+    "summary": "Google 展示了用 Helium 给上万张公共档案照片分类的案例。可以抽查一批年代模糊的照片，测量错误会不会改变统计结论。",
+    "basis": "source",
+    "source": {
+      "label": "Google · Helium 案例",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    }
+  },
+  "x.com/status/2134034224642773475": {
+    "title": "研究者讨论 Claude 的答复边界",
+    "summary": "榜单转述数学研究者的使用体验，缺少完整上下文和产品说明，不能从一次对话推断通用规则。",
+    "basis": "listing"
+  },
+  "x.com/status/2133975876870234409": {
+    "title": "Rattle 公开后，程序能自己证明什么？",
+    "summary": "转帖指向 Anthropic 的新语言。还要确认示例验证了哪些性质，不能把局部证明说成整个应用没有缺陷。",
+    "basis": "listing",
+    "source": {
+      "url": "https://github.com/anthropics/rattle",
+      "label": "Rattle 官方仓库"
+    }
+  },
+  "openai.com/index/human-oversight-of-ai-research": {
+    "title": "研究者知道 AI 替自己做了哪些决定吗？",
+    "summary": "OpenAI 内部研究用选择题回查近期 Codex 会话。在研究者自评最重要的决定上，答对率为 51%，随机猜测基线为 33%。",
+    "basis": "source",
+    "check": "这是对人类知情程度的测试，不能解读成 AI 有一半决策出错。",
+    "source": {
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "label": "OpenAI · 人类监督研究"
+    }
+  },
+  "openai.com/index/how-we-built-intelligent-ui": {
+    "title": "ChatGPT 的回答怎么从文字变成可操作界面？",
+    "summary": "工程团队公开了新回答格式和分段渲染的设计。先到的内容可提前展示，模型还要判断什么时候值得用复杂界面。",
+    "basis": "source",
+    "check": "同一个比较问题，分别让人从文字和交互图里找到答案。",
+    "source": {
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "label": "OpenAI · 界面设计"
+    }
+  },
+  "taicu.org/cuddle": {
+    "title": "Cuddle 1 想让语音助手听得进插话",
+    "summary": "团队 12 月 17 日放出双向同时说话的音频样例。演示里用户可以中途改口，需继续测试长停顿和背景人声。",
+    "basis": "source",
+    "source": {
+      "url": "https://taicu.org/cuddle",
+      "label": "Cuddle 团队样例"
+    }
+  },
+  "latent.space/p/databricks-unity-ontology": {
+    "title": "Databricks 为什么开放业务概念的定义？",
+    "summary": "文章讨论 Unity Ontology 开源。可以用两部门对活跃用户的不同定义，解释共享口径对跨库问答的影响。",
+    "basis": "listing"
+  },
+  "latent.space/p/atlassian": {
+    "title": "Atlassian 掌门人为何质疑全自动软件工厂？",
+    "summary": "访谈中 Mike Cannon-Brookes 质疑彻底无人参与的软件生产方式。值得追问谁定验收标准、出错由谁负责。",
+    "basis": "source",
+    "source": {
+      "url": "https://latent.space/p/atlassian/",
+      "label": "Atlassian CEO 访谈"
+    }
+  },
+  "bloodynora.ai": {
+    "title": "29 美元的小圆屏，接电话还能画图",
+    "summary": "Bloody Nora 展示在微型屏幕上听用户要求作画。作者称设备带麦克风和扬声器、没有摄像头。",
+    "basis": "source",
+    "check": "报价指硬件，别把它外推成所有模型调用都免费。",
+    "source": {
+      "url": "https://bloodynora.ai/",
+      "label": "Nora 作者演示"
+    },
+    "media": [
+      {
+        "kind": "video",
+        "url": "https://bloodynora.ai/loop.mp4",
+        "source": "https://bloodynora.ai/",
+        "label": "作者原片 · 圆屏作画",
+        "alt": "作者原片 · 圆屏作画"
+      }
+    ]
+  },
+  "syndarvik.is/index.html?lang=en&src=hn": {
+    "title": "把雷克雅未克做成浏览器里的开放城市",
+    "summary": "Sýndarvík 提供可探索的城市体验。可以从地标出发走同一条街，比较真实地形与游戏化改动。",
+    "basis": "listing"
+  },
+  "github.com/tirai-ai/ronce": {
+    "title": "让 AI 先摸清一家公司有哪些系统",
+    "summary": "Ronce 尝试盘点基础设施和依赖关系。值得查清系统变更后地图多久更新一次，避免按旧关系做判断。",
+    "basis": "listing"
+  },
+  "github.com/moutasemalakkad/context-lift": {
+    "title": "不用大模型，怎么检查 AI 写的查询是否算错账？",
+    "summary": "Contextlift 声称能找出 SQL 里容易误导智能体的陷阱。给样表放两条重复订单，看工具能否识别重复计数。",
+    "basis": "listing"
+  },
+  "github.com/citizenadam/kingbalancemusic": {
+    "title": "自己搭一套 AI 音乐工作室",
+    "summary": "开发者展示自托管音乐工具。部署地址和实际计算地点可能不同，先核实哪些环节仍需远端服务。",
+    "basis": "listing"
+  },
+  "github.com/dmytroportianka/local-ai-toolkit": {
+    "title": "把本地模型和 Markdown 笔记接进命令行",
+    "summary": "项目把 llama.cpp 与纯文本知识库结合。可用一条刚更新的笔记测试回答能否引用最新内容。",
+    "basis": "listing"
+  },
+  "github.com/jfmaes/aitopsy": {
+    "title": "AI 说测试通过，记录里找得到那次测试吗？",
+    "summary": "Aitopsy 在本机整理编程助手会话，标出没有相应执行证据的通过声明。",
+    "basis": "source",
+    "check": "找不到记录只表示需要复核，不能直接认定测试失败。",
+    "source": {
+      "url": "https://github.com/jfmaes/aitopsy",
+      "label": "Aitopsy 项目"
+    }
+  },
+  "thepeeky.com": {
+    "title": "会议里没多出一个机器人，AI 也能帮忙吗？",
+    "summary": "Peeky 宣称无需机器人作为参会者加入即可实时辅助。使用前应确认参与者知情、音频去向和保存方式。",
+    "basis": "listing"
+  },
+  "github.com/purusothv24/voxora": {
+    "title": "VOXORA 想用多语言交互降低使用门槛",
+    "summary": "仓库定位于包容性沟通。当前简介未提供各语种测试和真实使用反馈，请目标用户试用才有说服力。",
+    "basis": "listing"
+  },
+  "x.com/status/2134033542409601057": {
+    "title": "Glimmer 1.5 开放，下载之后要查什么？",
+    "summary": "热帖关注模型开放。部署之前需分别检查权重许可、推理工具支持和机器配置。",
+    "basis": "listing",
+    "source": {
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "label": "Meta 模型页"
+    }
+  },
+  "x.com/status/2134024753966879002": {
+    "title": "三体问题的新研究究竟证明了什么？",
+    "summary": "转帖把一项计算难度研究压缩成一句话。需要对照论文假设，不能理解为所有三体轨道都无法预测。",
+    "basis": "listing"
+  },
+  "x.com/status/2134026764120924584": {
+    "title": "模型说查到了数据，怎样确认它真的查过？",
+    "summary": "作者分享个人体验。可选一条刚修订的公开数据，要求附原表和更新时间，再回查表格。",
+    "basis": "listing"
+  },
+  "x.com/status/2134046056111305070": {
+    "title": "微软把新模型接入 Office 了吗？",
+    "summary": "热帖称 GPT-6.3 进入办公套件，暂缺版本、地区和管理员开放范围，先等正式更新说明。",
+    "basis": "listing"
+  },
+  "github.com/dhanvik1991/factorymind-ai": {
+    "title": "给工厂做故障预测，提前多久才算有用？",
+    "summary": "FactoryMind AI 项目主打制造分析和预测。演示要关注预警距停机多久，以及误报导致多少额外检查。",
+    "basis": "listing"
+  },
+  "github.com/jeevankag2006-tech/lipicheck-lab": {
+    "title": "相同问题换三种语言，回答会走样吗？",
+    "summary": "LipiCheck Lab 对比英语、卡纳达语和印地语回复。选带数字和否定词的句子，检查建议是否翻转。",
+    "basis": "listing"
+  },
+  "razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos": {
+    "title": "哥伦比亚传出无人机袭击伤人消息",
+    "summary": "报道指当地多人受伤，具体数字应以当地官方最新通报为准。涉及伤亡，不作为猎奇硬件演示推荐。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it": {
+    "title": "用一辆本田真车遥控玩具吉普",
+    "summary": "Hackaday 介绍作者拿 CR-V 的驾驶输入控制儿童电动车的作品。适合分屏看方向盘动作和小车反应，属于个人改造演示。",
+    "basis": "source",
+    "source": {
+      "url": "https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/",
+      "label": "Hackaday 改装记录"
+    }
+  },
+  "hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question": {
+    "title": "两颗上世纪的处理器到底谁更快？",
+    "summary": "文章比较 Z80 和 6502。先对齐时钟、指令和任务，看看同一段工作在两套架构上差在哪里。",
+    "basis": "listing"
+  },
+  "liliputing.com/mnt-vector-modular-open-hardware-tablet-xteink-x4-ultra-pocket-sized-ereader-and-linux-apps-for-googlebooks-liliputing-news-roundup": {
+    "title": "能换零件的平板和口袋阅读器同场亮相",
+    "summary": "硬件简报提到 MNT Vector 与 Xteink X4 Ultra。先查样机进度和实际到手时间，再讨论便携和可维修性。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor": {
+    "title": "450 个翻点，为什么只需 9 个电磁铁？",
+    "summary": "FlipTrack 让装着一列电磁铁的滑架横向移动，逐列刷新 50×9 的机械屏。",
+    "basis": "source",
+    "check": "看它从左到右扫一次，省下的是驱动件，代价是刷新等待。",
+    "source": {
+      "url": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+      "label": "Hackaday 结构解析"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800",
+        "source": "https://www.youtube.com/watch?v=t78lDbjub_c",
+        "label": "作者实拍 · 翻点屏背后的滑架",
+        "alt": "作者实拍 · 翻点屏背后的滑架",
+        "embed": "https://www.youtube-nocookie.com/embed/t78lDbjub_c"
+      }
+    ],
+    "demo": {
+      "label": "作者制作全过程",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
+    }
+  },
+  "hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants": {
+    "title": "业余无线电和短距通信最近有哪些玩法？",
+    "summary": "Hackaday 第 399 期播客讨论软件无线电和 ESP-NOW 等项目。播客适合找线索，具体演示还要跟回项目页。",
+    "basis": "listing"
+  },
+  "github.com/tejo0507/ratchet-fault-masking": {
+    "title": "机器人越熟悉自己，会越难发现磨损吗？",
+    "summary": "研究仓库讨论自适应检测器把逐渐恶化的齿轮状态学成正常值的可能。需看固定基线的对照，不能推广到所有设备。",
+    "basis": "listing"
+  },
+  "github.com/roboxyz/solved-dive": {
+    "title": "在浏览器里拖一下，模拟机械臂就能拿东西",
+    "summary": "Solved-Dive 用两个相机视角把点击、拖动映射到仿真机械臂。还没有依据把仿真表现说成真实生产线能力。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/RoboXYZ/Solved-Dive",
+      "label": "Solved-Dive 团队仓库"
+    }
+  },
+  "github.com/666666yqh-ops/uav-ground-cooperative-sim": {
+    "title": "空中和地面设备如何协同分工？",
+    "summary": "项目提供离线和仿真环境，研究任务协调。可比较只用地面设备与联合调度的完成时间，缺实地测试。",
+    "basis": "listing"
+  },
+  "github.com/unger-robotics/roboterarm": {
+    "title": "一条模块化机械臂能自由动几下？",
+    "summary": "德文仓库描述带相机的四自由度舵机机械臂。先找同一物体不同姿态的抓取记录，再判断操作范围。",
+    "basis": "listing"
+  },
+  "github.com/sciencebanda09/aegis-x": {
+    "title": "AEGIS-X 公开项目和论文信息",
+    "summary": "仓库称获会议口头报告资格，现有摘要不足以核实具体功能及实机效果，暂留待查。",
+    "basis": "listing"
+  },
+  "github.com/ferohatami/20261127-healthcare-hackathon-bayern--microsoft-": {
+    "title": "医院里的机器人怎样自己叫电梯？",
+    "summary": "Smart RoboWard 将病区机器人与电梯之间的通信作为设计题目。应优先看权限、异常停靠与人工接管，尚不能认定医院已部署。",
+    "basis": "listing"
+  },
+  "github.com/anoshamuzafar/gesture-controlled-robotic-car": {
+    "title": "一挥手，带夹爪的小车能听懂几个动作？",
+    "summary": "仓库组合手势识别、单片机与无线控制。拍摄时把手和车放在同一画面，观察识别迟滞与误动作。",
+    "basis": "listing"
+  },
+  "theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown": {
+    "title": "谷歌研究者宣布离开，呼吁行业放缓开发",
+    "summary": "《卫报》采访 Neel Nanda。他担忧能力提升快于安全机制，明确称自己并非在揭发谷歌的秘密行为。谷歌未就其说法置评。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "label": "《卫报》采访"
+    }
+  },
+  "theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development": {
+    "title": "Neel Nanda 亲述离开 DeepMind 的理由",
+    "summary": "他在 12 月 18 日署名文章中解释对行业竞速的担忧。个人判断和机构已有决定要分开呈现。",
+    "basis": "source",
+    "check": "值得问的是，进度与风险意见冲突时谁有权叫停。",
+    "source": {
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "label": "Nanda 署名原文"
+    }
+  },
+  "lux.camera/iphone-18-pro-review": {
+    "title": "随身相机如何改变拍照习惯？",
+    "summary": "Ben Sandofsky 评测 iPhone 18 Pro 相机。除了看放大细节，也可比较从掏出设备到拍下第一张的时间。",
+    "basis": "listing"
+  },
+  "lux.camera/iphone-duo-camera-review": {
+    "title": "iPhone Duo 的取景体验如何？",
+    "summary": "Ben Sandofsky 分享 iPhone Duo 的拍照体验。先核对样张、取景方式与后期处理，再判断器材优势。",
+    "basis": "listing"
+  },
+  "youtube.com/watch?v=dxF1r2BMqjU": {
+    "title": "摄影师眼中的 iPhone Duo",
+    "summary": "Tyler Stalman 从摄影用途评测这款设备。可以与另一位作者的同场景样张交叉看，避免把偏好当成指标。",
+    "basis": "listing"
+  },
+  "404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for": {
+    "title": "谁能查到警方为什么调取车牌记录？",
+    "summary": "404 Media 报道 Flock 计划删除部分用途记录，称涉及遵守州法。用途日志和车牌影像是两种资料，不应混为一谈。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.404media.co/flock-to-delete-records-that-show-what-cops-use-flock-for/",
+      "label": "404 Media 调查"
+    }
+  },
+  "stratechery.com/2026/widgets-and-workbenches": {
+    "title": "小组件和工作台，哪个更适合 AI 办公？",
+    "summary": "年度第 51 周的行业评论把两个界面放在一起讨论。可以用随手查询和持续修改一份文档作对照。",
+    "basis": "listing"
+  },
+  "404media.co/behind-the-blog-internet-road-rage": {
+    "title": "为什么网上的争论容易升级？",
+    "summary": "一篇编辑幕后文章用路怒比喻网络情绪，适合结合慢速评论或撤回功能探讨平台设计，尚无因果数据。",
+    "basis": "listing"
+  },
+  "youtube.com/watch?v=FKPw0JcmFrE": {
+    "title": "一位科技博主把年度手机选给了 iPhone Duo",
+    "summary": "这是创作者个人选择。想讲消费者决策，应先拆开他看重的体验、价格与普通人实际需求。",
+    "basis": "listing"
+  },
+  "404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers": {
+    "title": "当地说要暂停，三座数据中心为何仍获批？",
+    "summary": "404 Media 报道美国南卡罗来纳州斯帕坦堡县通过三个项目，当地居民到场反对。还须对照暂停条款的生效时间与例外。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
+      "label": "404 Media 当地报道"
+    }
   }
 };
