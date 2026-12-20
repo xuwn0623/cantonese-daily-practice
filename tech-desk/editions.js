@@ -4,6 +4,82 @@ window.EDITIONS = [
     "summary": "从机器人捡钥匙、写字机学笔迹，到 AI 自测漏掉的五度盲区。先看动作，再看实验究竟证明了什么。",
     "items": [
       {
+        "id": "dec20-pelican-puzzle",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "stage": "团队真机演示",
+        "robotDemo": true,
+        "evidence": "北京人形原片 · 已对照画面与倍速标注",
+        "eventDate": "12 月 19 日团队发布新进展，原片首发日未标明",
+        "foundDate": "2026-12-20",
+        "title": "举一张紫色圆环的提示卡，机械臂能从一桌零件里挑对吗？",
+        "fact": "人把圆环卡片举给机器人，桌面上还有三角形和其他颜色的零件。北京人形把机械臂的动作、任务拆解和模型预测的画面并排放在一条 14.5 秒的短片里。",
+        "angle": "先停在第 4 秒，让观众猜它该拿哪一块。第 9 秒看桌面，约 13 秒看右臂把圆环移向卡片。最后揭晓右下角那幅画面是模型预测。",
+        "limit": "官网将这段列为真机演示，后段标有 5 倍速。右下角的预测画面不能当第二个实拍机位。未核实是否全程无人干预，也不能据此认定为天轶 3.0 实拍。",
+        "heat": "沿 12 月 19 日发布会线索回查，旧片回看，未核实热度增速。",
+        "links": [
+          {
+            "label": "北京人形 · 见底部真机演示",
+            "url": "https://www.x-humanoid.com/pelican-unify"
+          },
+          {
+            "label": "圆环拼图原片（MOV）",
+            "url": "https://www.x-humanoid.com/uploads/upload/video/20261207/795496e90cf7b5e77323b737ba3dde4f.mov"
+          },
+          {
+            "label": "12 月 19 日发布会报道",
+            "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvq5561515.shtml"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://www.x-humanoid.com/uploads/upload/video/20261207/795496e90cf7b5e77323b737ba3dde4f.mov",
+            "source": "https://www.x-humanoid.com/pelican-unify",
+            "label": "北京人形 · 提示卡拼图，后段 5 倍速",
+            "alt": "机器人看紫色圆环卡片并移动对应拼图，旁边为任务说明和预测画面"
+          }
+        ]
+      },
+      {
+        "id": "dec20-grinchybox",
+        "category": "硬科技",
+        "topic": "趣味机械",
+        "stage": "个人改装实拍",
+        "robotDemo": true,
+        "evidence": "Ben Emmett 的改装记录及两段动图",
+        "eventDate": "2026 年 12 月 13 日作者发布，19 日获报道",
+        "foundDate": "2026-12-20",
+        "title": "你一开灯，它就伸手关灯。这只盒子到底在跟谁过不去？",
+        "fact": "Ben Emmett 从旧货店买来一个会把开关拨回去的机关盒，在盒盖加上小树，把灯串接到开关上。人一拨，树就亮。盒子伸手把开关拨回去，灯又灭了。",
+        "angle": "先让观众看灯亮了多久，再放一遍盯住盒盖。最后问，为什么机械臂每次一动，灯就差点亮不起来？",
+        "limit": "作者记录里，原配灯串按 4.5 伏设计，盒内取电约 3 伏，电机运行时灯难以点亮，后来缩短了灯串。动作靠开关联动，没有证据表明用到了 AI。",
+        "heat": "节日前回看作者作品，未核实互动增速。",
+        "links": [
+          {
+            "label": "Ben Emmett 原作与接线记录",
+            "url": "https://benjemmett.com/archives/1441"
+          },
+          {
+            "label": "作者完整动图",
+            "url": "https://benjemmett.com/wp-content/uploads/2026/12/med_crop.gif"
+          },
+          {
+            "label": "Hackaday 12 月 19 日报道",
+            "url": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://benjemmett.com/wp-content/uploads/2026/12/med_crop.gif",
+            "source": "https://benjemmett.com/archives/1441",
+            "alt": "开灯后自动伸出机关手关闭圣诞灯的盒子",
+            "label": "Ben Emmett · 作者动图"
+          }
+        ]
+      },
+      {
         "id": "dec20-supersonic",
         "category": "硬科技",
         "eventDate": "2026 年 12 月 18 日发布，19 日见报道",

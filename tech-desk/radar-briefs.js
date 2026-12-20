@@ -9570,5 +9570,288 @@ window.RADAR_BRIEFS = {
     "title": "人与狗的行为真的受同一批基因影响吗？",
     "summary": "报道标题将行为与基因联系起来。先核对研究涉及哪些性状和样本，不能直接拿来解释个体性格。",
     "basis": "listing"
+  },
+  "x.com/status/2134459705598894566": {
+    "title": "奥尔特曼分享一份数学研究稿",
+    "summary": "原帖列出研究题目和文稿链接，没有独立审查结论。涉及重大数学成果的报道先等专家核验。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/sama/status/2134459705598894566"
+    }
+  },
+  "x.com/status/2134458337437864235": {
+    "title": "英伟达 AI 账号质疑限制研究的做法",
+    "summary": "公开账号用一句话表达困惑，没有给出新产品政策或合作决定。可以与原公告逐项对照。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/nvidiaai/status/2134458337437864235"
+    }
+  },
+  "x.com/status/2134430783687499789": {
+    "title": "马斯克谈 Grok 使用额度和数据授权",
+    "summary": "他在帖文中提出，收入至少应覆盖成本，或者用户允许把数据用于训练。仍需查具体套餐规则及生效范围。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/elonmusk/status/2134430783687499789"
+    }
+  },
+  "youtube.com/watch?v=YGoV73qx12c": {
+    "title": "大模型时代，Linux 开发者在讨论什么？",
+    "summary": "社区转来一场视频分享。当前标题没有标明哪些工具已进入维护流程，需回到演讲时间点核实。",
+    "basis": "listing"
+  },
+  "x.com/status/2134302813492477960": {
+    "title": "有人质疑 Anthropic 的安全理由掩盖竞争动机",
+    "summary": "作者对研究限制提出质疑。先查受影响的是哪一类用户、哪一项请求，个人意见不能代替监管结论。",
+    "basis": "listing"
+  },
+  "x.com/status/2134348402674766170": {
+    "title": "研究限制会不会让竞争者更难入场？",
+    "summary": "帖子把 Anthropic 的政策解读成市场壁垒。需要实际受限的项目和替代成本，不能直接认定垄断。",
+    "basis": "listing"
+  },
+  "github.com/gianklug/esp-dect": {
+    "title": "一块开发板也能让老式无绳电话重新响起来？",
+    "summary": "ESP-DECT 作者让普通无绳电话接入电脑端服务，可接回声测试和网络电台。仍是实验原型，频段使用和设备兼容性另核。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://github.com/gianklug/esp-dect"
+    }
+  },
+  "github.com/ringlochid/polyact-cli": {
+    "title": "Polyact 想把多个 AI 的分工变成默认流程",
+    "summary": "作者发布命令行项目，主打多助手协作。可让两个助手同时改一份稿，观察谁处理冲突、谁承担复核。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://github.com/ringlochid/polyact-cli"
+    }
+  },
+  "github.com/alandvo/vector-console-144": {
+    "title": "向量检索究竟在找什么？这个小工具可以直接看",
+    "summary": "项目提供向量列表、示例数据和按相似度查找邻居的功能。适合演示排序如何变化，仍在开发中。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://github.com/ALANDVO/vector-console-144"
+    }
+  },
+  "dyz.io/en/singularity": {
+    "title": "给 AI 进展打分，软件和实体能力该怎么算？",
+    "summary": "作者的看板把认知与物理能力拆开观察，尝试追踪瓶颈。指标和权重取决于建模假设，不能当成突破倒计时。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://dyz.io/en/singularity/"
+    }
+  },
+  "tokenppr.com": {
+    "title": "同样一美元，在不同 AI 服务里能完成多少工作？",
+    "summary": "作者用完成同质量任务的成本换算购买力。先看用的是什么任务，便宜和能力上限是两种指标。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://tokenppr.com/"
+    }
+  },
+  "github.com/ravegoth/agentic-par": {
+    "title": "让 AI 一次看八份日志，怎样少读几千行废话？",
+    "summary": "Par 并行运行任务，只回传状态、耗时和末尾几行，完整日志留在本机按需读。节省幅度取决于原来输出量，不能套用标题中的比例。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://github.com/ravegoth/agentic-par"
+    }
+  },
+  "github.com/xibe-ai/xibe": {
+    "title": "Xibe 把编程助手打包成一个轻量程序",
+    "summary": "项目提供终端会话回放，可接已有订阅或本地模型。标题中的启动时间与内存只描述工具本身，需另算模型资源。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://github.com/xibe-ai/xibe"
+    }
+  },
+  "github.com/debddj/sankhya": {
+    "title": "Sankhya 把数据科学备考进度留在本机",
+    "summary": "项目面向印度 GATE 考试，提供学习工作区。先看错题复习和数据导出能否跑通，不能据此判断提分。",
+    "basis": "listing"
+  },
+  "tools.spbasic.com/lip-sync-studio": {
+    "title": "卡通头像在浏览器里对口型，能完全离线吗？",
+    "summary": "作者称无需上传录音或使用 AI 模型。原站本轮未打开，值得用一段自录音检查唇形、停顿和联网行为。",
+    "basis": "listing"
+  },
+  "capy.run": {
+    "title": "CapyRun 想把每天重复的操作做成小应用",
+    "summary": "作者提供描述任务、检查方案、安装复用的流程，模型密钥由使用者提供。本地运行还需分清哪些数据会发给模型服务。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://capy.run/"
+    }
+  },
+  "github.com/muhammadbilalkhan267/agentcontract": {
+    "title": "AgentContract 把 AI 能做多少和要解释多少分开设置",
+    "summary": "作者用一份 Markdown 说明分别设置自主程度和汇报详略。可以观察同一任务的确认次数，文字约定本身不能强制执行权限。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://github.com/MuhammadBilalKhan267/AgentContract"
+    }
+  },
+  "x.com/status/2134506586454327323": {
+    "title": "有人把限制研究解读为囤积知识",
+    "summary": "这是一则引用评论。需要区分外部使用条款、论文发布与训练数据开放，不能把三种限制混在一起。",
+    "basis": "listing"
+  },
+  "x.com/status/2134319981810569492": {
+    "title": "Nous Research 推介 Hermes",
+    "summary": "榜单指向作者发布。先对照实际版本、可用工具与更新记录，单靠宣传语看不出新增了什么。",
+    "basis": "listing"
+  },
+  "x.com/status/2134502991705288833": {
+    "title": "AI 会如何改变从头到尾的工作流程？",
+    "summary": "作者把 AI 看成影响各个环节的新变量。要验证这个判断，可以找一个团队，对比同样产出所需的人员和时间。",
+    "basis": "listing"
+  },
+  "x.com/status/2134499713105920390": {
+    "title": "一张日月潭屏保被作者做成了多人游戏",
+    "summary": "原帖介绍了开车、开船、实时天气和支线任务。适合把静止画面和进入场景后的操作并排看，尚未独立试玩。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/ryolu_/status/2134499713105920390"
+    }
+  },
+  "x.com/status/2134488053280604555": {
+    "title": "开发者称将限制 Anthropic 使用自己的项目",
+    "summary": "榜单没交代具体仓库、版本或许可变化。先核对项目说明和实际影响，个人表态不能代表整个社区。",
+    "basis": "listing"
+  },
+  "x.com/status/2134479700806537710": {
+    "title": "给 AI 助手建个群，提一句需求就能分头开工？",
+    "summary": "周尔复分享了群里点名提需求、多个助手再自行分工的体验。适合追一项需求直到交付，暂缺独立验收和返工记录。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/cholf5/status/2134479700806537710"
+    }
+  },
+  "x.com/status/2134481913834520853": {
+    "title": "研究工具普及，教授之间的产出差距会变吗？",
+    "summary": "作者讨论科研差距的变化。先看学科、观察年份与研究成果口径，论文数量不能直接等同研究质量。",
+    "basis": "listing"
+  },
+  "x.com/status/2134484690794959009": {
+    "title": "会用 AI，如何把技能变成客户愿意付费的服务？",
+    "summary": "引用帖讨论变现。先找交付物、成交记录与修改次数，报价和实际收入要分开。",
+    "basis": "listing"
+  },
+  "x.com/status/2134497490942755224": {
+    "title": "有人出 3 USDC 请 AI 整理三期排行榜",
+    "summary": "发帖人说在 TermiX 看到一项跨地区汇总任务，当时有五份报价。可以追最终交付的去重和排序，尚无结算证据。",
+    "basis": "source",
+    "source": {
+      "label": "查看作者原帖",
+      "url": "https://x.com/gogo123239/status/2134497490942755224"
+    }
+  },
+  "sshu.sh": {
+    "title": "SSHush 让人看清是哪款工具在请求用密钥",
+    "summary": "项目在使用前显示请求方与用途，可指定允许时长。当前是 macOS 26 早期预览，兼容范围以作者文档为准。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://sshu.sh/"
+    }
+  },
+  "ft.com/content/c089cba1-d02f-4198-b13a-80534995808b": {
+    "title": "美国散户持有的 AI 相关股票占比超过三分之一？",
+    "summary": "报道标题给出一个占比。原文未读通，先核对样本人群、统计时点和 AI 股票定义，不能推及所有家庭。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50970720": {
+    "title": "有人给技术论坛做了隐藏 AI 帖子的开关",
+    "summary": "作者用筛选工具减少相关帖子。可检查藏掉了多少真正想看的文章，当前没有误筛率数据。",
+    "basis": "listing"
+  },
+  "github.com/satviktt/traceframe": {
+    "title": "Traceframe 尝试识别 JPEG 图片里的隐藏信息",
+    "summary": "项目定位是图像取证分析。要看不同压缩条件下的误判，不能单凭模型输出判定素材真伪。",
+    "basis": "listing"
+  },
+  "github.com/mariajesusho/portfolio": {
+    "title": "一份应用 AI 开发者的作品集",
+    "summary": "个人主页汇总过往项目。暂未见单独发布的新功能，优先沿作品链接找能操作的演示。",
+    "basis": "listing"
+  },
+  "x.com/status/2134505235322392787": {
+    "title": "响马称因使用限制放弃 Claude",
+    "summary": "榜单转述的是个人选择。接下来值得跟的是具体受影响的任务和迁移后的成本，不能当成普遍退订趋势。",
+    "basis": "listing"
+  },
+  "x.com/status/2134499440413323282": {
+    "title": "TermiX 的任务报酬由谁确认？",
+    "summary": "帖子介绍 AACP 结算机制。需核对验收、争议处理与真实完成记录，挂单金额不能直接算作收入。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/19/reviving-the-n-gage-online-experience": {
+    "title": "老诺基亚游戏手机还能重新联机吗？",
+    "summary": "Hackaday 介绍爱好者在原有 N-Gage 硬件上恢复多人游戏体验的尝试。先找两台设备同场演示，区别社区项目和官方服务。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目报道",
+      "url": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/"
+    }
+  },
+  "hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor": {
+    "title": "刚点亮圣诞树，盒子里就伸出一只手把灯关了",
+    "summary": "Ben Emmett 给二手机关盒装上迷你灯串。拨一下开关，小手出来把它拨回去。作者 12 月 13 日公开制作过程，19 日获报道。",
+    "basis": "source",
+    "source": {
+      "label": "作者制作记录",
+      "url": "https://benjemmett.com/archives/1441"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://benjemmett.com/wp-content/uploads/2026/12/med_crop.gif",
+        "source": "https://benjemmett.com/archives/1441",
+        "alt": "开灯后自动伸出机关手关闭圣诞灯的盒子",
+        "label": "Ben Emmett · 作者动图"
+      }
+    ]
+  },
+  "github.com/gentian0108/furdf": {
+    "title": "从三维装配图导出机器人模型，关节怎么接？",
+    "summary": "Furdf 让用户在配置文件里定义零件归属和关节，再输出仿真模型、渲染与报告。导出后仍得核对轴向和质量参数。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://github.com/Gentian0108/Furdf"
+    }
+  },
+  "github.com/nicemii29/elejarvis": {
+    "title": "送货机器人进了楼，什么时候才算送达？",
+    "summary": "ELEJarvis 的任务流程把抵达、交付请求、交付完成和返程分开。另一个同名仓库已有类似说明，暂不算第二套实机。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://github.com/nicemii29/ELEJarvis"
+    }
+  },
+  "github.com/darshmenon/isaac-navigation": {
+    "title": "导航回放里的蓝线，记录的是计划还是实际路线？",
+    "summary": "作者在模拟房间里让两轮小车寻找三个目标，地图蓝线表示实际走过的路。画面经过加速，最好一轮到达三处不等于稳定成功。",
+    "basis": "source",
+    "source": {
+      "label": "查看项目说明",
+      "url": "https://github.com/darshmenon/isaac-navigation"
+    }
   }
 };
