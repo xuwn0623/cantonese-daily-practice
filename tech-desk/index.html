@@ -5,16 +5,16 @@
   <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>每日科技溯源台</title>
-  <link rel="stylesheet" href="style.css?v=3">
-  <script defer src="editions.js?v=4"></script>
-  <script defer src="companies.js"></script>
+  <link rel="stylesheet" href="style.css?v=5">
+  <script defer src="editions.js?v=5"></script>
+  <script defer src="companies.js?v=5"></script>
   <script defer src="viewpoints.js"></script>
   <script defer src="viewpoint-sources.js"></script>
   <script defer src="sources.js?v=4"></script>
   <script defer src="radar-data.js"></script>
   <script defer src="radar-collector.js?v=4"></script>
   <script defer src="radar-page.js?v=4"></script>
-  <script defer src="app.js?v=4"></script>
+  <script defer src="app.js?v=5"></script>
 </head>
 <body>
   <header class="top"><div class="shell top-inner">
@@ -49,6 +49,7 @@
         <div class="toolbar-controls">
           <label class="compact-control" id="topic-control"><span id="topic-label">题材</span><select id="categories"></select></label>
           <label class="compact-control" id="precedent-control" hidden><input id="precedent-only" type="checkbox"> 只看有爆款图文参照</label>
+          <label class="compact-control" id="archive-control" hidden><input id="include-archive" type="checkbox"> 含未入选线索</label>
           <label class="compact-control"><span>归档</span><select id="edition"></select></label>
         </div>
       </div>
@@ -114,6 +115,7 @@
     </section>
     <footer>编辑时区为北京时间。收藏保存在当前浏览器。</footer>
   </main>
+  <dialog id="pick-dialog" aria-labelledby="pick-heading"></dialog>
   <dialog id="sources">
     <div class="dialog-head"><h2>关注的信源</h2><form method="dialog"><button class="quiet" aria-label="关闭">关闭</button></form></div>
     <div class="filters source-filters" id="source-filters" aria-label="信源方向"></div>

@@ -90,6 +90,7 @@ function precedentMeta({ platform, creator, published, observed, count, metric, 
 
 function announce(message) {
   const toast = byId('toast');
+  (byId('pick-dialog').open ? byId('pick-dialog') : document.body).append(toast);
   toast.textContent = message;
   toast.hidden = false;
   clearTimeout(toastTimer);
@@ -125,7 +126,11 @@ async function copyMaterial(item) {
     ...item.links.map(({ label, url }) => `${label} ${url}`),
     ...(item.media || []).map(({ label, source }) => `${label}出处 ${source}`)
   ];
-  const value = lines.join('\n');
+  const b = item.brief;
+  const value = b ? [item.title, b.creator, '特点　' + b.feature, '亮点　' + b.highlight,
+    '看点　' + b.reason, '第一镜　' + item.angle, ...b.questions, b.access, item.limit,
+    ...(item.media ?? []).flatMap(m => [m.label + ' ' + m.url, ...(m.audio ? ['试听 ' + m.audio] : [])]),
+    ...item.links.map(l => l.label + ' ' + l.url)].join('\n') : lines.join('\n');
   try {
     await navigator.clipboard.writeText(value);
     announce('已复制素材与出处');
@@ -134,7 +139,7 @@ async function copyMaterial(item) {
     field.value = value;
     field.style.position = 'fixed';
     field.style.opacity = '0';
-    document.body.append(field);
+    (byId('pick-dialog').open ? byId('pick-dialog') : document.body).append(field);
     field.select();
     try {
       announce(document.execCommand('copy') ? '已复制素材与出处' : '浏览器限制复制，请直接打开原文链接');
@@ -185,7 +190,10 @@ function bookmarkButton(item, channel, kind = 'pick') {
     } catch {
       announce('浏览器限制存储，本次收藏仅在页面打开时有效');
     }
-    if (activeView === 'saved') {
+    for (const control of document.querySelectorAll('[data-bookmark]')) {
+      if (control.dataset.bookmark === key) setSaveButton(control, key);
+    }
+    if (activeView === 'saved' && !byId('pick-dialog').open) {
       const index = [...byId('saved-cards').querySelectorAll('[data-bookmark]')].indexOf(button);
       updateSaved();
       const remaining = byId('saved-cards').querySelectorAll('[data-bookmark]');
@@ -298,60 +306,229 @@ function buildMediaGallery(media) {
   return gallery;
 }
 
+const pickDialog = byId('pick-dialog');
+function pickButton(label, css, run) {
+  const button = element('button', label, css);
+  button.type = 'button';
+  button.addEventListener('click', run);
+  return button;
+}
+
+function pickTags(item, channel, savedView = false) {
+  const meta = element('div', '', 'card-head');
+  if (savedView) meta.append(element('span', channels[channel].label, 'bookmark-channel'));
+  meta.append(element('span', item.topic || item.company || item.category, 'tag'));
+  if (item.stage) meta.append(element('span', item.stage, 'stage'));
+  if (item.archiveOnly) meta.append(element('span', '未入选', 'meta'));
+  return meta;
+}
+
+function posterFor(preview) {
+  return preview.kind === 'image' ? preview.url : preview.poster;
+}
+
 function buildCard(item, channel, fromSaved = false) {
   if (channel === 'ideas') return buildViewpointCard(item, fromSaved);
-  const card = element('article', '', 'card');
+  const card = element('article', '', 'card pick-card');
+  const info = element('div', '', 'pick-info');
   const header = element('div', '', 'card-top');
-  const meta = element('div', '', 'card-head');
-  if (fromSaved) meta.append(element('span', channels[channel].label, 'bookmark-channel'));
-  meta.append(element('span', item.topic || item.category, 'tag'));
-  if (item.stage) meta.append(element('span', item.stage, 'stage'));
-  if (item.company) meta.append(element('span', item.company, 'company-name'), element('span', item.region, 'meta'));
-  meta.append(element('span', item.evidence, 'meta'), element('span', item.eventDate, 'meta'));
-  header.append(meta, bookmarkButton(item, channel));
-  const angle = element('p', '', 'angle');
-  angle.append(element('strong', '可拍角度　'), document.createTextNode(item.angle));
-
+  const show = () => showPick(item, channel);
+  header.append(pickTags(item, channel, fromSaved), bookmarkButton(item, channel));
+  const title = element('h2');
+  title.append(pickButton(item.title, 'pick-title', show));
+  info.append(header, title, element('p', item.brief?.reason || item.impact || item.fact, 'pick-summary'));
   const actions = element('div', '', 'card-actions');
-  item.links.slice(0, 2).forEach(({ label, url }) => actions.append(externalLink(`${label} ↗`, url, 'action-link')));
-  const copy = element('button', '复制素材', 'quiet copy');
-  copy.type = 'button';
-  copy.addEventListener('click', () => copyMaterial(item));
-  actions.append(copy);
-
-  const details = element('details');
-  const fields = element('dl');
-  const sources = element('dd');
-  item.links.forEach(({ label, url }) => sources.append(externalLink(label, url)));
-  fields.append(
-    element('dt', '核实到哪一步'), element('dd', item.limit),
-    element('dt', '热度依据'), element('dd', item.heat),
-    element('dt', '首次发现'), element('dd', `${formatDate(item.foundDate)}（北京时间）`),
-    element('dt', '全部链接'), sources
-  );
-  details.append(element('summary', '展开核实记录和全部出处'), fields);
-  const body = element('div', '', 'card-body');
-  body.append(element('p', item.fact, 'fact'));
-  if (Array.isArray(item.media) && item.media.length) {
-    const gallery = buildMediaGallery(item.media);
-    if (gallery.childElementCount) {
-      body.classList.add('with-media');
-      body.append(gallery);
+  actions.append(pickButton('展开选题', 'pick-open', show));
+  const lead = item.media?.[0];
+  if (lead) {
+    const launch = pickButton('', 'cover', show);
+    launch.setAttribute('aria-label', '查看素材 · ' + item.title);
+    const poster = posterFor(lead);
+    const asset = element(poster ? 'img' : 'video');
+    asset.setAttribute('aria-hidden', 'true');
+    if (poster) {
+      asset.loading = 'lazy';
+      asset.alt = '';
+    } else {
+      asset.muted = true;
+      asset.playsInline = true;
+      asset.preload = 'metadata';
     }
+    asset.onerror = () => launch.classList.add('cover-failed');
+    asset.src = poster || lead.url;
+    const count = item.media.length;
+    launch.append(asset, element('span', lead.audio ? count + ' 段试听' : count + ' 份素材', 'cover-count'));
+    card.append(launch);
+    card.classList.add('illustrated');
   }
-  if (item.analysis) {
-    const analysis = element('dl', '', 'company-analysis');
-    analysis.append(
-      element('dt', '解读假设'), element('dd', item.analysis),
-      element('dt', '与国内从业者的关系'), element('dd', item.impact),
-      element('dt', '下一步看什么'), element('dd', item.watch)
-    );
-    body.append(analysis);
-  }
-  body.append(angle, actions);
-  card.append(header, element('h2', item.title), body, details);
+  actions.append(externalLink(lead?.audio ? '原站盲听' : '原始出处', item.links[0].url, 'pick-link'),
+    element('span', item.foundDate, 'meta'));
+  info.append(actions);
+  card.append(info);
   return card;
 }
+
+function stopPlayers(root) {
+  for (const media of root.querySelectorAll('video,audio')) {
+    media.pause();
+    media.removeAttribute('src');
+    media.load();
+  }
+  root.querySelectorAll('iframe').forEach(player => player.remove());
+}
+
+function pickGallery(media) {
+  const box = element('section', '', 'pick-gallery');
+  const tabs = element('div', '', 'pick-strip');
+  const focus = element('div', '', 'pick-focus');
+  const links = element('div', '', 'pick-links');
+  const buttons = media.map((m, index) => {
+    const label = m.audio ? '试听 ' + 'ABCDEF'[index] : m.kind === 'video' || m.embed || m.bvid ? '视频' : /\.gif($|\?)/i.test(m.url) ? '动图' : '图片';
+    const tab = pickButton('', 'pick-thumb', () => select(index));
+    tab.title = m.label;
+    tab.setAttribute('aria-label', label + ' · ' + m.label);
+    const poster = posterFor(m);
+    if (poster && !m.audio) {
+      const image = element('img');
+      image.alt = '';
+      image.loading = 'lazy';
+      image.onerror = () => image.remove();
+      image.src = poster;
+      tab.append(image);
+    }
+    tab.append(element('span', m.audio ? label : label + ' ' + (index + 1)));
+    return tab;
+  });
+  function select(index) {
+    stopPlayers(focus);
+    const m = media[index];
+    buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(index === i)));
+    const frame = buildMediaGallery([m]);
+    const caption = frame.querySelector('figcaption');
+    if (caption) {
+      caption.querySelector('a')?.remove();
+      if (!caption.children.length) caption.remove();
+    }
+    const picture = frame.querySelector('.preview-frame > img');
+    if (picture) {
+      picture.loading = 'eager';
+      picture.fetchPriority = 'high';
+      const zoom = externalLink('', m.url, 'pick-zoom');
+      zoom.title = '打开原图';
+      if (!picture.complete) {
+        zoom.classList.add('loading-picture');
+        const ready = () => zoom.classList.remove('loading-picture');
+        picture.addEventListener('load', ready, { once: true });
+        picture.decode().then(ready, ready);
+      }
+      picture.replaceWith(zoom);
+      zoom.append(picture);
+    }
+    focus.replaceChildren(frame);
+    if (m.audio && safeHttps(m.audio)) {
+      const player = element('audio');
+      player.controls = true;
+      player.preload = 'none';
+      player.setAttribute('aria-label', m.label);
+      player.addEventListener('error', () => {
+        if (player.hasAttribute('src')) player.replaceWith(externalLink('试听加载失败，去原站盲听', m.source, 'pick-link'));
+      }, { once: true });
+      player.src = m.audio;
+      focus.append(player);
+    }
+    links.replaceChildren(element('span', m.label), externalLink(m.kind === 'video' ? '打开原片' : '查看原图', m.url),
+      externalLink(m.audio ? '去原站盲听' : m.embed || m.bvid ? '原站视频' : '素材出处', m.source));
+  }
+  tabs.append(...buttons);
+  box.append(focus, links);
+  if (buttons.length > 1) box.append(tabs);
+  select(0);
+  return box;
+}
+
+function showPick(item, channel) {
+  const b = item.brief;
+  const top = element('header', '', 'pick-top');
+  const row = element('div', '', 'pick-row');
+  const close = pickButton('关闭', 'quiet', () => pickDialog.close());
+  close.autofocus = true;
+  row.append(pickTags(item, channel), bookmarkButton(item, channel), close);
+  const title = element('h2', item.title);
+  title.id = 'pick-heading';
+  top.append(row, title, element('p', [item.foundDate + ' 收录', b?.creator || item.evidence].join('  ·  '), 'meta'));
+  const body = element('div', '', 'pick-body');
+  if (item.media?.length) body.append(pickGallery(item.media));
+  if (b?.comparison) {
+    const chart = element('div', '', 'pick-compare');
+    for (const [when, ...rows] of b.comparison) {
+      const column = element('div');
+      column.append(element('strong', when), ...rows.map(r => element('p', r)));
+      chart.append(column);
+    }
+    body.append(chart);
+  }
+  function note(label, heading, content, tone) {
+    if (!content) return;
+    const panel = element('section', '', 'pick-note ' + tone);
+    const head = element('h3', heading);
+    head.prepend(element('span', label));
+    panel.append(head, element('p', content));
+    body.append(panel);
+  }
+  note('特点', item.company ? '发生了什么' : '它能做什么', b?.feature || item.fact, 'basic');
+  note('亮点', item.company ? '变化在哪' : '特别在哪一步', b?.highlight || item.analysis, 'contrast');
+  note('看点', b ? [b.use, b.emotion].filter(Boolean).join(' · ') : (item.impact ? '谁会在意' : '第一镜怎么拍'),
+    b?.reason || item.impact || item.angle, 'audience');
+  function section(label, content) {
+    if (content) body.append(element('h3', label), element('p', content));
+  }
+  if (b?.questions?.length) {
+    const list = element('ul');
+    list.append(...b.questions.map(q => element('li', q)));
+    body.append(element('h3', '值得追问'), list);
+  }
+  if (b || item.impact) section('第一镜怎么拍', item.angle);
+  section(item.company ? '进展与依据' : '怎么体验 · 成本与进展', b?.access);
+  section('还要核实', item.limit);
+  if (!b) section('下一步看什么', item.watch);
+  const refs = element('div', '', 'pick-sources');
+  refs.append(element('h3', '原始资料'), element('p', item.eventDate, 'meta'));
+  for (const link of item.links) refs.append(externalLink(link.label, link.url, 'pick-link'));
+  const actions = element('div', '', 'card-actions');
+  actions.append(pickButton('复制选题与素材链接', 'pick-open', () => copyMaterial(item)),
+    pickButton('分享这条选题', 'quiet', async () => {
+      const url = new URL('https://xuwn0623.github.io/cantonese-daily-practice/tech-desk/');
+      url.searchParams.set('topic', channel);
+      url.searchParams.set('pick', item.id);
+      try {
+        await navigator.clipboard.writeText(url.href);
+        announce('已复制选题详情链接');
+      } catch {
+        window.prompt('复制选题详情链接', url.href);
+      }
+    }));
+  body.append(refs, actions);
+  pickDialog.replaceChildren(top, body);
+  pickDialog.showModal();
+  pickDialog.scrollTop = 0;
+}
+pickDialog.addEventListener('close', () => {
+  stopPlayers(pickDialog);
+  const toast = byId('toast');
+  toast.hidden = true;
+  document.body.append(toast);
+  pickDialog.replaceChildren();
+  const url = new URL(location.href);
+  if (url.searchParams.has('pick')) {
+    url.searchParams.delete('pick');
+    history.replaceState(null, '', url);
+  }
+});
+pickDialog.addEventListener('click', event => {
+  if (event.target !== pickDialog) return;
+  const r = pickDialog.getBoundingClientRect();
+  if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) pickDialog.close();
+});
 
 function buildViewpointCard(item, fromSaved) {
   const card = element('article', '', 'card viewpoint-card');
@@ -412,10 +589,12 @@ function render() {
   const { editions, field } = channel;
   const edition = editions.find(({ date }) => date === state.date);
   const allRobots = channelId === 'hardware' && state.date === 'robots';
-  const base = allRobots ? [...new Map(editions.flatMap(e => e.items)
+  const pool = allRobots ? [...new Map(editions.flatMap(e => e.items)
     .filter(item => item.robotDemo || (/机器人|机械手|机械臂|机器狗/.test(item.topic + item.title) &&
       item.media?.some(m => m.kind === 'video' || m.embed || m.bvid))).map(item => [item.id, item])).values()] : edition?.items ?? [];
   const isIdeas = channelId === 'ideas';
+  byId('archive-control').hidden = !pool.some(item => item.archiveOnly);
+  const base = pool.filter(item => !item.archiveOnly || byId('include-archive').checked);
   if (isIdeas) {
     const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai' }).format();
     const latest = editions[0]?.date;
@@ -439,6 +618,7 @@ function render() {
     (!state.category || item[field] === state.category) &&
     (!onlyPrecedents || item.precedent) &&
     [item.title, item.category, item.evidence, item.eventDate, item.claim, item.fact, item.angle, item.tryIt, item.company, item.region, item.topic, item.stage, item.analysis, item.impact,
+      ...Object.values(item.brief ?? {}).flat(), ...(item.media ?? []).map(m => m.label),
       item.precedent?.title, item.precedent?.creator, item.precedent?.whyNow, ...item.links.map(({ label }) => label)]
       .some((value) => typeof value === 'string' && value.toLowerCase().includes(query))
   ));
@@ -480,6 +660,7 @@ shareDesk?.addEventListener('click', async () => {
 });
 
 function renderRoute() {
+  if (byId('pick-dialog').open) byId('pick-dialog').close();
   const params = new URLSearchParams(location.search);
   const requested = params.get('topic');
   channelId = Object.hasOwn(channels, requested) ? requested : 'ai';
@@ -490,6 +671,14 @@ function renderRoute() {
   const viewingSaved = activeView === 'saved';
   if (shareDesk) shareDesk.hidden = viewingSaved;
   const state = preferences[channelId];
+  const opened = activeView === 'picks' && channelId !== 'ideas' && params.get('pick');
+  const issue = opened && channel.editions.find(e => e.items.some(i => i.id === opened));
+  const chosen = issue && issue.items.find(i => i.id === opened);
+  if (chosen) {
+    state.date = issue.date;
+    state.category = state.query = '';
+    byId('include-archive').checked = !!chosen.archiveOnly;
+  }
   if (channelId === 'hardware' && activeView === 'picks' && params.get('archive') === 'robots') state.date = 'robots';
   document.body.dataset.channel = channelId;
   const title = viewingSaved ? '我的收藏' : channel.label;
@@ -501,9 +690,10 @@ function renderRoute() {
   description.hidden = viewingSaved || channel.radar === false;
   description.textContent = activeView === 'radar'
     ? '按北京时间的收录日期回看。跨天重复的线索合并显示，卡片保留原帖或信源时间。'
-    : '已核查出处，附可拍角度、素材和已知限制。';
+    : '';
+  if (activeView === 'picks') description.hidden = true;
   if (activeView === 'picks' && channelId === 'hardware') {
-    description.textContent = '先看动作，再看实验条件。';
+    description.hidden = false;
     const see = element('a', '跨日期看机器人演示 →');
     see.href = routeHref('hardware', 'picks') + '&archive=robots';
     description.append(see);
@@ -526,6 +716,7 @@ function renderRoute() {
   search.placeholder = channel.placeholder;
   search.setAttribute('aria-label', channel.placeholder);
   if (activeView === 'picks') render();
+  if (chosen) showPick(chosen, channelId);
   updateSaved();
   document.dispatchEvent(new CustomEvent('desknavigate', { detail: { channel: channelId, view: activeView } }));
 }
@@ -557,6 +748,7 @@ categoryList.addEventListener('change', () => {
   render();
 });
 precedentOnly.addEventListener('change', render);
+byId('include-archive').addEventListener('change', render);
 search.addEventListener('input', () => {
   preferences[channelId].query = search.value;
   render();

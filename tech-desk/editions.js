@@ -1,8 +1,167 @@
 window.EDITIONS = [
   {
     "date": "2026-12-20",
-    "summary": "从机器人捡钥匙、写字机学笔迹，到 AI 自测漏掉的五度盲区。先看动作，再看实验究竟证明了什么。",
+    "summary": "键盘敲出来的手写字、关灯的圣诞树和三种站台配乐。",
     "items": [
+      {
+        "id": "dec20-ductus",
+        "category": "硬科技",
+        "eventDate": "2026 年 12 月 17 日建项，19 日获报道",
+        "foundDate": "2026-12-20",
+        "title": "你敲键盘，它用你的笔迹写字",
+        "fact": "Daniel 的 Ductus 先让人用数位板抄几句话，记录笔怎么走。模型学完后，小机器夹着真笔在纸上写，还用另一个网络回读，筛掉难认的结果。",
+        "angle": "第一镜只露出纸上的字。第二镜拉远，露出笔架。最后把作者的数位板输入和纸上输出并排。",
+        "limit": "作者展示的是个人英文笔迹。中文效果和他人辨认率还没有验证。拍摄只用本人或经同意的样本。",
+        "links": [
+          {
+            "label": "Ductus 作者制作笔记",
+            "url": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting"
+          },
+          {
+            "label": "Ductus 作者制作视频",
+            "url": "https://www.youtube.com/watch?v=v86EWbRuMEo"
+          },
+          {
+            "label": "Hackaday 项目报道",
+            "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/"
+          }
+        ],
+        "evidence": "Ductus 作者制作笔记",
+        "heat": "按演示和证据选入，未核实互动增速。",
+        "robotDemo": true,
+        "topic": "创客硬件",
+        "stage": "个人开源样机",
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://cdn.hackaday.io/images/9452591797491537688.jpg",
+            "source": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting",
+            "label": "落笔实拍",
+            "alt": "俯拍绘图机夹住真笔，在纸上逐行书写"
+          },
+          {
+            "kind": "image",
+            "url": "https://cdn.hackaday.io/images/8852891797491548395.png",
+            "source": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting",
+            "label": "英文笔迹样本",
+            "alt": "英文笔迹样本"
+          },
+          {
+            "kind": "image",
+            "url": "https://cdn.hackaday.io/images/6928501797491567444.jpg",
+            "source": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting",
+            "label": "同一支笔画树枝",
+            "alt": "同一支笔画树枝"
+          },
+          {
+            "kind": "image",
+            "url": "https://cdn.hackaday.io/images/568481797491517080.jpg",
+            "source": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting",
+            "label": "控制板细节",
+            "alt": "控制板细节"
+          },
+          {
+            "kind": "image",
+            "url": "https://cdn.hackaday.io/images/647591797491499207.jpg",
+            "source": "https://www.youtube.com/watch?v=v86EWbRuMEo",
+            "label": "作者制作视频",
+            "alt": "Ductus 写字机的制作视频封面",
+            "embed": "https://www.youtube-nocookie.com/embed/v86EWbRuMEo"
+          }
+        ],
+        "brief": {
+          "use": "实用",
+          "emotion": "惊讶",
+          "feature": "先在数位板上抄几句话，再用键盘打字。Ductus 夹着一支真笔，照着你的书写习惯在纸上落笔。",
+          "highlight": "普通字体里的同一个字母像盖章。这里学的是笔怎么走，写完还会让另一个模型回读，筛掉难辨认的结果。",
+          "reason": "如果你收到一张熟悉笔迹的生日卡，你会以为对方亲手写的吗？先给观众看字，再把镜头拉到笔杆上。看见握笔的是机器，才是这一条的反差。",
+          "questions": [
+            "把本人和机器写的同一句话混在一起，朋友分得出来吗？",
+            "换成中文连笔字，还能认出来吗？"
+          ],
+          "access": "作者公开模型、控制程序和电路板资料。复现需要数位板、绘图机和自己的笔迹样本。没有核实成品售价或国内购买渠道。",
+          "creator": "Daniel · Ductus"
+        }
+      },
+      {
+        "id": "dec20-grinchybox",
+        "category": "硬科技",
+        "topic": "趣味机械",
+        "stage": "个人改装实拍",
+        "robotDemo": true,
+        "evidence": "Ben Emmett 的改装记录及两段动图",
+        "eventDate": "2026 年 12 月 13 日作者发布，19 日获报道",
+        "foundDate": "2026-12-20",
+        "title": "你刚点亮圣诞树，盒子就伸手关灯",
+        "fact": "Ben Emmett 从旧货店买来一个会把开关拨回去的机关盒，在盒盖加上小树，把灯串接到开关上。人一拨，树就亮。盒子伸手把开关拨回去，灯又灭了。",
+        "angle": "开头别说话，开关和灯同框，完整放完一轮。第二遍等机关手伸出来，再切到没改装的旧盒。",
+        "limit": "这是开关联动的小机关。不能解读成 AI 识别人的动作。",
+        "heat": "节日前回看作者作品，未核实互动增速。",
+        "links": [
+          {
+            "label": "Ben Emmett 原作与接线记录",
+            "url": "https://benjemmett.com/archives/1441"
+          },
+          {
+            "label": "作者完整动图",
+            "url": "https://benjemmett.com/wp-content/uploads/2026/12/med_crop.gif"
+          },
+          {
+            "label": "Hackaday 12 月 19 日报道",
+            "url": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://benjemmett.com/wp-content/uploads/2026/12/med_crop.gif",
+            "source": "https://benjemmett.com/archives/1441",
+            "alt": "开灯后自动伸出机关手关闭圣诞灯的盒子",
+            "label": "开灯与关灯动图"
+          },
+          {
+            "kind": "image",
+            "url": "https://benjemmett.com/wp-content/uploads/2026/12/IMG_1923.jpeg",
+            "source": "https://benjemmett.com/archives/1441",
+            "label": "改装前的旧盒",
+            "alt": "改装前的旧盒"
+          },
+          {
+            "kind": "image",
+            "url": "https://benjemmett.com/wp-content/uploads/2026/12/IMG_2018-1.jpeg",
+            "source": "https://benjemmett.com/archives/1441",
+            "label": "机关手贴纸",
+            "alt": "机关手贴纸"
+          },
+          {
+            "kind": "image",
+            "url": "https://benjemmett.com/wp-content/uploads/2026/12/lights_2.jpeg",
+            "source": "https://benjemmett.com/archives/1441",
+            "label": "盒内接线",
+            "alt": "盒内接线"
+          },
+          {
+            "kind": "image",
+            "url": "https://benjemmett.com/wp-content/uploads/2026/12/image-1.png",
+            "source": "https://benjemmett.com/archives/1441",
+            "label": "装好灯串",
+            "alt": "装好灯串"
+          }
+        ],
+        "brief": {
+          "use": "",
+          "emotion": "好笑",
+          "feature": "Ben 在旧货店淘来的机关盒上装了一棵小树。你拨动开关，灯亮起来，盒盖底下随即伸出一只手把开关拨回去。",
+          "highlight": "整棵树只给你亮那么一下。最难调的竟是灯串和小马达一起用电，马达一动，灯差点亮不起来。作者最后把灯串剪短了。",
+          "reason": "明知道下一次它还会关，你还是想再按一次。第二轮故意把手留在开关旁边，让观众等着看谁先动。",
+          "questions": [
+            "挡住开关不松手，会发生什么？",
+            "这件摆设送给朋友，他会忍住不再按吗？"
+          ],
+          "access": "作者给出了旧盒、贴纸和接线过程。属于个人改装，未查到同款成品在售或完整物料价。",
+          "creator": "Ben Emmett"
+        }
+      },
       {
         "id": "dec20-pelican-puzzle",
         "category": "硬科技",
@@ -12,7 +171,7 @@ window.EDITIONS = [
         "evidence": "北京人形原片 · 已对照画面与倍速标注",
         "eventDate": "12 月 19 日团队发布新进展，原片首发日未标明",
         "foundDate": "2026-12-20",
-        "title": "举一张紫色圆环的提示卡，机械臂能从一桌零件里挑对吗？",
+        "title": "给机器人看张图，它就去找拼图",
         "fact": "人把圆环卡片举给机器人，桌面上还有三角形和其他颜色的零件。北京人形把机械臂的动作、任务拆解和模型预测的画面并排放在一条 14.5 秒的短片里。",
         "angle": "先停在第 4 秒，让观众猜它该拿哪一块。第 9 秒看桌面，约 13 秒看右臂把圆环移向卡片。最后揭晓右下角那幅画面是模型预测。",
         "limit": "官网将这段列为真机演示，后段标有 5 倍速。右下角的预测画面不能当第二个实拍机位。未核实是否全程无人干预，也不能据此认定为天轶 3.0 实拍。",
@@ -36,58 +195,50 @@ window.EDITIONS = [
             "kind": "video",
             "url": "https://www.x-humanoid.com/uploads/upload/video/20261207/795496e90cf7b5e77323b737ba3dde4f.mov",
             "source": "https://www.x-humanoid.com/pelican-unify",
-            "label": "北京人形 · 提示卡拼图，后段 5 倍速",
-            "alt": "机器人看紫色圆环卡片并移动对应拼图，旁边为任务说明和预测画面"
-          }
-        ]
-      },
-      {
-        "id": "dec20-grinchybox",
-        "category": "硬科技",
-        "topic": "趣味机械",
-        "stage": "个人改装实拍",
-        "robotDemo": true,
-        "evidence": "Ben Emmett 的改装记录及两段动图",
-        "eventDate": "2026 年 12 月 13 日作者发布，19 日获报道",
-        "foundDate": "2026-12-20",
-        "title": "你一开灯，它就伸手关灯。这只盒子到底在跟谁过不去？",
-        "fact": "Ben Emmett 从旧货店买来一个会把开关拨回去的机关盒，在盒盖加上小树，把灯串接到开关上。人一拨，树就亮。盒子伸手把开关拨回去，灯又灭了。",
-        "angle": "先让观众看灯亮了多久，再放一遍盯住盒盖。最后问，为什么机械臂每次一动，灯就差点亮不起来？",
-        "limit": "作者记录里，原配灯串按 4.5 伏设计，盒内取电约 3 伏，电机运行时灯难以点亮，后来缩短了灯串。动作靠开关联动，没有证据表明用到了 AI。",
-        "heat": "节日前回看作者作品，未核实互动增速。",
-        "links": [
-          {
-            "label": "Ben Emmett 原作与接线记录",
-            "url": "https://benjemmett.com/archives/1441"
+            "label": "看图挑拼图 · 后段 5 倍速",
+            "alt": "机器人看紫色圆环卡片并移动对应拼图，旁边为任务说明和预测画面",
+            "poster": "https://www.x-humanoid.com/uploads/upload/images/20261205/865ad44a8374d6618b52d3d2eac046c1.webp"
           },
           {
-            "label": "作者完整动图",
-            "url": "https://benjemmett.com/wp-content/uploads/2026/12/med_crop.gif"
+            "kind": "video",
+            "url": "https://www.x-humanoid.com/uploads/upload/video/20261207/aa2136b4ddb41181eeadac3c4e1e0a29.mp4",
+            "source": "https://www.x-humanoid.com/pelican-unify",
+            "label": "同项目 · 叠床上衣物",
+            "alt": "同项目 · 叠床上衣物",
+            "poster": "https://www.x-humanoid.com/uploads/upload/images/20261201/4b62ec116aa2cd72b99c9a3660a1ff6d.webp"
           },
           {
-            "label": "Hackaday 12 月 19 日报道",
-            "url": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/"
+            "kind": "video",
+            "url": "https://www.x-humanoid.com/uploads/upload/video/20261207/2fe88c7a366cca46a76ea55030c3b9d0.mp4",
+            "source": "https://www.x-humanoid.com/pelican-unify",
+            "label": "同项目 · 用工具拉木块",
+            "alt": "同项目 · 用工具拉木块",
+            "poster": "https://www.x-humanoid.com/uploads/upload/images/20261201/7b230cf3503d26c153f89252c9b7b26e.webp"
           }
         ],
-        "media": [
-          {
-            "kind": "image",
-            "url": "https://benjemmett.com/wp-content/uploads/2026/12/med_crop.gif",
-            "source": "https://benjemmett.com/archives/1441",
-            "alt": "开灯后自动伸出机关手关闭圣诞灯的盒子",
-            "label": "Ben Emmett · 作者动图"
-          }
-        ]
+        "brief": {
+          "use": "",
+          "emotion": "好奇",
+          "feature": "给机械臂看一张紫色圆环的提示卡，桌面上散着不同颜色、形状的零件。它伸手把对应的圆环移向卡片。",
+          "highlight": "同一屏里，左边有真机动作，右下角还有模型预测。暂停一秒，可以同时猜它想拿什么、实际又拿了什么。",
+          "reason": "小时候玩的配对游戏，换成了人和机器人抢答。观众看一眼就懂规则，后半段还能发现有一格画面并非实拍。",
+          "questions": [
+            "把两枚同色不同形的零件放在一起，它还会选对吗？",
+            "预测里和真机手上拿到的东西一样吗？"
+          ],
+          "access": "研究团队公布了多项演示。没有查到面向家庭的拼图产品、售价或开放试用入口。",
+          "creator": "北京人形"
+        }
       },
       {
         "id": "dec20-supersonic",
         "category": "硬科技",
         "eventDate": "2026 年 12 月 18 日发布，19 日见报道",
         "foundDate": "2026-12-20",
-        "title": "钥匙落在床上，机器人怎么把它收进背包？",
+        "title": "机器人把床上的钥匙装进了背包",
         "fact": "英伟达展示了宇树 G1 收拾公寓的连续镜头。它从地上捡瓶子、把杯子送到水槽，最后从床上拿钥匙放进包里。同一套系统还能开门、爬楼。",
-        "angle": "先拖到公寓片 4 分 03 秒看最后一次抓取，再倒回 26 秒看捡瓶子。两次都得弯腰，手伸出去的时候脚站在哪？",
-        "limit": "团队提供了平板点选目标和上层模型调度等不同演示，别把这段说成机器人自行决定做家务。171 次成功、176 次尝试只统计楼梯段。代码和平板应用在项目页仍标待发布。",
+        "angle": "先看公寓长镜头末段的钥匙和背包，再看平板点选示例。两段分开标注，别把另一项测试的控制画面拼成这一次的过程。",
+        "limit": "公开展示包含平板点选与上层模型调度。不能据此推断机器人会主动收拾行李。爬楼成功率只适用于楼梯。",
         "links": [
           {
             "label": "英伟达 SuperSONIC 原片与实验",
@@ -108,7 +259,7 @@ window.EDITIONS = [
             "kind": "video",
             "source": "https://nvlabs.github.io/SuperSONIC/",
             "url": "https://research.nvidia.com/labs/gear/supersonic/videos/web/apartment-abbef81b39fc913c.mp4",
-            "label": "英伟达 GEAR · 公寓连续实拍 4 分 32 秒",
+            "label": "公寓长镜头 · 4 分 32 秒",
             "alt": "宇树 G1 在公寓里捡拾物品、整理钥匙",
             "poster": "https://nvlabs.github.io/SuperSONIC/media/apartment.jpg"
           },
@@ -116,47 +267,97 @@ window.EDITIONS = [
             "kind": "video",
             "source": "https://nvlabs.github.io/SuperSONIC/",
             "url": "https://research.nvidia.com/labs/gear/supersonic/videos/web/trailer-17886a0836c59b2a.mp4",
-            "label": "英伟达 GEAR · 动作合集 3 分 05 秒",
+            "label": "动作合集 · 3 分 05 秒",
             "alt": "SuperSONIC 控制宇树 G1 完成抓取及上下楼梯",
             "poster": "https://nvlabs.github.io/SuperSONIC/media/trailer-preview.jpg?v=8"
-          }
-        ]
-      },
-      {
-        "id": "dec20-ductus",
-        "category": "硬科技",
-        "eventDate": "2026 年 12 月 17 日建项，19 日获报道",
-        "foundDate": "2026-12-20",
-        "title": "键盘上敲两个相同的字母，写字机怎么写得不一样？",
-        "fact": "Daniel 的 Ductus 先让人用数位板抄几句话，记录笔怎么走。模型学完后，小机器夹着真笔在纸上写，还用另一个网络回读，筛掉难认的结果。",
-        "angle": "先找原片中笔尖在纸上移动的近景，把两个重复字母圈出来，再切到数位板录轨迹。观众能直接看懂它学到了什么。",
-        "limit": "作者展示个人笔迹。没有验证中文效果，实拍请用自己的笔迹。作者原片在 YouTube，当前网络只能确认项目和原片出处，卡面用项目图。",
-        "links": [
-          {
-            "label": "Ductus 作者制作笔记",
-            "url": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting"
           },
           {
-            "label": "Ductus 作者制作视频",
-            "url": "https://www.youtube.com/watch?v=v86EWbRuMEo"
+            "kind": "image",
+            "url": "https://nvlabs.github.io/SuperSONIC/media/app-floor.jpg",
+            "source": "https://nvlabs.github.io/SuperSONIC/",
+            "label": "平板指令与外部视角",
+            "alt": "平板指令与外部视角"
           },
           {
-            "label": "Hackaday 项目报道",
-            "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/"
+            "kind": "image",
+            "url": "https://nvlabs.github.io/SuperSONIC/media/data-pick-place.jpg",
+            "source": "https://nvlabs.github.io/SuperSONIC/",
+            "label": "抓取训练画面",
+            "alt": "抓取训练画面"
           }
         ],
-        "evidence": "Ductus 作者制作笔记",
+        "brief": {
+          "use": "实用",
+          "emotion": "惊喜",
+          "feature": "宇树 G1 在公寓里捡起瓶子，把杯子送去水槽，最后从床上拿起钥匙，放进背包。",
+          "highlight": "钥匙又小又贴着床面，背包开口还会变形。原片把走到床边、伸手拿和放进包连在一起，能盯着它的手一路看完。",
+          "reason": "出门前最着急的时候，偏偏找不到钥匙。这个动作很容易让人想要一台，也最容易让人误以为它知道主人明早要带什么。关键是看人到底给了什么指令。",
+          "questions": [
+            "谁告诉它该拿钥匙、放进哪个包？",
+            "换条花床单、换个软包，还能完成吗？"
+          ],
+          "access": "研究团队演示。项目页称将开放代码和平板应用，未确认普通家庭能直接购买这套功能。",
+          "creator": "英伟达 GEAR"
+        }
+      },
+      {
+        "id": "dec20-spin",
+        "category": "创意演示",
+        "eventDate": "2026 年 12 月 20 日收录，首发日待核",
+        "foundDate": "2026-12-20",
+        "title": "第9秒，灯灭了。哪段配乐吓到你？",
+        "fact": "Another Spin 把作品做成了虚拟唱片。可以开盲听、选唱片、切换版本，揭晓后还能翻到任务要求和提示词。",
+        "angle": "先给空站台的文字设定。让观众选 A、B、C 中最紧张的一段，再在原站揭晓版本。",
+        "limit": "这里只对照同一道创作题，不能据此排出模型高下。封面是各版本的唱片图。",
+        "links": [
+          {
+            "label": "作者的作曲盲听台",
+            "url": "https://jwaschkau.github.io/music-demo/"
+          },
+          {
+            "label": "原始作曲任务与版本清单",
+            "url": "https://jwaschkau.github.io/music-demo/data/manifest.js?v=2e77512e86cb"
+          }
+        ],
+        "evidence": "作者的作曲盲听台",
         "heat": "按演示和证据选入，未核实互动增速。",
-        "robotDemo": true,
-        "topic": "创客硬件",
-        "stage": "个人开源样机",
+        "brief": {
+          "use": "可体验",
+          "emotion": "紧张",
+          "feature": "三段 AI 配乐拿到同一道题。空无一人的站台，第 9 秒灯灭，第 18 秒远处突然站了个人。戴上耳机，先听每段开头 20 秒。",
+          "highlight": "不给画面，光靠声音把人带进同一个场景。先听哪一段让你觉得有人靠近，再去原站揭晓作者给了哪些提示。",
+          "reason": "你和朋友可以各选一次，看看让你紧张的那一段，在对方耳朵里会不会像一场久别重逢。做视频的人也能借这道题试试，音效该比画面早几拍。",
+          "questions": [
+            "你是灯灭时紧张，还是人影出现时才紧张？",
+            "同一段视频换一首配乐，观众会猜出不同结局吗？"
+          ],
+          "access": "原站 Another Spin 可在线盲听。完整音轨较大，点播放后才加载。需要做公开视频时另核音乐授权。",
+          "creator": "Another Spin"
+        },
         "media": [
           {
             "kind": "image",
-            "source": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting",
-            "url": "https://cdn.hackaday.io/images/resize/600x600/647591797491499207.jpg",
-            "label": "Daniel · Ductus 制作记录",
-            "alt": "Ductus 手写绘图机项目配图"
+            "url": "https://jwaschkau.github.io/music-demo/submissions/opus-5-5-v1-2/cover.jpg",
+            "source": "https://jwaschkau.github.io/music-demo/",
+            "label": "版本 A · 封面与试听",
+            "alt": "版本 A · 封面与试听",
+            "audio": "https://jwaschkau.github.io/music-demo/audio/opus-5-5-v1-2.flac"
+          },
+          {
+            "kind": "image",
+            "url": "https://jwaschkau.github.io/music-demo/submissions/sonnet-5-5-v1-2/cover.jpg",
+            "source": "https://jwaschkau.github.io/music-demo/",
+            "label": "版本 B · 封面与试听",
+            "alt": "版本 B · 封面与试听",
+            "audio": "https://jwaschkau.github.io/music-demo/audio/sonnet-5-5-v1-2.flac"
+          },
+          {
+            "kind": "image",
+            "url": "https://jwaschkau.github.io/music-demo/submissions/gpt-6-3-astra-v1-2/cover.jpg",
+            "source": "https://jwaschkau.github.io/music-demo/",
+            "label": "版本 C · 封面与试听",
+            "alt": "版本 C · 封面与试听",
+            "audio": "https://jwaschkau.github.io/music-demo/audio/gpt-6-3-astra-v1-2.flac"
           }
         ]
       },
@@ -192,7 +393,8 @@ window.EDITIONS = [
             "label": "众擎 T800 · RobotJia 报道配图",
             "alt": "众擎 T800 报道配图，非本次试拍"
           }
-        ]
+        ],
+        "archiveOnly": true
       },
       {
         "id": "dec20-ros",
@@ -210,25 +412,8 @@ window.EDITIONS = [
           }
         ],
         "evidence": "ROS 2 对照实验",
-        "heat": "按演示和证据选入，未核实互动增速。"
-      },
-      {
-        "id": "dec20-spin",
-        "category": "创意演示",
-        "eventDate": "2026 年 12 月 20 日收录，首发日待核",
-        "foundDate": "2026-12-20",
-        "title": "同一道题让 AI 作曲，先把名字遮住，你会挑哪一首？",
-        "fact": "Another Spin 把作品做成了虚拟唱片。可以开盲听、选唱片、切换版本，揭晓后还能翻到任务要求和提示词。",
-        "angle": "先录下 Blind 和 Reveal 两个按钮，约朋友只听同一段开头，写下第一选择，最后揭晓。",
-        "limit": "作者演示站，曲目加载和听感需在录制设备复核。样本不能代表整体音乐能力，公开用曲授权另查。",
-        "links": [
-          {
-            "label": "作者的作曲盲听台",
-            "url": "https://jwaschkau.github.io/music-demo/"
-          }
-        ],
-        "evidence": "作者的作曲盲听台",
-        "heat": "按演示和证据选入，未核实互动增速。"
+        "heat": "按演示和证据选入，未核实互动增速。",
+        "archiveOnly": true
       },
       {
         "id": "dec20-graph",
@@ -246,13 +431,87 @@ window.EDITIONS = [
           }
         ],
         "evidence": "谷歌云技术说明",
-        "heat": "按演示和证据选入，未核实互动增速。"
+        "heat": "按演示和证据选入，未核实互动增速。",
+        "archiveOnly": true
       }
     ]
   },
   {
     "date": "2026-12-19",
     "items": [
+      {
+        "id": "dec19-gap",
+        "category": "硬科技",
+        "topic": "仿生与飞行",
+        "stage": "原型机 · 实验回看",
+        "robotDemo": true,
+        "eventDate": "2026 年 11 月 6 日预印本，11 月 20 日 IEEE 视频周报",
+        "foundDate": "2026-12-19",
+        "evidence": "NTNU 团队实验页",
+        "title": "31厘米宽的无人机挤过了15厘米的缝",
+        "fact": "先看两边机臂碰到门框的那一瞬间。边缘一挤，机臂就往里让，折起来只有 14.1 厘米宽。飞出去以后，机臂弹开，飞控再把机身稳住。",
+        "angle": "开场拿一把 30 厘米的尺子横在 15 厘米的纸缝前。切原片 1 分 48 秒附近，慢放碰壁、收臂、回弹三步，最后再看它过圆管。",
+        "limit": "这是团队在设定间隙中的实验，靠接触被动变形。通过直缝不代表能在废墟中自主找路。",
+        "heat": "按可核实的动作或实验设计入选，未用单次热榜排名推断增速。",
+        "links": [
+          {
+            "label": "从 1 分 48 秒看穿缝",
+            "url": "https://www.youtube.com/watch?v=xGkEtl6-vCA&t=108s"
+          },
+          {
+            "label": "NTNU 团队实验页",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/"
+          },
+          {
+            "label": "论文与版本记录",
+            "url": "https://arxiv.org/abs/2611.09272"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/assets/gap_photos.png",
+            "source": "https://www.youtube.com/watch?v=xGkEtl6-vCA&t=108s",
+            "label": "穿过 15 厘米窄缝 · 实验连拍",
+            "alt": "穿过 15 厘米窄缝 · 实验连拍",
+            "embed": "https://www.youtube-nocookie.com/embed/xGkEtl6-vCA"
+          },
+          {
+            "kind": "image",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/assets/tube_photos.png",
+            "source": "https://ntnu-arl.github.io/OptimizingSoftQuad/",
+            "label": "钻过圆管 · 实验连拍",
+            "alt": "钻过圆管 · 实验连拍"
+          },
+          {
+            "kind": "image",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/assets/overview.jpg",
+            "source": "https://ntnu-arl.github.io/OptimizingSoftQuad/",
+            "label": "机身与实验概览",
+            "alt": "机身与实验概览"
+          },
+          {
+            "kind": "image",
+            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/assets/angle_sweep.png",
+            "source": "https://ntnu-arl.github.io/OptimizingSoftQuad/",
+            "label": "斜着进入的测试",
+            "alt": "斜着进入的测试"
+          }
+        ],
+        "brief": {
+          "use": "",
+          "emotion": "惊叹",
+          "feature": "这架无人机展开有 31.3 厘米宽。实验中，它迎着 15 厘米的窄缝飞过去，碰到边框时两边机臂收了起来。",
+          "highlight": "它靠接触被动折叠，最窄只有 14.1 厘米。穿过以后，机臂又弹开了。最值得慢放的是碰到门框的那一下。",
+          "reason": "拿一把尺子比给人看，直觉会告诉你肯定撞。接下来它还真撞上了，偏偏就是这一下帮它挤了过去。",
+          "questions": [
+            "斜着碰到一边会不会卡住？",
+            "圆管和直缝，哪一种更难飞？"
+          ],
+          "access": "研究原型。团队公布了实验视频和论文，暂未确认量产、价格及国内购买入口。",
+          "creator": "NTNU 等研究团队"
+        }
+      },
       {
         "id": "hangao-wire-dec19",
         "category": "硬科技",
@@ -303,61 +562,15 @@ window.EDITIONS = [
         ]
       },
       {
-        "id": "dec19-gap",
-        "category": "硬科技",
-        "topic": "仿生与飞行",
-        "stage": "原型机 · 实验回看",
-        "robotDemo": true,
-        "eventDate": "2026 年 11 月 6 日预印本，11 月 20 日 IEEE 视频周报",
-        "foundDate": "2026-12-19",
-        "evidence": "NTNU 团队实验页",
-        "title": "31.3 厘米宽的无人机，怎么穿过 15 厘米的缝？",
-        "fact": "先看两边机臂碰到门框的那一瞬间。边缘一挤，机臂就往里让，折起来只有 14.1 厘米宽。飞出去以后，机臂弹开，飞控再把机身稳住。",
-        "angle": "开场拿一把 30 厘米的尺子横在 15 厘米的纸缝前。切原片 1 分 48 秒附近，慢放碰壁、收臂、回弹三步，最后再看它过圆管。",
-        "limit": "这是团队在设定间隙中的实验，靠接触被动变形。通过直缝不代表能在废墟中自主找路。",
-        "heat": "按可核实的动作或实验设计入选，未用单次热榜排名推断增速。",
-        "links": [
-          {
-            "label": "从 1 分 48 秒看穿缝",
-            "url": "https://www.youtube.com/watch?v=xGkEtl6-vCA&t=108s"
-          },
-          {
-            "label": "NTNU 团队实验页",
-            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/"
-          },
-          {
-            "label": "论文与版本记录",
-            "url": "https://arxiv.org/abs/2611.09272"
-          }
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/assets/gap_photos.png",
-            "source": "https://www.youtube.com/watch?v=xGkEtl6-vCA&t=108s",
-            "label": "穿过 15 厘米窄缝 · 实验连拍",
-            "alt": "穿过 15 厘米窄缝 · 实验连拍",
-            "embed": "https://www.youtube-nocookie.com/embed/xGkEtl6-vCA"
-          },
-          {
-            "kind": "image",
-            "url": "https://ntnu-arl.github.io/OptimizingSoftQuad/assets/tube_photos.png",
-            "source": "https://ntnu-arl.github.io/OptimizingSoftQuad/",
-            "label": "钻过圆管 · 实验连拍",
-            "alt": "钻过圆管 · 实验连拍"
-          }
-        ]
-      },
-      {
         "id": "dec19-live",
         "category": "工作实测",
         "eventDate": "2026 年 12 月 18 日发布",
         "foundDate": "2026-12-19",
         "evidence": "OpenAI · 实时视频",
-        "title": "教爸妈用手机，AI 能看出他们刚刚点错了哪儿吗？",
+        "title": "爸妈卡在哪一步，AI能边看边教了",
         "fact": "OpenAI 给 GPT-Live-1.2 增加了边听、边说、边看画面的能力。手机共享屏幕后，可以一边操作一边让它指路，途中还能改口。",
-        "angle": "拿一台没有个人消息的测试机，任务只设成调大字体。故意进错一级菜单，计时它多久能发现，别在旁边暗示答案。",
-        "limit": "发布页列出的完整版覆盖 Plus、Pro、Business 和 Enterprise 等方案，手机端支持 iOS 和 Android。免费和 Go 默认使用 Quip。界面指路和代替点击是两件事。",
+        "angle": "从电话里那句“我这儿没有”开始。用测试机分享屏幕，请它带你调大字号，故意走错一步，保留真实反应。",
+        "limit": "厂商演示说明功能，调字号是待做的测试。屏幕指路不等于替你点击，也不能保证每一步都正确。",
         "heat": "按可核实的动作或实验设计入选，未用单次热榜排名推断增速。",
         "links": [
           {
@@ -376,8 +589,28 @@ window.EDITIONS = [
             "source": "https://openai.com/index/introducing-gpt-live-1-2",
             "label": "官方演示 · 同时听说看",
             "alt": "官方演示 · 同时听说看"
+          },
+          {
+            "kind": "video",
+            "url": "https://cdn.openai.com/ctf-cdn/2cc695f3-1998-4883-a117-8e761629da91/OAI_Skydive_Blog_ArtCard_1x1_261213.mp4",
+            "source": "https://openai.com/index/introducing-gpt-live-1-2",
+            "label": "官方发布短片",
+            "alt": "官方发布短片"
           }
-        ]
+        ],
+        "brief": {
+          "use": "实用",
+          "emotion": "松口气",
+          "feature": "教家里人改手机设置，最费劲的往往是猜他们眼前是哪一页。共享手机屏幕后，可以边操作边问 ChatGPT 下一步点哪里。",
+          "highlight": "对方不用每点一步就截一张图。你可以随时打断它，告诉它现在屏幕上看到的选项。",
+          "reason": "一句“我这儿没有你说的那个按钮”，能让两头的人都着急。拿调大手机字号这件事试一遍，看看点错菜单时，它能不能把人带回来。",
+          "questions": [
+            "误入别的菜单，它能及时提醒吗？",
+            "同一台手机换成中文界面，还能找到正确按钮吗？"
+          ],
+          "access": "发布页列出 Plus、Pro、Business 和 Enterprise 等方案，适用 iOS 与 Android。以账户实际入口为准。演示前关闭通知，避开验证码和私人聊天。",
+          "creator": "OpenAI"
+        }
       },
       {
         "id": "dec19-flip",
@@ -468,7 +701,8 @@ window.EDITIONS = [
             "url": "https://github.com/jfmaes/aitopsy",
             "label": "Aitopsy 项目"
           }
-        ]
+        ],
+        "archiveOnly": true
       }
     ],
     "summary": "看机臂怎么折、机械屏如何逐列翻动，再试试 AI 能否看懂你点错的那一步。"
@@ -477,6 +711,82 @@ window.EDITIONS = [
     "date": "2026-12-18",
     "summary": "从爬行的手、能自己接上的三角板到山路上没人骑的自行车，回看机器人实拍。",
     "items": [
+      {
+        "id": "robot-hand-20261218",
+        "category": "硬科技",
+        "topic": "灵巧手",
+        "robotDemo": true,
+        "stage": "原片回看",
+        "evidence": "EPFL 与作者原片",
+        "eventDate": "2026-01-21 · 校方发布",
+        "foundDate": "2026-12-18",
+        "title": "胳膊够不着，机器人的手爬过去了",
+        "fact": "看它从机械臂上脱开，几根手指轮流撑桌面。拿到东西后，手里已经攥着一件，还能腾出手指接着拿。研究团队把手掌两面都做成了抓取面。",
+        "angle": "第一遍只放爬行，让人猜它有几条腿。第二遍从脱腕前开始放，暂停数一数，哪几根手指在走，哪几根在搬货？",
+        "limit": "脱离机械臂不代表没有供电线，也不能据此判断能自主找物。留意原片速度标注。",
+        "heat": "按演示画面与可核实程度入选，未以转载播放量判断热度。",
+        "links": [
+          {
+            "label": "作者实验合集",
+            "url": "https://kunpengyao.github.io/"
+          },
+          {
+            "label": "EPFL 研究说明",
+            "url": "https://actu.epfl.ch/news/reversible-detachable-robotic-hand-redefines-dexte/"
+          },
+          {
+            "label": "团队视频",
+            "url": "https://www.youtube.com/watch?v=5WtqwaqAKJ4"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://kunpengyao.github.io/assets/videos/crawling-hand.mp4",
+            "source": "https://kunpengyao.github.io/",
+            "label": "脱腕、爬行与抓握",
+            "alt": "脱腕、爬行与抓握",
+            "poster": "https://kunpengyao.github.io/assets/images/research/crawling-hand.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://kunpengyao.github.io/assets/videos/crawling-hand-three-object-retrieval.mp4",
+            "source": "https://kunpengyao.github.io/",
+            "label": "连续取回三个物体",
+            "alt": "连续取回三个物体",
+            "poster": "https://kunpengyao.github.io/assets/images/research/crawling-hand-three-object-retrieval.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://kunpengyao.github.io/assets/videos/crawling-hand-back-carrying.mp4",
+            "source": "https://kunpengyao.github.io/",
+            "label": "用手背搬东西",
+            "alt": "用手背搬东西",
+            "poster": "https://kunpengyao.github.io/assets/images/research/crawling-hand-back-carrying.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://kunpengyao.github.io/assets/videos/crawling-hand-reversible-grasping.mp4",
+            "source": "https://kunpengyao.github.io/",
+            "label": "翻面继续抓",
+            "alt": "翻面继续抓",
+            "poster": "https://kunpengyao.github.io/assets/images/research/crawling-hand-reversible-grasping.jpg"
+          }
+        ],
+        "brief": {
+          "use": "",
+          "emotion": "惊叹",
+          "feature": "一只机械手从手腕脱开，撑着几根手指在桌上爬，跑到机械臂够不到的地方拿东西。",
+          "highlight": "它的手心、手背都能拿东西。几根手指忙着抓，剩下的手指还能接着走。",
+          "reason": "杯子摆远一点，人会挪椅子。这只手直接把胳膊留在原地。第一次看像只蜘蛛，再看才发现它还带着战利品。",
+          "questions": [
+            "它抓着东西时，靠哪几根手指走路？",
+            "抓到第三件东西之前，前两件藏在哪儿？"
+          ],
+          "access": "EPFL 实验室原型。可查看研究视频，尚无已核实的零售或国内试用信息。",
+          "creator": "EPFL · Kunpeng Yao"
+        }
+      },
       {
         "id": "pi1-packing-20261218",
         "category": "硬科技",
@@ -515,51 +825,6 @@ window.EDITIONS = [
             "source": "https://www.pi.website/blog/pi1",
             "alt": "机器人面前的胶带和纸箱，打开团队交互演示",
             "label": "打包实验 · 原页查看双腕视角"
-          }
-        ]
-      },
-      {
-        "id": "robot-hand-20261218",
-        "category": "硬科技",
-        "topic": "灵巧手",
-        "robotDemo": true,
-        "stage": "原片回看",
-        "evidence": "EPFL 与作者原片",
-        "eventDate": "2026-01-21 · 校方发布",
-        "foundDate": "2026-12-18",
-        "title": "这只机械手把手腕一松，自己爬出去拿东西了",
-        "fact": "看它从机械臂上脱开，几根手指轮流撑桌面。拿到东西后，手里已经攥着一件，还能腾出手指接着拿。研究团队把手掌两面都做成了抓取面。",
-        "angle": "第一遍只放爬行，让人猜它有几条腿。第二遍从脱腕前开始放，暂停数一数，哪几根手指在走，哪几根在搬货？",
-        "limit": "脱离机械臂不代表没有供电线，也不能据此判断能自主找物。留意原片速度标注。",
-        "heat": "按演示画面与可核实程度入选，未以转载播放量判断热度。",
-        "links": [
-          {
-            "label": "作者实验合集",
-            "url": "https://kunpengyao.github.io/"
-          },
-          {
-            "label": "EPFL 研究说明",
-            "url": "https://actu.epfl.ch/news/reversible-detachable-robotic-hand-redefines-dexte/"
-          },
-          {
-            "label": "团队视频",
-            "url": "https://www.youtube.com/watch?v=5WtqwaqAKJ4"
-          }
-        ],
-        "media": [
-          {
-            "kind": "video",
-            "url": "https://kunpengyao.github.io/assets/videos/crawling-hand.mp4",
-            "source": "https://kunpengyao.github.io/",
-            "label": "脱腕、爬行与抓握",
-            "alt": "脱腕、爬行与抓握"
-          },
-          {
-            "kind": "video",
-            "url": "https://kunpengyao.github.io/assets/videos/crawling-hand-three-object-retrieval.mp4",
-            "source": "https://kunpengyao.github.io/",
-            "label": "连续取回三个物体",
-            "alt": "连续取回三个物体"
           }
         ]
       },
