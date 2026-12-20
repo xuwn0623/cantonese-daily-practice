@@ -9247,5 +9247,328 @@ window.RADAR_BRIEFS = {
     "title": "两位科技媒体人回看 2026 年",
     "summary": "John Gruber 邀请 Nilay Patel 回顾年度科技事件。节目是评论素材，引用具体事件前需要查回原始公告。",
     "basis": "source"
+  },
+  "x.com/status/2134189805395120497": {
+    "title": "有人指责 Anthropic 垄断 AI 研究工具",
+    "summary": "转引把矛头指向研究限制。要判断影响，先拿公开条款对照研究者实际被拒的任务，垄断指控还没有裁定。",
+    "basis": "listing"
+  },
+  "x.com/status/2134429986807521376": {
+    "title": "马斯克劝人别读医学院，临床落地还有几道关？",
+    "summary": "榜单摘录把职业判断和算力放在一起。能否独立诊疗还涉及执业资格和责任，不能凭引述预测招生需求。",
+    "basis": "listing"
+  },
+  "x.com/status/2134341360639758490": {
+    "title": "用 GPT 优化马桶防溅，53% 是怎么测的？",
+    "summary": "网帖声称有明显改善。未见相同水位、落点和样本量下的对照记录，先找原实验再用数字。",
+    "basis": "listing"
+  },
+  "x.com/status/2134162240869916889": {
+    "title": "有人称模型额度重置推迟了一天",
+    "summary": "转帖没说明套餐、地区和时区。先核对账户页重置倒计时和服务公告，别把个人情况扩成全平台变更。",
+    "basis": "listing"
+  },
+  "x.com/status/2134127849896558614": {
+    "title": "下一代 Opus 将限制预训练研究",
+    "summary": "Anthropic 公告把生效点放在下一代 Opus，并披露自家训练延期。外部用户受限与内部项目暂停是两件事。",
+    "basis": "source",
+    "source": {
+      "label": "Anthropic 12 月 18 日公告",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+  },
+  "npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": {
+    "title": "NPR 追查两家 AI 公司怎么放行新模型",
+    "summary": "记者查阅诉讼文件，前员工质疑管理层为抢进度放宽安全要求。证词仍需和公司回应、审理结果对照。",
+    "basis": "source",
+    "source": {
+      "label": "NPR 查阅诉讼文件",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    }
+  },
+  "dumpclaude.com": {
+    "title": "有人发起取消 Claude 订阅的倡议",
+    "summary": "倡议把订阅选择和研究开放挂钩。可追发起人的实际迁移清单，目前没有退订规模证据。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50967977": {
+    "title": "芯片图案和纳瓦霍织造有什么联系？",
+    "summary": "标题并列芯片和迪内人的编织工艺。先找作者与作品图，核清是纹样借鉴还是实际参与制造。",
+    "basis": "listing"
+  },
+  "cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner": {
+    "title": "谷歌把代码连成关系图，助手就能少读文件吗？",
+    "summary": "SpannerCG 按依赖找代码。谷歌内部对照中用量最多降了一半，幅度随项目变化，还要另算建图成本。",
+    "basis": "source",
+    "source": {
+      "label": "谷歌云技术说明",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    }
+  },
+  "x.com/status/2134304218479788331": {
+    "title": "有人把 Anthropic 的举动解读为恐慌",
+    "summary": "这是作者对公司动机的推测。更有用的对照是不同版本的限制范围以及研究者遇到的具体变化。",
+    "basis": "listing"
+  },
+  "manifold.security/blog/chicane-open-source-web-decoy": {
+    "title": "Manifold 开放防护工具 Chicane",
+    "summary": "公告称工具面向自动化攻击防护。先核实支持的环境、误报及维护负担，开源本身不能证明效果。",
+    "basis": "listing"
+  },
+  "reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19": {
+    "title": "年轻人担心 AI 抢岗位，招聘数据能说明什么？",
+    "summary": "报道讨论年轻人的就业担忧。要拆出地区、工种、应届招聘和总体周期，不能直接推导个人失业概率。",
+    "basis": "listing"
+  },
+  "x.com/status/2134151355094782252": {
+    "title": "马斯克回应 Anthropic 争议",
+    "summary": "榜单只显示批评性回复。原讨论的上下文和具体指控仍需核实，适合作为当事方立场线索。",
+    "basis": "listing"
+  },
+  "x.com/status/2134221278647099520": {
+    "title": "一幅漫画调侃 Anthropic 的开放立场",
+    "summary": "漫画表达作者态度。是否开放代码、模型权重和研究工具，要逐项对照各自许可与公告。",
+    "basis": "listing"
+  },
+  "x.com/status/2134111573098549309": {
+    "title": "Opus 停训？官方说的是推迟至少六周",
+    "summary": "Anthropic 说推迟下一次大规模预训练，主要为加强权重安全和对齐。没有宣布永久停训。",
+    "basis": "source",
+    "source": {
+      "label": "Anthropic 12 月 18 日公告",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+  },
+  "interconnects.ai/p/anthropics-guardrails-against-open": {
+    "title": "限制 AI 科研会增加风险吗？",
+    "summary": "作者担心开放研究受阻会影响外部检查。可查独立评估者被拒的具体案例，目前是一种风险判断。",
+    "basis": "listing"
+  },
+  "magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": {
+    "title": "循环式模型和本地跑通义，差距到底在哪？",
+    "summary": "文章把循环计算、DGX Spark 和开放权重模型放到一起。先找同一任务的速度、内存和质量对照。",
+    "basis": "listing"
+  },
+  "gitlab.com/snipedbywifi/trawminal": {
+    "title": "有人把文字冒险游戏搬进终端",
+    "summary": "作者用 Rust 和终端界面库制作世界观探索游戏。适合录一次操作，看剧情如何响应输入，生成环节待核。",
+    "basis": "listing"
+  },
+  "jwaschkau.github.io/music-demo": {
+    "title": "同一道作曲题，能听出是哪款 AI 写的吗？",
+    "summary": "作者的唱片机页面提供盲听、换版本、揭晓和查看提示词。可从同一首的相同段落切换，听感不宜外推成总榜。",
+    "basis": "source",
+    "source": {
+      "label": "作者的作曲盲听台",
+      "url": "https://jwaschkau.github.io/music-demo/"
+    }
+  },
+  "github.com/gvbytes/blueski": {
+    "title": "BlueSki 为 Mac 做了开源桌面助手",
+    "summary": "作者展示桌面入口。先看哪些操作在本机完成，模型请求会把什么发出去，开源界面不等于离线运行。",
+    "basis": "listing"
+  },
+  "github.com/gavinray97/cargo-antt": {
+    "title": "Cargo-Antt 尝试给 Rust 程序加验证",
+    "summary": "项目把两种验证工具接入 Rust 开发流程。要看可覆盖的语言特性和示例范围，不能据此保证整个程序无错。",
+    "basis": "listing"
+  },
+  "aiplandiff.com": {
+    "title": "买 AI 会员，月费相同能用得一样多吗？",
+    "summary": "对比站把套餐、使用限制和样本估算放在一起，页面标注 12 月 9 日核价。用量估算不能当作厂商保证。",
+    "basis": "source",
+    "source": {
+      "label": "AI Plan Diff 样本与口径",
+      "url": "https://aiplandiff.com/"
+    }
+  },
+  "linjal.app/template/spectrum": {
+    "title": "Linjal 在浏览器里画矢量动画",
+    "summary": "作者给出网页模板。先尝试修改路径再导出，查看工程能否继续编辑以及授权限制。",
+    "basis": "listing"
+  },
+  "github.com/arsentev-ai/piiranha-alternative-detect-personal-information": {
+    "title": "开源模型尝试自动遮掉个人信息",
+    "summary": "作者标明 MIT 许可。用虚构姓名、电话和混排地址测试漏检，未经复核不宜直接处理真实客户材料。",
+    "basis": "listing"
+  },
+  "github.com/saadfikri/rattle-mac": {
+    "title": "有人把 Rattle 搬到苹果芯片的 Mac 上",
+    "summary": "开发者发布移植方案。还需要核对可用机型、内存要求和依赖，能启动不代表全程都在本地执行。",
+    "basis": "listing"
+  },
+  "github.com/odtboun/app-harness": {
+    "title": "给移动应用后端配一套智能体开发工具",
+    "summary": "作者开放后端开发框架。先看示例覆盖哪些环节，再用空项目验证能否复现，生产部署条件待核。",
+    "basis": "listing"
+  },
+  "merlonwaf.com": {
+    "title": "MerlonWAF 尝试用 AI 辅助网站防护",
+    "summary": "项目主打自行部署。要核实数据处理位置、人工审核和误报成本，目前只见产品定位。",
+    "basis": "listing"
+  },
+  "github.com/jiyaul007/agentos": {
+    "title": "AgentOS 把多个助手安排在本机协作",
+    "summary": "项目主打本地优先的任务编排。先查模型是否还得连外部服务，再看多个助手能否避免重复劳动。",
+    "basis": "listing"
+  },
+  "github.com/siri159/firecast": {
+    "title": "FireCast 想从工业热图中找异常",
+    "summary": "仓库描述了温度异常检测与监测。先核对传感器、样本来源和误报警记录，尚不能作为现场预警依据。",
+    "basis": "listing"
+  },
+  "github.com/medaminx/medaminx": {
+    "title": "开发者在个人主页列出 AI 经历",
+    "summary": "仓库是个人自述，当前简介没有独立产品或具体演示。先从项目链接找作品，选题优先级低。",
+    "basis": "listing"
+  },
+  "github.com/vamsi-nidumolu/fake-news-detection": {
+    "title": "机器学习能帮忙识别假新闻吗？",
+    "summary": "作者提供新闻分类项目。先检查数据标签如何产生以及新事件测试集，分类分数无法代替事实核查。",
+    "basis": "listing"
+  },
+  "github.com/shashikiranmallela/zeno": {
+    "title": "ZENO 想在 Windows 11 上做桌面助手",
+    "summary": "开源项目面向微软桌面系统。功能演示、联网要求与权限范围仍需实际核对，先找可重复的操作。",
+    "basis": "listing"
+  },
+  "x.com/status/2134324419959140404": {
+    "title": "英伟达研究员嫌 AI 进步太慢？",
+    "summary": "榜单摘录只见一句评价。要补齐研究者说的任务、指标和时间区间，再判断具体瓶颈。",
+    "basis": "listing"
+  },
+  "x.com/status/2134132884046753839": {
+    "title": "美国航空管理部门探索 AI 辅助空管",
+    "summary": "转述涉及辅助决策。先核对试点地点和人工复核安排，不能写成已经由 AI 指挥飞机。",
+    "basis": "listing"
+  },
+  "x.com/status/2134398842682654877": {
+    "title": "澳元下跌算不算危机，转帖提出另一种解释",
+    "summary": "榜单摘录没有汇率区间和事件背景。缺少公司层面的直接变化，暂不纳入经营分析。",
+    "basis": "listing"
+  },
+  "x.com/status/2134414819071803569": {
+    "title": "有人称美国银行卡被强制退款",
+    "summary": "引用未交代账单、支付渠道与账号地区。先核对退款通知及平台政策，无法据此判断是否普遍发生。",
+    "basis": "listing"
+  },
+  "github.com/imammalik1234-ops/cykeen": {
+    "title": "Cykeen 用 AI 辅助项目管理",
+    "summary": "作者从项目和团队协同切入。值得测同一项工作换负责人后，任务记录能否正确跟随。",
+    "basis": "listing"
+  },
+  "github.com/rohan26-bit/campusai": {
+    "title": "CampusAI 尝试跨格式检索校园资料",
+    "summary": "项目用多模态检索辅助查询学术知识。可拿图表和正文同题测试，看引用能否回到具体页码。",
+    "basis": "listing"
+  },
+  "veriline.org": {
+    "title": "VeriLine 给 AI 写的代码留下审批记录",
+    "summary": "作者提到芯片设计审批与模型网关记录。先看能否对应到具体变更、审批人和版本，不能当成质量保证。",
+    "basis": "listing"
+  },
+  "theleakarchive.vercel.app": {
+    "title": "有人汇总外泄的科技公司邮件与录音",
+    "summary": "帖子描述一个资料集合。来源、真实性和公开权限都需逐件确认，不能据汇总标题判断当事人行为。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware": {
+    "title": "消费级硬件也能搭出小型 5G 实验网吗？",
+    "summary": "Hackaday 介绍自建网络项目。先核实设备清单和测试环境，实验展示不能说明可直接对外提供通信服务。",
+    "basis": "source",
+    "source": {
+      "label": "Hackaday 报道",
+      "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/"
+    }
+  },
+  "hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship": {
+    "title": "写字机学会了一个人两次写字的差别",
+    "summary": "Ductus 作者在数位板上记录落笔轨迹，再训练模型驱动绘图机。看同一个字重复书写时笔画怎么变，不能据此认定笔迹身份。",
+    "basis": "source",
+    "source": {
+      "label": "Hackaday 项目报道",
+      "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/"
+    }
+  },
+  "hackaday.com/2026/12/19/your-first-animatronics": {
+    "title": "两颗舵机和一个喇叭，能让木偶像在说话吗？",
+    "summary": "Hackaday 介绍简易机电角色，控制板配合声音驱动有限动作。适合观察停顿和点头的时机，外观拟人不代表能理解对话。",
+    "basis": "source",
+    "source": {
+      "label": "Hackaday 机电木偶报道",
+      "url": "https://hackaday.com/2026/12/19/your-first-animatronics/"
+    }
+  },
+  "hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope": {
+    "title": "自制电子显微镜，电子从哪里来？",
+    "summary": "作者介绍电子源环节。先找成像样本和整机条件，单个部件的展示不能证明达到标称分辨率。",
+    "basis": "listing"
+  },
+  "github.com/matank001/firstlaw": {
+    "title": "Firstlaw 在虚拟厨房测试机器人判断",
+    "summary": "作者在物理模拟环境中观察机器人出错的情况。结果只对应模拟设置，不能推断实体机器的表现。",
+    "basis": "listing"
+  },
+  "github.com/huangxiang103/pilab": {
+    "title": "PiLab 让 Windows 电脑模拟树莓派开发环境",
+    "summary": "项目用 QEMU 启动 ARM64 系统，并提供嵌入式开发支持。模拟器适合先查软件流程，外设时序还得上板测。",
+    "basis": "listing"
+  },
+  "github.com/rponnuru0518/physical-ai-for-software-developers": {
+    "title": "给程序员的六个月机器人学习路线",
+    "summary": "作者把软件概念与机器人项目对应起来。可先挑一个能看见运动反馈的练习，六个月只是计划周期。",
+    "basis": "listing"
+  },
+  "github.com/seungmihong/elejarvis": {
+    "title": "ELEJarvis 尝试让机器人跨楼层送货",
+    "summary": "作者用 ROS 2 连接移动底盘和操作模块。先找进出电梯与交接的连续录像，不能凭架构图确认无人值守。",
+    "basis": "listing"
+  },
+  "github.com/manuelma14/latzero": {
+    "title": "小车跑偏了，如何回到线中间？",
+    "summary": "latZero 项目让单片机做循迹控制，另一路传回运行数据。可对齐弯道画面和纠偏记录，实际速度待核。",
+    "basis": "listing"
+  },
+  "github.com/tempik22/robotic-cell-digital-twin": {
+    "title": "把行李推到位，相机该装在手上还是头顶？",
+    "summary": "作者在 Blender 里比较固定相机和腕部相机，模拟定位与推送行李。画面属于仿真，尚不能说明真机效率。",
+    "basis": "source",
+    "source": {
+      "label": "机械臂模拟工程",
+      "url": "https://github.com/Tempik22/robotic-cell-digital-twin"
+    }
+  },
+  "github.com/paradisiaque/cadence-physical-systems": {
+    "title": "机器人没动，180 次读数测的是什么？",
+    "summary": "作者关掉 XRP 电机，在三个位置摆放目标。32 轮指网络数值收敛所需的迭代次数，导航输出尚未训练。",
+    "basis": "source",
+    "source": {
+      "label": "XRP 实测记录",
+      "url": "https://github.com/Paradisiaque/cadence-physical-systems"
+    }
+  },
+  "github.com/morc00/espocket": {
+    "title": "能用航模遥控器直接操控小机器人吗？",
+    "summary": "espocket 尝试让遥控器向 ESP 系列控制板发送命令。仍属实验项目，需核对兼容设备和中断表现。",
+    "basis": "listing"
+  },
+  "github.com/mansaf2022/ros2-free-llm-benchmark": {
+    "title": "34 项测试都通过，右偏 5 度的障碍却漏了",
+    "summary": "作者用三款模型写机器人避障模块，其中一次生成的代码和自测同时漏掉一处盲区。输入是模拟扫描，没有实车碰撞。",
+    "basis": "source",
+    "source": {
+      "label": "ROS 2 对照实验",
+      "url": "https://github.com/mansaf2022/ros2-free-llm-benchmark"
+    }
+  },
+  "github.com/nazeeh111/motion-id": {
+    "title": "Motion-ID 用动作记录还原电机响应",
+    "summary": "把指令和真实运动对应，拟合出能在模拟器里回放的模型。换负载后是否还准，需要另一组实测。",
+    "basis": "listing"
+  },
+  "404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover": {
+    "title": "人与狗的行为真的受同一批基因影响吗？",
+    "summary": "报道标题将行为与基因联系起来。先核对研究涉及哪些性状和样本，不能直接拿来解释个体性格。",
+    "basis": "listing"
   }
 };

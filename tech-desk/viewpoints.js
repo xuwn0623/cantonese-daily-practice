@@ -1,5 +1,591 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-20",
+    "summary": "30 条观点和 2 个实用技巧。3 条有小红书图文参照，互动取自第三方单帖快照，评论正文未核实。今天可以先拿一笔退款考考 AI。",
+    "items": [
+      {
+        "id": "viewpoint-1220-refund",
+        "category": "学习与生活",
+        "title": "拍张照就能记账，可上周退的那件衣服还算消费吗？",
+        "claim": "年底查一次退款和转账，比看分类饼图更能判断自动记账值不值得用。",
+        "fact": "复盘记录里，只有两位粉丝的 momo 写了一年使用感受，笔记获 1381 赞、76 条评论。",
+        "angle": "开场摆出虚构的 299 元订单、退款和一次账户互转，让 AI 报净支出，再追问它配对了哪两笔。",
+        "limit": "这是自拟对照，没证据说明原博主或该软件出现错账。只用模拟票据。",
+        "links": [
+          {
+            "label": "momo 的图文",
+            "url": "https://www.xiaohongshu.com/explore/6952195c000000001e033a6c"
+          },
+          {
+            "label": "图文样本与单帖数据",
+            "url": "https://vegaseek.com/20260905-xhs-ai-toufang/"
+          }
+        ],
+        "evidence": "momo 的图文",
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "momo",
+          "title": "Cookie记账使用一年感受",
+          "url": "https://www.xiaohongshu.com/explore/6952195c000000001e033a6c",
+          "metricsUrl": "https://vegaseek.com/20260905-xhs-ai-toufang/",
+          "published": "2025-12-29",
+          "observed": "2026-09-07",
+          "metric": "点赞",
+          "count": 1381,
+          "pattern": "借一年后的回看，把方便拆成一笔笔能核算的账。",
+          "whyNow": "年末做对账，用退款和互转两种常见情形验算净额。"
+        }
+      },
+      {
+        "id": "viewpoint-1220-mood",
+        "category": "学习与生活",
+        "title": "为什么心情曲线一直下滑，翻日历却发现这周挺开心？",
+        "claim": "只在烦心时打开记录软件，图表容易漏掉大量普通日子。",
+        "fact": "Glowe 阁楼用画出情绪做图文切口，第三方快照记录 1493 收藏、124 条评论。",
+        "angle": "编一周七张日记卡，先给 AI 看最糟的两张，再给全周。对照它怎样概括周末。",
+        "limit": "官号样本。实验只演示记录偏差，不能拿图表做心理诊断。",
+        "links": [
+          {
+            "label": "Glowe阁楼 的图文",
+            "url": "https://www.xiaohongshu.com/explore/690c8666000000000402343f"
+          },
+          {
+            "label": "图文样本与单帖数据",
+            "url": "https://vegaseek.com/20260905-xhs-ai-toufang/"
+          }
+        ],
+        "evidence": "Glowe阁楼 的图文",
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "Glowe阁楼",
+          "title": "到底是什么app，居然能画出你的情绪？！",
+          "url": "https://www.xiaohongshu.com/explore/690c8666000000000402343f",
+          "metricsUrl": "https://vegaseek.com/20260905-xhs-ai-toufang/",
+          "published": "2025-11-06",
+          "observed": "2026-09-07",
+          "metric": "收藏",
+          "count": 1493,
+          "pattern": "把抽象感受画成一条曲线，再问它漏掉了什么。",
+          "whyNow": "年终总结前，现场比较零散日记和连续记录得出的两种结论。"
+        }
+      },
+      {
+        "id": "viewpoint-1220-continuity",
+        "category": "职场与创作",
+        "title": "让 AI 写剧本，为什么先给每件道具发个编号？",
+        "claim": "短片最容易穿帮的地方，往往藏在上一镜和下一镜之间。",
+        "fact": "编剧矩阵号的图文获 428 收藏。Meta 的 Muse Video 2 支持参考图、视频和声音，单段可做 4 到 30 秒。",
+        "angle": "第一镜钥匙在左手，第二镜开门。用同一份剧本分别加上和删去道具位置表，盲数穿帮次数。",
+        "limit": "借用的是繁琐工作怎么分的问题，测试需另做。样片一致性不代表每次生成都成功。",
+        "links": [
+          {
+            "label": "梁适之-编剧版 的图文",
+            "url": "https://www.xiaohongshu.com/explore/6a1cfca5000000003502310f"
+          },
+          {
+            "label": "图文样本与单帖数据",
+            "url": "https://vegaseek.com/20260905-xhs-ai-toufang/"
+          },
+          {
+            "label": "Meta 生成规格与样片",
+            "url": "https://dev.meta.ai/models/muse-video"
+          }
+        ],
+        "evidence": "梁适之-编剧版 的图文",
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "梁适之-编剧版",
+          "title": "最强写剧本软件，繁琐的事交给AI",
+          "url": "https://www.xiaohongshu.com/explore/6a1cfca5000000003502310f",
+          "metricsUrl": "https://vegaseek.com/20260905-xhs-ai-toufang/",
+          "published": "2026-06-01",
+          "observed": "2026-09-05",
+          "metric": "收藏",
+          "count": 428,
+          "pattern": "借编剧最怕的细节管理，挑一件能拍出来的繁琐事。",
+          "whyNow": "12 月公布的 Muse Video 2 可以接收参考素材，正好测试道具衔接。"
+        }
+      },
+      {
+        "id": "viewpoint-1220-bias",
+        "category": "学习与生活",
+        "title": "同一段旋律，看到模型名字以后你会改分吗？",
+        "claim": "听创作样本可以先封住品牌，给自己留一张改不了的评分纸。",
+        "fact": "Another Spin 提供盲听、揭晓和切换唱片的入口。",
+        "angle": "同一首歌只放开头八秒，先写下愿不愿听完，揭晓后问想改哪一分。",
+        "limit": "个人偏好实验，不给模型排总名次。公开播出另核音乐授权。",
+        "links": [
+          {
+            "label": "作者的作曲盲听台",
+            "url": "https://jwaschkau.github.io/music-demo/"
+          }
+        ],
+        "evidence": "作者的作曲盲听台"
+      },
+      {
+        "id": "viewpoint-1220-sensor",
+        "category": "硬科技与社会",
+        "title": "34 个测试都过了，怎么偏右五度就看不见？",
+        "claim": "写题和答题交给同一套系统，盲点可能恰好重合。",
+        "fact": "作者报告一次生成的避障程序漏掉右前方五度的障碍，自带的 34 个测试全没发现。",
+        "angle": "画一把扇形量角器，让观众先猜正前方和偏右五度是否都该停车，再亮独立复核结果。",
+        "limit": "ROS 2 模拟扫描，没发生实车事故，样本也不足以排模型优劣。",
+        "links": [
+          {
+            "label": "ROS 2 对照实验",
+            "url": "https://github.com/mansaf2022/ros2-free-llm-benchmark"
+          }
+        ],
+        "evidence": "ROS 2 对照实验"
+      },
+      {
+        "id": "viewpoint-1220-stair",
+        "category": "硬科技与社会",
+        "title": "爬楼成功率 97.2%，为什么不能说机器人有九成七把握收好家？",
+        "claim": "看家务机器人得先问成功一次从哪算到哪。",
+        "fact": "英伟达统计的是 176 段楼梯里完成 171 段。公寓收拾是另一条连续演示。",
+        "angle": "让画面停在楼梯尽头，字幕换成找钥匙、装包，问观众统计表里哪项覆盖了后两步。",
+        "limit": "团队实验，不把楼梯数据乘成整套家务的成功率。",
+        "links": [
+          {
+            "label": "英伟达 SuperSONIC 原片与实验",
+            "url": "https://nvlabs.github.io/SuperSONIC/"
+          }
+        ],
+        "evidence": "英伟达 SuperSONIC 原片与实验"
+      },
+      {
+        "id": "viewpoint-1220-desk",
+        "category": "职场与创作",
+        "title": "让 AI 在公司里找一个人，为什么先给它通讯录能省钱？",
+        "claim": "代码任务可以先找关系再读正文，节省多少得把索引也算进去。",
+        "fact": "谷歌让编程助手沿代码关系图查依赖，内部对照最高减少一半用量。",
+        "angle": "用同一处改名任务，分屏累计翻了多少文件、漏了几个调用点、总计花多少。",
+        "limit": "通讯录是类比。最高值不能当成每天的节省比例，索引也需要维护。",
+        "links": [
+          {
+            "label": "谷歌云技术说明",
+            "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+          }
+        ],
+        "evidence": "谷歌云技术说明"
+      },
+      {
+        "id": "viewpoint-1220-press",
+        "category": "职场与创作",
+        "title": "多看了十篇 AI 摘要，怎么还是只采访了一个人？",
+        "claim": "统计独立信源时要把转载同一段发言的文章并起来。",
+        "fact": "英属哥伦比亚大学介绍的一项研究覆盖韩国 111 家媒体、逾 107 万篇文章，AI 辅助稿可见来源少约 6%。",
+        "angle": "把十条新闻链接贴墙上，用线连回最初的采访，最后数还剩几位亲历者。",
+        "limit": "论文统计的是可见来源，不能还原每个记者实际打了多少电话。",
+        "links": [
+          {
+            "label": "英属哥伦比亚大学研究说明",
+            "url": "https://www.sauder.ubc.ca/news/insights/ai-use-journalism-leads-fewer-sources-less-appealing-articles-ubc-study"
+          }
+        ],
+        "evidence": "英属哥伦比亚大学研究说明"
+      },
+      {
+        "id": "viewpoint-1220-hand",
+        "category": "学习与生活",
+        "title": "给机器人看一页字帖，为什么还得让本人再写一遍？",
+        "claim": "学一门手艺，录下过程往往比再拍一张成品更有用。",
+        "fact": "Ductus 项目用数位板采集笔的运动，再让绘图机复现书写轨迹。",
+        "angle": "用自己的字写两个圈，起笔位置不同，盖住回放让观众猜哪一个先往左。",
+        "limit": "不据此判断书写人身份，原项目也没有验证所有文字体系。",
+        "links": [
+          {
+            "label": "Ductus 作者制作笔记",
+            "url": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting"
+          },
+          {
+            "label": "Ductus 作者制作视频",
+            "url": "https://www.youtube.com/watch?v=v86EWbRuMEo"
+          }
+        ],
+        "evidence": "Ductus 作者制作笔记"
+      },
+      {
+        "id": "viewpoint-1220-blank",
+        "category": "学习与生活",
+        "title": "机器人轮子都没通电，实验怎么会有 180 条结果？",
+        "claim": "看懂实验先把测量对象说出来，算完一次与跑完一次相差很远。",
+        "fact": "作者关闭 XRP 电机，改变目标位置，记录了 180 次读数和网络收敛过程。",
+        "angle": "摆三张不同距离的卡片，先拍不动的车，再圈出电脑里变化的数。",
+        "limit": "实验没有训练导航输出，不能用读数预测路测表现。",
+        "links": [
+          {
+            "label": "XRP 实测记录",
+            "url": "https://github.com/Paradisiaque/cadence-physical-systems"
+          }
+        ],
+        "evidence": "XRP 实测记录"
+      },
+      {
+        "id": "viewpoint-1220-line",
+        "category": "学习与生活",
+        "title": "教孩子做循迹小车，为什么要在黑线中间擦掉一截？",
+        "claim": "故意制造一次信息缺失，才能看清程序给意外准备了什么动作。",
+        "fact": "latZero 在丢线时原地转向寻找路线，控制器还会调节左右轮速度。",
+        "angle": "胶带铺一条直路，拿掉中间一段，再逐渐加宽缺口，记录回到路线需要几秒。",
+        "limit": "只限桌面小车实验，程序说明不能代替实测。",
+        "links": [
+          {
+            "label": "latZero 控制程序",
+            "url": "https://github.com/manuelma14/latZero"
+          }
+        ],
+        "evidence": "latZero 控制程序"
+      },
+      {
+        "id": "viewpoint-1220-pi",
+        "category": "学习与生活",
+        "title": "第一节机器人课，能不能先别买一箱零件？",
+        "claim": "先写下小车应该走出的路线，能把软件逻辑和装配问题分开学。",
+        "fact": "PiLab 提供 Windows 上的模拟装配、系统和轨迹查看。",
+        "angle": "让新手先在纸上画预计转弯位置，再叠加模拟轨迹，最后列出真车才能回答的三个问题。",
+        "limit": "模拟通过仍需验证轮胎打滑、供电和传感器误差。",
+        "links": [
+          {
+            "label": "PiLab 开发说明",
+            "url": "https://github.com/HuangXiang103/PiLab"
+          }
+        ],
+        "evidence": "PiLab 开发说明"
+      },
+      {
+        "id": "viewpoint-1220-rev",
+        "category": "职场与创作",
+        "title": "AI 写完一页字，为什么还要另请一个 AI 读一遍？",
+        "claim": "创作者不妨把交稿标准换成接收者能不能读懂。",
+        "fact": "Ductus 用另一个网络回读结果，过滤难辨认的书写。",
+        "angle": "给同事三张自制字幕卡，静音播放两秒，记下他们复述错了哪些名字。",
+        "limit": "识别器能读与人觉得好看是两个标准，字幕测试是另拟实验。",
+        "links": [
+          {
+            "label": "Ductus 作者制作笔记",
+            "url": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting"
+          }
+        ],
+        "evidence": "Ductus 作者制作笔记"
+      },
+      {
+        "id": "viewpoint-1220-cut",
+        "category": "职场与创作",
+        "title": "横屏改竖屏，为什么最好先问谁能离开画面？",
+        "claim": "画幅变化会改变观众看到的线索，单纯把人脸放大容易漏掉手部动作。",
+        "fact": "Meta 列出六种画幅，从 21 比 9 到 9 比 16，当前输出为 720p。",
+        "angle": "拿自己的横屏开箱片直接裁竖，再按竖屏重新设计手与包装的位置，比较观众先看到了什么。",
+        "limit": "编码清晰度、构图和生成质量分开评估，不假定能自动无损扩图。",
+        "links": [
+          {
+            "label": "Meta 生成规格与样片",
+            "url": "https://dev.meta.ai/models/muse-video"
+          }
+        ],
+        "evidence": "Meta 生成规格与样片"
+      },
+      {
+        "id": "viewpoint-1220-blindspot",
+        "category": "职场与创作",
+        "title": "一条提示词能解释一首歌为什么好听吗？",
+        "claim": "准备复现作品时，最好同时保存编曲任务、版本和试听位置。",
+        "fact": "盲听台把创作要求、实际提示词和录制版本分项列出，还能切换版本。",
+        "angle": "让搭档只拿提示词找回一段过门，再给曲目编号与起始秒数，对比两次寻找时间。",
+        "limit": "不同引擎和随机采样会改变结果，留档不保证一键再现。",
+        "links": [
+          {
+            "label": "作者的作曲盲听台",
+            "url": "https://jwaschkau.github.io/music-demo/"
+          }
+        ],
+        "evidence": "作者的作曲盲听台"
+      },
+      {
+        "id": "viewpoint-1220-cost",
+        "category": "公司与组织",
+        "title": "老板给每个员工买同一档 AI 会员，谁最容易不够用？",
+        "claim": "按岗位测一次高峰期任务，比把月费简单除以天数更有用。",
+        "fact": "AI Plan Diff 把公开价格和用量估算分列，所列价格核对日为 12 月 9 日。",
+        "angle": "画两个同价账号，一个周一集中改稿，一个每天写一段，记录实际被限时耽误了谁。",
+        "limit": "第三方估值不等于套餐承诺，真实额度以同地区账户为准。",
+        "links": [
+          {
+            "label": "AI Plan Diff 样本与口径",
+            "url": "https://aiplandiff.com/"
+          }
+        ],
+        "evidence": "AI Plan Diff 样本与口径"
+      },
+      {
+        "id": "viewpoint-1220-v7",
+        "category": "公司与组织",
+        "title": "腾讯撤掉一个部门，为什么里面一支团队离老板更近了？",
+        "claim": "看组织调整，先追每块业务改向谁汇报。",
+        "fact": "据记者核实，V7 产品部撤销，修仙产品中心改由国内发行线直管，其余业务并入 V6。",
+        "angle": "拿三张便签模拟部门消失，画出两条完全不同的去向，再问一个小项目现在找谁拍板。",
+        "limit": "汇报层级可核查，预算倾斜、升降和裁员无法据此判断。",
+        "links": [
+          {
+            "label": "21世纪经济报道记者吴佳楠核实",
+            "url": "https://finance.eastmoney.com/a/202612163956745098.html"
+          }
+        ],
+        "evidence": "21世纪经济报道记者吴佳楠核实"
+      },
+      {
+        "id": "viewpoint-1220-owner",
+        "category": "公司与组织",
+        "title": "一个老游戏活了很多年，公司还需要给它单独配老板吗？",
+        "claim": "维护老产品也有持续的谈判和资源分配工作，收入稳定并不会让职责自动消失。",
+        "fact": "报道列明腾讯 K3 合作部负责 DNF 系列战略合作与长期经营，发行线负责人兼任其总经理。",
+        "angle": "把争取新代理和老游戏下一季更新写在两张日历上，比较两者需要哪些合作方。",
+        "limit": "兼任可能是交接安排，不能倒推出项目利润或永久优先级。",
+        "links": [
+          {
+            "label": "21世纪经济报道记者吴佳楠核实",
+            "url": "https://finance.eastmoney.com/a/202612163956745098.html"
+          }
+        ],
+        "evidence": "21世纪经济报道记者吴佳楠核实"
+      },
+      {
+        "id": "viewpoint-1220-floor",
+        "category": "公司与组织",
+        "title": "卖研究工具的公司也下场比赛，谁来划禁区？",
+        "claim": "有竞争关系的供应商制定研究限制时，用户需要能预判的边界和复核办法。",
+        "fact": "Anthropic 宣布从下一代 Opus 开始拦截预训练研究，并说明了自身训练的延后安排。",
+        "angle": "把高校研究员和竞争公司的同一研究问题并排摆，逐句找公告里能回答和没回答的部分。",
+        "limit": "不能假设两类用户已经遭遇不同待遇，也没有据此认定垄断。",
+        "links": [
+          {
+            "label": "Anthropic 12 月 18 日公告",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          }
+        ],
+        "evidence": "Anthropic 12 月 18 日公告"
+      },
+      {
+        "id": "viewpoint-1220-ruler",
+        "category": "公司与组织",
+        "title": "公司说过了安全线，那条线还在原来位置吗？",
+        "claim": "判断承诺有没有兑现，要把每次通过时采用的标准版本也保存下来。",
+        "fact": "NPR 查阅的诉讼材料中，前员工对风险标准的调整提出质疑。公司另有关于加强保障措施的公告。",
+        "angle": "画一张带日期的验收单，填上当时覆盖的风险、修改人和例外理由。",
+        "limit": "两组材料涉及不同环节，后来的公告无法直接证实或否定早期指控。",
+        "links": [
+          {
+            "label": "NPR 查阅诉讼文件",
+            "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+          },
+          {
+            "label": "Anthropic 12 月 18 日公告",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          }
+        ],
+        "evidence": "NPR 查阅诉讼文件"
+      },
+      {
+        "id": "viewpoint-1220-handoff",
+        "category": "公司与组织",
+        "title": "机器人把餐送到了，为什么订单还不能自动完结？",
+        "claim": "跨部门自动化最容易漏算交接动作，抵达、取走和确认得分别定义。",
+        "fact": "ELEJarvis 的流程把到达目的地、请求交付、交付完成和返程分开，用编号核对响应。",
+        "angle": "扮演餐厅、骑手和顾客，演一遍人没来取餐时谁接手，再看流程图能答到哪一步。",
+        "limit": "开源方案不能代表任何真实外卖平台的赔付规定。",
+        "links": [
+          {
+            "label": "ELEJarvis 项目",
+            "url": "https://github.com/seungmihong/ELEJarvis"
+          }
+        ],
+        "evidence": "ELEJarvis 项目"
+      },
+      {
+        "id": "viewpoint-1220-reader",
+        "category": "公司与组织",
+        "title": "编辑部把发稿速度写进考核，会漏掉读者的哪笔账？",
+        "claim": "只按发稿数计件，深入采访与读者反馈可能都没有位置。",
+        "fact": "韩国新闻样本中，AI 辅助稿发布快 7.6%，评论数少 23.2%。",
+        "angle": "白板上给两个组排两次名，第一次只算发稿时间，第二次加上有效读者追问。",
+        "limit": "选题和分发都影响互动。评论量不能直接折算收入，也无法证明采用 AI 导致下降。",
+        "links": [
+          {
+            "label": "英属哥伦比亚大学研究说明",
+            "url": "https://www.sauder.ubc.ca/news/insights/ai-use-journalism-leads-fewer-sources-less-appealing-articles-ubc-study"
+          }
+        ],
+        "evidence": "英属哥伦比亚大学研究说明"
+      },
+      {
+        "id": "viewpoint-1220-camera",
+        "category": "硬科技与社会",
+        "title": "机器人搬行李，眼睛应该长在手上还是天花板上？",
+        "claim": "相机位置决定了谁挡住视线，越靠近目标未必越看得清全局。",
+        "fact": "开源仿真工程提供固定和腕部两种视角，模拟行李定位与推送。",
+        "angle": "用两台手机分别固定和跟手，推一个纸箱，数箱子边角消失了几秒。",
+        "limit": "自制类比只演遮挡，真实标定精度要用原设备测试。",
+        "links": [
+          {
+            "label": "机械臂模拟工程",
+            "url": "https://github.com/Tempik22/robotic-cell-digital-twin"
+          }
+        ],
+        "evidence": "机械臂模拟工程"
+      },
+      {
+        "id": "viewpoint-1220-flip",
+        "category": "硬科技与社会",
+        "title": "人形机器人翻三圈，为什么我想看落地以后的十秒？",
+        "claim": "动作演示可证明一次挑战，连续工作还得知道复位时间和重试次数。",
+        "fact": "众擎账号发布 T800 双向三周翻腾演示，原帖声称旋转 1080 度。",
+        "angle": "把前翻和后翻落地点画在两张图上，分别标出画面可见的缓冲和剪辑后未知的状态。",
+        "limit": "原帖信息可核，外站视频本轮未能完整播放，动作细节待回看。全球首个是厂家说法。",
+        "links": [
+          {
+            "label": "众擎 T800 原帖",
+            "url": "https://x.com/engineairobot/status/2133988047868092624"
+          }
+        ],
+        "evidence": "众擎 T800 原帖"
+      },
+      {
+        "id": "viewpoint-1220-puppet",
+        "category": "硬科技与社会",
+        "title": "一个只会点头的木偶，为什么也能让人觉得它在听？",
+        "claim": "让观众觉得被回应，动作的时机可能比动作数量更重要。",
+        "fact": "Hackaday 介绍的入门方案用扬声器、控制板和两颗舵机做机电角色。",
+        "angle": "同一段问答做两版，点头一次压在说话中间，一次放在句末，打乱顺序请朋友选。",
+        "limit": "主观小实验，不能据此说装置理解人类意图。",
+        "links": [
+          {
+            "label": "Hackaday 机电木偶报道",
+            "url": "https://hackaday.com/2026/12/19/your-first-animatronics/"
+          }
+        ],
+        "evidence": "Hackaday 机电木偶报道"
+      },
+      {
+        "id": "viewpoint-1220-bag",
+        "category": "硬科技与社会",
+        "title": "让机器人把钥匙放进包里，到底是谁认出了那串钥匙？",
+        "claim": "拍家务演示要分别追问谁指定目标，谁完成动作。",
+        "fact": "SuperSONIC 项目展示指点目标的平板操作、上层模型调度与公寓收拾片段。",
+        "angle": "先放钥匙入包，再切到项目的点选界面，给感知、发令和执行分别写上已知与待核。",
+        "limit": "不同演示不能拼成同一次运行，不凭剪辑断言全自主或全遥控。",
+        "links": [
+          {
+            "label": "英伟达 SuperSONIC 原片与实验",
+            "url": "https://nvlabs.github.io/SuperSONIC/"
+          }
+        ],
+        "evidence": "英伟达 SuperSONIC 原片与实验"
+      },
+      {
+        "id": "viewpoint-1220-quiet",
+        "category": "职场与创作",
+        "title": "AI 改稿越聊越慢，哪些资料可以等用到再读？",
+        "claim": "把少用的格式规则独立保存，减少每次都重复附上的长篇样例。",
+        "fact": "Claude Code 文档区分随会话加载的内容与需要时才展开的技能说明。",
+        "angle": "用两次空会话改同一条字幕，分别加载整本手册和用到的章节，比较用量与漏规条数。",
+        "limit": "需保留所有必要约束，缓存、模型和任务长度都会改变用量。",
+        "links": [
+          {
+            "label": "Claude Code 会话说明",
+            "url": "https://code.claude.com/docs/en/how-claude-code-works"
+          }
+        ],
+        "evidence": "Claude Code 会话说明"
+      },
+      {
+        "id": "viewpoint-1220-sources",
+        "category": "学习与生活",
+        "title": "拿自己的读书笔记问 AI，它引用的还是原书吗？",
+        "claim": "引用能说明答案从哪份材料来，不能替笔记中的理解背书。",
+        "fact": "Google 说明选中的笔记可成为问答来源，引用可指到笔记中的具体段落。",
+        "angle": "在自写笔记中故意把故事结局写反，分别选笔记和原文，点开两次引用看看落在哪。",
+        "limit": "用自编故事做演示，引用行为随版本和材料长度变化。",
+        "links": [
+          {
+            "label": "Google 笔记帮助",
+            "url": "https://support.google.com/gemininotebook/answer/16262519?hl=en-CU"
+          }
+        ],
+        "evidence": "Google 笔记帮助"
+      },
+      {
+        "id": "viewpoint-1220-repeat",
+        "category": "硬科技与社会",
+        "title": "机器人伸手三次才拿到杯子，这单算一次成功吗？",
+        "claim": "评价抓取要按场景定义重试的代价，拿空杯和端热汤的容错不同。",
+        "fact": "团队桌面抓取结果允许最多两次重试，最终结果不能直接读作首次命中率。",
+        "angle": "在同一张表里分别记第一次、最终完成和耗时。让观众选哪栏适合给餐厅验收。",
+        "limit": "原实验不能证明能端热汤，不用真实热液体演示。",
+        "links": [
+          {
+            "label": "英伟达 SuperSONIC 原片与实验",
+            "url": "https://nvlabs.github.io/SuperSONIC/"
+          }
+        ],
+        "evidence": "英伟达 SuperSONIC 原片与实验"
+      },
+      {
+        "id": "viewpoint-1220-clock",
+        "category": "职场与创作",
+        "title": "一段 30 秒的口播，为什么要留一张声音时间表？",
+        "claim": "镜头长短和旁白节奏分开设计，才能提前发现一句话跨了两次转场。",
+        "fact": "Muse Video 2 允许参考音频，单次片段最长 30 秒，生成带声音的视频。",
+        "angle": "先录一句带停顿的旁白，按自然换气和平均时长各切一次，比较哪一版剪断了关键词。",
+        "limit": "比较剪法，不承诺生成结果逐字同步。只用自有声音。",
+        "links": [
+          {
+            "label": "Meta 生成规格与样片",
+            "url": "https://dev.meta.ai/models/muse-video"
+          }
+        ],
+        "evidence": "Meta 生成规格与样片"
+      },
+      {
+        "id": "viewpoint-1220-branch",
+        "category": "AI 实用技巧",
+        "title": "同一份稿想试两个开头，怎么保住原来的对话？",
+        "claim": "先在原会话分出副本，试错时不把另一版的要求混进主线。",
+        "fact": "Claude Code 文档说明 /branch 会复制会话历史并创建新的会话编号。",
+        "angle": "拍下分支前最后一句，分支里换成悬疑开头，再回原会话核对。",
+        "limit": "需可用的 Claude Code 终端版本。分支不会隔离磁盘文件，试写时只输出文字。",
+        "links": [
+          {
+            "label": "Claude Code 会话说明",
+            "url": "https://code.claude.com/docs/en/how-claude-code-works"
+          }
+        ],
+        "evidence": "Claude Code 会话说明",
+        "tryIt": "在已打开的 Claude Code 会话里输入 /branch，随后要求只在聊天里给出两个开头。"
+      },
+      {
+        "id": "viewpoint-1220-note",
+        "category": "AI 实用技巧",
+        "title": "想改 AI 存下的笔记，怎样留住可点的引用？",
+        "claim": "把有引用的回答保留一份，再开可编辑副本写自己的判断。",
+        "fact": "Google 的 Gemini Notebook 帮助说明，保存的回答要移除引用后才可编辑，也可将复制的文本添加为笔记。",
+        "angle": "先点原回答的来源，再把副本里一句话改成自己的口吻，回头检查原引用。",
+        "limit": "适用于已显示该功能的网页账户。复制纯文字不会自动带回原有引用。",
+        "links": [
+          {
+            "label": "Google 笔记帮助",
+            "url": "https://support.google.com/gemininotebook/answer/16262519?hl=en-CU"
+          }
+        ],
+        "evidence": "Google 笔记帮助",
+        "tryIt": "在回答下选 Save to note，保留原件，再用 Add sources 里的 Copied text 粘贴一份。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "summary": "30 条观点和 3 个实用技巧。前三条附小红书图文的历史互动快照，公众号、微博和 X 本轮未核齐单帖数据。",
     "items": [

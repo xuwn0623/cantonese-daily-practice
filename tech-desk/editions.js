@@ -1,5 +1,180 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-20",
+    "summary": "从机器人捡钥匙、写字机学笔迹，到 AI 自测漏掉的五度盲区。先看动作，再看实验究竟证明了什么。",
+    "items": [
+      {
+        "id": "dec20-supersonic",
+        "category": "硬科技",
+        "eventDate": "2026 年 12 月 18 日发布，19 日见报道",
+        "foundDate": "2026-12-20",
+        "title": "钥匙落在床上，机器人怎么把它收进背包？",
+        "fact": "英伟达展示了宇树 G1 收拾公寓的连续镜头。它从地上捡瓶子、把杯子送到水槽，最后从床上拿钥匙放进包里。同一套系统还能开门、爬楼。",
+        "angle": "先拖到公寓片 4 分 03 秒看最后一次抓取，再倒回 26 秒看捡瓶子。两次都得弯腰，手伸出去的时候脚站在哪？",
+        "limit": "团队提供了平板点选目标和上层模型调度等不同演示，别把这段说成机器人自行决定做家务。171 次成功、176 次尝试只统计楼梯段。代码和平板应用在项目页仍标待发布。",
+        "links": [
+          {
+            "label": "英伟达 SuperSONIC 原片与实验",
+            "url": "https://nvlabs.github.io/SuperSONIC/"
+          },
+          {
+            "label": "RobotJia 12 月 19 日报道",
+            "url": "https://robotjia.com/news/nvidia-supersonic-unitree-g1-stairs-97-percent-one-framework-202612"
+          }
+        ],
+        "evidence": "英伟达 SuperSONIC 原片与实验",
+        "heat": "按演示和证据选入，未核实互动增速。",
+        "topic": "人形机器人",
+        "stage": "团队实机演示",
+        "robotDemo": true,
+        "media": [
+          {
+            "kind": "video",
+            "source": "https://nvlabs.github.io/SuperSONIC/",
+            "url": "https://research.nvidia.com/labs/gear/supersonic/videos/web/apartment-abbef81b39fc913c.mp4",
+            "label": "英伟达 GEAR · 公寓连续实拍 4 分 32 秒",
+            "alt": "宇树 G1 在公寓里捡拾物品、整理钥匙",
+            "poster": "https://nvlabs.github.io/SuperSONIC/media/apartment.jpg"
+          },
+          {
+            "kind": "video",
+            "source": "https://nvlabs.github.io/SuperSONIC/",
+            "url": "https://research.nvidia.com/labs/gear/supersonic/videos/web/trailer-17886a0836c59b2a.mp4",
+            "label": "英伟达 GEAR · 动作合集 3 分 05 秒",
+            "alt": "SuperSONIC 控制宇树 G1 完成抓取及上下楼梯",
+            "poster": "https://nvlabs.github.io/SuperSONIC/media/trailer-preview.jpg?v=8"
+          }
+        ]
+      },
+      {
+        "id": "dec20-ductus",
+        "category": "硬科技",
+        "eventDate": "2026 年 12 月 17 日建项，19 日获报道",
+        "foundDate": "2026-12-20",
+        "title": "键盘上敲两个相同的字母，写字机怎么写得不一样？",
+        "fact": "Daniel 的 Ductus 先让人用数位板抄几句话，记录笔怎么走。模型学完后，小机器夹着真笔在纸上写，还用另一个网络回读，筛掉难认的结果。",
+        "angle": "先找原片中笔尖在纸上移动的近景，把两个重复字母圈出来，再切到数位板录轨迹。观众能直接看懂它学到了什么。",
+        "limit": "作者展示个人笔迹。没有验证中文效果，实拍请用自己的笔迹。作者原片在 YouTube，当前网络只能确认项目和原片出处，卡面用项目图。",
+        "links": [
+          {
+            "label": "Ductus 作者制作笔记",
+            "url": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting"
+          },
+          {
+            "label": "Ductus 作者制作视频",
+            "url": "https://www.youtube.com/watch?v=v86EWbRuMEo"
+          },
+          {
+            "label": "Hackaday 项目报道",
+            "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/"
+          }
+        ],
+        "evidence": "Ductus 作者制作笔记",
+        "heat": "按演示和证据选入，未核实互动增速。",
+        "robotDemo": true,
+        "topic": "创客硬件",
+        "stage": "个人开源样机",
+        "media": [
+          {
+            "kind": "image",
+            "source": "https://hackaday.io/project/207811-ductus-a-plotter-that-writes-in-your-handwriting",
+            "url": "https://cdn.hackaday.io/images/resize/600x600/647591797491499207.jpg",
+            "label": "Daniel · Ductus 制作记录",
+            "alt": "Ductus 手写绘图机项目配图"
+          }
+        ]
+      },
+      {
+        "id": "dec20-t800",
+        "category": "硬科技",
+        "eventDate": "2026 年 12 月 19 日，北京时间",
+        "foundDate": "2026-12-20",
+        "title": "众擎 T800 前后各翻三周，23 秒视频里哪些动作是回放？",
+        "fact": "众擎发布双向 1080 度翻腾视频。据报道，后翻和前翻分别展示原速及四倍慢放。两段各有重播，不能按画面出现的次数累计成功。",
+        "angle": "先让观众数起跳次数，再对照原速和慢放的标记。看落地时脚下有没有挪步，比重复播放腾空更有意思。",
+        "limit": "核到官方帖文和 23 秒视频元数据，外站视频加载超时，分镜据报道，开拍前需回看。没有独立核验世界首个、辅助条件或连续成功率。",
+        "links": [
+          {
+            "label": "众擎 T800 原帖",
+            "url": "https://x.com/engineairobot/status/2133988047868092624"
+          },
+          {
+            "label": "RobotJia 分段说明",
+            "url": "https://robotjia.com/news/engineai-t800-standing-triple-flip-1080-forward-backward-202612"
+          }
+        ],
+        "evidence": "众擎 T800 原帖",
+        "heat": "按演示和证据选入，未核实互动增速。",
+        "topic": "人形机器人",
+        "stage": "厂商发布 · 待复看原片",
+        "robotDemo": true,
+        "media": [
+          {
+            "kind": "image",
+            "source": "https://robotjia.com/news/engineai-t800-standing-triple-flip-1080-forward-backward-202612",
+            "url": "https://robotjia.com/news-images/engineai-t800-official-20261219.jpg",
+            "label": "众擎 T800 · RobotJia 报道配图",
+            "alt": "众擎 T800 报道配图，非本次试拍"
+          }
+        ]
+      },
+      {
+        "id": "dec20-ros",
+        "category": "工作实测",
+        "eventDate": "2026 年 12 月实验，20 日收录",
+        "foundDate": "2026-12-20",
+        "title": "AI 写的 34 个测试全过了，障碍挪五度却被漏掉",
+        "fact": "开发者让三款模型按同一规格编写机器人避障模块。一次生成结果忽略了正前方偏右 5 度的障碍，自带的 34 项测试没有发现。",
+        "angle": "画一个左右各 30 度的扇面，先放一个正前方的点，再把点挪向右边 5 度。让观众猜应该停车的区域，最后展示独立测试。",
+        "limit": "这是 ROS 2 的模拟扫描。没有实车事故，个别运行不能用来评判哪款模型最安全。",
+        "links": [
+          {
+            "label": "ROS 2 对照实验",
+            "url": "https://github.com/mansaf2022/ros2-free-llm-benchmark"
+          }
+        ],
+        "evidence": "ROS 2 对照实验",
+        "heat": "按演示和证据选入，未核实互动增速。"
+      },
+      {
+        "id": "dec20-spin",
+        "category": "创意演示",
+        "eventDate": "2026 年 12 月 20 日收录，首发日待核",
+        "foundDate": "2026-12-20",
+        "title": "同一道题让 AI 作曲，先把名字遮住，你会挑哪一首？",
+        "fact": "Another Spin 把作品做成了虚拟唱片。可以开盲听、选唱片、切换版本，揭晓后还能翻到任务要求和提示词。",
+        "angle": "先录下 Blind 和 Reveal 两个按钮，约朋友只听同一段开头，写下第一选择，最后揭晓。",
+        "limit": "作者演示站，曲目加载和听感需在录制设备复核。样本不能代表整体音乐能力，公开用曲授权另查。",
+        "links": [
+          {
+            "label": "作者的作曲盲听台",
+            "url": "https://jwaschkau.github.io/music-demo/"
+          }
+        ],
+        "evidence": "作者的作曲盲听台",
+        "heat": "按演示和证据选入，未核实互动增速。"
+      },
+      {
+        "id": "dec20-graph",
+        "category": "前沿观察",
+        "eventDate": "2026 年 12 月 19 日",
+        "foundDate": "2026-12-20",
+        "title": "AI 找一行代码，为什么要翻掉半个项目？",
+        "fact": "谷歌云的 SpannerCG 先为代码建立关系图，让助手沿函数和依赖定位。内部开源仓库对照测试中，Token 用量最多减少 50%，工具调用最多减少 65%。",
+        "angle": "拿一处函数改名做对照，分屏显示两次翻过的文件和漏改的调用点，把建图时间单列。",
+        "limit": "两项都是各自的最高值，受语言和工具配置影响。只测编程场景，不能拿来估算资讯采集能省多少。",
+        "links": [
+          {
+            "label": "谷歌云技术说明",
+            "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+          }
+        ],
+        "evidence": "谷歌云技术说明",
+        "heat": "按演示和证据选入，未核实互动增速。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "items": [
       {
