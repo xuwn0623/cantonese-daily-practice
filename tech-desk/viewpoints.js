@@ -1,5 +1,112 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-21",
+    "summary": "3 条观点，含 2 条小红书图文参照，另有 1 条 AI 实用技巧。单帖互动取自 NewMax 10 月 23 日快照，原评论未能核读。公众号、微博和 X 部分入口受限，未补入缺少单帖依据的案例。",
+    "items": [
+      {
+        "id": "viewpoint-1221-half-bowl",
+        "title": "拍了满桌菜，AI知道你吃了几口吗？",
+        "category": "学习与生活",
+        "claim": "把午饭拍得好看，和记清自己到底吃了多少，是两件事。只留开饭前一张照片，吃剩的那半碗就从记录里消失了。",
+        "fact": "牛奶蛋黄堡用 6 张图展示 nosh 把食物照片变成贴纸、放进手帐。NewMax 留下的单帖快照显示约 1.4 万赞、5,834 次收藏、980 条评论。",
+        "angle": "开场把两张相同的满碗面照片放在一起。一边吃完，另一边剩半碗。先只给 AI 看餐前照，问「我吃了多少，你还缺什么证据？」再补餐后照，看它改了哪句话。",
+        "limit": "这是新设计的对照，尚未在原 App 实测。照片也看不出两个人分别吃了几口。只讨论记录缺了哪一步，不估算营养或给饮食建议。",
+        "links": [
+          {
+            "label": "牛奶蛋黄堡原帖",
+            "url": "https://www.xiaohongshu.com/explore/6a224bad0000000037034a28"
+          },
+          {
+            "label": "NewMax 第 7 条图文与单帖数据",
+            "url": "https://newmax.cc/share/xiaohongshu-software-share-top20.html"
+          }
+        ],
+        "evidence": "NewMax 图文复盘第 7 条 · 原帖评论不可见",
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "牛奶蛋黄堡",
+          "title": "这么可爱的软件，不允许你们不知道！",
+          "url": "https://www.xiaohongshu.com/explore/6a224bad0000000037034a28",
+          "published": "2026-06-05",
+          "observed": "2026-10-23",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "metric": "评论",
+          "count": 980,
+          "pattern": "原帖把拍照、生成贴纸、放进手帐逐步展示。沿用同一碗面的前后画面，让观众先猜看漏了什么。",
+          "whyNow": "今天补一张吃完的照片，现场比较只看开饭照和看完整过程的两份记录。"
+        }
+      },
+      {
+        "id": "viewpoint-1221-half-sentence",
+        "title": "灵感只剩半句，先别急着给它分类",
+        "category": "职场与创作",
+        "claim": "我最怕记灵感时，先被问放哪个文件夹。让 AI 晚一步整理，才能留下脑子里刚冒出来的那半句话。",
+        "fact": "排版小动物的 7 张图先展示直接写字，再演示套模板、收进文件箱。NewMax 记录该品牌帖约 10.3 万赞、4.2 万收藏、1,556 条评论。",
+        "angle": "开口只说「下班到家，门一开，那盏灯……」。一边先选分类和模板，另一边先录下原话，交给 AI 转写并标记没说完的位置。放大两份记录最后的几个字，看谁擅自给灯编了结局。",
+        "limit": "旧帖是产品方展示。今天的转写对照另拍，原评论未核读。不能由互动量推断工具对某类人群有效。",
+        "links": [
+          {
+            "label": "排版小动物原帖",
+            "url": "https://www.xiaohongshu.com/explore/691ec6ab000000001e0295be"
+          },
+          {
+            "label": "NewMax 第 1 条图文与单帖数据",
+            "url": "https://newmax.cc/share/xiaohongshu-software-share-top20.html"
+          }
+        ],
+        "evidence": "NewMax 图文复盘第 1 条 · 品牌账号",
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "排版小动物",
+          "title": "哪个ADHD天才发明的APP！！",
+          "url": "https://www.xiaohongshu.com/explore/691ec6ab000000001e0295be",
+          "published": "2025-11-20",
+          "observed": "2026-10-23",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "metric": "评论",
+          "count": 1556,
+          "pattern": "借原帖先落笔、后排版的顺序，拍一次灵感刚冒出来就被操作打断的瞬间。",
+          "whyNow": "把同一句未说完的话交给转写和润色两种流程，检查能否找到自己真正说过的原句。"
+        }
+      },
+      {
+        "id": "viewpoint-1221-two-voices",
+        "title": "会议录音里，怎么只有我一个人？",
+        "category": "职场与创作",
+        "claim": "让 AI 记会前，先花十秒确认两头的声音都进来了。对方那句改期如果漏录，再工整的纪要也救不回来。",
+        "fact": "Compunity 的 Windows 会议示例写明，它在获准后同时听麦克风和扬声器。产品页用多人接话演示日期和分工。",
+        "angle": "双方同意后做一次模拟通话。我说「周五见」，对面说「改周二」。先回放只有本地声音的版本，再放双路版本，最后看纪要写哪天。",
+        "limit": "官方页面是示例。此处给出拍法，未验证该产品的中文转写和说话人识别。只用约好的模拟内容，真实会议先遵守单位规定并取得许可。",
+        "links": [
+          {
+            "label": "Compunity 的 Windows 会议示例",
+            "url": "https://compunity.ai/en/solutions/meeting-notes/"
+          }
+        ],
+        "evidence": "产品方双路录音说明"
+      },
+      {
+        "id": "viewpoint-1221-archive-search",
+        "title": "旧对话不见了，试试搜原话",
+        "category": "AI 实用技巧",
+        "claim": "对话标题忘了，正文里一个罕见的词也能帮你找回原稿。",
+        "fact": "OpenAI 帮助中心说明，ChatGPT 搜索会匹配聊天标题和消息。普通聊天和归档聊天都可能出现在结果里。",
+        "angle": "先拍左栏找不到旧稿，再打开搜索，输入稿里那一句独特的台词。点开命中对话，给原句一个特写。",
+        "limit": "限当前登录账户与工作区。已删除的聊天搜不回，锁定聊天不出现在常规搜索中。这里只核了官方说明。",
+        "tryIt": "在 ChatGPT 网页版按 Ctrl+K，Mac 按 Cmd+K，搜一条旧消息里的独特短语。若结果为空，先核对当前工作区。",
+        "links": [
+          {
+            "label": "OpenAI 帮助中心 · 找回归档对话",
+            "url": "https://help.openai.com/en/articles/10056348-how-do-i-search-my-chat-history-in-chatgpt"
+          }
+        ],
+        "evidence": "ChatGPT 官方搜索说明"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "summary": "30 条观点和 2 个实用技巧。3 条有小红书图文参照，互动取自第三方单帖快照，评论正文未核实。今天可以先拿一笔退款考考 AI。",
     "items": [

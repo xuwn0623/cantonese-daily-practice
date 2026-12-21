@@ -1,5 +1,173 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-21",
+    "summary": "一只从屋顶伸下来的夹爪，和一只放假前得安排寄养的电子宠物。",
+    "items": [
+      {
+        "id": "tendling-sitter-1221",
+        "category": "创意演示",
+        "eventDate": "2026-12-21 北京时间在 Show HN 展示",
+        "foundDate": "2026-12-21",
+        "title": "AI聊天框里，养了只会饿死的宠物",
+        "evidence": "Tendling 官方玩法、帮助页与纪念花园",
+        "heat": "新项目 · 先看寄养规则，暂未见公开纪念个案。",
+        "fact": "Tendling 把电子宠物放进聊天里。关掉对话，它还会饿。按作者的规则，整整三天无人照顾，它就会永久死去。",
+        "angle": "第一镜放一张三天假期的日历，切到宠物头像。正要关电脑，先问一句「我出门三天，能帮我照看它吗？」再把官方寄养期限圈出来。",
+        "limit": "第三方游戏，需兼容的助手和授权。核到玩法说明，未做三天离线实测。纪念花园只列自愿公开的个案，核查时为空。",
+        "links": [
+          {
+            "label": "像素宠物与玩法",
+            "url": "https://tendling.pet/"
+          },
+          {
+            "label": "如何寄养和接回",
+            "url": "https://tendling.pet/help"
+          },
+          {
+            "label": "纪念花园",
+            "url": "https://tendling.pet/garden"
+          },
+          {
+            "label": "隐私说明",
+            "url": "https://tendling.pet/privacy"
+          },
+          {
+            "label": "作者展示帖",
+            "url": "https://news.ycombinator.com/item?id=50981038"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://tendling.pet/og.png",
+            "source": "https://tendling.pet/",
+            "label": "官方像素宠物",
+            "alt": "米色背景上的棕色方形小宠物"
+          }
+        ],
+        "brief": {
+          "creator": "Tendling · Eremoterra 团队",
+          "use": "要出远门，可以先安排寄养，回来再接走。",
+          "emotion": "想放三天假，突然想起聊天框里还有一张嘴等着吃饭。",
+          "feature": "在兼容的聊天助手里用文字喂食、陪玩。宠物的状态跟着现实时间走。",
+          "highlight": "聊天结束后游戏照常计时。它死后会留下纪念页，下一只可以延续它的家系。",
+          "reason": "每天回来是因为喜欢它，还是担心它出事？同一条规则能把陪伴变成牵挂，也能变成负担。",
+          "questions": [
+            "换个助手还能接回原来那只吗？",
+            "度假忘了寄养，有没有补救机会？"
+          ],
+          "access": "基础玩法免费，额外肖像收费。入口由第三方提供，须先核对账户是否支持连接及授权范围。",
+          "comparison": [
+            [
+              "无人照看",
+              "连续三天可能失去这只宠物"
+            ],
+            [
+              "提前寄养",
+              "可托管 1 至 7 天，也能提前接回"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "stringman-bedroom-1221",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "stage": "实机回看 · 有组装版在售",
+        "robotDemo": true,
+        "foundDate": "2026-12-21",
+        "eventDate": "2026-06-12 作者公开长片，官网分段演示未标首发日",
+        "title": "他把卧室改成了抓娃娃机",
+        "fact": "一只机械爪从卧室上方垂下来，夹住皱成一团的毯子，越提越高。换个镜头，它还能转动手腕，夹起地上的白色长条物件。",
+        "angle": "先放《提毯子》第 3 至 10 秒，等毯子竖起来再切卧室全景。沿绳子往上找，屋角藏着两组卷线的电机。",
+        "limit": "团队支持手柄遥控和模型控制，提毯短片未标明用了哪种、是否原速。玩具房俯拍标了 50 倍速。抓起来只算一步，片段没证明能独立分拣、叠好或整屋收完。",
+        "evidence": "Neufangled Robotics 实拍与 Over Engineer 作者长片",
+        "heat": "旧片回看 · 这次看地上没路时，它怎么绕开一地杂物。",
+        "links": [
+          {
+            "label": "提毯子原片 · 约15秒",
+            "url": "https://storage.googleapis.com/nf-site-assets-prod-a/assets/blanket_lift.mp4"
+          },
+          {
+            "label": "作者长片 · 成功与失误",
+            "url": "https://www.youtube.com/watch?v=vsL1EHt5iBY"
+          },
+          {
+            "label": "官方演示合集",
+            "url": "https://neufangled.com/"
+          },
+          {
+            "label": "售价、安装与供电",
+            "url": "https://neufangled.com/stringman"
+          },
+          {
+            "label": "作者安装视频",
+            "url": "https://www.youtube.com/watch?v=xKR68cfg3PQ"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://storage.googleapis.com/nf-site-assets-prod-a/assets/web_hero_timelapse.mp4",
+            "source": "https://neufangled.com/",
+            "label": "卧室全景 · 加速剪辑",
+            "alt": "地上有衣物和篮子，镜头切到上方的卷线机构",
+            "poster": "https://storage.googleapis.com/nf-site-assets-prod-a/assets/web_hero_timelapse_poster.webp"
+          },
+          {
+            "kind": "video",
+            "url": "https://storage.googleapis.com/nf-site-assets-prod-a/assets/blanket_lift.mp4",
+            "source": "https://neufangled.com/",
+            "label": "提毯子 · 从第3秒看",
+            "alt": "橙色夹爪在地毯上夹起一大团花毯子"
+          },
+          {
+            "kind": "video",
+            "url": "https://storage.googleapis.com/nf-site-assets-prod-a/assets/wrist.mp4",
+            "source": "https://neufangled.com/",
+            "label": "夹起长条物件",
+            "alt": "另一段近景中，蓝色夹爪调整方向抓住白色长条物件"
+          },
+          {
+            "kind": "video",
+            "url": "https://storage.googleapis.com/nf-site-assets-prod-a/assets/reach.mp4",
+            "source": "https://neufangled.com/",
+            "label": "玩具房俯拍 · 50倍速",
+            "alt": "从上往下看，满地玩具之间空出了一块地方"
+          },
+          {
+            "kind": "video",
+            "url": "https://storage.googleapis.com/nf-site-assets-prod-a/assets/cancel_swing.mp4",
+            "source": "https://neufangled.com/",
+            "label": "看它怎么止摆",
+            "alt": "柜子前的夹爪左右摆动，然后逐渐稳住"
+          },
+          {
+            "kind": "image",
+            "url": "https://storage.googleapis.com/nf-site-assets-prod-a/assets/stringman-laid-out.webp",
+            "source": "https://neufangled.com/stringman",
+            "label": "装进屋里要哪些零件",
+            "alt": "Stringman 组装版各部件平铺展示"
+          }
+        ],
+        "brief": {
+          "creator": "Neufangled Robotics · Stringman",
+          "use": "玩具和衣服散了一地，地面小车进不去，悬在空中的爪子还能直接够到。",
+          "emotion": "小时候花钱抓娃娃，长大了想用它抓地上的脏衣服。",
+          "feature": "四根绳子从屋角拉住一只夹爪。绳子一收一放，爪子就能在房间里横移、升降。",
+          "highlight": "搬一大团软毯子时，出力的电机都留在墙角。爪子底下用不着留一条路。",
+          "reason": "地上最乱、最不想弯腰的那一刻，正是这只爪子最有用的时候。再看它怎么避开床沿和人，才知道自家能不能装。",
+          "questions": [
+            "袜子压在床底下，夹爪还能伸进去吗？",
+            "一把抓起两件衣服时，谁来决定往哪个篮子放？",
+            "玩具房原速收一件要多久，中途人接管了几次？"
+          ],
+          "access": "组装版官网标价 965 美元，另需电脑、安装和校准。两处锚点要接电，夹爪由绳线供电。运费另核。"
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "summary": "键盘敲出来的手写字、关灯的圣诞树和三种站台配乐。",
     "items": [

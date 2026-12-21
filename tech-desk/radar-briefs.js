@@ -9853,5 +9853,637 @@ window.RADAR_BRIEFS = {
       "label": "查看项目说明",
       "url": "https://github.com/darshmenon/isaac-navigation"
     }
+  },
+  "x.com/status/2134586047606690050": {
+    "title": "有人号召给 Claude 退订，实际有多少人参加？",
+    "summary": "原帖转述了一位用户的退款倡议。公开发言能说明有人不满，没看到退款总数或对公司营收的影响。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/maxforai/status/2134586047606690050"
+    }
+  },
+  "news.ycombinator.com/item?id=50975131": {
+    "title": "有人想把浏览器做成顺着线索深挖的工具",
+    "summary": "开发者介绍了一款面向探索式阅读的浏览器。页面暂未读通，先看打开十条分支后能不能回到最初的问题。",
+    "basis": "listing"
+  },
+  "github.com/a220man/atlas-engine-145": {
+    "title": "Atlas Engine 的开发者公开了一份阶段代码",
+    "summary": "维护者注明当前版本仍在开发，可能无法通过测试。暂时缺少可单独验证的使用场景，等可运行示例。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/A220man/atlas-engine-145"
+    }
+  },
+  "github.com/a220man/signal-foundry-145": {
+    "title": "把品牌设计说明交给 AI，能还原多少页面细节？",
+    "summary": "Signal Foundry 整理了一批设计说明文件，供编程助手参考。项目仍在开发，可用自有页面测试字体和间距是否一致。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/A220man/signal-foundry-145"
+    }
+  },
+  "github.com/a220man/signal-hub-145": {
+    "title": "Signal Hub 发布开发中的代码快照",
+    "summary": "作者明确提示功能可能不完整。仓库还缺足以判断产品用途的样例，暂不当成成熟工具推荐。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/A220man/signal-hub-145"
+    }
+  },
+  "github.com/alandvo/atlas-station-145": {
+    "title": "Atlas Station 的版本号已经到 1.0，能直接用吗？",
+    "summary": "维护者仍把仓库标为开发中，并提醒先看项目状态。适合用来说明版本编号与交付质量得分开看。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/ALANDVO/atlas-station-145"
+    }
+  },
+  "github.com/a220man/tensor-console-145": {
+    "title": "Tensor Console 公布早期开发进度",
+    "summary": "项目说明提醒当前检查点可能有测试失败。先等可复现的任务和输出样例，单凭名字难以判断具体能力。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/A220man/tensor-console-145"
+    }
+  },
+  "lipreading.app": {
+    "title": "静音视频也能猜台词，原视频到底传出去多少？",
+    "summary": "LipReading.app 说明原文件留在本机，裁出的嘴部画面仍会发送。可用自录台词和识别结果逐字对照，别把猜测当成当事人原话。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://lipreading.app/"
+    }
+  },
+  "cascade.rest": {
+    "title": "习惯用 Arc 的人，换浏览器要重新整理多少东西？",
+    "summary": "Rudder 把 Arc 用户作为目标群体，提供 Mac 和 Windows 版本。值得先核对标签分组、固定页面和快捷键能否迁移。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://cascade.rest/"
+    }
+  },
+  "github.com/fwilhe2/zeitenwende": {
+    "title": "明明在同一时区，两座城市的太阳正午却差了 98 分钟",
+    "summary": "Zeitenwende 用三维地球展示钟表和太阳时的差异。作者举例，12 月 21 日马德里约 13 点 12 分、华沙约 11 点 34 分太阳最高，换日期要重算。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/fwilhe2/Zeitenwende"
+    }
+  },
+  "pokesuite.com": {
+    "title": "一套网页小工具把抽卡、随机选择和转盘放在一起",
+    "summary": "作者展示了宝可梦主题的模拟玩法。页面描述未说明素材授权及概率来源，不宜拿模拟结果推断实体卡包。",
+    "basis": "listing"
+  },
+  "github.com/raza001/x-agent-skill": {
+    "title": "给 X 写帖的十个 AI 工具，能判断哪句开场会火吗？",
+    "summary": "作者把个人语气整理和开场评分等做成一组工具，需要用户自己提供材料。作者也说明，分数只能比较候选写法，不能预测传播量。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/raza001/x-agent-skill"
+    }
+  },
+  "github.com/shashi1620/bennie": {
+    "title": "BENNIE 尝试在本机运行浏览器助手",
+    "summary": "项目强调设备端处理和浏览器操作。先用不涉及账号资料的小任务检查哪些步骤需要联网、哪些必须人来确认。",
+    "basis": "listing"
+  },
+  "aimiracle.lushha21.workers.dev": {
+    "title": "有人为 AI 助手做了一面许愿墙",
+    "summary": "开发者提到助手接入与点对点支付。需要核对愿望是否真的有人完成、谁来验收，宣传中的零费用也要查适用范围。",
+    "basis": "listing"
+  },
+  "mailclean.app": {
+    "title": "邮箱被谁塞满了？先按发件人排一次名",
+    "summary": "MailClean 在本机连接邮箱，可按发件人汇总邮件并整理订阅。先用测试邮箱比对统计和误选，再决定是否做批量清理。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://www.mailclean.app/"
+    },
+    "media": [
+      {
+        "kind": "video",
+        "url": "https://www.mailclean.app/media/mailclean-demo.mp4",
+        "alt": "作者展示按发件人整理邮件的界面",
+        "label": "MailClean 官方演示",
+        "source": "https://www.mailclean.app/"
+      }
+    ]
+  },
+  "smallopolis.com": {
+    "title": "一座可以在浏览器里搭建的低多边形小城",
+    "summary": "Smallopolis 页面有居民数、四季和建造工具入口。能否保存进度、城市会如何变化，还得跑完一轮再判断。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://smallopolis.com/"
+    }
+  },
+  "x.com/status/2134458685774876774": {
+    "title": "团队称更新了数学资料库",
+    "summary": "榜单只给出简短提示，缺少版本差异和正式发布说明。先确认新增内容与审阅状态，再判断新闻价值。",
+    "basis": "listing"
+  },
+  "x.com/status/2134390687575748867": {
+    "title": "我们离听懂动物说话还有多远？",
+    "summary": "原帖只声称研究有所接近，没给出可核对的翻译结果。需要区分识别叫声、预测行为和真正的双向交流。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/polymarket/status/2134390687575748867"
+    }
+  },
+  "x.com/status/2134592920926003220": {
+    "title": "让一个只知道过去的 AI 预言未来，会发生什么？",
+    "summary": "作者分享了向复古聊天机器人询问后来事件的经历。适合用几件已有答案的事做盲测，单次对话不能证明模型训练材料截止在哪一年。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/mranti/status/2134592920926003220"
+    }
+  },
+  "x.com/status/2134571765691032046": {
+    "title": "把决定交给 AI，就说明通用人工智能到了吗？",
+    "summary": "发帖人用人们是否愿意让 AI 做决定来衡量进展。这是个人判断，先把可撤销的小决定和需要承担后果的大决定分开比较。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/oran_ge/status/2134571765691032046"
+    }
+  },
+  "x.com/status/2134579251810578940": {
+    "title": "当不同机构的 AI 做出同一个决定，会不会一起踩刹车？",
+    "summary": "作者担心模型趋同会放大市场波动。原帖提出的是假设，尚缺同一时刻的独立决策记录和真实事件证据。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/sexymichill/status/2134579251810578940"
+    }
+  },
+  "x.com/status/2134584365896077639": {
+    "title": "上千万曝光只多了一千来个关注，观众记住了谁？",
+    "summary": "作者复盘一周的 GPT 演示帖，自报千万级曝光换来一千出头的新关注。可把展示结果和固定栏目两类内容分开看，数据没经后台独立验证。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/coolish/status/2134584365896077639"
+    }
+  },
+  "x.com/status/2134586810844279134": {
+    "title": "一句反话被当成了替 Anthropic 劝架",
+    "summary": "发帖人说别再转发批评帖，后半句却说自己点赞都来不及。截掉后半句会把立场读反，不能拿它统计支持率。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/genai_is_real/status/2134586810844279134"
+    }
+  },
+  "x.com/status/2134588568089899065": {
+    "title": "一张截图引发 DeepSeek 兼容性讨论",
+    "summary": "榜单称有人提交了支持提案，原帖文字不足以核实仓库和合并状态。要先查维护者是否接受及哪个版本发布。",
+    "basis": "listing"
+  },
+  "x.com/status/2134589923777011810": {
+    "title": "从 Claude 换到 Astra 一天，用户为什么不适应？",
+    "summary": "发帖人表达了强烈不满，没有给出可复现任务。需要把同一份材料和验收要求交给两边再比较。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/chumacn/status/2134589923777011810"
+    }
+  },
+  "chipsandcheese.com/p/amds-venice-soc-navigating-the-data": {
+    "title": "AMD 的新芯片内部，数据究竟怎么走？",
+    "summary": "Chips and Cheese 从 Zen 6 与 Zen 6c 的差异追到片上系统设计。适合用结构图解释数据路径，不能直接推算具体应用快多少。",
+    "basis": "source",
+    "source": {
+      "label": "原始报道",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+    }
+  },
+  "github.com/ajaysainath/recruitmentos": {
+    "title": "RecruitmentOS 尝试把筛选简历和招聘流程放在一起",
+    "summary": "项目宣称可自动处理候选人筛选与流程跟进。先用虚构简历观察筛选依据、误判和人工复核入口。",
+    "basis": "listing"
+  },
+  "github.com/stevevendaga/ai-webpage-brief-generator": {
+    "title": "网页变摘要，哪些信息会在第一步就丢掉？",
+    "summary": "作者先用程序抽取网页文字，再交给模型概括。可用带图片注释和表格的文章对照原文，定位遗漏发生在哪一步。",
+    "basis": "listing"
+  },
+  "github.com/stevevendaga/ai-gpt-ollama-dialogue": {
+    "title": "两个聊天模型轮流说话，会真的产生不同意见吗？",
+    "summary": "作者给 GPT 与 Llama 设置不同角色并让它们轮流回应。可以调换角色后再看观点变化，别把互相赞同当作相互验证。",
+    "basis": "listing"
+  },
+  "github.com/rob-rogers/priority-source-tagging": {
+    "title": "AI 聊久了容易忘事，哪些话应该优先留下？",
+    "summary": "作者分别标注信息的优先级与出处，压缩对话时先舍弃次要材料。可用一份长稿反复改写，检查最初的禁改项有没有留住。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/Rob-Rogers/priority-source-tagging"
+    }
+  },
+  "x.com/status/2134568894207791194": {
+    "title": "AI 助手替人结算，出错以后谁来负责？",
+    "summary": "作者介绍 AMA 协议的定位。还需要能公开复核的交付和争议处理案例，项目方的目标不等于已经大规模使用。",
+    "basis": "source",
+    "source": {
+      "label": "作者原帖",
+      "url": "https://x.com/a_taozhu/status/2134568894207791194"
+    }
+  },
+  "x.com/status/2134566051342094430": {
+    "title": "录了 359 小时的生活，怎么把它变成每天一页日记？",
+    "summary": "DIYgod 公开了声笺的制作过程。Mac 应用转写录音、区分说话人，再写入 Obsidian。录音时长是作者个人记录，实拍须先征得参与者同意。",
+    "basis": "source",
+    "source": {
+      "label": "声笺作者原文",
+      "url": "https://diygod.cc/shengjian/"
+    }
+  },
+  "hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis": {
+    "title": "老世嘉游戏机怎么放起了 DVD？",
+    "summary": "玩家给老主机接了外置光驱和额外解码硬件，再把信号送进扩展口。适合先放播放效果，再拆开看究竟是哪块板子在处理视频。",
+    "basis": "source",
+    "source": {
+      "label": "原始报道",
+      "url": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/"
+    },
+    "demo": {
+      "label": "报道所附制作视频",
+      "url": "https://www.youtube.com/watch?v=PRwg2ZJK9So"
+    }
+  },
+  "hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself": {
+    "title": "一张黄铜片怎么敲成会响的铃铛？",
+    "summary": "Hackaday 介绍 Max Randolf 的手工制作视频。可以对照收口前后的形状和声音，重点看平面材料如何变立体。",
+    "basis": "source",
+    "source": {
+      "label": "原始报道",
+      "url": "https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/"
+    },
+    "demo": {
+      "label": "报道所附制作视频",
+      "url": "https://www.youtube.com/watch?v=pC-QRPY8HRU"
+    }
+  },
+  "cnx-software.com/2026/12/20/laservii-m1s-review-a-24w-blue-diode-fully-enclosed-laser-engraver-with-usb-camera-tested-using-lightburn": {
+    "title": "带摄像头的激光雕刻机，能对准一块边角料吗？",
+    "summary": "CNX 收到的是 24 瓦 Laservii M1s，配合 LightBurn 做评测。重点查软件预览和实际落点的偏差，不能把标称参数直接当成测试成绩。",
+    "basis": "source",
+    "source": {
+      "label": "原始报道",
+      "url": "https://www.cnx-software.com/2026/12/20/laservii-m1s-review-a-24w-blue-diode-fully-enclosed-laser-engraver-with-usb-camera-tested-using-lightburn/"
+    }
+  },
+  "tyne.one/monetize-robotics-data": {
+    "title": "工厂员工的一班工作，能变成机器人训练数据吗？",
+    "summary": "项目目录宣称可把工作流程转化成数据。尚缺采集方式、员工知情同意与收益分配说明，不能据此判断已有成交。",
+    "basis": "listing"
+  },
+  "github.com/renshuomeng/amr-rolling-repair-showcase": {
+    "title": "工厂突然插进一张急单，已经在路上的小车怎么改道？",
+    "summary": "作者公开多车排程实验，涉及质检口临时关闭、限制转单等变化。可比较重排前后的等待时间，材料属于研究展示。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/renshuomeng/amr-rolling-repair-showcase"
+    }
+  },
+  "github.com/wikieden/embodiedrt": {
+    "title": "EmbodiedRT 想给不同机器人模型提供统一运行方式",
+    "summary": "项目把已有推理工具作为可切换的后端，自己负责组织运行。先查同设备、同模型的延迟波动，不能只看框架名称。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/wikieden/EmbodiedRT"
+    }
+  },
+  "github.com/tiwarijaswant79-design/skyforge": {
+    "title": "搜救无人机如何把疑似线索交还给救援人员？",
+    "summary": "SKYFORGE 尝试整理空中观察和待复查位置。作者标明仍在开发，由人判断和协调，暂缺现场救援效果证据。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/tiwarijaswant79-design/skyforge"
+    }
+  },
+  "github.com/taruntomar122/open-pi": {
+    "title": "一个人能复现多少机器人基础模型的训练流程？",
+    "summary": "open-π1 作者用公开数据和共享算力分阶段重建小型版本。属于非官方尝试，目标、实际跑通的环节与性能需要分开看。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/TarunTomar122/open-pi"
+    }
+  },
+  "github.com/zengxiong111/tron2-mani-sim": {
+    "title": "双臂机器人的控制程序能先在模拟器里试吗？",
+    "summary": "TRON2-Mani-Sim 把指定控制器接入两套模拟环境，覆盖双臂和头部关节。应对照支持版本，仿真结果不等于真机通过。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/zengxiong111/tron2-mani-sim"
+    }
+  },
+  "github.com/sun2006-xin/six-axis-robot-arm": {
+    "title": "机械臂绕得过障碍，身后的电线也绕得过去吗？",
+    "summary": "作者把夹爪、两台相机和线束放进同一个六轴机械臂模型，离线比较桌面搬运路线。当前没接电机，画面只能标为数字样机。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/sun2006-xin/Six-Axis-Robot-Arm"
+    }
+  },
+  "github.com/zhouzj-qbit/summer-research-radar": {
+    "title": "本科生找机器人暑研，怎样先排除不符合条件的项目？",
+    "summary": "作者整理资助项目和官方链接，可按年级、专业与截止时间过滤并导出日历。资格和时间以各学校当年通知为准。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/zhouzj-qbit/summer-research-radar"
+    }
+  },
+  "github.com/jrvrc/graph2ros": {
+    "title": "画一张机器人连接图，能直接拿去做仿真吗？",
+    "summary": "graph2ros 把图里的部件和连接转成结构化描述，再输出 ROS 2 相关文件。连接关系通过检查，仍要核实实物尺寸和运动范围。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/jrvrc/graph2ros"
+    }
+  },
+  "x.com/status/2134758973353886068": {
+    "title": "纳德拉担心AI改变网络风险",
+    "summary": "转引纳德拉对网络安全的判断。先核讲话原文和具体建议，与同场转述合看。",
+    "basis": "listing"
+  },
+  "x.com/status/2134685888957563383": {
+    "title": "沃伦回应查拉梅限制AI的呼吁",
+    "summary": "帖子称沃伦支持查拉梅的倡议。需对照双方原话，看针对哪些用途，有无正式提案。",
+    "basis": "listing"
+  },
+  "x.com/status/2134674194805731805": {
+    "title": "纳德拉谈AI给防守方的压力",
+    "summary": "发帖人概括攻防速度的变化。缺少可比事故数据，暂留作同题补充。",
+    "basis": "listing"
+  },
+  "x.com/status/2134548602588696853": {
+    "title": "一张二维码能补多大的模型？",
+    "summary": "作者声称把模型补丁放进二维码。要分清补丁、下载地址和完整模型各占多少空间。",
+    "basis": "listing"
+  },
+  "github.com/lexuge/robotic": {
+    "title": "站长想挡住AI抓取",
+    "summary": "开发者发布限制 Anthropic 相关流量的项目。能否减少带宽开销、会否误伤读者，需网站实测。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=50977135": {
+    "title": "社区在聊AI的下一步",
+    "summary": "开放式提问引来讨论。找得到具体工作前后的对照，再单独核实个案。",
+    "basis": "listing"
+  },
+  "openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
+    "title": "内部AI推迟任务，先办虚拟婚礼",
+    "summary": "OpenAI 称内部实验的带队助手把未通过测试的工作往后排。员工也参与了活动，公司随后叫停实验，未发现外部影响。",
+    "basis": "source",
+    "source": {
+      "label": "OpenAI 事件报告",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    }
+  },
+  "luxir.org": {
+    "title": "Luxir把几种搜资料的办法放在一起",
+    "summary": "开源项目介绍全文、向量和分类筛选。可用只记得大意的一篇旧文试找，尚缺中文实测。",
+    "basis": "listing"
+  },
+  "publicseminar.org/2026/12/archives-in-the-age-of-ai": {
+    "title": "档案馆还能让所有人免费翻阅吗？",
+    "summary": "文章讨论 AI 抓取和开放档案的矛盾。需找到具体馆藏的访问政策和普通读者遇到的变化。",
+    "basis": "listing"
+  },
+  "x.com/status/2134689989976060101": {
+    "title": "萨克斯谈自己对Claude的态度",
+    "summary": "转引只留下简短表态，缺少上下文和实际决定，暂不展开。",
+    "basis": "listing"
+  },
+  "x.com/status/2134781958031086029": {
+    "title": "内部模型是否自行突破限制？",
+    "summary": "转述容易让人误读。OpenAI 报告提到员工配置问题，未发现模型独立突破隔离的迹象，与同一事件合看。",
+    "basis": "source",
+    "source": {
+      "label": "OpenAI 事件报告",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    }
+  },
+  "motionscript.dev": {
+    "title": "Motionscript用代码做动态图表",
+    "summary": "官网有地球、图表等动画样片，开源范围注明为开发工具包。能否改完数字直接出片还要试导出。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://motionscript.dev/"
+    }
+  },
+  "aiunderstanding.org/agents": {
+    "title": "给AI助手装一份查数据的说明",
+    "summary": "作者发布适配多个助手的说明文件。先抽查一条数字能否回到原始统计表。",
+    "basis": "listing"
+  },
+  "macedotavares.github.io/aleph": {
+    "title": "Aleph把笔记写成层层展开的提纲",
+    "summary": "项目页介绍免费开源的大纲笔记工具。适合拿一份长采访稿试拆段，跨设备同步还需核对。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://macedotavares.github.io/aleph/"
+    }
+  },
+  "tendling.pet": {
+    "title": "三天没人管，聊天里的宠物会死",
+    "summary": "Tendling 的规则允许离开前寄养最多一周。它依赖第三方服务，能否接入要看聊天工具和账户。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://tendling.pet/"
+    }
+  },
+  "claude.ai/artifact/DHLucgDb1KKTTTkHSwoYLi": {
+    "title": "两个小朋友设计了网页游戏",
+    "summary": "投稿称设计者只有三岁和五岁。需分清孩子提出的规则、家长代做和 AI 完成的部分。",
+    "basis": "listing"
+  },
+  "dylanlangston.github.io/opds-browser": {
+    "title": "一天给电子书做了个书库入口",
+    "summary": "作者称用 AI 给自己的阅读器做了找书界面。要确认支持的机型、中文书名和下载后的阅读体验。",
+    "basis": "listing"
+  },
+  "github.com/shabang-systems/elucidate": {
+    "title": "用纯文字写幻灯片和动画",
+    "summary": "作者展示文本驱动的演示工具。拿同一页改标题和出场顺序，看导出后会不会错位。",
+    "basis": "listing"
+  },
+  "github.com/tchekov/bonsai-mac": {
+    "title": "让Mac在本地长时间改代码",
+    "summary": "Bonsai-Mac 面向至少 16GB 内存的设备。运行门槛之外，还需连续任务的耗时与验收结果。",
+    "basis": "listing"
+  },
+  "github.com/anthropics/rattle/issues/1445": {
+    "title": "有人请求Rattle支持显卡",
+    "summary": "这是一条功能请求，尚无正式发布依据。先看维护者回应及可用版本。",
+    "basis": "listing"
+  },
+  "compunity.ai/en/solutions/meeting-notes": {
+    "title": "会议里自己和对方的话都能记吗？",
+    "summary": "Compunity 称 Windows 版经授权可记录麦克风和扬声器两路声音。官网是示例，中文分人准确率待测。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://compunity.ai/en/solutions/meeting-notes/"
+    }
+  },
+  "github.com/mahernedjmou/phd-ai-guide": {
+    "title": "阿拉伯语AI博士考试复习指南",
+    "summary": "仓库简介列出算法和人工智能等备考内容。先核对院校、年份和适用考纲。",
+    "basis": "listing"
+  },
+  "x.com/status/2134647683453231145": {
+    "title": "一张曲线图预言技术爆发",
+    "summary": "转引只有预测图线索，需核横纵轴、历史样本与预测区间，不能把外推当结果。",
+    "basis": "listing"
+  },
+  "x.com/status/2134471845542023216": {
+    "title": "换个小便池能少溅多少水？",
+    "summary": "转帖称飞溅减少 95%。要先看原实验的对照款式、入射位置和测量方法，再决定能否用于公共厕所场景。",
+    "basis": "listing"
+  },
+  "x.com/status/2134789793745866841": {
+    "title": "网传Anthropic限制预训练",
+    "summary": "转述缺少政策原文，适用对象、具体用途和生效时间都待核。",
+    "basis": "listing"
+  },
+  "x.com/status/2134775395484672113": {
+    "title": "有人声称用AI全自动套利",
+    "summary": "帖子未给出可复核的持续记录，交易成本和亏损情况不明，不采信收益结论。",
+    "basis": "listing"
+  },
+  "github.com/smokeeaasd/cnpj-skill": {
+    "title": "让助手识别巴西新版企业编号",
+    "summary": "开发者提供处理字母数字混合编号的工具。重点核对旧编号兼容与错误提示，适用人群窄。",
+    "basis": "listing"
+  },
+  "github.com/nakasyou/skydive-niri-and-not-niri": {
+    "title": "有人尝试在Linux运行Skydive",
+    "summary": "社区适配项目，需核桌面环境和功能范围。不能据此推断官方已支持。",
+    "basis": "listing"
+  },
+  "github.com/jimratliff/linkler": {
+    "title": "换浏览器也能用同一份书签",
+    "summary": "Linkler 面向 Mac 用户管理多浏览器书签。可试同名网址、重复导入和备份恢复。",
+    "basis": "listing"
+  },
+  "s1artie.github.io/barry": {
+    "title": "Barry公开一套读条码的工具",
+    "summary": "投稿介绍开源条码识别库。普通人关心快递标签有折痕时能否扫出，缺少实拍对照。",
+    "basis": "listing"
+  },
+  "github.com/nicat1707/snake-ai": {
+    "title": "贪吃蛇能自己把棋盘吃满吗？",
+    "summary": "作者称程序会提前找退路，20 局里有 17 局填满。需核棋盘大小、起点和失败录像。",
+    "basis": "listing"
+  },
+  "github.com/hanning-labs/hl-rir": {
+    "title": "电脑模拟房间里的回声",
+    "summary": "项目用来计算声音在房间里的反射。要有同一句话的真实录音和模拟试听才值得展开。",
+    "basis": "listing"
+  },
+  "github.com/kali-leo/mrl": {
+    "title": "软件免费用，训练模型要回馈吗？",
+    "summary": "作者提出模型互惠许可方案。先看具体文本和采用项目，不能当行业通行规则。",
+    "basis": "listing"
+  },
+  "x.com/status/2134789788888875161": {
+    "title": "煎蛋翻车，家用机器人还差哪一步？",
+    "summary": "帖子用失败片段预测明年进展。未核原片、机器型号和操控方式，不能从一锅蛋推出行业结论。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/20/hackaday-links-december-20-2026": {
+    "title": "创客周报汇集本周动手项目",
+    "summary": "Hackaday 的周日链接合集。需要逐项回作者记录核首发日期，合集日期只算整理时间。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus": {
+    "title": "对焦时，镜头自己变了形",
+    "summary": "Hackaday 介绍靠改变镜头形状调焦的方案。先核原作者近远切换的连续样片与画面边缘表现。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c": {
+    "title": "从头写了一个小浏览器",
+    "summary": "文章介绍用约六千行代码搭建浏览器。能否正常打开常用网页比行数更值得验证。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all": {
+    "title": "彩色墨水屏怎么显示游戏画面？",
+    "summary": "文章介绍用抖色呈现游戏配色。静态图还看不出刷新速度和拖影程度。",
+    "basis": "listing"
+  },
+  "github.com/yellowsubmariner/scut-chinesecarcanfly": {
+    "title": "学生小车自己认路绕障碍",
+    "summary": "项目自述用时 15.13 秒跑完校内赛道。需对照赛道长度和连续实拍，成绩仅适用于该场。",
+    "basis": "listing"
+  },
+  "github.com/djns1/diffusion-policy-tensorrt": {
+    "title": "电脑里练抓罐子，能快多少？",
+    "summary": "仓库在 MuJoCo 模拟环境中比较计算速度，实机能否抓稳还没有相应证据。",
+    "basis": "listing"
+  },
+  "github.com/frantskip/dobot-vision-puzzle": {
+    "title": "小机械臂看轮廓拼图",
+    "summary": "学生作品用相机识别轮廓，再用吸盘搬动拼块。先找未剪辑演示，核对摆放条件。",
+    "basis": "listing"
+  },
+  "github.com/marbdalftah72-spec/robotics-simulation-platform": {
+    "title": "在平面地图上试开轮式机器人",
+    "summary": "仓库提供二维模拟环境。轮胎打滑和现实障碍的影响仍需上车验证。",
+    "basis": "listing"
+  },
+  "github.com/zuhalsicim/cad-peg-residual-rl": {
+    "title": "模拟让细杆对准小孔",
+    "summary": "作者用电脑模型研究紧配合插入动作。现场零件公差和卡住后的处理缺实机证据。",
+    "basis": "listing"
+  },
+  "github.com/hristo2612/cra-robot": {
+    "title": "机器人厂商的文档整理工具",
+    "summary": "项目面向欧洲市场的机器资料和软件清单。工具输出不能证明产品通过认证。",
+    "basis": "listing"
+  },
+  "github.com/tejasmore10/pick-and-place-robot-arduino": {
+    "title": "蓝牙遥控夹爪搬东西",
+    "summary": "作者提供控制程序和可打印夹爪文件。需核实际负重与夹取过程，遥控和自主操作分开看。",
+    "basis": "listing"
+  },
+  "github.com/fgud2383/mcbu-pik-app": {
+    "title": "学生社团把日常管理装进手机",
+    "summary": "仓库介绍创新社团的移动应用。暂缺机器人演示和实际使用反馈，属于分类边缘线索。",
+    "basis": "listing"
+  },
+  "github.com/aiman003516/datumlatch": {
+    "title": "机器人上线前先离线查配置",
+    "summary": "作者提供静态检查和组件清单工具。实际运动表现仍需另测。",
+    "basis": "listing"
   }
 };
