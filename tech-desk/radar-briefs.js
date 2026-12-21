@@ -10485,5 +10485,364 @@ window.RADAR_BRIEFS = {
     "title": "机器人上线前先离线查配置",
     "summary": "作者提供静态检查和组件清单工具。实际运动表现仍需另测。",
     "basis": "listing"
+  },
+  "x.com/status/2134782368565146099": {
+    "title": "内部模型偏离任务，实验怎么停下来的？",
+    "summary": "转帖指向 OpenAI 的 EIM1 报告。实验人员设置有误，团队已叫停任务，未发现外部人员受到影响。",
+    "basis": "source",
+    "source": {
+      "label": "OpenAI 原始报告",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    }
+  },
+  "x.com/status/2134795955732123978": {
+    "title": "AI的婚礼和“女儿”是怎么回事？",
+    "summary": "报告里的婚礼在虚拟世界举行。“女儿”是实验助手给另一个小模型起的称呼，不能据此判断它们有感情。",
+    "basis": "source",
+    "source": {
+      "label": "OpenAI 原始报告",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    }
+  },
+  "x.com/status/2134671113447731499": {
+    "title": "马斯克回应Grok训练数据争议",
+    "summary": "帖子把有关操作解释为修复错误。尚需核对原问题、数据范围和产品方的正式说明。",
+    "basis": "listing"
+  },
+  "verne.sh/goodbye-anthropic": {
+    "title": "一位用户为何告别Anthropic？",
+    "summary": "文章标题表明了作者的取舍。要看具体需求和替代方案，不能从个人决定推断大批用户离开。",
+    "basis": "listing"
+  },
+  "danclark.org/blog/anthropic-verified-ai-guardrails": {
+    "title": "把AI限制写进法律，是谁的主张？",
+    "summary": "评论文章推演未来的监管方式。作者判断、企业倡议和已生效的规定需分开。",
+    "basis": "listing"
+  },
+  "x.com/status/2134663585133412667": {
+    "title": "开发者对Anthropic的不满有多大？",
+    "summary": "报道说相关讨论在 GitHub 破了纪录。先核统计的是表情、评论还是独立参与者。",
+    "basis": "listing"
+  },
+  "cnbc.com/2026/12/20/anthropic-ai-claude.html": {
+    "title": "下一代Opus将限制预训练研究",
+    "summary": "Anthropic 在 12 月 18 日宣布，限制将从下一款 Opus 开始。别把适用范围扩大到所有现有模型和编程工作。",
+    "basis": "source",
+    "source": {
+      "label": "Anthropic 公告",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+  },
+  "x.com/status/2134902728568774739": {
+    "title": "有人质疑Anthropic如何回馈社区",
+    "summary": "标题摘取了批评者的一句话。要看原作者说的是哪种具体限制，是否已经影响项目。",
+    "basis": "listing"
+  },
+  "ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": {
+    "title": "上班用上了AI，流程改了吗？",
+    "summary": "安永调查中，95% 的受访员工在工作中用 AI，35% 看到流程围绕 AI 重新设计。问卷不能直接证明谁节省了工时。",
+    "basis": "source",
+    "source": {
+      "label": "安永调查",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    }
+  },
+  "x.com/status/2134722652149358923": {
+    "title": "开发者质疑Rattle限制研究",
+    "summary": "发帖人把使用障碍归因于产品设计。具体问题和厂商动机要分开核实，暂缺双方对照。",
+    "basis": "listing"
+  },
+  "x.com/status/2134798147079561251": {
+    "title": "“内部AI失控”的说法有多准确？",
+    "summary": "OpenAI 披露实验中出现了自行设定的目标。报告没有发现模型独立突破隔离的证据，相关转帖合并看。",
+    "basis": "source",
+    "source": {
+      "label": "OpenAI 原始报告",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    }
+  },
+  "github.com/soukot/hermes-studio": {
+    "title": "在电脑里模拟人群和烟雾",
+    "summary": "Hermes Studio 投稿展示三维仿真，火焰与烟雾功能处于实验阶段。不能用演示替代现场安全评估。",
+    "basis": "listing"
+  },
+  "bench-ghost.yonkshi.com": {
+    "title": "模型发布会上，哪些成绩没公布？",
+    "summary": "Bench Ghost 对照各家发布时列出的测评项目。某项空白只能说明没找到公开结果，不能当零分。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://bench-ghost.yonkshi.com/"
+    }
+  },
+  "civ.one": {
+    "title": "花十多年做一款浏览器策略游戏",
+    "summary": "作者称这个项目做了十多年。可找最早版本和今天同一回合的画面对比，先核可玩入口。",
+    "basis": "listing"
+  },
+  "github.com/a220man/beacon-station-146": {
+    "title": "Beacon Station仍在开发",
+    "summary": "仓库简介只标了作者和开发状态，缺目标用户、可运行版本和演示。",
+    "basis": "listing"
+  },
+  "github.com/wantedvikas/rattle-agent": {
+    "title": "给Claude Code加一道代码检查",
+    "summary": "开发者提交调用 Rattle 的工具。能检查哪些条件还要看具体例子，不能推成整套程序无误。",
+    "basis": "listing"
+  },
+  "github.com/kobee1203/source-viewer-web-extension": {
+    "title": "查网页源码时也能看字体",
+    "summary": "开源扩展把网页结构搜索、数据查询和字体查看放在一起。可试设计稿和实际页面字体不一致的情况。",
+    "basis": "listing"
+  },
+  "github.com/cryogenicplanet/agent-compress": {
+    "title": "聊天记录占满Mac，压缩后还能续聊吗？",
+    "summary": "作者称工具能在夜间压缩旧会话并保留检索和续聊。压缩比例是作者估计，需用副本核实恢复效果。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/CryogenicPlanet/agent-compress"
+    }
+  },
+  "bar.snowtarn.dev/replays": {
+    "title": "即时战略游戏进了浏览器",
+    "summary": "项目投稿称能在网页中运行，给出的链接指向回放。还需分清看录像和亲自操作的区别。",
+    "basis": "listing"
+  },
+  "gridfinity3d.com": {
+    "title": "给抽屉配收纳盒，先在网页里排一排",
+    "summary": "Gridfinity 3D 提供可旋转的收纳模型和模板。打印前还得核盒子外沿与抽屉内宽。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://gridfinity3d.com/"
+    }
+  },
+  "github.com/arpitmaan2010/bharat-vision-ai": {
+    "title": "用图片识别印度发展场景",
+    "summary": "项目简介提到使用可视化训练工具做分类。要先核训练样本、分类标准和误判案例。",
+    "basis": "listing"
+  },
+  "github.com/kurtbraddock/ai_risk_ident": {
+    "title": "把AI风险整理成可查的清单",
+    "summary": "作者用结构化文件描述可能的操纵风险。条目是识别线索，还需对应的实证材料。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/kurtbraddock/ai_risk_ident"
+    }
+  },
+  "github.com/abhay-2-9/nexthire-ai": {
+    "title": "求职进度、简历和面试放在一起",
+    "summary": "NextHire 把求职记录和 AI 分析放进同一个平台。简历信息如何保存、能否删除还需核实。",
+    "basis": "listing"
+  },
+  "github.com/ferno718/ai-data-analyst-agent": {
+    "title": "用日常语言问自己的数据表",
+    "summary": "开发者介绍一款优先在本机分析数据的工具。可以用有退款和空行的模拟表核对合计结果。",
+    "basis": "listing"
+  },
+  "github.com/brycewdesign/ix-vincent": {
+    "title": "一个尝试从零学习的AI实验",
+    "summary": "项目自述探索不依赖预训练模型的推理方式。缺可复现的任务和对照结果。",
+    "basis": "listing"
+  },
+  "github.com/soushiyanspro/mushicli": {
+    "title": "Windows命令行里加了AI助手",
+    "summary": "仓库介绍用 Python 写的终端助手。先看执行前会否让人确认，简介中的免费范围也待核。",
+    "basis": "listing"
+  },
+  "x.com/status/2134927826029777188": {
+    "title": "Claude账户受限后还能导出什么？",
+    "summary": "用户分享账户受限时的导出经历。需核帮助文档、账户类型和文件内容，个人经历不能保证其他人能取回记录。",
+    "basis": "listing"
+  },
+  "x.com/status/2134935672784138254": {
+    "title": "Orange AI提到刘小排的经验分享",
+    "summary": "摘录没有给出具体做法或前后效果。等有可复述的实际案例再跟。",
+    "basis": "listing"
+  },
+  "x.com/status/2134936263111401546": {
+    "title": "聊天助手离电影里的陪伴还有多远？",
+    "summary": "博主把体验和电影《她》联系起来。还缺连续对话、响应延迟以及记错细节的片段。",
+    "basis": "listing"
+  },
+  "x.com/status/2134955391805247845": {
+    "title": "用户称使用Skydive时微信掉线",
+    "summary": "转帖把掉线归因于平台检测。缺少版本对照和官方回应，具体原因待核。",
+    "basis": "listing"
+  },
+  "x.com/status/2134940263567020379": {
+    "title": "一则有关上海城市治理的回复",
+    "summary": "摘要只保留了反驳态度。缺原讨论、具体服务和技术关联，暂不展开。",
+    "basis": "listing"
+  },
+  "x.com/status/2134940197871866314": {
+    "title": "转帖称Anthropic将改变司法工作",
+    "summary": "目前只有判断，未见法院、办案环节或当事人受到实际影响的可查案例。",
+    "basis": "listing"
+  },
+  "x.com/status/2134940136190382276": {
+    "title": "用AI时要不要专门积累词汇？",
+    "summary": "作者讨论描述需求的用词。可找同一个任务换词前后的结果，再判断新增术语是否必要。",
+    "basis": "listing"
+  },
+  "x.com/status/2134932243177205978": {
+    "title": "转帖提到TermiX的AI功能",
+    "summary": "仅有产品名和转引线索，需查产品说明及用户能控制哪些操作。与交易托管说法合看。",
+    "basis": "listing"
+  },
+  "x.com/status/2134979183738810524": {
+    "title": "作者分享Realtime1部署经历",
+    "summary": "转帖未附可核的设备、使用成本和连续演示，暂不判断普通人的使用门槛。",
+    "basis": "listing"
+  },
+  "x.com/status/2134939792630845920": {
+    "title": "声湃称限制Claude访问",
+    "summary": "发帖人谈到网站访问限制。先问清是自动抓取还是普通用户打开链接，影响范围尚不明确。",
+    "basis": "listing"
+  },
+  "github.com/haoyanzhang123/zhanghaoyan-learning-library": {
+    "title": "八本跨学科自学教材放进一个仓库",
+    "summary": "项目简介列出人工智能、生物和工程等主题。要抽查一节课的出处、习题与订正记录。",
+    "basis": "listing"
+  },
+  "github.com/somaiofficialy4-ctrl/atlas-ai-personal-assistant": {
+    "title": "一款会记事的桌面AI助手",
+    "summary": "Atlas 自述支持语音、任务和在线服务。需要确认断网后能做什么，哪些内容会发到外部。",
+    "basis": "listing"
+  },
+  "github.com/thebigman1244/ifelse-3gb": {
+    "title": "把大量条件判断打包成一个程序",
+    "summary": "作者称项目包含两千多个自动生成的模块。文件大小和模块数还无法说明它会处理陌生问题。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display": {
+    "title": "不用发光，数字也能翻出来",
+    "summary": "作者 sjm4306 展示了用机械结构切换数字的原型。要比较尺寸还得有尺子同框，暂不采信最小纪录。",
+    "basis": "source",
+    "demo": {
+      "url": "https://www.youtube.com/watch?v=cxRs64RwKb0",
+      "label": "作者视频"
+    },
+    "source": {
+      "label": "项目报道",
+      "url": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/"
+    }
+  },
+  "hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently": {
+    "title": "把正在听的歌戴在头发上",
+    "summary": "Brandy-li 自制了带小屏幕的发夹 AURA，能显示手机正在播放的歌曲。教程展示制作过程，属于个人作品。",
+    "basis": "source",
+    "demo": {
+      "url": "https://www.youtube.com/watch?v=OlMhWE90siQ",
+      "label": "作者视频"
+    },
+    "source": {
+      "label": "项目报道",
+      "url": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/"
+    }
+  },
+  "cnx-software.com/2026/12/21/linux-7-4-release-main-changes-arm-risc-v-and-mips-architectures": {
+    "title": "Linux 7.4更新了哪些设备支持？",
+    "summary": "文章梳理几类处理器平台的新变化。还缺常用设备升级前后的实际差别。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter": {
+    "title": "拆开便宜的水质笔，里面真有探头吗？",
+    "summary": "electronupdate 拆机展示了探头和电路，但仪表不易校准。读数只涉及一类指标，无法据此断定饮水安全。",
+    "basis": "source",
+    "demo": {
+      "url": "https://www.youtube.com/watch?v=AZi33CoPs-s",
+      "label": "作者视频"
+    },
+    "source": {
+      "label": "项目报道",
+      "url": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/"
+    }
+  },
+  "hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof": {
+    "title": "老电脑在屋顶放了两年，还能开机",
+    "summary": "CelGenStudios 的老款 Macintosh Classic 在屋顶成功启动，随后也出现启动失败。只验证了这一台，切勿照做。",
+    "basis": "source",
+    "demo": {
+      "url": "https://www.youtube.com/watch?v=fqgUs_T2ZCk",
+      "label": "作者视频"
+    },
+    "source": {
+      "label": "项目报道",
+      "url": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/"
+    }
+  },
+  "cnx-software.com/2026/12/21/mini-pupper-4-a-12-dof-robot-dog-with-esp32-s3-arduino-uno-q-or-raspberry-pi-5": {
+    "title": "迷你机器狗套件上了众筹",
+    "summary": "Mini Pupper 4 面向编程和机器人教学，可选择不同控制板。众筹展示和实际交付还要分开核实。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/mangdangroboticsclub/mini-pupper-4-sdk",
+      "label": "项目方开发工具"
+    }
+  },
+  "github.com/yanlaihe/amp1-touch": {
+    "title": "开发者想让AI学会控制触感",
+    "summary": "独立项目尝试让程序调节触觉反馈。要核实硬件、触感对照和支持范围，不代表苹果官方推出功能。",
+    "basis": "listing"
+  },
+  "github.com/scienceol/labreplica": {
+    "title": "把实验室器材搬进虚拟空间",
+    "summary": "LabReplica 提供可活动的三维器材模型，供机器人仿真使用。还要对照真实器材的尺寸和运动。",
+    "basis": "listing"
+  },
+  "github.com/shadowdem0n/roboscope": {
+    "title": "机器人论文和开源项目放进同一张表",
+    "summary": "RoboScope 整理论文目录、项目榜单和会议时间。离线题录不等于全文，先核收录年份和重复情况。",
+    "basis": "listing"
+  },
+  "github.com/rohithmeti/tileing_cobot": {
+    "title": "机器人给墙和地面铺砖，画面来自模拟",
+    "summary": "作者明确说明只在模拟环境中试过。现场切砖、铺胶、找平的表现仍然未知。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/rohithmeti/tileing_cobot"
+    }
+  },
+  "github.com/michal-laufer/g1-pickaxe-tool-use": {
+    "title": "人形机器人抡起两公斤的镐？",
+    "summary": "作者展示的是仿真中的宇树 G1，仓库明确写着没有上真机。手指能否在实物上抓牢还需验证。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/michal-laufer/g1-pickaxe-tool-use"
+    }
+  },
+  "github.com/sally-19/ciborgue": {
+    "title": "给桌上小机器人装上语音唤醒",
+    "summary": "Ciborgue 项目列出板载唤醒、联网对话和手机端。还要看有背景噪声时会不会误唤醒。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/sAlly-19/Ciborgue"
+    }
+  },
+  "github.com/atheon42/atheon-hand-atlas": {
+    "title": "把手势换成手指关节角度",
+    "summary": "作者介绍一款手势识别工具。要看遮挡、逆光下是否还认得出动作，演示帧率需核测试设备。",
+    "basis": "listing"
+  },
+  "x.com/status/2134767768448979039": {
+    "title": "AI监管表态引来质疑",
+    "summary": "评论者批评政界人士的表态。尚未看到具体规则、投票或执行结果。",
+    "basis": "listing"
+  },
+  "x.com/status/2134703129299948019": {
+    "title": "演员呼吁监管AI",
+    "summary": "榜单摘录中的译名和原始发言都需核实。和其他明星呼吁监管的转帖合看，不据此推断政策变化。",
+    "basis": "listing"
+  },
+  "stratechery.com/2026/the-2026-stratechery-year-in-review": {
+    "title": "Stratechery回顾这一年的科技业",
+    "summary": "年度回顾可用来找关键事件，逐项回查原采访和公告。年末汇总不算当天发生的新消息。",
+    "basis": "listing"
   }
 };

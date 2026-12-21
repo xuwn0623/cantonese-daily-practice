@@ -1,8 +1,96 @@
 window.EDITIONS = [
   {
     "date": "2026-12-21",
-    "summary": "一只从屋顶伸下来的夹爪，和一只放假前得安排寄养的电子宠物。",
+    "summary": "还没轮到熊猫，机器人先松了手。另看悬在卧室里的机械爪和放假要寄养的电子宠物。",
     "items": [
+      {
+        "id": "walker-c1-panda-1221",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "robotDemo": true,
+        "stage": "实验室真机 · 按顺序收物件",
+        "eventDate": "2026-12-11 论文首版，12 月 15 日修订，官网短片未单列首发时间",
+        "foundDate": "2026-12-21",
+        "title": "还没轮到熊猫，机器人又松手了",
+        "fact": "桌上三样东西，先放黄色玩具，再放红袋子，最后才是熊猫。优必选 Walker C1 放好第一件，手却先抓住了熊猫。它松开手，转去拿红袋子，后来才把熊猫放进托盘。",
+        "angle": "从原片第 28 秒切入，先问「下一件该拿红袋子，它怎么抓住熊猫了？」第 36 至 41 秒，手从熊猫移到袋子上。开头可用图 17 的第一格交代顺序。",
+        "limit": "这是实验室桌面任务。论文报告由控制系统核对顺序并纠正动作，失败后由操作员重置场景。原片标注保留原播放顺序和时序，未交代供电方式。实验结果不能推算到日常家务。",
+        "heat": "按顺序放三件，10 次成功 3 次，其中 2 次是出错后改回来的。",
+        "evidence": "优必选 Thinker 团队实拍 · 论文第 4.4.1 节、表 11 与图 17",
+        "links": [
+          {
+            "label": "原片 · 从第 28 秒看",
+            "url": "https://thinkercosmos.ubtrobot.com/thinker-rsi/assets/rsi-physical-robot-full.mp4?v=2#t=28"
+          },
+          {
+            "label": "团队项目页 · 真机与模拟分列",
+            "url": "https://thinkercosmos.ubtrobot.com/thinker-rsi/"
+          },
+          {
+            "label": "论文 · 表 11 与图 17",
+            "url": "https://arxiv.org/html/2612.18668v3#S4.SS4.SSS1"
+          },
+          {
+            "label": "论文首发及修订时间",
+            "url": "https://arxiv.org/abs/2612.18668"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://thinkercosmos.ubtrobot.com/thinker-rsi/assets/rsi-physical-robot-full.mp4?v=2",
+            "poster": "https://thinkercosmos.ubtrobot.com/thinker-rsi/assets/rsi-physical-robot-full-poster.jpg?v=2",
+            "label": "真机原片 · 00:28 看熊猫",
+            "source": "https://thinkercosmos.ubtrobot.com/thinker-rsi/",
+            "alt": "外部相机拍下 Walker C1 抓住熊猫后松手，转而拿走红袋子"
+          },
+          {
+            "kind": "image",
+            "url": "https://thinkercosmos.ubtrobot.com/thinker-rsi/assets/paper-figures/figure-17.webp?v=fig20261214",
+            "label": "放大看顺序 · 中间一排",
+            "alt": "九格连拍中，机器人提前抓到熊猫，随后改拿红袋子，最后再放熊猫",
+            "source": "https://thinkercosmos.ubtrobot.com/thinker-rsi/"
+          },
+          {
+            "kind": "image",
+            "url": "https://thinkercosmos.ubtrobot.com/thinker-rsi/assets/paper-figures/figure-16.webp?v=fig20261214",
+            "label": "另一轮 · 白色玩具拿错了",
+            "alt": "指定黄色玩具，手却先抓到白色玩具，在搬走之前又放开",
+            "source": "https://thinkercosmos.ubtrobot.com/thinker-rsi/"
+          },
+          {
+            "kind": "image",
+            "url": "https://thinkercosmos.ubtrobot.com/thinker-rsi/assets/paper-figures/figure-15.webp?v=fig20261214",
+            "label": "另一轮 · 托盘里已经有东西",
+            "alt": "上下两组对照展示放入玩具时碰到方块和选空位避开方块的区别",
+            "source": "https://thinkercosmos.ubtrobot.com/thinker-rsi/"
+          }
+        ],
+        "brief": {
+          "creator": "优必选 Thinker 团队 · Walker C1",
+          "use": "收玩具时，哪件先放、哪件留到最后，可以分开检查。",
+          "emotion": "手都合上了，熊猫却得再等一轮。",
+          "feature": "给机器人规定三件物品的收拾顺序。每次抓完，系统再看手里拿了什么、下一件轮到谁、托盘还剩哪块空位。",
+          "highlight": "对照组 10 次都没按要求完成。加上核对和纠错后，10 次里有 1 次直接成功，另有 2 次中途改对。",
+          "reason": "同样是把三件玩具收起来，一旦规定了先后，抓得稳也可能拿错。盯住它抓熊猫的手，看它会不会把这一步做完。",
+          "questions": [
+            "把红袋子压在熊猫下面，它还会按原顺序拿吗？",
+            "剩下 7 次卡在认错、没抓牢，还是放下时碰倒了别的东西？",
+            "如果人临时改了顺序，机器人会停在哪一步？"
+          ],
+          "access": "团队公开了 2 分 24 秒真机视频和分步图。论文只报告受控实验，未提供这套收纳功能的家用试用入口或价格。",
+          "comparison": [
+            [
+              "三件按序放",
+              "10 次成功 3 次，其中 2 次中途纠错"
+            ],
+            [
+              "三类任务合计",
+              "50 次成功 22 次，含指定物品抓取和往已有物品的托盘里放东西"
+            ]
+          ]
+        }
+      },
       {
         "id": "tendling-sitter-1221",
         "category": "创意演示",
