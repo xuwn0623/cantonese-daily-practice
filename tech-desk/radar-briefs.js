@@ -10844,5 +10844,434 @@ window.RADAR_BRIEFS = {
     "title": "Stratechery回顾这一年的科技业",
     "summary": "年度回顾可用来找关键事件，逐项回查原采访和公告。年末汇总不算当天发生的新消息。",
     "basis": "listing"
+  },
+  "openai.com/index/voyager": {
+    "title": "哪些人能先用上GPT‑Ada？",
+    "summary": "OpenAI 推出 Voyager，先给选定企业和研究机构使用新模型。普通用户可看公开案例，不能据此推断聊天账户已开通。",
+    "basis": "source",
+    "source": {
+      "label": "Voyager 计划原文",
+      "url": "https://openai.com/index/voyager"
+    }
+  },
+  "openai.com/index/gpt-ada-physics": {
+    "title": "物理学家请AI一起研究宇宙膨胀",
+    "summary": "OpenAI 介绍两篇物理预印本，涉及宇宙模型和粒子模拟。结论仍需同行检验，别写成几十年难题全部解决。",
+    "basis": "source",
+    "source": {
+      "label": "OpenAI 原文",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    }
+  },
+  "x.com/status/2135126562827612385": {
+    "title": "有用户抱怨Opus误拦问题",
+    "summary": "转帖称正常请求被拒。需核提问原文和回复上下文，再看相同输入能否复现。",
+    "basis": "listing"
+  },
+  "x.com/status/2135014448427565210": {
+    "title": "Voyager计划面向哪些机构？",
+    "summary": "原公告列出面向部分企业和科研机构的早期访问安排。与同日发布的 GPT‑Ada 案例合看。",
+    "basis": "source",
+    "source": {
+      "label": "Voyager 计划原文",
+      "url": "https://openai.com/index/voyager"
+    }
+  },
+  "x.com/status/2135097185549070631": {
+    "title": "Claude同时更新两款模型",
+    "summary": "Anthropic 发布 Opus 和 Sonnet 5.6，并开放新的三维设计工具测试。具体功能受套餐和设置限制。",
+    "basis": "source",
+    "source": {
+      "label": "Anthropic 官方说明",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    }
+  },
+  "x.com/status/2135099285721289000": {
+    "title": "Claude假期限额最高翻倍，谁能用？",
+    "summary": "官方称部分付费套餐可获最高两倍额度，至美西时间 1 月 3 日下午 4 点。账户开通时间和订阅条件另有限制。",
+    "basis": "source",
+    "source": {
+      "label": "Anthropic 官方说明",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    }
+  },
+  "anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+    "title": "跟Claude聊一件玩具，能拿到打印文件",
+    "summary": "Anthropic 同日发布两款 5.6 模型与 3D Builds 测试版。官方独角兽玩具案例用的是 Fable 5.2，要分清样片和模型。",
+    "basis": "source",
+    "source": {
+      "label": "Anthropic 官方说明",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    "demo": {
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "label": "独角兽玩具演示"
+    }
+  },
+  "simmsreeve.com/blog/lucky": {
+    "title": "作者为什么担心失去现在的AI工具？",
+    "summary": "Joe Reeve 写下使用 AI 的感受和对未来的担忧。个人随笔没有给出即将发生的产品变化。",
+    "basis": "source",
+    "source": {
+      "label": "作者原文",
+      "url": "https://simmsreeve.com/blog/lucky/"
+    }
+  },
+  "jonat.li/writing/share-your-traces": {
+    "title": "有人提议公开使用AI的过程记录",
+    "summary": "Jonathan Li 讨论开发者如何回应模型使用限制。真实会话可能包含私人资料和项目内容，不宜照搬公开。",
+    "basis": "source",
+    "source": {
+      "label": "作者原文",
+      "url": "https://www.jonat.li/writing/share-your-traces"
+    }
+  },
+  "claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1": {
+    "title": "一段Claude对话能说明模型退步吗？",
+    "summary": "投稿称模型没写好分词程序。缺少统一测试、重复次数和对照版本，先当单例。",
+    "basis": "listing"
+  },
+  "x.com/status/2135146850969653260": {
+    "title": "转帖把GPT‑Ada的数学和芯片成果放到一起",
+    "summary": "先找题目清单、复核进度和芯片项目原文。数学题数量与硬件实际运行是两类证据。",
+    "basis": "listing"
+  },
+  "x.com/status/2135140993783709849": {
+    "title": "发布会跑分和日常使用条件一致吗？",
+    "summary": "Anthropic 在部分内部评测表中注明关闭了两类防护。需逐表看条件，不能推断用户端也关闭了这些措施。",
+    "basis": "source",
+    "source": {
+      "label": "Anthropic 官方说明",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    }
+  },
+  "x.com/status/2134916389551132815": {
+    "title": "博主称Astra需求上升",
+    "summary": "帖子没有可比的调用量、人数和观察时段，尚无法确认涨幅。",
+    "basis": "listing"
+  },
+  "x.com/status/2135018330360844609": {
+    "title": "纳瓦尔谈AI与公共知识",
+    "summary": "摘录提出公共知识如何分配的问题。没有具体作品、许可或收益变化，暂留观点线索。",
+    "basis": "listing"
+  },
+  "simonwillison.net/2026/Dec/21/claude-5-6": {
+    "title": "开发者让两款新Claude画骑车的鹈鹕",
+    "summary": "Simon Willison 用相同题材比较生成图，也讨论新限制。画面可核对，单次创作无法代表所有用法。",
+    "basis": "source",
+    "source": {
+      "label": "作者原文",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    }
+  },
+  "github.com/remotion-dev/remotion/releases/tag/v4.0.551": {
+    "title": "Remotion更新到4.0.551",
+    "summary": "版本页出现新标签。先核改动清单，找到会影响剪片或导出的变化再试。",
+    "basis": "listing"
+  },
+  "openai.com/index/next-generation-game-development": {
+    "title": "电影里的小怪兽能自己操控了",
+    "summary": "OpenAI 与电影团队把 CRITTERZ 做成可下载的游戏预览。约 1.8 GB，有 Mac 和 Windows 版，制作过程有人参与。",
+    "basis": "source",
+    "source": {
+      "label": "OpenAI 原文",
+      "url": "https://openai.com/index/next-generation-game-development"
+    }
+  },
+  "latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator": {
+    "title": "创业孵化器把哪些工作交给了AI？",
+    "summary": "Latent Space 采访 YC 的 Jared Friedman，谈团队自制工具。先看哪些环节实际减少了等待，再谈效率。",
+    "basis": "source",
+    "source": {
+      "label": "作者原文",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+    }
+  },
+  "latent.space/p/yc-ai": {
+    "title": "YC访谈视频和文字版可对照查看",
+    "summary": "同一场 Jared Friedman 访谈提供录像、字幕与文字稿。和文字报道只计一条来源。",
+    "basis": "source",
+    "source": {
+      "label": "作者原文",
+      "url": "https://latent.space/p/yc-ai/"
+    }
+  },
+  "webxtract.taekim.dev": {
+    "title": "小模型从杂乱网页里挑出正文",
+    "summary": "WebXtract 作者展示从网页提取标题、日期和作者。可试一页有多篇推荐文章的中文网页，看是否混入侧栏。",
+    "basis": "source",
+    "source": {
+      "label": "项目页",
+      "url": "https://webxtract.taekim.dev/"
+    }
+  },
+  "moonshi.ink": {
+    "title": "专门写邮件和帖子的AI开放申请",
+    "summary": "Moonshi 提供写作样例和申请入口。可用同一封拒绝邀约的回信试语气，实际效果待测。",
+    "basis": "source",
+    "source": {
+      "label": "项目页",
+      "url": "https://moonshi.ink/"
+    }
+  },
+  "eise.app": {
+    "title": "在浏览器里把行星照片叠清楚",
+    "summary": "Eise 提供网页叠图入口。拍摄前后对比要用同一组原始画面，并交代筛掉多少张。",
+    "basis": "source",
+    "source": {
+      "label": "项目页",
+      "url": "https://eise.app/"
+    }
+  },
+  "goarcade.games/daily-games": {
+    "title": "每天都能玩一局的小游戏目录",
+    "summary": "作者整理网页游戏并接收投稿。先看更新频率和可玩入口，目录不等于原创作品。",
+    "basis": "listing"
+  },
+  "github.com/lordamdal/davinci3d": {
+    "title": "AI在Blender里画零件，精度怎么算？",
+    "summary": "Davinci3D 提供建模与尺寸检查工具。数字模型的容差和实物打印误差要分开测。",
+    "basis": "source",
+    "source": {
+      "label": "项目页",
+      "url": "https://github.com/lordamdal/davinci3d"
+    }
+  },
+  "github.com/kaitoi-labs/taper": {
+    "title": "用文字参数改三维零件",
+    "summary": "Taper 作者展示给智能助手用的建模工具。先试把一个孔径改大，看相邻零件有没有跟着变形。",
+    "basis": "listing"
+  },
+  "github.com/samyrrrrrr990/openleads": {
+    "title": "开源客户线索工具亮相",
+    "summary": "投稿称使用时不需要接口密钥。数据来源、授权和更新机制仍需核查。",
+    "basis": "listing"
+  },
+  "github.com/n1ckoates/agent-minecraft": {
+    "title": "用文字指令控制游戏角色",
+    "summary": "作者发布游戏控制工具。先看角色是逐步执行命令，还是能独立完成一个完整目标。",
+    "basis": "listing"
+  },
+  "github.com/mantou132/browser4agent": {
+    "title": "AI助手在日常浏览器里办事",
+    "summary": "项目用脚本连接已有浏览器。实际可读内容和每次操作的确认范围待核。",
+    "basis": "listing"
+  },
+  "github.com/nivox/chrominal": {
+    "title": "不碰鼠标，能在终端里浏览网页吗？",
+    "summary": "Chrominal 主打键盘操作。可试一次查资料、打开结果、切回原页，核实需要多少步。",
+    "basis": "listing"
+  },
+  "x.com/status/2134827496990511284": {
+    "title": "内部AI事件又被转发",
+    "summary": "旧实验报告提到人员配置错误，未发现模型自行突破隔离的证据。与已收录的 EIM1 事件合看。",
+    "basis": "source",
+    "source": {
+      "label": "OpenAI 实验报告",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    }
+  },
+  "x.com/status/2135018874408239401": {
+    "title": "转帖介绍OpenAI的新研究计划",
+    "summary": "Voyager 先向获选机构提供前沿模型。和正式公告归在一起，转发时间不算第二次发布。",
+    "basis": "source",
+    "source": {
+      "label": "Voyager 计划原文",
+      "url": "https://openai.com/index/voyager"
+    }
+  },
+  "x.com/status/2135017304492564807": {
+    "title": "两天做出顶尖扑克AI？",
+    "summary": "转帖带有时间和排名说法。要查对手、赛制、样本和人工参与，暂不采用最强结论。",
+    "basis": "listing"
+  },
+  "x.com/status/2135111532782690727": {
+    "title": "鹈鹕变鲸鱼的短片是谁做的？",
+    "summary": "转帖称由新模型生成。缺原始提示、生成过程与剪辑说明，先追作者作品页。",
+    "basis": "listing"
+  },
+  "x.com/status/2135121312607592567": {
+    "title": "作者整理智能助手与链上服务",
+    "summary": "目前只有调研摘要，缺少可核实的实际体验和用户授权说明。",
+    "basis": "listing"
+  },
+  "x.com/status/2135149321410769053": {
+    "title": "本地助手如何分配任务？",
+    "summary": "帖子称 ego lite 支持本机路由。待核哪些步骤留在本机，哪些还要调用在线服务。",
+    "basis": "listing"
+  },
+  "x.com/status/2135131500765167781": {
+    "title": "正常提问被新模型拒绝了吗？",
+    "summary": "转帖称遇到误判。先核模型版本、完整对话和重复结果，与同类反馈合并。",
+    "basis": "listing"
+  },
+  "x.com/status/2135157520645885988": {
+    "title": "有人请AI重做家庭服务器主页",
+    "summary": "个人页面改版线索。要看改前改后的具体操作和耗时，外观变化不能证明维护更省事。",
+    "basis": "listing"
+  },
+  "x.com/status/2135118641570169080": {
+    "title": "新Opus下棋有进步吗？",
+    "summary": "转引提出棋力提升。需查棋种、用时限制、对局数和对手水平。",
+    "basis": "listing"
+  },
+  "youtube.com/watch?v=2ErFHrJO0-c": {
+    "title": "短片《最后一个词元》放出了成片",
+    "summary": "视频页能确认片名，投稿标题提到 Astra Ultra。未见制作过程，不能判断模型负责了哪些镜头。",
+    "basis": "source",
+    "source": {
+      "label": "投稿视频",
+      "url": "https://www.youtube.com/watch?v=2ErFHrJO0-c"
+    }
+  },
+  "github.com/blogic-microelectronic/blogic-mcu": {
+    "title": "一个开源微控制器项目亮相",
+    "summary": "投稿介绍 BLogic MCU。先分清公开设计文件、开发板演示和可购买芯片各到哪一步。",
+    "basis": "listing"
+  },
+  "github.com/waleedmohmmed/ai-setup-for-companies-and-schools": {
+    "title": "给学校和企业整理AI入门配置",
+    "summary": "仓库简介提到日常自动化和账户管理。是否适合学校还得看权限、隐私和维护成本。",
+    "basis": "listing"
+  },
+  "github.com/altintasmehmet/aicourse": {
+    "title": "从数学开始学AI的课程仓库",
+    "summary": "作者整理从入门到深度学习的材料。可抽查第一课和课后习题，看零基础学生能否跟上。",
+    "basis": "listing"
+  },
+  "github.com/ericyoc/neural_network_topologies_poc": {
+    "title": "在网页笔记本里试二十种神经网络",
+    "summary": "项目提供交互式教学示例。适合课堂比较，暂缺与日常任务直接相关的结果。",
+    "basis": "listing"
+  },
+  "x.com/status/2135142413752549816": {
+    "title": "机械臂操作演示待核原片",
+    "summary": "榜单指向 Yuwei Luo 的帖子，原页未能读到动作和控制方式，暂不作为自主操作证据。",
+    "basis": "listing"
+  },
+  "cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds": {
+    "title": "机械拇指没有触觉传感器，人却能分软硬",
+    "summary": "剑桥团队让新手蒙眼辨认材料。机械指与手掌接触会传递线索，不能说机械指长出了神经。",
+    "basis": "source",
+    "source": {
+      "label": "剑桥大学研究说明",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds"
+    },
+    "demo": {
+      "url": "https://www.youtube.com/watch?v=UI-t21QcXM4",
+      "label": "剑桥大学早期演示"
+    }
+  },
+  "hackaday.com/2026/12/21/sony-cameras-security-features-lacking": {
+    "title": "索尼相机安全性引发讨论",
+    "summary": "文章题名没有列出全部受影响型号。先查厂商支持页、固件版本与修复进度。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/22/snowx-snowpod-a-desktop-metal-3d-printer-with-a-200w-fiber-laser-and-30%ce%bcm-layer-thickness": {
+    "title": "桌面金属打印机开始众筹",
+    "summary": "SnowPod 的资料列出了激光功率和层厚。实际交付、使用条件及每件耗材成本待核。",
+    "basis": "listing"
+  },
+  "liliputing.com/juno-tab-4-linux-tablet-google-pixel-11a-and-m5stack-cardputer-for-uno-q-liliputing-news-roundup": {
+    "title": "平板、手机与口袋电脑消息汇总",
+    "summary": "Liliputing 把几款设备的消息收在一起。要逐项核实厂商、上市日期和能否买到。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders": {
+    "title": "用家用打印机重做老式留声机音筒",
+    "summary": "Hackaday 介绍把声音刻在圆筒外壁的打印方案。要听同段原声和播放结果，才能判断失真。",
+    "basis": "source",
+    "source": {
+      "label": "报道原文",
+      "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/"
+    }
+  },
+  "hackaday.com/2026/12/21/lora-module-how-about-nora-meshcore-on-the-libresdr": {
+    "title": "创客尝试用另一种硬件收发消息",
+    "summary": "文章讨论在 LibreSDR 上使用 MeshCore。需要实地距离、供电与适用地区的说明。",
+    "basis": "listing"
+  },
+  "liliputing.com/jolla-smartpad-is-a-sailfish-os-tablet-with-an-8-4-inch-amoled-screen-and-an-optional-7-inch-e-ink-display": {
+    "title": "平板还可以加一块墨水屏？",
+    "summary": "报道提到 Jolla 平板的选配屏。需核这块屏如何连接、独立售价和供货地区。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/21/hobbyist-level-3d-scanning-and-the-curse-of-learning-curves": {
+    "title": "家用三维扫描到底难在哪？",
+    "summary": "文章讨论个人上手的学习成本。可找第一次扫描和修好模型后的对照，补上手工修补时间。",
+    "basis": "listing"
+  },
+  "cnx-software.com/2026/12/21/recomputer-j6015-a-compact-nvidia-jetson-thor-t5000-edge-ai-box-for-robotics-and-physical-ai": {
+    "title": "给机器人装一台小型计算机",
+    "summary": "产品介绍侧重边缘计算硬件。缺装上真机前后同一任务的耗电、时延和续航对比。",
+    "basis": "listing"
+  },
+  "github.com/suhzhang/asyncrua": {
+    "title": "机械臂少停几次，能快多少？",
+    "summary": "新加坡国立大学团队让机械臂在执行动作时预估下一步。项目页标明是模拟对照，不能套成真机作业时间。",
+    "basis": "source",
+    "source": {
+      "label": "团队仿真示例",
+      "url": "https://suhzhang.github.io/AsyncRUA/"
+    }
+  },
+  "github.com/sudomayo/autonomous-mobile-manipulator-ros2": {
+    "title": "带四关节手臂的小车尝试边走边拿",
+    "summary": "仓库列出导航、规划和深度相机。还要确认演示环境和是否由人指定抓取位置。",
+    "basis": "listing"
+  },
+  "github.com/squishytiramisu/distributed-kalman-lean": {
+    "title": "无人机协作定位的数学验证",
+    "summary": "项目使用形式化工具检查算法性质。与真机飞行和定位误差仍有距离。",
+    "basis": "listing"
+  },
+  "github.com/nick3022226-stack/visage": {
+    "title": "语音、视觉和聊天放进一个助手",
+    "summary": "Visage 的项目简介列了几项能力。需看一段连贯任务和使用设备，不能只凭功能清单判断。",
+    "basis": "listing"
+  },
+  "github.com/ange-loisy/proj103-flag-robot": {
+    "title": "小车能在场地里自己夺旗吗？",
+    "summary": "学生项目介绍用视觉标记引导小车。先找全程录像，核对布置和人工接管情况。",
+    "basis": "listing"
+  },
+  "github.com/darg-labs/talent": {
+    "title": "机器人项目参与者做了一份作品名录",
+    "summary": "Darg Labs 按参与项目整理人员信息。适合找演示作者，不代表有新产品上线。",
+    "basis": "listing"
+  },
+  "github.com/saidus-g0f4/stm32-autonomous-rover": {
+    "title": "自制小车加入无线通信",
+    "summary": "仓库公开控制固件与连接方案。缺少陌生路线和失去通信时的实机表现。",
+    "basis": "listing"
+  },
+  "x.com/status/2135022576888123876": {
+    "title": "沃伦要求审查英伟达收购案的说法待核",
+    "summary": "榜单指向议员账户，涉及 Hugging Face。需核信函、交易状态和监管回应，要求审查不代表已经立案。",
+    "basis": "listing"
+  },
+  "queue.community": {
+    "title": "联系人应用Queue的赞助介绍",
+    "summary": "来源标注为广告。迁移通讯录是否保留备注、重复联系人怎么处理，需独立试用。",
+    "basis": "listing"
+  },
+  "bsky.app/profile/atrupar.com/post/3n576n77fgb2c": {
+    "title": "两分钟电视片段在社交平台流传",
+    "summary": "摘录未说明完整节目、语境和科技关联，暂不采纳片段中的结论。",
+    "basis": "listing"
+  },
+  "bigtechnology.com/p/big-technologys-2026-ai-aura-rankings": {
+    "title": "媒体给今年的AI行业排了一张主观榜",
+    "summary": "Big Technology 年度评论适合寻找争议事件。排名不能代替销量或实际使用人数。",
+    "basis": "listing"
+  },
+  "404media.co/years-of-flock-data-is-slated-for-deletion": {
+    "title": "警方为什么查一块车牌，旧记录将被删除",
+    "summary": "404 Media 报道，Flock 计划于明年元旦清除 2025 年以前的部分查询审计记录。要区分查阅理由和车牌照片。",
+    "basis": "source",
+    "source": {
+      "label": "报道原文",
+      "url": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/"
+    }
   }
 };

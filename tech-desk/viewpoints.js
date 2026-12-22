@@ -1,5 +1,128 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-22",
+    "summary": "3 条常规观点，其中 2 条有小红书历史图文可回查，另附 1 条 AI 实用技巧。两篇旧帖均有单帖数据，原评论不可见。公众号、微博和 X 未找到满足本期条件的新参照。",
+    "items": [
+      {
+        "id": "viewpoint-1222-first-move",
+        "title": "留给运动的三分钟，被谁用掉了？",
+        "category": "学习与生活",
+        "claim": "想帮一个累得不想动的人，先量量他从打开应用到做第一个动作要等多久。",
+        "fact": "V Yoga 用 9 张图讲自己下课后没力气运动，做了一个有猫教练、椅子动作和呼吸计时的应用原型。快照记录约 2.2 万赞、8193 收藏、1602 评论、1954 分享。",
+        "angle": "开场摆一把椅子，倒计时三分钟。用 Claude Artifacts 做两版同样的原型，一版先选目标、填时间，另一版直接显示第一个动作。左右分屏，动起来那一刻各停一次表。",
+        "limit": "旧帖展示的是原型。评论正文未能核实。计时是今天建议补拍的实验，只比较操作耗时，不能说明健康效果。",
+        "evidence": "NewMax 2026 年 10 月 23 日图文复盘第 5 条 · Anthropic 原型工具说明",
+        "links": [
+          {
+            "label": "V Yoga 原帖",
+            "url": "https://www.xiaohongshu.com/explore/69369605000000001e006201"
+          },
+          {
+            "label": "单帖数据与九张图文结构",
+            "url": "https://newmax.cc/share/xiaohongshu-software-share-top20.html"
+          },
+          {
+            "label": "用 Artifacts 制作交互原型",
+            "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+          }
+        ],
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "observed": "2026-10-23",
+          "metric": "评论",
+          "creator": "V Yoga",
+          "title": "为了活得更久，我做了一个App",
+          "url": "https://www.xiaohongshu.com/explore/69369605000000001e006201",
+          "published": "2025-12-08",
+          "count": 1602,
+          "pattern": "从下课回家连换衣服都嫌累的时刻讲起，展示作者如何把运动的第一步缩小。",
+          "whyNow": "今天可以把同一个小工具改成两个入口，让观众看见三分钟有多少花在了设置上。"
+        }
+      },
+      {
+        "id": "viewpoint-1222-lenses",
+        "title": "九个滤镜摆一起，哪个你真会用？",
+        "category": "职场与创作",
+        "claim": "让人挑滤镜，最好把名字和效果摆在同一张图上。挑完再动一下，看看笑起来还像不像自己。",
+        "fact": "瑞貝壳把 9 个 Snapchat 特效的名字和效果排在首图，后面 9 张分别展示。复盘快照记录 7031 赞、3353 收藏、361 评论、389 分享。",
+        "angle": "开场问「刚才那张自拍用的哪个滤镜？」用自己拍的同一组图，一边逐页翻，一边看带名字的九宫格。计时找到同款，再用它转头、大笑，看看静态照没拍出来的变化。",
+        "limit": "原评论不可见，无法据此归因收藏动机。新版对照用自己拍的照片，特效能否搜到以当地客户端为准。",
+        "evidence": "NewMax 2026 年 10 月 23 日图文复盘第 18 条 · Snapchat 官方帮助",
+        "links": [
+          {
+            "label": "瑞貝壳原帖",
+            "url": "https://www.xiaohongshu.com/explore/69c9140c000000001d01c181"
+          },
+          {
+            "label": "单帖数据和十张图的结构",
+            "url": "https://newmax.cc/share/xiaohongshu-software-share-top20.html"
+          },
+          {
+            "label": "Snapchat 如何查找特效",
+            "url": "https://help.snapchat.com/hc/en-us/articles/7012408719892-How-do-I-find-new-Lenses-on-Snapchat"
+          },
+          {
+            "label": "Lens Studio 自制模板",
+            "url": "https://help.snapchat.com/hc/en-us/articles/7012330991124-How-can-I-create-Lenses-for-Snapchat"
+          }
+        ],
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "observed": "2026-10-23",
+          "metric": "评论",
+          "creator": "瑞貝壳",
+          "title": "分享📸最常用的snapchat特效合集2！",
+          "url": "https://www.xiaohongshu.com/explore/69c9140c000000001d01c181",
+          "published": "2026-03-29",
+          "count": 361,
+          "pattern": "一张图先让人做选择，再按顺序给大图，想找同款时也能回到首图读名字。",
+          "whyNow": "用今天还能搜到的特效重拍，加一段转头大笑的动作，检验最喜欢的静态效果能不能用来拍视频。"
+        }
+      },
+      {
+        "id": "viewpoint-1222-calendar",
+        "title": "让AI约饭，别把日程表也发过去",
+        "category": "职场与创作",
+        "claim": "朋友约你吃饭，需要知道哪晚有空。你周三去面试这件事，留在自己的日历里就好。",
+        "fact": "IT 之家报道的 Meta Muse Network 约饭示例里，两边的助手找到周四这个共同空档，不必告诉对方周三为什么没空。Google 日历另有只显示忙闲、隐藏详情的共享选项。",
+        "angle": "第一镜把「周三面试」写进测试日历。用另一个测试账号，先看能读详情时的画面，再把共享权限改成只看忙闲。两次都能约到周四，差别在周三那一格。",
+        "limit": "日历演示只用虚构事件。两款产品的权限彼此独立，未实测 Muse，也不能用这个实验推断助手后台能看到什么。组织账户可能限制共享。",
+        "links": [
+          {
+            "label": "IT 之家报道的约饭示例",
+            "url": "https://www.ithome.com/1/045/435.htm"
+          },
+          {
+            "label": "Google 日历的共享权限",
+            "url": "https://support.google.com/calendar/answer/15716974?hl=EN"
+          }
+        ],
+        "evidence": "Meta 案例据 IT 之家转述 · 权限对照依据 Google 日历帮助"
+      },
+      {
+        "id": "viewpoint-1222-export",
+        "title": "换了账号，旧稿怎么接着改？",
+        "category": "AI 实用技巧",
+        "claim": "要接上旧稿，先用一条已知的修改意见，验一下新对话到底读到了什么。",
+        "fact": "OpenAI 允许把符合条件的 ChatGPT 账号导出的对话文件，上传到另一个个人账号的新对话里作参考。解压后找 conversations.json，较大的导出包可能分成多个带编号的文件。",
+        "angle": "第一镜给一段虚构改稿记录，最后一条批注写着「删掉片头的价格」。遮住批注，先请新对话指出最后要删哪一句，再让它续改。",
+        "tryIt": "有可用导出包时，在本地只留一段获准使用的脱敏旧稿，去除密码、密钥和个人信息。在新对话中添加该文件，输入「先引用最后一条改稿要求，找不到就说找不到，先别改正文」。",
+        "limit": "重新导出需要能访问符合条件的旧账号。此操作无法合并账号、恢复侧栏历史，也不会转移订阅、设置、记忆或工作区权限。",
+        "links": [
+          {
+            "label": "OpenAI 个人账号对话导出与引用",
+            "url": "https://help.openai.com/en/articles/9106926-transfer-exported-conversations-between-chatgpt-accounts"
+          }
+        ],
+        "evidence": "官方说明列出支持范围，虚构批注为建议自测"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "summary": "3 条观点，含 2 条小红书图文参照，另有 1 条 AI 实用技巧。单帖互动取自 NewMax 10 月 23 日快照，原评论未能核读。公众号、微博和 X 部分入口受限，未补入缺少单帖依据的案例。",
     "items": [

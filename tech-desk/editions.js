@@ -1,5 +1,320 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-22",
+    "summary": "看机器狗用脚拧魔方、背上的手举杠铃，再试试一匹用齿轮扇翅膀的玩具马。",
+    "items": [
+      {
+        "id": "eth-rubik-feet-1222",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "stage": "真机实验 · 原片回看",
+        "robotDemo": true,
+        "eventDate": "2026-10-19 苏黎世联邦理工学院机器人系统实验室发布原片",
+        "foundDate": "2026-12-22",
+        "title": "这只机器狗用脚还原了魔方",
+        "fact": "一只脚按住魔方，另一只脚把一层推过去。接着它把整个魔方翻个面，接着拧。苏黎世联邦理工学院团队用的是边长 40 厘米、重 4.6 公斤的三阶魔方。",
+        "angle": "先放第一段第 1 至 3 秒，让观众盯住黄蓝交界处。「它有四条腿，可这一下，得腾出两只脚拧魔方。」再切第五段，看魔方被棍子推远后它怎么跟上。",
+        "limit": "团队报告 3 次实机还原均未由人接管，每次约 8 至 9 分钟。59 秒全程剪辑混用原速和加速，单项短片未另标速度。论文未详述演示供电，不能外推到普通小魔方。",
+        "evidence": "ETH Zürich 机器人系统实验室 · 项目实拍、论文和作者长片",
+        "heat": "旧片回看 · 先找按住不动的那只脚。",
+        "links": [
+          {
+            "label": "4 秒近景 · 两只脚怎么配合",
+            "url": "https://leggedrobotics.github.io/rubik-skills/_astro/rotate-ccw-hero-web.BSHQu0Si.mp4"
+          },
+          {
+            "label": "团队完整视频",
+            "url": "https://www.youtube.com/watch?v=HFdRsFiE68c"
+          },
+          {
+            "label": "实验室分动作原片",
+            "url": "https://leggedrobotics.github.io/rubik-skills/"
+          },
+          {
+            "label": "论文 · 尺寸和 3 次实机结果",
+            "url": "https://arxiv.org/html/2610.24610v1"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://leggedrobotics.github.io/rubik-skills/_astro/rotate-ccw-hero-web.BSHQu0Si.mp4",
+            "source": "https://leggedrobotics.github.io/rubik-skills/",
+            "label": "先看 4 秒 · 两脚拧一层",
+            "alt": "红色四足机器人靠住魔方，一只脚固定，另一只脚转动一层",
+            "poster": "https://leggedrobotics.github.io/rubik-skills/_astro/rotate-ccw-hero-poster.-9c9H76M.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://leggedrobotics.github.io/rubik-skills/_astro/full-solve-outdoor-web.CITWXAiA.mp4",
+            "source": "https://leggedrobotics.github.io/rubik-skills/",
+            "label": "还原过程 · 左下角标倍速",
+            "alt": "户外混色魔方逐步复原，画面标出动作和播放速度",
+            "poster": "https://leggedrobotics.github.io/rubik-skills/_astro/full-solve-outdoor-poster.DSuYdfq-.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://leggedrobotics.github.io/rubik-skills/_astro/perception-scanning-web.D68Rs7sV.mp4",
+            "source": "https://leggedrobotics.github.io/rubik-skills/",
+            "label": "它怎么看见背面的颜色",
+            "alt": "机身视角、颜色展开图和机器狗绕行画面同屏",
+            "poster": "https://leggedrobotics.github.io/rubik-skills/_astro/perception-scanning-poster.Ck_sBlgl.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://leggedrobotics.github.io/rubik-skills/_astro/flip-forward-hero-web.sfxTZiY6.mp4",
+            "source": "https://leggedrobotics.github.io/rubik-skills/",
+            "label": "整块翻面",
+            "alt": "机器狗把魔方往前翻倒，换一面朝上",
+            "poster": "https://leggedrobotics.github.io/rubik-skills/_astro/flip-forward-hero-poster.7_NRgec2.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://leggedrobotics.github.io/rubik-skills/_astro/flip-forward-push-away.BPM7yBQt.mp4",
+            "source": "https://leggedrobotics.github.io/rubik-skills/",
+            "label": "有人把魔方推远了",
+            "alt": "室内测试中一根杆子推开魔方，机器狗重新调整脚的位置",
+            "poster": "https://leggedrobotics.github.io/rubik-skills/_astro/flip-forward-push-away-poster.BXCzCY-w.jpg"
+          }
+        ],
+        "brief": {
+          "creator": "ETH Zürich · Robotic Systems Lab，Lukas Amiet 等",
+          "use": "一眼分清「翻动整块」和「只拧一层」。",
+          "emotion": "手都没有，脚却比我拧得明白。",
+          "feature": "机器狗先绕着魔方看颜色，翻出被挡住的面，拼出六面状态后再规划动作。",
+          "highlight": "最难看清的是那只没动的脚。它得把其余部分按稳，另一只脚才推得动单独一层。",
+          "reason": "手里有个魔方就能跟着试。先把它放桌上，手掌不许抓，只用两根手指一压一推，看能不能只转一层。",
+          "questions": [
+            "换成家里的小魔方，脚还有地方落吗？",
+            "哪一步容易把已经对好的那层带歪？",
+            "视频里有人推走魔方，和全程还原是同一次测试吗？"
+          ],
+          "access": "项目页可分段播放。实验使用 ANYmal-D 和大号魔方，另有干扰测试，各段拍摄条件不同。"
+        }
+      },
+      {
+        "id": "claude-gears-1222",
+        "category": "创意演示",
+        "eventDate": "2026-12-21 官方发布 Claude 3D Builds 测试版",
+        "foundDate": "2026-12-22",
+        "title": "跟AI聊出的玩具马，推一下就扇翅膀",
+        "fact": "Anthropic 展示了一匹带翅膀的玩具马。把轮子往前一推，齿轮就带着四条腿和翅膀一起动。视频最后能看到做出来的实物。",
+        "angle": "先放片尾约第 25 秒的桌面实物，再倒回开头看拆开的齿轮。「这匹马没装马达。你猜，它靠什么扇翅膀？」",
+        "limit": "官方把这匹独角兽标为 Fable 5.2 的案例。视频混合屏幕模拟、零件排布和实物镜头。未独立打印，不能保证任意模型一次装配成功。",
+        "evidence": "Anthropic 的 3D Builds 发布演示与使用说明",
+        "heat": "已开放付费测试 · 打印机、材料和装配另算。",
+        "links": [
+          {
+            "label": "官方玩具演示 · 约 28 秒",
+            "url": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4"
+          },
+          {
+            "label": "案例与原提示词",
+            "url": "https://claude.com/resources/articles/claude-3d-builds"
+          },
+          {
+            "label": "入口、版本和文件要求",
+            "url": "https://support.claude.com/en/articles/19151300"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4",
+            "source": "https://claude.com/resources/articles/claude-3d-builds",
+            "label": "从拆件到实物 · 片尾看桌面",
+            "alt": "白色独角兽的齿轮和翅膀先在屏幕中运动，片尾出现实物"
+          },
+          {
+            "kind": "image",
+            "url": "https://assets.claude.com/5f8e43799282d455ccef48b076d757967e30734d.png",
+            "source": "https://claude.com/resources/articles/claude-3d-builds",
+            "label": "另一件作品 · 挂墙显示屏",
+            "alt": "官方展示显示屏外壳、背部零件和应力模拟"
+          }
+        ],
+        "brief": {
+          "creator": "Anthropic · Claude 3D Builds",
+          "use": "先在屏幕里推一推玩具，再决定值不值得打印。",
+          "emotion": "看见翅膀扑起来，才明白轮子还管这件事。",
+          "feature": "描述要做的东西、尺寸和手头工具，Claude 生成能旋转查看、修改、导出的三维设计。",
+          "highlight": "同一件玩具可以先看齿轮咬合，再看零件怎样排在打印板上，最后对照实物。",
+          "reason": "孩子想要一匹会跑的马。比一张好看的效果图更吸引人的是，手指推一下，翅膀和腿真的能一起动吗？",
+          "questions": [
+            "只有剪刀和纸板，可以改成哪种结构？",
+            "如果轮子卡住，要重打整个玩具还是只换一个零件？"
+          ],
+          "access": "Pro、Max、Ultra 用户可在聊天里要求使用 3D Builds。需启用文件创建相关功能。官方建议优先用网页或桌面版。"
+        }
+      },
+      {
+        "id": "kyon-lift-1222",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "stage": "研究样机 · 实验室与山地测试",
+        "robotDemo": true,
+        "eventDate": "2026-12-14 意大利技术研究院发布，12 月 21 日中文报道跟进",
+        "foundDate": "2026-12-22",
+        "title": "机器狗背上长了两只手，能举杠铃了",
+        "fact": "四条腿都踩在地上，Kyon 从背上伸出两只机械臂，夹住杠铃再往上抬。意大利技术研究院称，实验室里这根杠铃重 15 公斤，被举到离地 1.2 米。",
+        "angle": "先看试验长片 6 分 52 秒到 7 分 03 秒。先别说多重，等镜头从夹爪切回全身再问一句「刚才举杠铃的那双手，长在哪儿？」",
+        "limit": "山坡上背的是 10 公斤，举 15 公斤杠铃是另一场室内试验。画面出现操作平板，团队没有逐镜交代遥控、供电或倍速。短片有剪辑，尚无独自完成救援的证据。",
+        "heat": "本轮沿中文报道追到研究院原片，首发在上周。",
+        "evidence": "意大利技术研究院 IIT · HHCM 实验室说明及研究院提供给 ANSA 的测试画面",
+        "links": [
+          {
+            "label": "举杠铃 · 从 6 分 52 秒看",
+            "url": "https://vs.ansa.it/sito/video_mp4_export/7de5590ba9d9f9cf93d3692ad71b42e8.mp4#t=412"
+          },
+          {
+            "label": "IIT 作者原片",
+            "url": "https://www.youtube.com/watch?v=cQknnWcvPKI"
+          },
+          {
+            "label": "研究院测试说明",
+            "url": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+          },
+          {
+            "label": "ANSA 收录的 IIT 试验长片",
+            "url": "https://videoembed.ansa.it/canale_scienza/multimedia/videogallery/2026/12/14/i-test-di-kyon-sui-monti-di-genova-e-in-laboratorio-fonte-iit_6e39f682-8dd1-4384-8b2e-fdfacebeda33.html"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://vs.ansa.it/sito/video_mp4_export/7de5590ba9d9f9cf93d3692ad71b42e8.mp4#t=412",
+            "source": "https://videoembed.ansa.it/canale_scienza/multimedia/videogallery/2026/12/14/i-test-di-kyon-sui-monti-di-genova-e-in-laboratorio-fonte-iit_6e39f682-8dd1-4384-8b2e-fdfacebeda33.html",
+            "label": "举杠铃 · 06:52 起",
+            "alt": "机械臂夹住杠铃杆举起，随后切至四条腿站稳的全景",
+            "poster": "https://videoembed.ansa.it/webimages/img_1129x635/2026/12/14/7de5590ba9d9f9cf93d3692ad71b42e8.jpg"
+          },
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/cQknnWcvPKI/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=cQknnWcvPKI",
+            "label": "研究院短片 · 双臂折在背上",
+            "alt": "研究院横版短片封面展示机器狗侧面和收起的双臂",
+            "embed": "https://www.youtube-nocookie.com/embed/cQknnWcvPKI"
+          },
+          {
+            "kind": "video",
+            "url": "https://vs.ansa.it/sito/video_mp4_export/7de5590ba9d9f9cf93d3692ad71b42e8.mp4#t=262,318",
+            "source": "https://videoembed.ansa.it/canale_scienza/multimedia/videogallery/2026/12/14/i-test-di-kyon-sui-monti-di-genova-e-in-laboratorio-fonte-iit_6e39f682-8dd1-4384-8b2e-fdfacebeda33.html",
+            "label": "换脚 · 人工装上轮子",
+            "alt": "技术人员更换小腿组件，机器人随后以轮式形态移动"
+          },
+          {
+            "kind": "video",
+            "url": "https://vs.ansa.it/sito/video_mp4_export/7de5590ba9d9f9cf93d3692ad71b42e8.mp4#t=201,254",
+            "source": "https://videoembed.ansa.it/canale_scienza/multimedia/videogallery/2026/12/14/i-test-di-kyon-sui-monti-di-genova-e-in-laboratorio-fonte-iit_6e39f682-8dd1-4384-8b2e-fdfacebeda33.html",
+            "label": "山路 · 背上固定白色负载",
+            "alt": "工作人员把白色负载固定在机器人背部，随后拍摄山间行走"
+          }
+        ],
+        "brief": {
+          "creator": "意大利技术研究院 IIT · HHCM 实验室",
+          "use": "在碎石坡上，四条腿负责站稳，背上的手还能腾出来搬东西。",
+          "emotion": "以为它要抬前腿，结果四只脚都没离地。",
+          "feature": "Kyon 的两只机械臂能向后折起来。腿下端可以由人拆换，换成轮子后能在地面滚动。",
+          "highlight": "杠铃离地时，抓杆和支撑身体各有一套肢体。把画面停在 6 分 59 秒附近，能同时看到杠铃和四条腿。",
+          "reason": "想象一下，快递到了门口，一只机器狗怎么一边站稳一边把箱子放下？先看它如何把杠铃从地上抬起来。",
+          "questions": [
+            "两臂伸远后，还能提起同样的重量吗？",
+            "山路和室内搬运，哪些动作需要人指挥？"
+          ],
+          "access": "研究平台已做山地和室内测试。长片为 IIT 供片、ANSA 刊载，三个时间段可分别点开，转载另核授权。",
+          "comparison": [
+            [
+              "室内",
+              "双臂举 15 公斤杠铃至 1.2 米"
+            ],
+            [
+              "户外",
+              "背负 10 公斤走山路"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cambridge-third-thumb-1222",
+        "category": "硬科技",
+        "topic": "可穿戴设备",
+        "stage": "人体研究 · 新论文与早期演示",
+        "robotDemo": true,
+        "eventDate": "2026-12-21 论文发表，装置操作视频发布于 2024-05-29",
+        "foundDate": "2026-12-22",
+        "title": "多装一根拇指，蒙着眼也能分软硬",
+        "fact": "剑桥大学团队给人的小指旁边装了一根机械拇指。22 名参加材料辨别试验的人蒙着眼，通过装置传到手上的细微信号，能分辨材料软硬和表面粗糙程度。",
+        "angle": "第一镜一只手拿着两半橙子，再切论文图 1。问一句「这根手指连触觉传感器都没装，闭上眼怎么知道碰到的是硬的还是软的？」",
+        "limit": "能辨认来自手部接触的间接线索。22 人参加的是材料辨别实验，另有不同分组和一周训练。旧视频与橙子照片用于说明装置，不是这次蒙眼实验录像。",
+        "evidence": "Lucy Dowdall 等发表于 Nature Communications 的论文及剑桥大学实物演示",
+        "heat": "本次新增的是触觉研究，装置已有多年历史。",
+        "links": [
+          {
+            "label": "12 月 21 日研究说明",
+            "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds"
+          },
+          {
+            "label": "论文图 1 与实验方法",
+            "url": "https://www.nature.com/articles/s41467-026-79436-2"
+          },
+          {
+            "label": "剑桥大学早期原片",
+            "url": "https://www.youtube.com/watch?v=UI-t21QcXM4"
+          },
+          {
+            "label": "早期实物图",
+            "url": "https://www.cam.ac.uk/stories/third-thumb"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://www.cam.ac.uk/sites/default/files/shorthand/stories/MFqtID01gR/2026-03-13T09%3A17%3A55.266Z/assets/uqFPX029iZ/third_thumb_2024_11-land-2560x1440.jpg",
+            "source": "https://www.cam.ac.uk/stories/third-thumb",
+            "label": "一只手托住两半橙子",
+            "alt": "机械指与手掌托住半个橙子，手指拿起另半个"
+          },
+          {
+            "kind": "image",
+            "url": "https://www.cam.ac.uk/sites/default/files/styles/content-885x432/public/2026-12/THIRD_THUMB_2024_2%20dp.jpg.webp?h=8af6b9d0&itok=hcmq0kmd",
+            "source": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+            "label": "装在小指这一侧",
+            "alt": "不同手型佩戴橙色固定带和机械指的示意照片"
+          },
+          {
+            "kind": "image",
+            "url": "https://www.cam.ac.uk/sites/default/files/shorthand/stories/MFqtID01gR/2026-03-13T09%3A17%3A55.266Z/assets/4hjqsIHVTe/third_thumb_2024_9-land-2560x1440.jpg",
+            "source": "https://www.cam.ac.uk/stories/third-thumb",
+            "label": "提着网袋还能拿水果",
+            "alt": "机械指勾住一袋柠檬，原来的手指握着切开的柠檬"
+          },
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/UI-t21QcXM4/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=UI-t21QcXM4",
+            "label": "剑桥大学演示 · 2024 年",
+            "alt": "剑桥大学在展会测试额外拇指的早期视频",
+            "embed": "https://www.youtube-nocookie.com/embed/UI-t21QcXM4"
+          }
+        ],
+        "brief": {
+          "creator": "剑桥大学团队 · 装置设计 Dani Clode",
+          "use": "同一只手勾着购物袋，还能腾出手指拿东西。",
+          "emotion": "脚趾管动作，手掌竟然还能收到触感。",
+          "feature": "机械指装在手掌外侧，脚下的压力传感器控制它的动作。",
+          "highlight": "机械指上没有触觉传感器，碰到东西时，接触产生的变化会传到佩戴者的手。",
+          "reason": "戴着戒指磕到桌边，你也能感觉到那一下。研究人员把问题往前推了一步，人能靠这点线索分清两种材料吗？",
+          "questions": [
+            "戴上当天能做到什么，练一周后又改变了什么？",
+            "触感来自手上哪个接触位置？"
+          ],
+          "access": "研究装置。论文和早期演示可公开查看，尚无家用售价和交付信息。"
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "summary": "还没轮到熊猫，机器人先松了手。另看悬在卧室里的机械爪和放假要寄养的电子宠物。",
     "items": [

@@ -1,5 +1,141 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-22",
+    "summary": "周五能不能提早下班，买墨镜时谁替你挑第一批候选？",
+    "items": [
+      {
+        "id": "jingpai-friday-1222",
+        "company": "湖北劲牌",
+        "region": "中国",
+        "category": "组织管理",
+        "foundDate": "2026-12-22",
+        "eventDate": "2026-12-17",
+        "title": "劲牌明年周五放半天，月薪涨500元",
+        "evidence": "湖北日报记者汪子轶报道及公司公布的方案",
+        "heat": "12 月 17 日公布 · 2027 年元旦起实施",
+        "fact": "湖北劲牌宣布，明年元旦起全员每周上班四天半，周五下午休息，每月加薪 500 元。公司还承诺不会因为引入 AI 而裁员。",
+        "angle": "把周五下午从日历上擦掉，把工资条上的数字加上 500。「如果工作做快了，省下的半天能归你吗？」",
+        "analysis": "公司把工时、涨薪和岗位承诺放到了一起。分配节省下来的时间是管理层的决定，单靠一张通知还算不出 AI 贡献了多少钱。",
+        "impact": "一周能固定空出半天，才有机会把办事、接孩子或看父母排进工作日。",
+        "watch": "首月排班、实际下班时间和工资条能否同时对上。",
+        "limit": "目前能核实的是公司方案。未见执行后各工种的考勤、加班和实发工资，也无法证明加薪由 AI 带来。",
+        "links": [
+          {
+            "label": "湖北日报现场报道",
+            "url": "https://news.hubeidaily.net/pc/c_6273479.html"
+          },
+          {
+            "label": "现场方案照片",
+            "url": "https://hbrbapp.hubeidaily.net/40f66f31a9be411793ae8f559a11b1a3.jpg"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://hbrbapp.hubeidaily.net/40f66f31a9be411793ae8f559a11b1a3.jpg",
+            "source": "https://news.hubeidaily.net/pc/c_6273479.html",
+            "label": "现场公布的方案",
+            "alt": "湖北日报刊载的劲牌工时调整方案现场画面"
+          }
+        ],
+        "brief": {
+          "creator": "湖北劲牌 · 湖北日报现场报道",
+          "use": "看一家公司缩短工时，先看少上的半天有没有挪到晚上。",
+          "emotion": "每周多出的半天，能不能真由自己支配？",
+          "feature": "一周工作四天半，周五下午统一休息。",
+          "highlight": "工时缩短的同时，方案里还写明每人全年加薪 6000 元。",
+          "reason": "如果能提前半天放假，你会拿它去办一件什么拖了很久的事？",
+          "questions": [
+            "需要轮班的岗位怎么休？",
+            "周五下午还要不要回工作消息？",
+            "日常考核会跟着调整吗？"
+          ],
+          "access": "公司定于 2027 年 1 月 1 日开始实行，首月适合回访不同岗位。",
+          "comparison": [
+            [
+              "每周",
+              "周五下午休息"
+            ],
+            [
+              "每月",
+              "计划加薪 500 元"
+            ],
+            [
+              "每年",
+              "合计加薪 6000 元"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "amazon-instinct-shop-1222",
+        "company": "亚马逊与 Instinct",
+        "region": "海外",
+        "category": "商业模式",
+        "foundDate": "2026-12-22",
+        "eventDate": "2026-12-21",
+        "title": "没绑亚马逊账号，短信里也能挑墨镜",
+        "evidence": "亚马逊公告与手机界面演示",
+        "heat": "美国用户 · 聊天内接入购物推荐",
+        "fact": "美国用户用 iMessage 或 RCS 给 Instinct 发消息，就能收到 Alexa 推荐的亚马逊商品。看推荐不用先绑定亚马逊账号，点进商品才转到亚马逊网站或应用。",
+        "angle": "先放三张手机界面，把左边的需求和右边的商品连起来。「你只说想买副墨镜，什么时候选的商场？」",
+        "analysis": "助手把需求交给合作商家的推荐系统。人还没打开购物软件，可选商品已经有了范围。",
+        "impact": "能少切一次应用。若目标是买得便宜，还得拿同款、同规格和配送费去别处对照。",
+        "watch": "改动同一句话里的预算，看推荐是否真跟着换，也看能否找到价格更低的同款。",
+        "limit": "官方示例来自美国。能看推荐不代表能免登录付款，未验证跨平台比价或自动下单。",
+        "links": [
+          {
+            "label": "亚马逊发布说明与演示",
+            "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+          },
+          {
+            "label": "三屏购物流程",
+            "url": "https://assets.aboutamazon.com/dims4/default/ba652d7/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F1c%2F69%2F3d4e376f4bb1a863f5a21b482737%2Finstinct-oakley-frogskins.jpg"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://assets.aboutamazon.com/dims4/default/ba652d7/2147483647/strip/true/crop/2000x1125+0+0/resize/1320x743!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F1c%2F69%2F3d4e376f4bb1a863f5a21b482737%2Finstinct-oakley-frogskins.jpg",
+            "source": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+            "label": "从短信到商品页",
+            "alt": "亚马逊展示向 Instinct 询问墨镜再点入商品页面的手机界面"
+          },
+          {
+            "kind": "image",
+            "url": "https://assets.aboutamazon.com/a0/0d/2f250bd64c88a747ab7986a4780b/lifestyle-01.jpg",
+            "source": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+            "label": "挑鞋场景",
+            "alt": "亚马逊提供的手机与鞋子场景照片"
+          }
+        ],
+        "brief": {
+          "creator": "Amazon · Instinct",
+          "use": "不用复制聊天里的要求再去购物应用重新搜。",
+          "emotion": "我明明只选了墨镜，谁帮我选了商场？",
+          "feature": "用平时发信息的方式说出款式和预算，聊天里就能看商品。",
+          "highlight": "用户没有绑定亚马逊，背后替他挑货的已经是亚马逊的购物助手。",
+          "reason": "把聊天里的预算砍半，看看它是换一批货，还是继续劝你加钱。",
+          "questions": [
+            "预算里包含运费吗？",
+            "换一家店搜同款，能便宜多少？"
+          ],
+          "access": "面向美国 Instinct 用户。通过 iMessage 或 RCS 使用，结算仍在亚马逊完成。",
+          "comparison": [
+            [
+              "看推荐",
+              "无需关联亚马逊账户"
+            ],
+            [
+              "看详情、结算",
+              "跳转亚马逊应用或网站"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "summary": "一场内部虚拟婚礼，让人看见 AI 团队是怎么改变工作顺序的。",
     "items": [
