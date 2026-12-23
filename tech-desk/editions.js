@@ -1,7 +1,7 @@
 window.EDITIONS = [
   {
     "date": "2026-12-22",
-    "summary": "看机器狗用脚拧魔方、背上的手举杠铃，再试试一匹用齿轮扇翅膀的玩具马。",
+    "summary": "机械臂拿真鼠标打游戏，再看机器狗用脚拧魔方、背上的手举杠铃和会扇翅膀的玩具马。",
     "items": [
       {
         "id": "eth-rubik-feet-1222",
@@ -145,6 +145,83 @@ window.EDITIONS = [
             "如果轮子卡住，要重打整个玩具还是只换一个零件？"
           ],
           "access": "Pro、Max、Ultra 用户可在聊天里要求使用 3D Builds。需启用文件创建相关功能。官方建议优先用网页或桌面版。"
+        }
+      },
+      {
+        "id": "so101-mouse-aim-1222",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "stage": "课堂实机 · 原片演示",
+        "robotDemo": true,
+        "eventDate": "2026-12-17 Yu Xiang 发布原片",
+        "foundDate": "2026-12-22",
+        "title": "机械臂拿真鼠标打游戏",
+        "fact": "得州大学达拉斯分校机器人课的学生把一台约 200 美元的 SO-101 机械臂夹在桌边，装上 3D 打印鼠标夹具和按键指，用真鼠标玩瞄准训练。原片演示命中率 100%，每个目标约 629 毫秒，项目没有使用 AI。",
+        "angle": "第一镜给出屏幕上的一个目标，接着让机械臂把真鼠标推过去并点击。「这不是软件自动点，桌边真的夹着一只机械臂。」随后切到它在目标边缘慢慢微调的画面。",
+        "limit": "100% 命中依赖近像素级视觉和“不对齐就不点击”的规则，不能等同于人类游戏水平。课堂项目没有证明通用电脑操作，也不是已经上市的产品。",
+        "evidence": "Yu Xiang 原始 X 视频 · Tom’s Hardware 12 月 21 日报道",
+        "heat": "新补查原片 · 34 秒实机",
+        "links": [
+          {
+            "label": "作者原始 X 帖与视频",
+            "url": "https://x.com/YuXiang_IRVL/status/2133701448357859748"
+          },
+          {
+            "label": "34 秒直接视频",
+            "url": "https://video.twimg.com/amplify_video/2133701293306757120/vid/avc1/1280x720/v7hzKxZ2GMkeNq2w.mp4"
+          },
+          {
+            "label": "Tom’s Hardware 报道",
+            "url": "https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://video.twimg.com/amplify_video/2133701293306757120/vid/avc1/1280x720/v7hzKxZ2GMkeNq2w.mp4",
+            "source": "https://x.com/YuXiang_IRVL/status/2133701448357859748",
+            "label": "34 秒原片 · 机械臂真的在点鼠标",
+            "alt": "桌边夹着机械臂，末端夹具推动鼠标并点击屏幕目标",
+            "poster": "https://pbs.twimg.com/amplify_video_thumb/2133701293306757120/img/gNigBJsScmPaevQk.jpg"
+          },
+          {
+            "kind": "image",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2133701293306757120/img/gNigBJsScmPaevQk.jpg",
+            "source": "https://x.com/YuXiang_IRVL/status/2133701448357859748",
+            "label": "原片封面 · 目标和鼠标夹具",
+            "alt": "机械臂末端装有按键指，屏幕上显示瞄准目标"
+          },
+          {
+            "kind": "image",
+            "url": "https://cdn.mos.cms.futurecdn.net/QzY8rLYpvoKamDXiUqK5T5-2034-80.jpg",
+            "source": "https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai",
+            "label": "报道配图 · SO-101 桌面演示",
+            "alt": "桌面上的小型机械臂和鼠标夹具演示"
+          }
+        ],
+        "brief": {
+          "creator": "得州大学达拉斯分校机器人课学生 · Yu Xiang",
+          "use": "把“AI 会操作电脑”变成看得见的物理动作，先看机器人能不能真的推动鼠标。",
+          "emotion": "最意外的不是它能命中，而是每次点击前都要慢慢把鼠标对准。",
+          "feature": "SO-101 机械臂夹住鼠标，摄像头找目标，末端手指按下左键。",
+          "highlight": "100% 命中不等于打得快。每个目标约 629 毫秒，准确率来自不对齐就不点击的规则。",
+          "reason": "观众能一眼看懂软件操作和物理机器人之间的差别，也能拿自己的鼠标做一次对照。",
+          "questions": [
+            "把“不对齐不点击”关掉，命中率会掉多少？",
+            "换成办公软件里的拖拽和多窗口，它还能稳定完成吗？",
+            "机械臂的速度瓶颈在视觉、移动还是按键？"
+          ],
+          "access": "约 200 美元的课堂开源项目，完整代码和材料清单以作者页面为准。课堂演示没有产品交付承诺。",
+          "comparison": [
+            [
+              "机器人",
+              "100% 命中 · 平均约 629 毫秒"
+            ],
+            [
+              "人类队员",
+              "报道只给相对排名，熟练玩家的速度更快"
+            ]
+          ]
         }
       },
       {
