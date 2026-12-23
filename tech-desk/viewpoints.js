@@ -1,5 +1,72 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-23",
+    "summary": "3 条常规观点和 1 条 AI 实用技巧。新增材料集中在长文核验、浏览器反诈和 AI 技能权限，未重复昨天的两篇小红书历史图文。",
+    "items": [
+      {
+        "id": "viewpoint-1223-kimi-pages",
+        "title": "长文别看“100万”，先让它报页码",
+        "category": "学习与创作",
+        "claim": "模型声称能读很长的材料时，先用页码和原句验它有没有真的找到。",
+        "fact": "Kimi 官方称 K3.2 Flash 支持 1M context、原生图片和视频输入，并向 Kimi Work、Kimi Code、官网和 App 推出。",
+        "angle": "第一镜准备同一份 40 页 PDF，问三个只有正文才知道的问题，并要求每个答案带页码和原句。再换一个较短上下文的模型做同样测试，比较“能装下”和“找得准”是不是一回事。",
+        "limit": "1M context 是官方产品说明，不等于独立准确率测试。访问范围、文件大小和实际模型路由要以 Kimi 页面显示为准。",
+        "evidence": "Kimi 官方产品说明 · 今天建议的页码对照实验",
+        "links": [
+          {
+            "label": "Kimi K3.2 Flash 官方说明",
+            "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+          },
+          {
+            "label": "Kimi 官方发布帖",
+            "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-1223-scamshield",
+        "title": "AI反诈扩展，先拿练习站测一下",
+        "category": "AI 实用技巧",
+        "claim": "反诈扩展是否值得装，先看它能不能解释可疑点，再看它收集什么。",
+        "fact": "Scam Shield 官方站称它使用 Chrome 内置 AI 在设备上判断页面，不需账号，不上传网页内容，并提供公开练习站和 Chrome 商店安装入口。",
+        "angle": "第一镜打开练习站，再点开扩展的解释面板，最后进入 Chrome 扩展权限页。三步都拍到，观众能看到“它为什么提醒”和“它拿得到什么”。",
+        "tryIt": "只用练习站或虚构页面测试。安装前打开 Chrome 的扩展详情，确认权限；不要把网银、公司后台或含个人信息的页面当作第一份测试材料。",
+        "limit": "这是作者自述的早期工具，Chrome 内置 Gemini Nano 是否可用取决于浏览器和设备，官方未给出独立拦截率。",
+        "evidence": "Scam Shield 官方站与 Chrome Web Store 页面",
+        "links": [
+          {
+            "label": "Scam Shield 官方站",
+            "url": "https://scamshieldapp.ai/"
+          },
+          {
+            "label": "公开练习站",
+            "url": "https://practice.scamshieldapp.ai/"
+          },
+          {
+            "label": "Chrome 安装页",
+            "url": "https://chromewebstore.google.com/detail/scam-shield/pphnldlmllnbkpcnkeodafciphfcngag"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-1223-skill-permission",
+        "title": "下载AI技能前，先看它要什么权限",
+        "category": "职场与创作",
+        "claim": "把 AI 技能当成代码安装包，先读说明和权限，再决定是否运行。",
+        "fact": "JFrog 的研究记录了 skills.sh 上一批恶意 AI 技能向 Windows 信息窃取器投递的案例，涉及密码、钱包等高价值数据。研究针对的是被发现的活动，不能推成所有技能都有问题。",
+        "angle": "第一镜复制一个技能包到隔离目录，只用文本编辑器打开 SKILL.md 和安装脚本，搜索 powershell、curl、AppData、启动项等关键词。不要双击运行，再把“需要联网”和“需要读取哪些文件”列出来。",
+        "limit": "研究报告讲的是一次恶意活动和被发现的包，不能把所有技能市场或所有作者一概而论。扫描文本也不能替代沙箱和杀毒软件。",
+        "evidence": "JFrog Security Research 原始报告",
+        "links": [
+          {
+            "label": "JFrog 原始研究",
+            "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "summary": "3 条常规观点，其中 2 条有小红书历史图文可回查，另附 1 条 AI 实用技巧。两篇旧帖均有单帖数据，原评论不可见。公众号、微博和 X 未找到满足本期条件的新参照。",
     "items": [

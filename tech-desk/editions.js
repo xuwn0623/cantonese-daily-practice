@@ -1,5 +1,257 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-23",
+    "summary": "人形机器人抱箱子被推开后会自己捡回，AI 机器人学钢琴也能收到反馈改错，再看一张图生成的 3D 世界能不能走回原处。",
+    "items": [
+      {
+        "id": "rai-g1-box-recovery-1223",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "stage": "研究样机 · 真机与模拟对照",
+        "robotDemo": true,
+        "eventDate": "2026-12-22 RAI Institute 发布研究说明",
+        "foundDate": "2026-12-23",
+        "title": "人形机器人抱箱子，被撞了还能走",
+        "fact": "RAI Institute 把同一套 HLO-AMP 控制器部署到 Unitree G1。原片里人把箱子推离机械手，机器人会重新走过去捡起再继续向目标走。研究还记录了 5 公斤和 7 公斤负载，8 公斤箱子目前无法稳定处理。",
+        "angle": "第一镜先看箱子被推开，别急着说“机器人摔了”。等它自己走回去重新抓箱子，再切到 7 公斤测试。「被打乱以后，它还能不能把原来的任务接着做？」",
+        "limit": "实验使用外部动作捕捉和已知箱体尺寸，部分试验远程采集数据。7 公斤试验出现反复抬升和关节扭矩超限，8 公斤不能稳定完成，不能外推为工地已能替人搬运。",
+        "evidence": "RAI Institute 原始研究说明与 4 段公开原片",
+        "heat": "12 月 22 日发布 · Unitree G1 真机演示",
+        "links": [
+          {
+            "label": "研究原文",
+            "url": "https://rai-inst.com/resources/blog/teaching-humanoids-to-move-with-the-objects-they-carry/"
+          },
+          {
+            "label": "被推开后重新抓取",
+            "url": "https://rai-inst.com/wp-content/uploads/2026/12/vid-05-disturbance-recovery.mp4"
+          },
+          {
+            "label": "大箱子测试",
+            "url": "https://rai-inst.com/wp-content/uploads/2026/12/vid-06-large-box-1.mp4"
+          },
+          {
+            "label": "连续搬运四个目标",
+            "url": "https://rai-inst.com/wp-content/uploads/2026/12/vid-07-sequence-of-objects.mp4"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://rai-inst.com/wp-content/uploads/2026/12/vid-05-disturbance-recovery.mp4",
+            "source": "https://rai-inst.com/resources/blog/teaching-humanoids-to-move-with-the-objects-they-carry/",
+            "label": "先看箱子被推开 · 它自己捡回来",
+            "alt": "Unitree G1 抱着箱子，箱子被推开后机器人重新靠近并抓取"
+          },
+          {
+            "kind": "video",
+            "url": "https://rai-inst.com/wp-content/uploads/2026/12/vid-06-large-box-1.mp4",
+            "source": "https://rai-inst.com/resources/blog/teaching-humanoids-to-move-with-the-objects-they-carry/",
+            "label": "大箱子测试 · 看它怎么调姿态",
+            "alt": "人形机器人抱着较大的箱子在室内移动"
+          },
+          {
+            "kind": "video",
+            "url": "https://rai-inst.com/wp-content/uploads/2026/12/vid-07-sequence-of-objects.mp4",
+            "source": "https://rai-inst.com/resources/blog/teaching-humanoids-to-move-with-the-objects-they-carry/",
+            "label": "四个目标连续搬运",
+            "alt": "同一控制器连续把不同箱子送往多个目标位置"
+          },
+          {
+            "kind": "image",
+            "url": "https://rai-inst.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-11.12.33-AM_optim.jpg",
+            "source": "https://rai-inst.com/resources/blog/teaching-humanoids-to-move-with-the-objects-they-carry/",
+            "label": "研究现场图",
+            "alt": "Unitree G1 在室内抱箱子行走"
+          }
+        ],
+        "brief": {
+          "creator": "RAI Institute",
+          "use": "看机器人能不能把被打乱的搬运任务接着做，先对照它捡回箱子的动作。",
+          "emotion": "箱子被推走后，它没有等人下新指令，自己走回去重抓。",
+          "feature": "HLO-AMP 把走路、抓取和箱体接触放进同一个控制流程，再部署到 Unitree G1。",
+          "highlight": "同一控制器处理 5 公斤和 7 公斤箱子，但 8 公斤已经不稳定。",
+          "reason": "搬东西是普通人和工地都会遇到的动作，观众能直接看懂“被打断后能不能继续”。",
+          "questions": [
+            "箱子掉地后，谁负责重新确认目标？",
+            "外部动作捕捉拿掉后还能不能完成？",
+            "7 公斤时反复抬升是偶发失败还是稳定上限？"
+          ],
+          "access": "研究演示，可看公开原片。没有家用版本、售价或实际工地交付信息。",
+          "comparison": [
+            [
+              "真机",
+              "5–7 公斤完成过测试，7 公斤需反复抬升"
+            ],
+            [
+              "限制",
+              "8 公斤箱子无法稳定处理，外部动作捕捉参与实验"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "openai-piano-feedback-1223",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "stage": "官方演示 · 受邀预览",
+        "robotDemo": true,
+        "eventDate": "2026-12-21 OpenAI Voyager 发布",
+        "foundDate": "2026-12-23",
+        "title": "机器人学钢琴，错12个音后全弹对",
+        "fact": "OpenAI 在 Voyager 页面展示机器人练习《糖梅仙子舞曲》。研究人员每轮给反馈，模型会先在模拟中测试不同手部动作，再回到钢琴尝试。官方称其中一段从 59 个音符错 12 个，不到 20 分钟后演示为 59 个全对。",
+        "angle": "第一镜先放它弹错的那段，再插入研究员的反馈。等画面回到钢琴时说：「它不是一次学会，是先在模拟里试动作，再回来改这一小段。」",
+        "limit": "这是 OpenAI 官方演示，反馈由研究人员给出，统计只针对一段 59 音符片段。GPT-Ada 是受邀企业预览，普通用户不能据此获得同样能力。",
+        "evidence": "OpenAI Voyager 官方页面的机器人演示",
+        "heat": "12 月 21 日发布 · 官方 69 秒钢琴原片",
+        "links": [
+          {
+            "label": "OpenAI Voyager 原文",
+            "url": "https://openai.com/index/voyager/"
+          },
+          {
+            "label": "机器人练琴视频",
+            "url": "https://player.vimeo.com/progressive_redirect/playback/1256635417/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=29e2b90f9d534a2a3c7688700cdfbfb07972a177a7d61eeb45895508c53245eb"
+          },
+          {
+            "label": "机器人取出花瓶视频",
+            "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/3014934c-cb06-4faf-aeec-eea423690de4.f24258a2.mp4"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://player.vimeo.com/progressive_redirect/playback/1256635417/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=29e2b90f9d534a2a3c7688700cdfbfb07972a177a7d61eeb45895508c53245eb",
+            "source": "https://openai.com/index/voyager/",
+            "label": "69 秒原片 · 研究员给反馈后再弹",
+            "alt": "双手机器人在钢琴前演奏，画面间插入研究员的反馈提示",
+            "poster": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/eebc0f3d-c3b8-4b03-b240-0cacbb8e18cc.9b8cd819.webp"
+          },
+          {
+            "kind": "video",
+            "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/3014934c-cb06-4faf-aeec-eea423690de4.f24258a2.mp4",
+            "source": "https://openai.com/index/voyager/",
+            "label": "同页另一段 · 机器人把花瓶扶正",
+            "alt": "双臂机器人从 3D 打印机取出倾斜花瓶，用另一只手调整后放下",
+            "poster": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/5569c196-11f0-4bcf-b30b-838acc408a76.2af4ce51.webp"
+          },
+          {
+            "kind": "image",
+            "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/eebc0f3d-c3b8-4b03-b240-0cacbb8e18cc.9b8cd819.webp",
+            "source": "https://openai.com/index/voyager/",
+            "label": "钢琴演示封面",
+            "alt": "机器人在钢琴前练习舞曲"
+          }
+        ],
+        "brief": {
+          "creator": "OpenAI Voyager · GPT-Ada 官方演示",
+          "use": "看 AI 机器人怎么把一次失败变成下一次动作，重点盯反馈前后同一小节。",
+          "emotion": "它先错了 12 个音，研究员说完一句话，下一段就开始重新试。",
+          "feature": "模型把反馈转成新的手部动作，先在模拟中试，再回到真实钢琴。",
+          "highlight": "官方给出 59 音符片段从错 12 个到全对，时间不到 20 分钟。",
+          "reason": "观众熟悉“老师指出错题后重做”，这次能看见同一逻辑发生在机器人身上。",
+          "questions": [
+            "研究员到底给了什么信息？",
+            "换一首曲子还需要重新示范吗？",
+            "花瓶动作能否在没有人为提醒时自己发现倾斜？"
+          ],
+          "access": "OpenAI Voyager 只向受邀企业预览开放，原片是官方研究演示。",
+          "comparison": [
+            [
+              "钢琴片段",
+              "59 个音符，错 12 个到官方称全对"
+            ],
+            [
+              "过程",
+              "研究员反馈 → 模拟试动作 → 回到真实钢琴"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "worldlabs-martel-1223",
+        "category": "创意演示",
+        "topic": "3D 世界",
+        "stage": "研究演示 · 浏览器样例",
+        "robotDemo": false,
+        "eventDate": "2026-12-21 World Labs 发布 Martel",
+        "foundDate": "2026-12-23",
+        "title": "一张图生成3D场景，走回去它还在",
+        "fact": "World Labs 的 Martel 从一张图片或俯视图生成持久的 3D 世界，可输出高斯泼溅或带 PBR 材质的网格。官方展示约 10 米场景块，浏览器里转身返回时物体仍在原位，也支持局部编辑。",
+        "angle": "第一镜从一张村庄俯视图切进街道，走过一栋房子再转身。「如果这是生成的，刚才那栋房子还会在原地吗？」随后把一条路局部改掉，看旁边街区有没有一起重做。",
+        "limit": "这是 World Labs 研究演示，不等于普通用户已经能上传任意图片生成整座城市。官方没有给出整片场景的生成时间和普遍可用日期。",
+        "evidence": "World Labs 官方 Martel 页面与浏览器演示素材",
+        "heat": "12 月 21 日发布 · 官方视频与论文",
+        "links": [
+          {
+            "label": "World Labs Martel 原文",
+            "url": "https://worldlabs.ai/blog/martel"
+          },
+          {
+            "label": "官方演示视频",
+            "url": "https://wlt-ai-cdn.art/martel/assets/hero/261218/martel-hero.mp4"
+          },
+          {
+            "label": "演示封面",
+            "url": "https://wlt-ai-cdn.art/martel/assets/hero/261218/martel-hero-poster.jpg"
+          },
+          {
+            "label": "技术报告",
+            "url": "https://wlt-ai-cdn.art/martel/assets/tech-report/261221/martel.pdf"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://wlt-ai-cdn.art/martel/assets/hero/261218/martel-hero.mp4",
+            "source": "https://worldlabs.ai/blog/martel",
+            "label": "官方演示 · 走过街区再回头",
+            "alt": "从一张俯视图生成可行走的 3D 村庄，镜头在街道中移动",
+            "poster": "https://wlt-ai-cdn.art/martel/assets/hero/261218/martel-hero-poster.jpg"
+          },
+          {
+            "kind": "image",
+            "url": "https://worldlabs.ai/images/martel-og.jpg",
+            "source": "https://worldlabs.ai/blog/martel",
+            "label": "官方场景图",
+            "alt": "World Labs Martel 生成的 3D 场景与街道"
+          },
+          {
+            "kind": "image",
+            "url": "https://wlt-ai-cdn.art/martel/assets/hero/261218/martel-hero-poster.jpg",
+            "source": "https://worldlabs.ai/blog/martel",
+            "label": "演示封面",
+            "alt": "Martel 3D 世界浏览器演示"
+          }
+        ],
+        "brief": {
+          "creator": "World Labs · Martel 团队",
+          "use": "先看它能不能把一张图变成可回到原处的空间，再谈 3D 资产生成。",
+          "emotion": "最容易让人惊讶的是转身以后，刚才那栋房子还在原来的位置。",
+          "feature": "Martel 从单张图或俯视图生成可探索的 3D 几何与外观，并允许局部编辑。",
+          "highlight": "官方以约 10 米场景块演示，改一段路时其他区域可以保持原样。",
+          "reason": "游戏、展览和空间设计都能看懂这个差别：一张好看的图，和一个走得回去的世界不是一回事。",
+          "questions": [
+            "局部重建会不会破坏相邻街区？",
+            "换成自己的照片是否开放？",
+            "高斯泼溅和网格输出哪一种更适合继续编辑？"
+          ],
+          "access": "官方研究页面可看浏览器样例与原片，普通用户上传和整座城市生成的开放范围未说明。",
+          "comparison": [
+            [
+              "普通图片",
+              "只能从一个固定视角看"
+            ],
+            [
+              "Martel",
+              "可在同一 3D 场景中走动并回到原位"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "summary": "机械臂拿真鼠标打游戏，再看机器狗用脚拧魔方、背上的手举杠铃和会扇翅膀的玩具马。",
     "items": [

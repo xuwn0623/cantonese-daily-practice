@@ -1,5 +1,127 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-23",
+    "summary": "一边是建筑公司把人形机器人拉进地板施工验证，一边是 Grok 直接进入 iMessage 群聊，普通人的工作现场和聊天入口都在变。",
+    "items": [
+      {
+        "id": "softbank-daiwa-floor-1223",
+        "company": "软银与大和房屋",
+        "region": "海外",
+        "category": "组织管理",
+        "foundDate": "2026-12-23",
+        "eventDate": "2026-12-22",
+        "title": "工地开始给人形机器人试工",
+        "evidence": "软银与大和房屋官方联合新闻稿",
+        "heat": "12 月 22 日启动 · 先做地板施工验证",
+        "fact": "软银与大和房屋宣布共同开发面向建筑业的物理 AI，第一阶段从内装地板支柱的胶水涂布和设置开始，在模拟环境和试验环境收集数据、评估成功率。试验环境会使用远程操作采集动作数据。",
+        "angle": "第一镜切进工地最重复的弯腰工序，再切到“试验环境”里的机器人。「它来替代谁，答案还没写在这张公告里。」",
+        "analysis": "公司把缺工和技能传承变成共同开发项目。谁掌握施工数据和评价标准，谁就更可能决定机器人下一步进入哪道工序。",
+        "impact": "如果验证成功，重复弯腰和搬运可能先被拆成机器任务，但安全责任、现场判断和工人培训仍要有人承担。",
+        "watch": "后续公开成功率、远程操作占比、是否进入真实工地，以及施工人员岗位和培训如何变化。",
+        "limit": "这是 12 月 22 日启动的共同验证，不是开售或已经替代工人的结果。官方未公布成功率、交付时间或裁员安排。",
+        "links": [
+          {
+            "label": "软银官方新闻稿",
+            "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/"
+          },
+          {
+            "label": "英文报道",
+            "url": "https://thenextweb.com/news/softbank-daiwa-house-humanoid-robot-construction-flooring"
+          }
+        ],
+        "brief": {
+          "creator": "软银与大和房屋",
+          "use": "看建筑业先把哪一个重复工序交给机器人验证。",
+          "emotion": "人形机器人开始试工的地点不是展会，而是建筑施工的地面工序。",
+          "feature": "用施工现场数据和远程操作样本训练建筑业专用物理 AI。",
+          "highlight": "第一项不是“会不会走”，而是给地板支柱涂胶并放到位。",
+          "reason": "装修和建筑离普通人的住房、工期和价格都很近，验证成功率比发布会口号更重要。",
+          "questions": [
+            "远程操作员要同时看几台机器人？",
+            "机器人失败时谁负责返工和安全？",
+            "技能工人会转去做训练、验收还是继续现场施工？"
+          ],
+          "access": "企业联合验证，未开放公众体验，也没有产品售价。",
+          "comparison": [
+            [
+              "当前",
+              "模拟环境 + 远程操作试验环境收集数据"
+            ],
+            [
+              "待验证",
+              "成功率、安全性和能否进入真实施工现场"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grok-imessage-1223",
+        "company": "xAI · Grok Bot",
+        "region": "海外",
+        "category": "商业模式",
+        "foundDate": "2026-12-23",
+        "eventDate": "2026-12-22",
+        "title": "Grok进了iMessage群聊",
+        "evidence": "Grok Bot 官方 X 帖与 41 秒演示视频",
+        "heat": "官方宣布 · iMessage 单聊与群聊",
+        "fact": "Grok Bot 官方宣布支持 iMessage，用户可以直接给 Bot 发信息，也可以把它加入和朋友的群聊。官方帖确认了接入方式，但地区、验证码、额度和能否代办具体事务仍需实际验证。",
+        "angle": "第一镜把一个群聊和三个待办放在一起。「以后不是打开 AI App，而是把它拉进群里。」接着只演示 @Grok 是否能识别谁在问什么，不先承诺它能替你下单。",
+        "analysis": "入口从独立应用变成已有聊天，便利和权限会同时放大。谁把 Bot 拉进群、它能看到多少上下文，会比“模型多聪明”更快影响普通人的选择。",
+        "impact": "家庭、同事和朋友可能少切一次应用，但群聊隐私、账号归属和付费额度要先弄清楚。",
+        "watch": "支持地区和手机号、群聊是否默认读取历史消息、是否需要本人确认、以及预订或投票功能的实际边界。",
+        "limit": "目前能直接核实的是官方接入公告和演示，不代表中国大陆可用，也不代表它已经能自动订餐或执行高风险操作。",
+        "links": [
+          {
+            "label": "Grok Bot 官方公告",
+            "url": "https://x.com/bot/status/2135437161763844393"
+          },
+          {
+            "label": "41 秒官方视频",
+            "url": "https://video.twimg.com/amplify_video/2135436864228093952/vid/avc1/1920x1080/80OzKS3tGILp9JPM.mp4?tag=29"
+          },
+          {
+            "label": "Grok Bot 产品页",
+            "url": "https://grok.com/product/bot"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://video.twimg.com/amplify_video/2135436864228093952/vid/avc1/1920x1080/80OzKS3tGILp9JPM.mp4?tag=29",
+            "source": "https://x.com/bot/status/2135437161763844393",
+            "label": "41 秒官方演示 · 直接进 iMessage",
+            "alt": "Grok Bot 展示在 iMessage 中单聊并加入群聊",
+            "poster": "https://pbs.twimg.com/amplify_video_thumb/2135436864228093952/img/TpHCm4lcTllzdDgg.jpg"
+          }
+        ],
+        "brief": {
+          "creator": "Grok Bot · xAI",
+          "use": "先看它能不能进入已有群聊，再决定要不要把日程和需求交给它。",
+          "emotion": "AI 助手从一个 App 变成群聊里的新成员，朋友可能先看到它。",
+          "feature": "通过 iMessage 直接给 Bot 发信息，也可以把它加入群聊。",
+          "highlight": "同一条官方公告同时改变了单聊入口和群聊入口。",
+          "reason": "大家已经在群里约饭、排计划，少开一个 App 是便利，群聊权限则是必须先问清的代价。",
+          "questions": [
+            "群聊历史消息是否会一起交给 Bot？",
+            "谁能把它拉进群，谁能移除？",
+            "不同地区和手机号是否都能收到验证码？"
+          ],
+          "access": "官方只在公告中确认接入。实际可用地区、账号条件和额度需以页面显示为准。",
+          "comparison": [
+            [
+              "过去",
+              "单独打开 Grok 或其他 AI App"
+            ],
+            [
+              "现在",
+              "可在 iMessage 单聊或群聊中 @Grok"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "summary": "周五能不能提早下班，买墨镜时谁替你挑第一批候选？",
     "items": [
