@@ -1,8 +1,255 @@
 window.EDITIONS = [
   {
     "date": "2026-12-23",
-    "summary": "人形机器人抱箱子被推开后会自己捡回，AI 机器人学钢琴也能收到反馈改错，再看一张图生成的 3D 世界能不能走回原处。",
+    "summary": "400 台机器人一起练收碗，机器狗直立着给 Atlas 送礼。想看真人对战，点进气垫球原片的 14 分 20 秒。",
     "items": [
+      {
+        "id": "figure-loop-dishes-1223",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "robotDemo": true,
+        "foundDate": "2026-12-23",
+        "stage": "实验室实拍 · 厂商发布",
+        "eventDate": "2026-12-22 Figure 发布 The Loop",
+        "title": "为了学洗碗，400台机器人一起练",
+        "fact": "Figure 把家里的水槽和洗碗机搬进训练场，一排排摆开。按团队的说法，400 台机器人在这里练习收拾餐具，每五分钟把成功和失败的经历汇集一次。",
+        "angle": "先放 0–6 秒的俯拍，问一句「为学会收拾一顿饭的碗，得摆多少个水槽？」8 秒切到侧面，再跳到约 30 秒，看一台机器人拉开洗碗机。",
+        "limit": "400 台是 Figure 披露的训练场规模。视频经过剪辑，不能据此判断每台机器能否独立收完一桌、洗得多干净，或中途要人帮几次。",
+        "evidence": "Figure 原文 Video 1、训练场长片与开场短片",
+        "heat": "12 月 22 日发布 · 首看前 16 秒",
+        "links": [
+          {
+            "label": "Figure 训练场原文",
+            "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+          },
+          {
+            "label": "完整原片 · 水槽与洗碗机",
+            "url": "https://videos.ctfassets.net/qx5k8y1u9drj/2EADnrr6Cp7p0MnThbJmd5/807973deb2100bdd5387fc986e4558e6/The_Loop_-Website_Embed-.mp4"
+          },
+          {
+            "label": "开场短片 · 从单机拉到整排",
+            "url": "https://videos.ctfassets.net/qx5k8y1u9drj/4MeUBUfChkBN2a28E1HZ58/9e6508e3e4c454ef044fb3830df2be27/Video_Cover_-_Desktop_-_1920x955.mp4"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://videos.ctfassets.net/qx5k8y1u9drj/2EADnrr6Cp7p0MnThbJmd5/807973deb2100bdd5387fc986e4558e6/The_Loop_-Website_Embed-.mp4",
+            "source": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+            "label": "原片 0–16 秒 · 水槽排到哪里了",
+            "alt": "俯拍成排的水槽，镜头转到人形机器人身侧",
+            "poster": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png"
+          },
+          {
+            "kind": "video",
+            "url": "https://videos.ctfassets.net/qx5k8y1u9drj/4MeUBUfChkBN2a28E1HZ58/9e6508e3e4c454ef044fb3830df2be27/Video_Cover_-_Desktop_-_1920x955.mp4",
+            "source": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+            "label": "短片 · 先看手，再看整排机器",
+            "alt": "机器人操作洗碗机，随后镜头拉远展示整排工位"
+          },
+          {
+            "kind": "image",
+            "url": "https://images.ctfassets.net/qx5k8y1u9drj/6wIP07DhNASJtHhhJP7IIY/f34112716eecc690b3e6c79ed63880a7/Open_Graph_Image_-_1200x630.png",
+            "source": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+            "label": "Figure 现场图 · 看工位间距",
+            "alt": "一列人形机器人站在相邻的水槽旁"
+          }
+        ],
+        "brief": {
+          "creator": "Figure · The Loop",
+          "use": "看它能接手饭后收拾的哪一步",
+          "emotion": "镜头一拉远，一间厨房变成几百个工位",
+          "feature": "每个工位都搭了家用水槽和洗碗机。机器人反复练怎样取放餐具、开机器门。",
+          "highlight": "一台没拿稳的经历也能进训练数据。按 Figure 的说法，整批机器每五分钟交一次记录，失败也算。",
+          "reason": "家里最烦的往往是碗还在水池里。看看为了把它们放进洗碗机，实验室摆了多大的阵仗。",
+          "questions": [
+            "换成沾油、摞在一起的盘子，十次能放好几次？",
+            "一台总在同一步失手，别的机器人多久才学会避开？",
+            "连续收拾一桌碗，中途要人帮几回？"
+          ],
+          "access": "可看研究原片。家用交付时间、整套售价和每轮耗电量尚未披露。",
+          "comparison": [
+            [
+              "镜头里能确认",
+              "同一场地有成排的仿家用工位。"
+            ],
+            [
+              "还得进家里试",
+              "换了柜门、碗架和餐具，能否照样收好？"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "spot-atlas-gift-1223",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "robotDemo": true,
+        "foundDate": "2026-12-23",
+        "stage": "节日短片 · 编排演示",
+        "eventDate": "2026-12-21 波士顿动力发布",
+        "title": "机器狗用两条腿走路，前腿忙着送礼",
+        "fact": "波士顿动力的 29 秒贺岁片里，机器狗 Spot 用后腿直立走路，两条前腿托着礼盒。站在对面的 Atlas 伸手接过盒子。",
+        "angle": "先看约 7 秒处的脚，再把视线挪到礼盒。约 14 秒看 Atlas 接手，等盒子离开 Spot 的前腿再切。",
+        "limit": "这是编排、剪辑过的官方节日片。控制方式、是否遥控、排练次数和有无调速均未说明。不能据此说它已能独自上门送货。",
+        "evidence": "Boston Dynamics 官方原片，TechEBlog 刊出同场剧照",
+        "heat": "12 月 21 日发布 · 全片 29 秒",
+        "links": [
+          {
+            "label": "波士顿动力原片 · 29 秒",
+            "url": "https://www.youtube.com/watch?v=jEkPH-bhyNg"
+          },
+          {
+            "label": "从直立送礼看起",
+            "url": "https://www.youtube.com/watch?v=jEkPH-bhyNg&t=7s"
+          },
+          {
+            "label": "TechEBlog 图文及剧照",
+            "url": "https://www.techeblog.com/boston-dynamics-holidays-2026-video-spot-stretch-atlas/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/jEkPH-bhyNg/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=jEkPH-bhyNg",
+            "label": "波士顿动力 · 点开看完整交接",
+            "alt": "节日短片里 Spot 把礼物送到 Atlas 面前",
+            "embed": "https://www.youtube-nocookie.com/embed/jEkPH-bhyNg"
+          },
+          {
+            "kind": "image",
+            "url": "https://images.techeblog.com/wp-content/uploads/2026/12/21133904/boston-dynamics-holidays-2026-video-spot-stretch-atlas-2.jpg",
+            "source": "https://www.techeblog.com/boston-dynamics-holidays-2026-video-spot-stretch-atlas/",
+            "label": "TechEBlog 剧照 · 先看脚",
+            "alt": "戴红帽的 Spot 用两条后腿保持直立"
+          },
+          {
+            "kind": "image",
+            "url": "https://images.techeblog.com/wp-content/uploads/2026/12/21133237/boston-dynamics-holidays-2026-video-spot-stretch-atlas.jpg",
+            "source": "https://www.techeblog.com/boston-dynamics-holidays-2026-video-spot-stretch-atlas/",
+            "label": "TechEBlog 剧照 · 盒子换手",
+            "alt": "Atlas 在黄色机器狗面前接过蓝色礼盒"
+          },
+          {
+            "kind": "image",
+            "url": "https://images.techeblog.com/wp-content/uploads/2026/12/21133916/boston-dynamics-holidays-2026-video-spot-stretch-atlas-3.jpg",
+            "source": "https://www.techeblog.com/boston-dynamics-holidays-2026-video-spot-stretch-atlas/",
+            "label": "TechEBlog 剧照 · 三台机器同框",
+            "alt": "Atlas、Stretch 和带礼物的 Spot 同场出现"
+          }
+        ],
+        "brief": {
+          "creator": "Boston Dynamics · Spot、Atlas、Stretch",
+          "use": "一镜看懂四足机器怎样腾出前腿",
+          "emotion": "四条腿只剩两条赶路，另外两条还得护着礼物",
+          "feature": "原本着地的两条前腿抬起来托礼盒，身体直立，靠后腿往前挪。",
+          "highlight": "把画面停在交接那一瞬。盒子的重量从前腿转到对方手里，Spot 还得站稳。",
+          "reason": "手捧礼物走路，最怕对面还没接稳自己先松手。这次把盒子递出来的是只机器狗。",
+          "questions": [
+            "谁发出松开礼盒的指令？",
+            "对面晚接一秒，Spot 能等多久？",
+            "有没有从第一步到交接结束的连续侧拍？"
+          ],
+          "access": "官方节日表演可公开观看，片中动作是否向已有设备用户开放尚无说明。",
+          "comparison": [
+            [
+              "送礼前",
+              "后腿承重，前腿托着盒子。"
+            ],
+            [
+              "递到手上",
+              "看 Atlas 接盒时 Spot 怎样收回前腿。"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "air-hockey-xander-1223",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "robotDemo": true,
+        "foundDate": "2026-12-23",
+        "stage": "个人自制 · 真人对打",
+        "eventDate": "2026-12-23 北京时间 · Xander Naumenko 发布长片",
+        "title": "他花八个月，做了个气垫球对手",
+        "fact": "Xander Naumenko 在气垫球桌上装了相机和会自己移动的击球器。花了八个月，他把这台机器摆到真人高手对面，拍下了交手过程。",
+        "angle": "把 14 分 20 秒后的实战剪到开头。先跟着球看一回合，再倒回 36 秒，看看早期的击球器是什么样。",
+        "limit": "作者称打赢过高手。片中选段没有独立赛果和完整胜率，不能按正式比赛报道。装置依赖改装球桌、外接相机和驱动机构。",
+        "evidence": "作者长片、早期样机短片与公开项目记录",
+        "heat": "北京时间 12 月 23 日发布 · 对战从 14 分 20 秒看",
+        "links": [
+          {
+            "label": "直达真人对战 · 14:20",
+            "url": "https://www.youtube.com/watch?v=AIaGzigoxgw&t=860s"
+          },
+          {
+            "label": "作者完整原片",
+            "url": "https://www.youtube.com/watch?v=AIaGzigoxgw"
+          },
+          {
+            "label": "8 月样机短片",
+            "url": "https://www.youtube.com/watch?v=ukQHRDf8z24"
+          },
+          {
+            "label": "作者项目仓库",
+            "url": "https://github.com/misprit7/airhockey"
+          },
+          {
+            "label": "从模拟到球桌的失误记录",
+            "url": "https://github.com/misprit7/airhockey/blob/main/SIM2REAL.md"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/AIaGzigoxgw/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=AIaGzigoxgw",
+            "label": "作者长片 · 14:20 起看真人对战",
+            "alt": "人和装着活动眼睛的自动击球器隔桌对打",
+            "embed": "https://www.youtube-nocookie.com/embed/AIaGzigoxgw"
+          },
+          {
+            "kind": "image",
+            "url": "https://i.ytimg.com/vi/ukQHRDf8z24/hqdefault.jpg",
+            "source": "https://www.youtube.com/watch?v=ukQHRDf8z24",
+            "label": "8 月原型 · 拿在手里的控制器",
+            "alt": "早期球桌上方装着支架，作者在桌边操作手柄",
+            "embed": "https://www.youtube-nocookie.com/embed/ukQHRDf8z24"
+          },
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/misprit7/airhockey/main/vision/calib/anchors_debug.png",
+            "source": "https://github.com/misprit7/airhockey/blob/main/vision/calib/anchors_debug.png",
+            "label": "相机视角 · 它怎样看清球桌",
+            "alt": "俯拍的球桌上标出四个校准点，中央有一块强光反射"
+          }
+        ],
+        "brief": {
+          "creator": "Xander Naumenko · 自制气垫球机器人",
+          "use": "对照样机和对战，看一个人怎么给自己做陪练",
+          "emotion": "对面没人，刚打出去的球却被打回来了",
+          "feature": "头顶相机追踪球和击球器，桌上的机构带着击球器横移、挡球和反击。",
+          "highlight": "作者在调试记录里写到，相机会把球和击球器认反。球还没飞过来，机器先得认出自己在哪儿。",
+          "reason": "小时候在游戏厅，没人陪就打不成气垫球。他干脆造了个能和高手过招的对手。",
+          "questions": [
+            "高手连着打同一个死角，机器会改打法吗？",
+            "计入漏球、卡顿和重开，完整十局能赢几局？",
+            "普通气垫球桌要改哪些地方，材料一共多少钱？"
+          ],
+          "access": "公开了项目资料和调试记录，需自行改桌、安装相机和驱动机构。未见成套售价。",
+          "comparison": [
+            [
+              "8 月样机",
+              "人站在桌边，还能看到手里的控制器。"
+            ],
+            [
+              "12 月长片",
+              "14 分 20 秒进入真人对阵环节。"
+            ]
+          ]
+        }
+      },
       {
         "id": "rai-g1-box-recovery-1223",
         "category": "硬科技",
@@ -11,11 +258,11 @@ window.EDITIONS = [
         "robotDemo": true,
         "eventDate": "2026-12-22 RAI Institute 发布研究说明",
         "foundDate": "2026-12-23",
-        "title": "人形机器人抱箱子，被撞了还能走",
+        "title": "箱子被打落，机器人自己捡回来",
         "fact": "RAI Institute 把同一套 HLO-AMP 控制器部署到 Unitree G1。原片里人把箱子推离机械手，机器人会重新走过去捡起再继续向目标走。研究还记录了 5 公斤和 7 公斤负载，8 公斤箱子目前无法稳定处理。",
         "angle": "第一镜先看箱子被推开，别急着说“机器人摔了”。等它自己走回去重新抓箱子，再切到 7 公斤测试。「被打乱以后，它还能不能把原来的任务接着做？」",
-        "limit": "实验使用外部动作捕捉和已知箱体尺寸，部分试验远程采集数据。7 公斤试验出现反复抬升和关节扭矩超限，8 公斤不能稳定完成，不能外推为工地已能替人搬运。",
-        "evidence": "RAI Institute 原始研究说明与 4 段公开原片",
+        "limit": "实验使用外部动作捕捉和已知箱体尺寸。7 公斤试验出现反复抬升和关节扭矩超限，8 公斤不能稳定完成，不能外推为工地已能替人搬运。",
+        "evidence": "RAI Institute 研究说明与三段真机演示",
         "heat": "12 月 22 日发布 · Unitree G1 真机演示",
         "links": [
           {
@@ -31,7 +278,7 @@ window.EDITIONS = [
             "url": "https://rai-inst.com/wp-content/uploads/2026/12/vid-06-large-box-1.mp4"
           },
           {
-            "label": "连续搬运四个目标",
+            "label": "连续搬运多个箱子",
             "url": "https://rai-inst.com/wp-content/uploads/2026/12/vid-07-sequence-of-objects.mp4"
           }
         ],
@@ -54,8 +301,8 @@ window.EDITIONS = [
             "kind": "video",
             "url": "https://rai-inst.com/wp-content/uploads/2026/12/vid-07-sequence-of-objects.mp4",
             "source": "https://rai-inst.com/resources/blog/teaching-humanoids-to-move-with-the-objects-they-carry/",
-            "label": "四个目标连续搬运",
-            "alt": "同一控制器连续把不同箱子送往多个目标位置"
+            "label": "连续搬运 · 不同箱子送到同一处",
+            "alt": "同一台机器人先后把不同箱子送到同一个目标位置"
           },
           {
             "kind": "image",
@@ -71,7 +318,7 @@ window.EDITIONS = [
           "emotion": "箱子被推走后，它没有等人下新指令，自己走回去重抓。",
           "feature": "HLO-AMP 把走路、抓取和箱体接触放进同一个控制流程，再部署到 Unitree G1。",
           "highlight": "同一控制器处理 5 公斤和 7 公斤箱子，但 8 公斤已经不稳定。",
-          "reason": "搬东西是普通人和工地都会遇到的动作，观众能直接看懂“被打断后能不能继续”。",
+          "reason": "搬家时手里的纸箱滑了，得退回来再抱一次。这次能看清机器人怎样重新下手。",
           "questions": [
             "箱子掉地后，谁负责重新确认目标？",
             "外部动作捕捉拿掉后还能不能完成？",
@@ -98,9 +345,9 @@ window.EDITIONS = [
         "robotDemo": true,
         "eventDate": "2026-12-21 OpenAI Voyager 发布",
         "foundDate": "2026-12-23",
-        "title": "机器人学钢琴，错12个音后全弹对",
+        "title": "机器人练琴，59个音从错12个到全对",
         "fact": "OpenAI 在 Voyager 页面展示机器人练习《糖梅仙子舞曲》。研究人员每轮给反馈，模型会先在模拟中测试不同手部动作，再回到钢琴尝试。官方称其中一段从 59 个音符错 12 个，不到 20 分钟后演示为 59 个全对。",
-        "angle": "第一镜先放它弹错的那段，再插入研究员的反馈。等画面回到钢琴时说：「它不是一次学会，是先在模拟里试动作，再回来改这一小段。」",
+        "angle": "先听它弹错的那段，再看研究员给反馈。回到琴键时点出它刚才在模拟里练的是哪几个动作。",
         "limit": "这是 OpenAI 官方演示，反馈由研究人员给出，统计只针对一段 59 音符片段。GPT-Ada 是受邀企业预览，普通用户不能据此获得同样能力。",
         "evidence": "OpenAI Voyager 官方页面的机器人演示",
         "heat": "12 月 21 日发布 · 官方 69 秒钢琴原片",
@@ -110,8 +357,8 @@ window.EDITIONS = [
             "url": "https://openai.com/index/voyager/"
           },
           {
-            "label": "机器人练琴视频",
-            "url": "https://player.vimeo.com/progressive_redirect/playback/1256635417/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=29e2b90f9d534a2a3c7688700cdfbfb07972a177a7d61eeb45895508c53245eb"
+            "label": "练琴原片 · 进入机器人一节播放",
+            "url": "https://openai.com/index/voyager/#robotics"
           },
           {
             "label": "机器人取出花瓶视频",
@@ -120,12 +367,11 @@ window.EDITIONS = [
         ],
         "media": [
           {
-            "kind": "video",
-            "url": "https://player.vimeo.com/progressive_redirect/playback/1256635417/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&signature=29e2b90f9d534a2a3c7688700cdfbfb07972a177a7d61eeb45895508c53245eb",
-            "source": "https://openai.com/index/voyager/",
-            "label": "69 秒原片 · 研究员给反馈后再弹",
-            "alt": "双手机器人在钢琴前演奏，画面间插入研究员的反馈提示",
-            "poster": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/eebc0f3d-c3b8-4b03-b240-0cacbb8e18cc.9b8cd819.webp"
+            "kind": "image",
+            "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/eebc0f3d-c3b8-4b03-b240-0cacbb8e18cc.9b8cd819.webp",
+            "source": "https://openai.com/index/voyager/#robotics",
+            "label": "练琴演示 · 点素材出处看 69 秒原片",
+            "alt": "机器人在钢琴前练习舞曲"
           },
           {
             "kind": "video",
@@ -134,13 +380,6 @@ window.EDITIONS = [
             "label": "同页另一段 · 机器人把花瓶扶正",
             "alt": "双臂机器人从 3D 打印机取出倾斜花瓶，用另一只手调整后放下",
             "poster": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/5569c196-11f0-4bcf-b30b-838acc408a76.2af4ce51.webp"
-          },
-          {
-            "kind": "image",
-            "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/eebc0f3d-c3b8-4b03-b240-0cacbb8e18cc.9b8cd819.webp",
-            "source": "https://openai.com/index/voyager/",
-            "label": "钢琴演示封面",
-            "alt": "机器人在钢琴前练习舞曲"
           }
         ],
         "brief": {
@@ -149,7 +388,7 @@ window.EDITIONS = [
           "emotion": "它先错了 12 个音，研究员说完一句话，下一段就开始重新试。",
           "feature": "模型把反馈转成新的手部动作，先在模拟中试，再回到真实钢琴。",
           "highlight": "官方给出 59 音符片段从错 12 个到全对，时间不到 20 分钟。",
-          "reason": "观众熟悉“老师指出错题后重做”，这次能看见同一逻辑发生在机器人身上。",
+          "reason": "学琴的人都知道，最难熬的是同一小节反复弹。机器人得怎么练才能把这十二处改对？",
           "questions": [
             "研究员到底给了什么信息？",
             "换一首曲子还需要重新示范吗？",

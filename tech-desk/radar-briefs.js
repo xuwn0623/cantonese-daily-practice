@@ -11275,1113 +11275,1358 @@ window.RADAR_BRIEFS = {
     }
   },
   "x.com/status/2135100921264971953": {
-    "title": "2026年Opus模型仍产出鹈鹕骑车",
-    "summary": "2026年Opus模型仍产出鹈鹕骑车。本轮从XHunt · 全球热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "又一年了，AI 画得对鹈鹕骑车吗",
+    "summary": "作者把年初和年末两个版本的 Opus 画作并排展示。先看鸟爪踩没踩上踏板，再看车轮和车架。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/alexalbert__/status/2135100921264971953"
     }
   },
   "commontraces.org": {
-    "title": "把 AI 编程日志公开出来",
-    "summary": "把 AI 编程日志公开出来。本轮从Hacker News收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "把编程助手的工作过程捐给研究者",
+    "summary": "Commontraces 征集可公开的编程会话。日志可能夹带私人代码，上传前要确认能否公开。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://commontraces.org/"
     }
   },
   "kimi.ai/blog/kimi-k3-2-flash": {
-    "title": "Kimi 推出更快的 Flash 模型",
-    "summary": "Kimi 推出更快的 Flash 模型。本轮从Hacker News收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "Kimi 推出首款 Flash 模型",
+    "summary": "月之暗面介绍 K3.2 Flash 的速度和成本取舍。值得对照同一份长文在两档模型下的耗时和费用。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
     }
   },
   "research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer": {
-    "title": "恶意 AI 技能包可能偷走 Windows",
-    "summary": "恶意 AI 技能包可能偷走 Windows。本轮从Hacker News收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
+    "title": "有害扩展混进 AI 技能目录",
+    "summary": "报告称在技能目录中发现约四千项可疑内容，涉及 Windows。条目数量不能当作受害人数。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
     }
   },
   "latent.space/p/ainews-claude-opus-sonnet-5-6": {
-    "title": "AI 工具进入待核查清单",
-    "summary": "AI 工具进入待核查清单。本轮从Swyx 与 Alessio Fanelli · Latent Space收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "新版 Claude 便宜了多少，看账怎么算",
+    "summary": "AI News 把两款新模型的测评表现与调用成本放在一起比较。要换算到实际账单，还得看任务长度和重试次数。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
     }
   },
   "magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": {
-    "title": "AI 时代还值得学编程吗",
-    "summary": "AI 时代还值得学编程吗。本轮从Sebastian Raschka收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "AI 会写代码了，还值得从头学吗",
+    "summary": "Ahead of AI 讨论学习编程的价值。可拿一段能跑却算错的代码，看看初学者能否自己查出问题。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
     }
   },
   "magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": {
-    "title": "开源模型开始换一种方式思考",
-    "summary": "开源模型开始换一种方式思考。本轮从Sebastian Raschka收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
+    "title": "一份通讯回顾本地模型和新架构",
+    "summary": "同一期讨论循环模型和在桌面设备上运行 Qwen 的经验。缺少可直接比较的耗时记录。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"
     }
   },
   "ai-arena.dev": {
-    "title": "AI 工具进入待核查清单",
-    "summary": "AI 工具进入待核查清单。本轮从Show HN收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "让两个编程助手进游戏打一场",
+    "summary": "MCP Arena 提供单挑和组队对战。游戏里赢一局与能否写好代码是两个问题。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://ai-arena.dev/"
     }
   },
   "confound-it.com/ursa": {
-    "title": "免费任务调度器能管好 Windows",
-    "summary": "免费任务调度器能管好 Windows。本轮从Show HN收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "让 Windows 定时替你跑任务",
+    "summary": "Ursa 提供免费的任务调度工具。电脑休眠错过了时间，醒来能否补跑，是最值得试的一步。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://confound-it.com/ursa"
     }
   },
   "3dtz.world": {
-    "title": "把时区做成可以旋转的地球",
-    "summary": "把时区做成可以旋转的地球。本轮从Show HN收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "拖动地球，看看朋友那边几点",
+    "summary": "3D Time Zones 把世界时钟放在可交互地球上。约跨国会议时可先试试拖到明天，对方是否已经跨日。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://3dtz.world/"
     }
   },
   "github.com/nishitha1818/context-expiry": {
-    "title": "让 AI 项目规则不再过期",
-    "summary": "让 AI 项目规则不再过期。本轮从GitHub收录，原题或简介提到“A lightweight tool that keeps coding agent instructions from going stale.”。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "提醒助手哪些旧信息该失效",
+    "summary": "ContextExpiry 处理长期使用时的过期上下文。可拿一条后来改过的要求测试它会沿用哪个版本。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/nishitha1818/context-expiry"
     }
   },
   "mppview.com": {
-    "title": "AI 工具进入待核查清单",
-    "summary": "AI 工具进入待核查清单。本轮从Show HN收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "没装 Project 也能打开项目计划",
+    "summary": "MPPView 提供浏览器里的项目文件查看器。先对照原文件，看工期和任务依赖有没有错位。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://mppview.com/"
     }
   },
   "reelmemes.app/tools": {
-    "title": "不用上传也能做竖屏视频",
-    "summary": "不用上传也能做竖屏视频。本轮从Show HN收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "竖屏素材在浏览器里就能整理",
+    "summary": "Reel Memes 提供九比十六视频准备和排版工具，页面称无需上传。可先用短片检查导出画质。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://reelmemes.app/tools"
     }
   },
   "tokenrate.shiptiffin.app": {
-    "title": "AI 工具进入待核查清单",
-    "summary": "AI 工具进入待核查清单。本轮从Show HN收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "同样一笔钱，换个模型能多写多少",
+    "summary": "Token Rate 把不同模型的计价放进每日更新的换算表。输入和输出价格要分开比较。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://tokenrate.shiptiffin.app/"
     }
   },
   "github.com/c-tocast/thacrew": {
-    "title": "AI 工具进入待核查清单",
-    "summary": "AI 工具进入待核查清单。本轮从GitHub收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "写代码、检查和交付分角色处理",
+    "summary": "THACREW 把助手工作分为三种角色。还需用同一处错误检验复核环节能否真的拦住它。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/c-tocast/THACREW"
     }
   },
   "x.com/status/2135042435210445136": {
-    "title": "Astra 6.3解男尿残留三指法",
-    "summary": "Astra 6.3解男尿残留三指法。本轮从XHunt · 全球热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "有人把难开口的身体困扰问了 AI",
+    "summary": "帖主展示模型对排尿后滴漏的回答，未提供临床证据。仅凭聊天截图无法判断建议是否合适。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/1kleos1/status/2135042435210445136"
     }
   },
   "x.com/status/2135103830115377208": {
-    "title": "Claude宪章拒道德胁迫",
-    "summary": "Claude宪章拒道德胁迫。本轮从XHunt · 全球热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "Claude 遇到道德胁迫该怎么答",
+    "summary": "帖文摘取行为准则里关于胁迫的条款。模型实际会怎么回答，还要看更新前后同题对照。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/watcherguru/status/2135103830115377208"
     }
   },
   "x.com/status/2135215993672929755": {
-    "title": "Cos：AI加剧网络攻击",
-    "summary": "Cos：AI加剧网络攻击。本轮从XHunt · 中文热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "AI 会让企业更难防住攻击吗",
+    "summary": "作者借企业过往的防护经历表达担忧。缺少可比较的前后统计，不能据此估计风险涨幅。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/evilcos/status/2135215993672929755"
     }
   },
   "x.com/status/2135214468997206112": {
-    "title": "Orca中国团队曾漠视",
-    "summary": "Orca中国团队曾漠视。本轮从XHunt · 中文热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "以前没人用的协作工具，现在有戏吗",
+    "summary": "作者回忆向团队推荐跨平台助手协作时遇冷。实际需求要看新用户能否顺利连上第二个工具。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/code7forzn/status/2135214468997206112"
     }
   },
   "x.com/status/2135221253011374318": {
-    "title": "CapWords上线单词对话功能",
-    "summary": "CapWords上线单词对话功能。本轮从XHunt · 中文热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "拍下一个单词，接着就能练对话",
+    "summary": "CapWords 开发者发布场景对话和口语纠错提示。可拍菜单上的词，试试能不能接着练点餐。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/dtd_studios/status/2135221253011374318"
     }
   },
   "x.com/status/2135238947282510083": {
-    "title": "用流程确定性对抗推理随机性",
-    "summary": "用流程确定性对抗推理随机性。本轮从XHunt · 中文热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "给 AI 的工作加一道固定流程",
+    "summary": "作者回顾八个月前对减少随机出错的设想。还缺同一批任务在调整前后的返工次数。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/xicilion/status/2135238947282510083"
     }
   },
   "x.com/status/2135202694822600781": {
-    "title": "开源阅读软件Sip支持本地模型转写",
-    "summary": "开源阅读软件Sip支持本地模型转写。本轮从XHunt · 中文热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "看不完的订阅文章，合成一份能听的早报",
+    "summary": "Sip 作者用十分钟演示把多处订阅汇总、转成语音或讲解视频。可抽一段听完后回原文核对数字。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/vista8/status/2135202694822600781"
     }
   },
   "x.com/status/2135229699265536309": {
-    "title": "AI让旧教育失效",
-    "summary": "AI让旧教育失效。本轮从XHunt · 中文热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
+    "title": "当 AI 也能交作业，考试该怎么出",
+    "summary": "转帖质疑旧有教育方式。若要讨论具体变化，还缺一份改题前后的真实试卷。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/phoenixyin13/status/2135229699265536309"
     }
   },
   "x.com/status/2135225011506131078": {
-    "title": "Mojo 2.0：AI 交易助理落地",
-    "summary": "Mojo 2.0：AI 交易助理落地。本轮从XHunt · 中文热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
+    "title": "Mojo 介绍新版交易助手",
+    "summary": "转帖提到交易辅助功能，未交代可用地区和人工确认步骤，也没有可核验的收益记录。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/foresight_news/status/2135225011506131078"
     }
   },
   "x.com/status/2135254657295581416": {
-    "title": "博主拟做空$Ant，批知识垄断",
-    "summary": "博主拟做空$Ant，批知识垄断。本轮从XHunt · 中文热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "开放图书馆与付费知识的争论",
+    "summary": "作者用图书资源的获取门槛批评知识垄断。帖子中的个人交易意向不能证明相关公司的经营变化。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/escapist_1/status/2135254657295581416"
     }
   },
   "x.com/status/2135226332007334042": {
-    "title": "Yan5xu质疑Claude",
-    "summary": "Yan5xu质疑Claude。本轮从XHunt · 中文热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "低价订阅撑得住编程工具吗",
+    "summary": "作者质疑捆绑模型订阅的开发环境能否持续。要验证还得看真实调用成本与续订率。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/yan5xu/status/2135226332007334042"
     }
   },
   "x.com/status/2135204625649455151": {
-    "title": "xQc称AI助其转型游戏开发者",
-    "summary": "xQc称AI助其转型游戏开发者。本轮从XHunt · 中文热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "游戏主播开始熬夜研究游戏画面",
+    "summary": "转帖把 xQc 学习贴图技术的片段与过往经历并列。轶事无法证明 AI 让他完成职业转型。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/xjuly23719/status/2135204625649455151"
     }
   },
   "hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works": {
-    "title": "废机油真的能让发动机跑起来吗",
-    "summary": "废机油真的能让发动机跑起来吗。本轮从Hackaday收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
+    "title": "旧机油也能让机器转起来吗",
+    "summary": "文章记录用废机油作燃料的尝试。演示没有解决排放和长时间运行的问题。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/"
     }
   },
   "hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone": {
-    "title": "一架不到250克的远程无人机",
-    "summary": "一架不到250克的远程无人机。本轮从Hackaday收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "把一架飞翼的重量压到 250 克以内",
+    "summary": "Hackaday 12 月 21 日介绍轻量飞翼制作。要判断实际航程，得找装好电池后的称重和航迹。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/"
     }
   },
   "github.com/hao0x1/bubblegum-combat-robot": {
-    "title": "两台小机器人联手打擂台",
-    "summary": "两台小机器人联手打擂台。本轮从GitHub收录，原题或简介提到“Two small combat robots with a lifting arm. 2nd place, Cambodian Combat Robotics League 2026”。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
+    "title": "两台小型格斗机器人亮相代码仓库",
+    "summary": "BUBBLEGUM 项目简介提到两台小型战斗机器人。还缺能看清双方动作的连续比赛画面。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/hao0x1/BUBBLEGUM-combat-robot"
     }
   },
   "github.com/wes-zheng/ai_institutions": {
-    "title": "让机械臂自己练重复动作",
-    "summary": "让机械臂自己练重复动作。本轮从Show HN收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
+    "title": "用一组 AI 助手管理桌面机械臂",
+    "summary": "作者介绍为 SO-101 搭建的分工系统。先找真机完成同一任务前后的对比，再判断有没有进步。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md"
     }
   },
   "github.com/aaazhengdianmoney/nanopi-m5-material-handling-robot": {
-    "title": "硬件演示进入待核查清单",
-    "summary": "硬件演示进入待核查清单。本轮从GitHub收录，原题或简介提到“NanoPi M5 RK3576 robot vision project and MPP/RGA framebuffer boot preparation pipeline”。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
+    "title": "一辆用小型电脑控制的搬运车",
+    "summary": "项目介绍基于 NanoPi 的物料搬运机器人。载重、转弯半径和连续搬运尚缺实拍。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/AAAzhengdianmoney/nanopi-m5-material-handling-robot"
     }
   },
   "github.com/andrea-michelle/orion-robot": {
-    "title": "硬件演示进入待核查清单",
-    "summary": "硬件演示进入待核查清单。本轮从GitHub收录，原题或简介提到“Robot de inspeccion de patrimonio historico - WRO 2026 Future Innovators Senior (Pybricks)”。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "让机器人走进楼里做巡检",
+    "summary": "Orion 项目面向建筑巡查和物体识别。暗处、楼梯和狭窄通道能否通过，仍需现场画面。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/andrea-michelle/orion-robot"
     }
   },
   "github.com/jacobweinberg-web/alberti-alpha": {
-    "title": "硬件演示进入待核查清单",
-    "summary": "硬件演示进入待核查清单。本轮从GitHub收录，原题或简介提到“An open-source CAD workshop for you and your AI agent. Build editable parts, check moving assemblies and export STEP and STL locally.”。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "把 AI 助手请进制图工作台",
+    "summary": "Alberti 发布早期开放版本，支持人与助手共同制作图纸。可用带具体尺寸的零件检验修改是否准确。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/jacobweinberg-web/Alberti-Alpha"
     }
   },
   "github.com/ahmedyehia0906/g1-backflip-trajopt-rl": {
-    "title": "机器狗在模拟器里学空翻",
-    "summary": "机器狗在模拟器里学空翻。本轮从GitHub收录，原题或简介提到“Unitree G1 standing backflip: first-principles trajectory optimization (CasADi/IPOPT) to closed-loop RL (Isaac Lab PPO) and MuJoCo validation — zero mocap.”。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "先在电脑里练宇树 G1 后空翻",
+    "summary": "仓库展示从动作规划到学习控制的过程。仅凭模拟结果不能认定真机已稳定落地。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/ahmedyehia0906/g1-backflip-trajopt-rl"
     }
   },
   "x.com/status/2135034624786997358": {
-    "title": "舒默严查英伟达收购",
-    "summary": "舒默严查英伟达收购。本轮从XHunt · 全球热榜收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "英伟达拟收购引来审查呼声",
+    "summary": "帖文关注拟议中的 Hugging Face 交易，转述舒默的反对意见。要求审查与监管方作出裁决要分开。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/senschumer/status/2135034624786997358"
     }
   },
   "mutable.cc/blog/deepseek-is-crushing-anthropic": {
-    "title": "AI 工具进入待核查清单",
-    "summary": "AI 工具进入待核查清单。本轮从Hacker News收录，原题没有提供足够细节。目前先作为线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭榜单或标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "低价开放模型会改变谁的生意",
+    "summary": "评论文章把 DeepSeek 的价格和美国模型公司的政策立场联系起来，缺少证明动机的直接材料。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
     }
   },
   "x.com/status/2135503805735477460": {
-    "title": "BTC重回4.7万",
-    "summary": "BTC重回4.7万。本轮从XHunt · 中文热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "比特币重回帖文关注的价格区间",
+    "summary": "转帖记录一时的价格波动。交易平台、币种单位和准确时刻仍需核对，涨跌缘由不明。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/phyrexni/status/2135503805735477460"
     }
   },
   "x.com/status/2135501513384730890": {
-    "title": "Anthropic发布最新成果",
-    "summary": "Anthropic发布最新成果。本轮从XHunt · 中文热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "一句感叹没交代新成果是什么",
+    "summary": "原帖对 Anthropic 表示惊讶，只附短链，缺少成果名称和可核验的演示。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/lidangzzz/status/2135501513384730890"
     }
   },
   "x.com/status/2135521200038355437": {
-    "title": "Claude发密码学笔记，ZEC涨",
-    "summary": "Claude发密码学笔记，ZEC涨。本轮从XHunt · 中文热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "两件同日发生的事能解释币价吗",
+    "summary": "帖子把 Claude 相关消息和 ZEC 价格放在一起，尚无证据说明两者有因果关系。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/qinbafrank/status/2135521200038355437"
     }
   },
   "x.com/status/2135405145169047564": {
-    "title": "Figure 发布 Loop 设施",
-    "summary": "Figure 发布 Loop 设施。本轮从XHunt · 全球热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "四百台机器人一起练收拾餐具",
+    "summary": "Figure 公布成排水槽和洗碗机的训练场。镜头拉远能看出工位规模，尚不能说明机器人进家后能独立完成整套家务。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/figure_robot/status/2135405145169047564"
     }
   },
   "x.com/status/2135437161763844393": {
-    "title": "iMessage接入Grok",
-    "summary": "iMessage接入Grok。本轮从XHunt · 全球热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "Grok 能被拉进手机群聊了",
+    "summary": "帖子提到 Grok 接入 iMessage。值得确认邀请后它能读到哪些内容，以及其他成员能否移除它。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/bot/status/2135437161763844393"
     }
   },
   "x.com/status/2135217235350462680": {
-    "title": "AI制药瓶颈致活体猴子价格暴涨",
-    "summary": "AI制药瓶颈致活体猴子价格暴涨。本轮从XHunt · 全球热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "找药需求会把实验动物价格推高吗",
+    "summary": "转帖把猴子价格变化归因于 AI 制药需求。缺少同地区、同品种的连续价格和供应数据。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/0xmidcrv/status/2135217235350462680"
     }
   },
   "news.ycombinator.com/item?id=51004044": {
-    "title": "有人想给 Hacker News 加一个非 AI 首页",
-    "summary": "有人想给 Hacker News 加一个非 AI 首页。本轮从Hacker News收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "有人想要一页没有 AI 新闻的首页",
+    "summary": "Hacker News 用户提议另开一个过滤 AI 话题的入口。讨论帖还不能说明网站已上线这个选项。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "讨论帖",
       "url": "https://news.ycombinator.com/item?id=51004044"
     }
   },
   "news.ycombinator.com/item?id=51002983": {
-    "title": "有人因为 AI 订阅涨价退出 Anthropic",
-    "summary": "有人因为 AI 订阅涨价退出 Anthropic。本轮从Hacker News收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "一位订阅者打算退掉高价套餐",
+    "summary": "用户发帖宣布取消 Anthropic Max。个人选择无法反映整个平台的退订情况。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "讨论帖",
       "url": "https://news.ycombinator.com/item?id=51002983"
     }
   },
   "mistral.ai/news/mistral-discovery": {
-    "title": "Mistral 把前沿 AI 交给科学家",
-    "summary": "Mistral 把前沿 AI 交给科学家。本轮从Hacker News收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "Mistral 专门组队做开放科学研究",
+    "summary": "Mistral 介绍 Discovery 团队，希望让科学家直接参与模型研究。实际成果要看公开的数据、代码和论文。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://mistral.ai/news/mistral-discovery/"
     }
   },
   "news.ycombinator.com/item?id=51000903": {
-    "title": "AI 安全规则开始挡住家谱研究",
-    "summary": "AI 安全规则开始挡住家谱研究。本轮从Hacker News收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "查家谱时，助手为什么拒答",
+    "summary": "论坛用户称用 Opus 5.6 做家族史研究时受阻。要复现需区分公开老档案和在世个人信息。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "讨论帖",
       "url": "https://news.ycombinator.com/item?id=51000903"
     }
   },
   "humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations": {
-    "title": "人们开始质疑 AI 公司替谁做决定",
-    "summary": "人们开始质疑 AI 公司替谁做决定。本轮从Hacker News收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "谁有权替大家决定 AI 的规则",
+    "summary": "Human Paradox 作者质疑少数公司拥有过大的决策权。属于个人评论，未见新的治理决定。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"
     }
   },
   "openrouter.ai/blog/announcements/verified-zdr": {
-    "title": "OpenRouter 给隐私请求加了验证标记",
-    "summary": "OpenRouter 给隐私请求加了验证标记。本轮从Hacker News收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "模型服务说不留数据，怎么核实",
+    "summary": "OpenRouter 介绍可验证的零留存标记。使用前要核对具体服务端点和哪些请求在保障范围内。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
     }
   },
   "news.ycombinator.com/item?id=51010557": {
-    "title": "AI 公司正在加速消耗信任",
-    "summary": "AI 公司正在加速消耗信任。本轮从Hacker News收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "用户为什么开始质疑模型公司的承诺",
+    "summary": "评论围绕 Anthropic 的信任问题展开。需把争议逐条对回承诺原文与后续改动。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "讨论帖",
       "url": "https://news.ycombinator.com/item?id=51010557"
     }
   },
   "skepticalscience.com/ai-worse-for-climate.html": {
-    "title": "AI 的耗电可能比想象中更难忽略",
-    "summary": "AI 的耗电可能比想象中更难忽略。本轮从Hacker News收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "算 AI 的气候成本，哪些用电漏算了",
+    "summary": "文章汇总研究对气候影响的新估算。对比前要先看是否采用同一时间范围和电力来源。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html"
     }
   },
   "kevinnbass.github.io/anthropic-network-money-congress": {
-    "title": "国会议员与 AI 公司之间的关系被翻出来",
-    "summary": "国会议员与 AI 公司之间的关系被翻出来。本轮从Hacker News收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "一张关系网能说明多少政治影响",
+    "summary": "独立报告草稿将直接和间接联系一并计入。人脉重叠无法证明议员接受资助或改变了投票。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://kevinnbass.github.io/anthropic-network-money-congress/"
     }
   },
   "openai.com/index/chatgpt-financial-services-updates": {
-    "title": "ChatGPT 开始进入金融服务团队",
-    "summary": "ChatGPT 开始进入金融服务团队。本轮从OpenAI收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "金融版 ChatGPT 接入新模型",
+    "summary": "OpenAI 宣布金融服务版接入 GPT-6.3 Astra。要判断能否少做一遍核对，可以拿公开财报逐项查引用。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://openai.com/index/chatgpt-financial-services-updates"
     }
   },
   "openai.com/index/openai-safety-cases-update": {
-    "title": "OpenAI 更新了安全论证方法",
-    "summary": "OpenAI 更新了安全论证方法。本轮从OpenAI收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "内部 AI 研究开跑前要说明哪些风险",
+    "summary": "OpenAI 更新研究安全审查办法，要求在运行前说明风险和控制措施。可对照触发暂停的具体案例。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://openai.com/index/openai-safety-cases-update"
     }
   },
   "github.com/yaotsakpo/barth": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "孩子的 AI 助手能自己学到哪一步",
+    "summary": "Barth 把自主学习范围交给用户授权。值得测试收回权限后，新内容和已有记录会怎样处理。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/yaotsakpo/barth"
     }
   },
   "github.com/amarcheschi/nedo_agnostic": {
-    "title": "衣服模拟器开始兼容更多显卡",
-    "summary": "衣服模拟器开始兼容更多显卡。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "给三维衣服换个姿势，褶子跟得上吗",
+    "summary": "NeDO 为 Blender 提供布料变形插件。可盯住肘部弯曲的几帧，看衣袖是否穿进手臂。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/amarcheschi/nedo_agnostic"
     }
   },
   "skillrabbit.ai": {
-    "title": "创业点子先问 AI 哪些该放弃",
-    "summary": "创业点子先问 AI 哪些该放弃。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "创业点子该继续做还是先放下",
+    "summary": "SkillRabbit 把早期产品构想拆成可讨论的问题。它给出的建议还得拿真实顾客的反馈验证。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://skillrabbit.ai/"
     }
   },
   "scamshieldapp.ai": {
-    "title": "浏览器里的 AI 开始帮你识别诈骗",
-    "summary": "浏览器里的 AI 开始帮你识别诈骗。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "点进可疑页面，浏览器能先提醒吗",
+    "summary": "Scam Shield 介绍 Chrome 防骗提醒。要判断是否好用，还需看正常购物页面会不会被误报。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://scamshieldapp.ai/"
     }
   },
   "ampup.ai/blog/claude-code-wrapped": {
-    "title": "把 Claude Code 一年的日志整理出来",
-    "summary": "把 Claude Code 一年的日志整理出来。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "一年的编程助手开销，钱花在哪儿",
+    "summary": "作者从本地 Claude Code 日志还原使用量。按公开单价折算的成本和订阅实付费用需要分开看。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://www.ampup.ai/blog/claude-code-wrapped"
     }
   },
   "galacticfrontier.pages.dev": {
-    "title": "浏览器里出现 AI 参与的多人太空游戏",
-    "summary": "浏览器里出现 AI 参与的多人太空游戏。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "打开网页，和别人一起玩太空游戏",
+    "summary": "Galactic Frontier 展示多人在线太空玩法。实际同时在线人数和网络延迟仍需实测。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://galacticfrontier.pages.dev/"
     }
   },
   "codeosx.dev": {
-    "title": "一个很小的代码代理也能跑在老 Mac 上",
-    "summary": "一个很小的代码代理也能跑在老 Mac 上。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "把编程助手塞进一台老 Mac",
+    "summary": "作者用 C89 做了不到 128 KB 的客户端。程序体积很小，模型在哪里运行还要另查。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://codeosx.dev/"
     }
   },
   "arena.salihy.com": {
-    "title": "让 AI 代理玩同一局游戏再比较",
-    "summary": "让 AI 代理玩同一局游戏再比较。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "同一张地图，两个 AI 谁先过关",
+    "summary": "项目给不同助手相同的游戏初始条件。连续换几组地图，才能分清策略和运气。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://arena.salihy.com/"
     }
   },
   "loopibot.com": {
-    "title": "有人把自动化工具做成普通人能用的桌面",
-    "summary": "有人把自动化工具做成普通人能用的桌面。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "日常重复操作能交给 Loopi 几步",
+    "summary": "Loopi 汇集 AI 和自动化工具。试用时值得记录配置用时、免费次数以及失败后要补几步。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://loopibot.com/"
     }
   },
   "truediff.onetothousand.com": {
-    "title": "让 AI 代理先看依赖更新的完整差异",
-    "summary": "让 AI 代理先看依赖更新的完整差异。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "软件更新偷偷改了哪几行",
+    "summary": "Truediff 展开依赖包升级前后的完整差异，让人和编程助手都能逐行核对。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://truediff.onetothousand.com/"
     }
   },
   "x.com/status/2135483129083359506": {
-    "title": "OpenAI及Meta高管招募占卜师",
-    "summary": "OpenAI及Meta高管招募占卜师。本轮从XHunt · 全球热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "科技高管请人占卜的说法从哪来",
+    "summary": "社交帖转述有关 OpenAI 和 Meta 高管的传言。缺少当事人确认，不能当作公司招聘消息。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/polymarket/status/2135483129083359506"
     }
   },
   "x.com/status/2135451845967634938": {
-    "title": "马斯克称Neuralink盲视技术已获FDA批准前最后准备就绪",
-    "summary": "马斯克称Neuralink盲视技术已获FDA批准前最后准备就绪。本轮从XHunt · 全球热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "脑机视觉项目到哪一步了",
+    "summary": "转帖引述马斯克对 Blindsight 进展的表态，仍需等待监管信息，无法据此确认获批或疗效。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/elonmusk/status/2135451845967634938"
     }
   },
   "x.com/status/2135195945151471724": {
-    "title": "K3.2 Flash模型发布",
-    "summary": "K3.2 Flash模型发布。本轮从XHunt · 全球热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "Kimi 多了一个偏速度的新选项",
+    "summary": "帖文提到 K3.2 Flash 发布。适合拿同一批文档比较等候时间、收费和漏掉的细节。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/kimi_moonshot/status/2135195945151471724"
     }
   },
   "x.com/status/2135303038168686971": {
-    "title": "用户称Opus 5.6生成奇点视频",
-    "summary": "用户称Opus 5.6生成奇点视频。本轮从XHunt · 全球热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "一段奇点短片，作者说连声音都用代码做",
+    "summary": "作者称交给 Opus 5.6 后耗时三小时得到作品。具体重试次数和人工修改量尚不清楚。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/avenoxai/status/2135303038168686971"
     }
   },
   "x.com/status/2135247995553902901": {
-    "title": "xQc对比Opus与Astra生成游戏",
-    "summary": "xQc对比Opus与Astra生成游戏。本轮从XHunt · 全球热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "同一句提示，两款 AI 各做一款老鼠游戏",
+    "summary": "xQc 让 Opus 和 Astra 按同一要求做游戏。并排看第一次操作，哪只老鼠能按键移动更直观。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/seasonal_fann/status/2135247995553902901"
     }
   },
   "x.com/status/2135411818650534072": {
-    "title": "Mistral 成立新团队加速科学",
-    "summary": "Mistral 成立新团队加速科学。本轮从XHunt · 全球热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "Mistral 新团队把研究重点放到科学问题",
+    "summary": "消息指向 Discovery 团队成立。与团队公告属同一件事，后续追首批可复现成果。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/mistralai/status/2135411818650534072"
     }
   },
   "x.com/status/2135200646123209096": {
-    "title": "剥离97%Qwen参数验证记忆假说",
-    "summary": "剥离97%Qwen参数验证记忆假说。本轮从XHunt · 全球热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "去掉大部分参数，模型还剩什么",
+    "summary": "作者用大幅删减 Qwen 参数的实验探讨记忆与推理。删掉约 97% 的参数不能推成保留了同等能力。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/shonuudle/status/2135200646123209096"
     }
   },
   "x.com/status/2135539388725764519": {
-    "title": "Muse取代Grok",
-    "summary": "Muse取代Grok。本轮从XHunt · 中文热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "有人把常用助手从 Grok 换成 Muse",
+    "summary": "转帖表达个人使用偏好。需要同一任务的完整过程，才能说明具体哪一步更好用。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/fkysly/status/2135539388725764519"
     }
   },
   "x.com/status/2135534722923241788": {
-    "title": "1图生成3D场景",
-    "summary": "1图生成3D场景。本轮从XHunt · 中文热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "走进一张图，转身还能回到原地吗",
+    "summary": "World Labs 的 Martel 展示由单图生成可探索的三维场景。适合盯住同一扇窗，比较走动前后有没有变形。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/aigame_news/status/2135534722923241788"
     }
   },
   "x.com/status/2135535620886028573": {
-    "title": "秋田散人：强化输入端",
-    "summary": "秋田散人：强化输入端。本轮从XHunt · 中文热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "想让助手答得好，先补哪些背景",
+    "summary": "秋田散人的转帖强调输入材料的重要性。可找同一任务补充样例前后的成品对照。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/akitabtc/status/2135535620886028573"
     }
   },
   "x.com/status/2135496952813146362": {
-    "title": "Karpathy嫌X变味遭博主嘲讽",
-    "summary": "Karpathy嫌X变味遭博主嘲讽。本轮从XHunt · 中文热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "围绕 X 信息流的一场争论",
+    "summary": "转帖评论 Karpathy 对平台内容变化的看法。个人浏览体验不足以证明推荐规则变动。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/zen_with_ai/status/2135496952813146362"
     }
   },
   "x.com/status/2135519304523157545": {
-    "title": "黄仁勋：租卡模式有望打造全球最大经常性收入业务",
-    "summary": "黄仁勋：租卡模式有望打造全球最大经常性收入业务。本轮从XHunt · 中文热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "黄仁勋看好出租算力的长期收入",
+    "summary": "转述关注租用显卡的商业前景。预测要和实际出租率、续约及已确认收入分开。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/yiqifacai/status/2135519304523157545"
     }
   },
   "alpine.play.colossum.io": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "打开浏览器就能滑一趟雪",
+    "summary": "Alpine 提供双板和单板两种玩法，键盘或手柄即可参与。先看急转弯和摔倒后的反馈。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://alpine.play.colossum.io/"
     }
   },
   "x.com/status/2135495053380636837": {
-    "title": "OpenAI转发梵高动画",
-    "summary": "OpenAI转发梵高动画。本轮从XHunt · 中文热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "梵高风格动画被开发者账号转发",
+    "summary": "原作者分享作品获 OpenAI Devs 转发的消息。制作署名应保留给创作者，转发方只作传播出处。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/ring_hyacinth/status/2135495053380636837"
     }
   },
   "x.com/status/2135514105620664353": {
-    "title": "特斯拉AI4硬件受限，等AI5",
-    "summary": "特斯拉AI4硬件受限，等AI5。本轮从XHunt · 中文热榜收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "特斯拉车主还要等下一代硬件吗",
+    "summary": "转帖讨论 AI4 的能力上限。未见针对具体车型的官方升级承诺，不能据此判断是否该换车。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看原帖",
       "url": "https://x.com/wizargod/status/2135514105620664353"
     }
   },
   "hackaday.com/2026/12/22/a-singing-fruit-fly": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从Hackaday收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "一只机械果蝇怎么唱起歌来",
+    "summary": "Hackaday 介绍会发声的果蝇装置。先找动作与声音同步的原画面，别误当成动物行为研究。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/"
     }
   },
   "hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从Hackaday收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "给一台老电脑补上文件传输功能",
+    "summary": "项目在 Tomy Tutor 上模拟串口传数据。值得找的是旧机器接收到第一份文件的画面。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/"
     }
   },
   "liliputing.com/pre-ces-leaks-nvidias-next-foldable-tablet-concept-and-gaming-laptops-with-nvidia-rtx-spark-liliputing-news-roundup": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从Liliputing · Brad Linder收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "传闻中的折叠平板会在展会上亮相吗",
+    "summary": "展前爆料提到英伟达相关设备。规格、售价和是否量产仍待厂商发布。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://liliputing.com/pre-ces-leaks-nvidias-next-foldable-tablet-concept-and-gaming-laptops-with-nvidia-rtx-spark-liliputing-news-roundup/"
     }
   },
   "hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从Hackaday收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "把一道小闪电留在眼前",
+    "summary": "Hackaday 介绍微型闪电效果。适合先看成品特写，确认画面里看到的效果怎样形成。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/"
     }
   },
   "hackaday.com/2026/12/22/the-fictional-invention-of-the-cell-phone": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从Hackaday收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "一段虚构的手机发明史",
+    "summary": "Hackaday 明确把文章标成虚构故事。可以当作创意阅读，不能拿来给真实发明史作证。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://hackaday.com/2026/12/22/the-fictional-invention-of-the-cell-phone/"
     }
   },
   "cnx-software.com/2026/12/22/system76-meerkat-core-linux-mini-pc-gets-intel-core-3-304-wildcat-lake-processor-dual-2-5gbe-and-wifi-7": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从CNX Software收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "一台迷你电脑为何装两个网口",
+    "summary": "System76 更新 Meerkat Core，配备两个有线网络接口。家用场景还要核对待机功耗和风扇声。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://www.cnx-software.com/2026/12/22/system76-meerkat-core-linux-mini-pc-gets-intel-core-3-304-wildcat-lake-processor-dual-2-5gbe-and-wifi-7/"
     }
   },
   "cnx-software.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从CNX Software收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "树莓派跑模型，两个核心反而快过四个",
+    "summary": "CNX Software 介绍树莓派 5 上特定解码测试的反常结果。对照时得固定模型、散热和运行设置。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://www.cnx-software.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/"
     }
   },
   "youtube.com/watch?v=AIaGzigoxgw": {
-    "title": "这台机器人开始和职业玩家打空气曲棍球",
-    "summary": "这台机器人开始和职业玩家打空气曲棍球。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "他给气垫球桌造了个会还手的对手",
+    "summary": "作者展示从手控样机到真人对战的过程。长片 14 分 20 秒开始看高手上场，单段结果不能代表长期胜率。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://www.youtube.com/watch?v=AIaGzigoxgw"
     }
   },
   "github.com/ifaka/lightkeep": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "给小开发板做一款方块生存游戏",
+    "summary": "LIGHTKEEP 面向树莓派 Pico 2，现有说明注明在 Mac 上模拟。开发板实机帧率仍需补测。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/IFAKA/lightkeep"
     }
   },
   "geteverydaytools.com/ai/token-counter": {
-    "title": "新的机器人项目进入待核查清单",
-    "summary": "新的机器人项目进入待核查清单。本轮从Show HN收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "先估一估这段文字要花多少模型用量",
+    "summary": "网页工具对比 GPT、Claude 和 Gemini 的文本计量。最终扣费还要看实际模型和输出长度。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://geteverydaytools.com/ai/token-counter"
     }
   },
   "404media.co/please-stop-talking-to-me-with-ai": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从404 Media收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "收件人为什么反感 AI 代写消息",
+    "summary": "404 Media 作者谈处理生成来信的经历。和论坛同名讨论合看，避免把转帖当成第二个案例。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/"
     }
   },
   "newsletter.pragmaticengineer.com/p/essay-challenge-part-2": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从Gergely Orosz · The Pragmatic Engineer收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "工程师征文公布分组获奖文章",
+    "summary": "The Pragmatic Engineer 发布第二批获奖与推荐文章。适合按原文里的真实工作场景挑稿。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2"
     }
   },
   "404media.co/stop-talking-to-me-with-ai": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从404 Media收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "记者为什么不想收到 AI 代写的来信",
+    "summary": "404 Media 作者谈自动生成的来信给收件人增加的阅读负担。这是个人经历，和另一篇同名转帖是同一件事。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://www.404media.co/stop-talking-to-me-with-ai/"
     }
   },
   "stratechery.com/2026/winter-break-december-22nd-to-january-4th": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从Ben Thompson · Stratechery收录，列表没有提供更多细节。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
+    "title": "科技专栏进入冬季休刊期",
+    "summary": "Stratechery 公布 12 月 22 日至 1 月 4 日的休刊安排，近期少更可先对照这份日程。",
     "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
     "source": {
-      "label": "打开原始候选",
+      "label": "查看来源",
       "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/"
     }
   },
   "github.com/redkenrok/uio-coding-agent": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Coding agent for your shell, with durable conversations and sandboxed commands.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "换个终端还能接着问代码",
+    "summary": "uio 在命令行解释代码、改错和跑测试，并保存会话。可试关掉窗口后接着处理同一处报错。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/RedKenrok/uio-coding-agent"
     }
   },
   "github.com/redkenrok/oiu-mlx-daemon": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Local MLX model server for Apple silicon, with OpenAI and Anthropic compatible endpoints.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "把苹果电脑上的模型给别的应用用",
+    "summary": "oiu 可在苹果芯片的 Mac 上启动本地 MLX 模型服务。先核对机型和模型占用的内存。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/RedKenrok/oiu-mlx-daemon"
     }
   },
   "github.com/roberto20961/gvgai-search-agents": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Depth-first search, A*, RTA* and LRTA*(k) agents for a GVGAI puzzle game, compared on the same levels”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "同一道谜题，让四种走法比一场",
+    "summary": "作者在同一解谜游戏里实现四种搜索方法。可对照谁先找到路、谁绕的弯最少。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/roberto20961/gvgai-search-agents"
     }
   },
   "github.com/primeraikstudy001-devx/prime-jarvis-android": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从GitHub收录，原题或简介提到“PRIME JARVIS — An AI-powered personal assistant for Android with voice interaction, intelligent assistance, and device automation.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "在安卓手机上试做语音管家",
+    "summary": "Jarvis 项目提出用语音操作手机。哪些步骤需要手动授权，仍要看真机演示。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/primeraikstudy001-devx/PRIME-JARVIS-ANDROID"
     }
   },
   "github.com/nikhilmurugan/neurofusion": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Multimodal deep learning framework for EEG signal analysis and brain MRI classification using adaptive cross-modal feature fusion.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "把脑电和磁共振图像放在一起研究",
+    "summary": "NeuroFusion 项目研究信号分析和图像分类。代码仓库没有提供临床诊断验证。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/nikhilmurugan/NeuroFusion"
     }
   },
   "github.com/marina-kaya2000/litserve": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从GitHub收录，原题或简介提到“LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "在 Windows 上把模型做成可调用服务",
+    "summary": "仓库介绍用 Python 运行 LitServe 的方法，覆盖批量处理和部署。需先核对硬件及运行环境。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/marina-kaya2000/litserve"
     }
   },
   "github.com/xeemnas15-svg/taimakoagri-ai-shebuildai-project": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从GitHub收录，原题或简介提到“An inclusive AI-powered agricultural support platform connecting smallholder farmers to accessible crop knowledge and preliminary farming guidance in Hausa and English.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "让小农户用熟悉的语言提问",
+    "summary": "TaimakoAgri 试做多语言农业助手。当地作物覆盖和田间使用效果仍需农户反馈。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/xeemnas15-svg/TaimakoAgri-AI-SheBuildAI-Project"
     }
   },
   "github.com/goo-ggg/four-ai-experiments": {
-    "title": "AI 项目进入待核查清单",
-    "summary": "AI 项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Four browser-based AI experiments in Egyptian Arabic: laundry drying hour, deadline promises, negotiation bot, shop-sign dating”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "用埃及口语做四个网页小实验",
+    "summary": "作者把模型放进浏览器，拿晾衣等生活场景做互动练习。可比较改变条件后预测怎样变化。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/goo-ggg/four-ai-experiments"
     }
   },
   "github.com/fiue762/anyrua": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Turn any Vision-Language Model into a smooth Robot-Use Agent across LIBERO, RoboTwin 2.0, and RoboDojo.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "把键鼠控制的机器人交给视觉模型",
+    "summary": "AnyRUA 让人和模型接手同一台模拟机器人，适合对照两者在同一关卡哪里卡住。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/fiue762/AnyRUA"
     }
   },
   "github.com/h3xept/microduck_ios_controller": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Open-source iOS controller for a little walking robot duck: drive, camera, tricks, behaviors and AI companion.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "用手机遥控一只会走路的小鸭",
+    "summary": "Microduck 把两组触控操作放到 iPhone 上。要看小鸭能否按指令转身，还需要配套实物。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/H3xept/microduck_ios_controller"
     }
   },
   "github.com/khalilierfan86-netizen/semnan-robotics-challenges-webots": {
-    "title": "新的机器人项目进入待核查清单",
-    "summary": "新的机器人项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Webots R2025a robotics controllers for all 6 challenges of the 1st National Robot Controller Design Competition (Semnan University) by team BI_ENERGY.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "六组机器人练习放进模拟场地",
+    "summary": "塞姆南大学课程公开 Webots 控制程序和场景，能重跑练习，实物表现另测。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/khalilierfan86-netizen/semnan-robotics-challenges-webots"
     }
   },
   "github.com/numb0x0/ros2-amr-simulation": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Autonomous mobile manipulator in ROS 2 Jazzy and Gazebo: a mecanum robot with a 6-DOF arm that follows plain-English commands to find, pick up and deliver objects. Simulation stage”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "带着机械臂边走边分垃圾",
+    "summary": "项目在仿真里让移动底盘靠近垃圾并分类抓取。碰上湿垃圾能不能夹住仍待实测。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/Numb0x0/ros2-amr-simulation"
     }
   },
   "github.com/justinfan7777777/robotic-cookie-packing": {
-    "title": "新的机器人项目进入待核查清单",
-    "summary": "新的机器人项目进入待核查清单。本轮从GitHub收录，原题或简介提到“MuJoCo cookie packing with camera-based grasp recovery. Compare Skydive and three scripted policies across 48 recorded trials.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "少装一块饼干，机械臂能发现吗",
+    "summary": "模拟装盒时，程序结合画面和已放置记录决定是否补抓。可看一次落空后如何重试。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/JustinFan7777777/robotic-cookie-packing"
     }
   },
   "github.com/yas1i/orbit-handoff": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Ten events. One robot delivery. Which message can the factory trust? A synthetic interoperability challenge by WAJD.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "货到了，怎么确认送对生产线",
+    "summary": "Orbit 演示怎样核对批次、产线和交接权限。示例采用合成数据，实际差错率未知。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/yas1i/orbit-handoff"
     }
   },
   "github.com/baxtinur312/wrong-cup": {
-    "title": "硬件项目进入待核查清单",
-    "summary": "硬件项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Risk-aware shared-control decision simulator for assistive robotics in C11, Python, and HTML5 Canvas”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "桌上两只杯子，机器人该先问吗",
+    "summary": "辅助机器人模拟拿错杯子的情景，比较直接动手和先征求用户意见的代价。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/Baxtinur312/wrong-cup"
     }
   },
   "github.com/bharathtammi/robotic-agent-": {
-    "title": "新的机器人项目进入待核查清单",
-    "summary": "新的机器人项目进入待核查清单。本轮从GitHub收录，原题或简介提到“LLM agent that operates a mobile robot through typed tool interfaces, with an evaluation harness for simulation and ROS2.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "让语言模型指挥移动机器人",
+    "summary": "项目给模型规定可调用的动作，并给完成过程评分。要判断能否安全绕路仍需现场测试。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/Bharathtammi/Robotic-Agent-"
     }
   },
   "github.com/hadijaffri-droid/2-dof-robotic-manipulator": {
-    "title": "新的机器人项目进入待核查清单",
-    "summary": "新的机器人项目进入待核查清单。本轮从GitHub收录，原题或简介提到“A Matlab/Simulink Model of the cartesian coordinate control of a 2 DOF kinematic chain”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "两节机械臂怎样走到指定位置",
+    "summary": "项目在 MATLAB 和 Simulink 里模拟关节运动。可对照目标轨迹与实际模拟轨迹的偏差。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/hadijaffri-droid/2-DOF-Robotic-Manipulator"
     }
   },
   "github.com/alepistella/robot_reservation": {
-    "title": "新的机器人项目进入待核查清单",
-    "summary": "新的机器人项目进入待核查清单。本轮从GitHub收录，原题或简介提到“Reservation for one ROS 2 robot shared by many AI agents or people: exclusive control, queue, lease time, and a rosbag timeline of who commanded what and when.”。当前只作线索，需回到原链接核对作者、日期、版本和完整演示，不能仅凭标题下结论。",
-    "basis": "listing",
-    "check": "当前依据是公开列表或简介，原文、原片和实际可用范围仍需回查。",
+    "title": "多个助手抢用一台机器人，谁先上",
+    "summary": "项目提供机器人预约机制。可让两项任务同时申请同一设备，看是否发生重复占用。",
+    "basis": "source",
     "source": {
-      "label": "打开原始候选",
+      "label": "项目仓库",
       "url": "https://github.com/alepistella/robot_reservation"
+    }
+  },
+  "x.com/status/2135583629422325930": {
+    "title": "Kimi 发布新模型，网友拿它和 Opus 打擂台",
+    "summary": "发帖人用玩笑形容两家发布节奏。Kimi 已公布 K3.2 Flash，帖子没有同场测试。",
+    "basis": "source",
+    "check": "要比快慢，先拿相同文件和任务试。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/cuimao/status/2135583629422325930"
+    }
+  },
+  "x.com/status/2135566442846400671": {
+    "title": "把产品交给 AI 做，你还能判断它做错了吗？",
+    "summary": "作者担心开发者跳过用户需求和代码逻辑，交付后说不出哪里不对。",
+    "basis": "source",
+    "check": "试着关掉聊天窗口，独立说出一条验收条件。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/jason5ng32/status/2135566442846400671"
+    }
+  },
+  "news.ycombinator.com/item?id=51016411": {
+    "title": "Cloudflare 网页少了一句训练承诺",
+    "summary": "论坛用户对照两个日期的网页存档，指出有关自训大模型的措辞有变。",
+    "basis": "source",
+    "check": "文案变动不能单独证明客户数据已被用来训练。",
+    "source": {
+      "label": "讨论帖",
+      "url": "https://news.ycombinator.com/item?id=51016411"
+    }
+  },
+  "garygitton.com/notes/rattle-lineage-audit": {
+    "title": "新语言 Rattle 的代码从哪来",
+    "summary": "Gary Gitton 将仓库与上游项目比对，按他的口径约七成来自已有实现和规范。",
+    "basis": "source",
+    "check": "剩余部分包括证明和测试，别把全部行数算成新功能。",
+    "source": {
+      "label": "查看来源",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit"
+    }
+  },
+  "mistral.ai/pricing": {
+    "title": "Mistral 给重度用户增加 Max 档",
+    "summary": "官方定价页列出 Vibe 的 Max 月费为 74.99 美元，适合长时间使用的用户。",
+    "basis": "source",
+    "check": "论坛说的用量折算值和月费要分开看。",
+    "source": {
+      "label": "查看来源",
+      "url": "https://mistral.ai/pricing/"
+    }
+  },
+  "x.com/status/2135570285911040375": {
+    "title": "社区转发 Anthropic 的比特币研究消息",
+    "summary": "转帖未提供正式采纳或上线记录。",
+    "basis": "listing",
+    "check": "保留发布动态，不推断市场影响。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/murphychen888/status/2135570285911040375"
+    }
+  },
+  "colleo.ideastone.tech": {
+    "title": "让几个 AI 分工操作同一台 Mac",
+    "summary": "Colleo 让用户选任务，分给多个助手在电脑上执行。官网称可沿用现有模型订阅。",
+    "basis": "source",
+    "check": "先用虚构资料测，看看哪些动作需要人确认。",
+    "source": {
+      "label": "查看来源",
+      "url": "https://colleo.ideastone.tech/"
+    }
+  },
+  "cutlistkit.com": {
+    "title": "买回一张板材，怎么切剩料更少",
+    "summary": "CutListKit 在浏览器里安排板材和长条料的切割顺序。",
+    "basis": "source",
+    "check": "同一张板多留一道锯缝，看看还能不能切齐。",
+    "source": {
+      "label": "查看来源",
+      "url": "https://cutlistkit.com/"
+    }
+  },
+  "chicken.fluphies.dev": {
+    "title": "十张照片，给你十秒认一张 AI 图",
+    "summary": "AI Chicken 的预告页介绍每日一轮的真假图片游戏。页面仍写着即将上线。",
+    "basis": "source",
+    "check": "等能答题时再拍首轮和揭晓画面。",
+    "source": {
+      "label": "查看来源",
+      "url": "https://chicken.fluphies.dev/"
+    }
+  },
+  "github.com/jamilerostami/jamile_ai_rag": {
+    "title": "波斯语网站问答先找资料再回答",
+    "summary": "Jamile AI RAG 面向网站咨询，用检索结果辅助生成波斯语答复。",
+    "basis": "source",
+    "check": "先看找不到原文时会不会编答案。",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/jamilerostami/Jamile_AI_RAG"
+    }
+  },
+  "github.com/manii3m/bharatbid_ai_-_smart_tender_verification_-_compliance_platform": {
+    "title": "投标材料交上去前，先查漏项",
+    "summary": "BharatBid 把招标核验和合规检查做成网页项目。",
+    "basis": "source",
+    "check": "拿一项故意缺失的附件看它能否指出原要求。",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/manii3m/BharatBid_AI_-_Smart_Tender_Verification_-_Compliance_Platform"
+    }
+  },
+  "github.com/samrudhichougule/eco-twin-ai": {
+    "title": "用数字模型观察设备运行和能耗",
+    "summary": "Eco-Twin 结合预测和解释工具，尝试还原联网系统的运行状态。",
+    "basis": "source",
+    "check": "需看真实设备读数与预测误差。",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/SamrudhiChougule/Eco-Twin-AI"
+    }
+  },
+  "github.com/kaushikkundu500/krishisakshi": {
+    "title": "农户能用语音讲清作物损失吗",
+    "summary": "KrishiSakshi 让农户用语音准备作物保险索赔材料，仓库列有演示。",
+    "basis": "source",
+    "check": "能整理材料和保险公司认可理赔是两步。",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/kaushikkundu500/KrishiSakshi"
+    }
+  },
+  "github.com/ahmedalbarout00/cosmos-lab": {
+    "title": "改一下初速度，看看轨道怎么变",
+    "summary": "COSMOS LAB 用 Python 做可交互的轨道实验，可以在图上观察运动变化。",
+    "basis": "source",
+    "check": "适合课堂演示，暂缺实物画面。",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/AhmedAlbarout00/cosmos-lab"
+    }
+  },
+  "x.com/status/2135511441415491678": {
+    "title": "Grok Bot 周额度翻倍到1月4日",
+    "summary": "官方宣布所有 Grok Bot 用户在活动期内享受双倍周限额。",
+    "basis": "source",
+    "check": "核对账户里的重置时间，别套到其他 Grok 服务上。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/bot/status/2135511441415491678"
+    }
+  },
+  "x.com/status/2135508670901293479": {
+    "title": "实验室里多少指令由 AI 发出",
+    "summary": "发帖人引用 METR 评估讨论 AI 参与工作的程度。指令占比和公司决策权是两回事。",
+    "basis": "source",
+    "check": "先核样本是哪些任务，不能把帖子里的比例套到全公司。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/dummerspast39/status/2135508670901293479"
+    }
+  },
+  "x.com/status/2135434882679525673": {
+    "title": "Scott Wu 谈自己最担心的 AI 问题",
+    "summary": "他把安全列为当前最重要的问题。帖子表达优先级，缺少能观察的产品变化。",
+    "basis": "source",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/scottwu46/status/2135434882679525673"
+    }
+  },
+  "x.com/status/2135564203012526270": {
+    "title": "辞职做产品的一年，他让 AI 写了封信",
+    "summary": "作者回看离职后做自媒体和产品的经历，分享收到的 AI 回信。",
+    "basis": "source",
+    "check": "个人感受不代表自由职业收入有保障。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/nopinduoduo/status/2135564203012526270"
+    }
+  },
+  "x.com/status/2135602271601766636": {
+    "title": "一张电路板，AI 能连续过几关",
+    "summary": "作者用城市规划解释元件摆放和线路连接。分步成绩不能直接当成整板合格率。",
+    "basis": "source",
+    "check": "要看同一批设计最后能否通过所有检查。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/li9292/status/2135602271601766636"
+    }
+  },
+  "x.com/status/2135465486158647602": {
+    "title": "Anthropic 研究笔记引发讨论",
+    "summary": "转述讨论未来技术变化，未见产品改动或用户需采取的行动。",
+    "basis": "listing",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/degeneratenews/status/2135465486158647602"
+    }
+  },
+  "x.com/status/2135580580737872318": {
+    "title": "以后会有人只为自己做一款游戏吗",
+    "summary": "作者从个人制作经历推测，玩家可能越来越多地决定玩法。",
+    "basis": "source",
+    "check": "缺一个玩家改规则后继续玩的例子。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/cuimao/status/2135580580737872318"
+    }
+  },
+  "x.com/status/2135568439171575966": {
+    "title": "一条视频三小时破两万，作者换了什么",
+    "summary": "作者称尝试用 GPT 在 Skillry 中选工具做内容，并报告播放量上升。",
+    "basis": "source",
+    "check": "单条播放量受选题、发布时间等影响，无法归功于工具。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/starkljm/status/2135568439171575966"
+    }
+  },
+  "x.com/status/2135566230643978253": {
+    "title": "一份华语 AI 创作者名单是怎么排的",
+    "summary": "作者根据 XHunt 等资料介绍榜单末段十位创作者。",
+    "basis": "source",
+    "check": "适合补信源，排名不能替代单篇互动。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/blzz05/status/2135566230643978253"
+    }
+  },
+  "github.com/anthropics/crypto-notes": {
+    "title": "研究笔记仓库进入讨论榜",
+    "summary": "榜单收录了 Anthropic 的一组研究资料。未见普通用户可用的新功能。",
+    "basis": "listing",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/anthropics/crypto-notes"
+    }
+  },
+  "x.com/status/2135573291775787368": {
+    "title": "用自拍找一只和自己神似的动物",
+    "summary": "作者展示 ChatGPT 生成的人像与动物对照图。",
+    "basis": "source",
+    "check": "属于趣味创作，不能拿来做身份或性格判断。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/joeyjia11/status/2135573291775787368"
+    }
+  },
+  "x.com/status/2135566141481517204": {
+    "title": "谁能试用 GPT-Ada",
+    "summary": "作者质疑网上的试用说法。OpenAI 的说明将首批预览限定在通过筛选的受邀企业。",
+    "basis": "source",
+    "check": "展示账号页面前先核对产品和模型名称。",
+    "source": {
+      "label": "查看原帖",
+      "url": "https://x.com/cuimao/status/2135566141481517204"
+    }
+  },
+  "cia.gov/legacy/museum/artifact/insectothopter": {
+    "title": "这只机械蜻蜓，扛不住一阵横风",
+    "summary": "美国中央情报局博物馆展示了上世纪七十年代的仿生飞行器。横风下控制困难，项目没有投入实际使用。",
+    "basis": "source",
+    "check": "馆藏旧物，别写成刚发布的无人机。",
+    "source": {
+      "label": "查看来源",
+      "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/"
+    }
+  },
+  "hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026": {
+    "title": "老式迷你碟还能从浏览器写入音乐",
+    "summary": "Hackaday 介绍用浏览器给 MiniDisc 写入内容的做法。",
+    "basis": "source",
+    "check": "先核实录音机型号和连接要求。",
+    "source": {
+      "label": "查看来源",
+      "url": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/"
+    }
+  },
+  "cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor": {
+    "title": "Feather 规格开发板换上新芯片",
+    "summary": "FeatherS31 系列采用 ESP32-S31，沿用小型开发板的外形。",
+    "basis": "source",
+    "check": "缺少日常使用中能看出的变化。",
+    "source": {
+      "label": "查看来源",
+      "url": "https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/"
+    }
+  },
+  "cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers": {
+    "title": "开源实时系统给小设备加内存隔离",
+    "summary": "CMRX 面向 Arm 和 RISC-V 微控制器，为任务划分内存访问范围。",
+    "basis": "source",
+    "check": "属于开发者工具，暂留资料。",
+    "source": {
+      "label": "查看来源",
+      "url": "https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/"
+    }
+  },
+  "hackaday.com/2026/12/22/chemical-identification-by-atr-ftir": {
+    "title": "从光谱辨认材料的演示",
+    "summary": "文章介绍通过红外光谱识别物质的思路。仅核到题目，尚不能判断未知样本识别效果。",
+    "basis": "listing",
+    "source": {
+      "label": "查看来源",
+      "url": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/"
+    }
+  },
+  "github.com/daza12345x/explorabot": {
+    "title": "小车进了陌生房间，边走边画地图",
+    "summary": "ExploraBot 的作者介绍探索、建图和规划巡逻路线的流程。",
+    "basis": "source",
+    "check": "先看无预设地图的完整实拍。",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/Daza12345x/explorabot"
+    }
+  },
+  "github.com/joangorting/ainders-sound-ciris-ur5e-palomar": {
+    "title": "机械臂路径检查项目公开",
+    "summary": "项目描述涉及机械臂可行区域的验证，暂未核到真机连续操作。",
+    "basis": "listing",
+    "check": "不把数学验证写成现场零碰撞。",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/joangorting/ainders-sound-ciris-ur5e-palomar"
+    }
+  },
+  "github.com/akbarl090/bfc-motion-studio": {
+    "title": "在电脑上给人形机器人排动作",
+    "summary": "BFC Motion Studio 允许在模拟器里编辑动作和查看模型姿态。",
+    "basis": "source",
+    "check": "预览能播放不等于真机站得稳。",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/AkbarL090/bfc-motion-studio"
+    }
+  },
+  "github.com/umarmakki03/viam_intel_hackathon": {
+    "title": "机械臂把有瑕疵的零件分到另一盒",
+    "summary": "项目说明先在桌面上检查紧固件，再控制机械臂分类。",
+    "basis": "source",
+    "check": "要看漏检、误判和抓空后的处理。",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/umarmakki03/viam_intel_hackathon"
+    }
+  },
+  "github.com/scz0729/rua-tensile": {
+    "title": "两只机械臂在模拟器里拉伸材料",
+    "summary": "RUA-Tensile 提供约 30 秒的双臂模拟过程，用于比较测量任务的表现。",
+    "basis": "source",
+    "check": "动画不作实机实验依据。",
+    "source": {
+      "label": "项目仓库",
+      "url": "https://github.com/scz0729/rua-tensile"
     }
   }
 };
