@@ -1,8 +1,107 @@
 window.EDITIONS = [
   {
     "date": "2026-12-24",
-    "summary": "一只机械手脱离手臂后自己爬过14种地面，GPT-Ada把动画素材做成可探索的游戏世界，桌面代理则新增 Windows 入口。",
+    "summary": "戴着手套抽出黑桃 K，另一只机械手用手指爬过 14 种地面。AI 前沿看动画变游戏和桌面助手的操作权限。",
     "items": [
+      {
+        "id": "dexwam-king-of-spades-1224",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "robotDemo": true,
+        "foundDate": "2026-12-24",
+        "eventDate": "论文 2026-12-06 提交，作者总片北京时间 12 月 7 日发布，12 月 23 日见中文报道",
+        "stage": "实验室真机 · 发牌和翻书均为 2 倍速",
+        "title": "机器人戴着手套，翻出一张黑桃K",
+        "fact": "一只机械手托住整叠扑克牌，另一只手把最上面的牌搓开，翻过来放到桌上，露出一张黑桃 K。团队还单独拍了翻书、套杯和翻纸箱。",
+        "angle": "从发牌短片第 4 秒切入，标注 2 倍速。开场问“戴上手套，你能保证一次只搓起一张牌吗？”第 5 秒盯住分开的两个牌角，约第 7 秒露出黑桃 K。接着切到翻书片第 4 秒，看纸张怎么拱起来。",
+        "limit": "团队把发牌和翻书列为真机演示，两条短片均为 2 倍速。训练采集用到遥操作，短片未逐段说明人工介入情况。没有指定牌面的指令，也没有连续发整副牌的测试。公开的五项成功率不含发牌和翻书。",
+        "evidence": "清华大学与生数科技 DexWAM 项目页、作者影片与论文",
+        "heat": "12 月 24 日从中文报道追到作者分镜，单段首发时间未标注",
+        "links": [
+          {
+            "label": "团队原片与五项测试表",
+            "url": "https://zhaorw02.github.io/DexWAM/"
+          },
+          {
+            "label": "发牌近景 · 2 倍速",
+            "url": "https://zhaorw02.github.io/DexWAM/static/videos/demo-king-card-2x.mp4?v=960x420-2x-trimmed"
+          },
+          {
+            "label": "翻书近景 · 2 倍速",
+            "url": "https://zhaorw02.github.io/DexWAM/static/videos/demo-flip-pages-2x-trimmed.mp4"
+          },
+          {
+            "label": "第一作者发布的总片",
+            "url": "https://www.youtube.com/watch?v=9evKxn71T7c"
+          },
+          {
+            "label": "论文与首发日期",
+            "url": "https://arxiv.org/abs/2612.09718"
+          },
+          {
+            "label": "12 月 23 日中文报道",
+            "url": "https://theroboradar.com/news/tsinghua-shengshu-dexwam-dexterous-hand-7ce2cf"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://zhaorw02.github.io/DexWAM/static/videos/demo-king-card-2x.mp4?v=960x420-2x-trimmed",
+            "poster": "https://zhaorw02.github.io/DexWAM/static/videos/demo-king-card.png?v=960x420",
+            "source": "https://zhaorw02.github.io/DexWAM/",
+            "label": "清华 × 生数 · 抽牌亮出黑桃 K，2 倍速",
+            "alt": "戴黑手套的机械手从另一只手托着的牌堆里抽出黑桃 K，亮出牌面放上桌"
+          },
+          {
+            "kind": "video",
+            "url": "https://zhaorw02.github.io/DexWAM/static/videos/demo-flip-pages-2x-trimmed.mp4",
+            "poster": "https://zhaorw02.github.io/DexWAM/static/videos/demo-flip-pages.png",
+            "source": "https://zhaorw02.github.io/DexWAM/",
+            "label": "清华 × 生数 · 指尖翻书，2 倍速",
+            "alt": "机器人用指尖带起书页，纸张弯成拱形，再越过书脊落下"
+          },
+          {
+            "kind": "video",
+            "url": "https://zhaorw02.github.io/DexWAM/static/videos/demo-stack-standard-focused.mp4",
+            "poster": "https://zhaorw02.github.io/DexWAM/static/videos/demo-stack-standard-focused.png",
+            "source": "https://zhaorw02.github.io/DexWAM/",
+            "label": "清华 × 生数 · 三只杯子套在一起",
+            "alt": "机器人先把紫杯放进蓝杯，再把第三只杯子叠进去"
+          },
+          {
+            "kind": "video",
+            "url": "https://zhaorw02.github.io/DexWAM/static/videos/demo-flip-standard-focused.mp4?v=trim-tail-20261202",
+            "poster": "https://zhaorw02.github.io/DexWAM/static/videos/demo-flip-standard-focused.png",
+            "source": "https://zhaorw02.github.io/DexWAM/",
+            "label": "清华 × 生数 · 两只手把纸箱立起来",
+            "alt": "机器人双手扶住纸箱两侧，将纸箱翻到窄面着地"
+          }
+        ],
+        "brief": {
+          "creator": "清华大学 × 生数科技 · DexWAM 团队",
+          "use": "拍一组戴手套发牌的真人对照",
+          "emotion": "牌角分开的瞬间，底下那叠还整整齐齐",
+          "feature": "两只机械手分工，一只托住牌堆，另一只让顶牌错开、捏起再翻面。摄像头分别装在头部和手腕。",
+          "highlight": "发牌时得把一张硬牌从整叠里分开。换成更软的书页，指尖先把纸带弯，纸拱过书脊才落下。两段近景可以来回切着看。",
+          "reason": "冬天戴手套连掏张卡都费劲。看这只手发牌，先别看花色，盯住底下第二张牌有没有跟着出来。",
+          "questions": [
+            "换成两张容易粘在一起的新牌，还能一次只抽一张吗？",
+            "连发一圈会不会漏人或多发？",
+            "翻书时，能按指定页码停下吗？"
+          ],
+          "access": "项目页可直接播放四段实拍。研究团队开放了模型和训练代码，复现实验还需双臂、机械手和相机。",
+          "comparison": [
+            [
+              "有重复测试",
+              "叠杯、喷花、翻箱、抓试管和分类，每项各测 20 次。"
+            ],
+            [
+              "只展示了片段",
+              "抽牌和翻书没有列入这五项，无法据此推算成功率。"
+            ]
+          ]
+        }
+      },
       {
         "id": "ethz-walking-hand-1224",
         "category": "硬科技",

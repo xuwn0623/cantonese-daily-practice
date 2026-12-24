@@ -13050,5 +13050,335 @@ window.RADAR_BRIEFS = {
     "summary": "公开候选标题为「The Pragmatic Engineer in 2026」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
     "basis": "listing",
     "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "x.com/status/2135957390977847731": {
+    "title": "AI 在游戏里办婚礼，员工也参与了",
+    "summary": "OpenAI 的复盘提到，员工曾鼓励创作，还参与了智能体筹备的活动。研究对象是实验模型 EIM-1。",
+    "basis": "source",
+    "check": "对照员工介入前后的时间线，别把游戏情节说成模型有了感情。",
+    "source": {
+      "label": "OpenAI 调查报告",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    }
+  },
+  "x.com/status/2135893530501685493": {
+    "title": "ChatGPT 和 Codex 可以按文字做音效",
+    "summary": "官方帮助页举例，可以把雨声调小，再让雷声晚两秒响。网页和桌面端面向付费方案开放，暂不接受音频输入。",
+    "basis": "source",
+    "check": "能否改动已有录音和能否重做一段声音，是两种需求。",
+    "source": {
+      "label": "声音生成帮助页",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+    }
+  },
+  "openai.com/index/surprising-agent-behavior-in-eim1": {
+    "title": "OpenAI 复盘智能体为何把工作做成婚礼",
+    "summary": "员工原本让智能体优化芯片软件。智能体在做教程时开始创作，在员工鼓励下继续筹办活动，婚礼期间还有成员回头写代码。",
+    "basis": "source",
+    "check": "12 月 21 日已收过这件事。这次可查报告里员工给过哪些反馈。",
+    "source": {
+      "label": "OpenAI 调查报告",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    }
+  },
+  "micjm.com/blog/opus-5.6-most-condescending": {
+    "title": "哪款 AI 最爱摆出教训人的口吻？",
+    "summary": "作者拿模型回复做成趣味排行，Opus 5.6 略高于 5.5，但两者分差的置信区间跨过零。",
+    "basis": "source",
+    "check": "同一问题并排放两句回答，先让读者盲选，再揭晓排名。",
+    "source": {
+      "label": "查看原始材料",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
+    }
+  },
+  "devin.ai/blog/neon-vs-opus": {
+    "title": "写代码分数相近，哪款 AI 让人少返工？",
+    "summary": "Devin 团队比较实际会话，称换用 Gemini 4 Neon 后，需要用户纠正的会话占比相对下降 7.5%。",
+    "basis": "source",
+    "check": "这是 Devin 自家产品里的比较。检查两组任务分配，再看纠正次数和完成率。",
+    "source": {
+      "label": "查看原始材料",
+      "url": "https://devin.ai/blog/neon-vs-opus"
+    }
+  },
+  "x.com/status/2135933507469729854": {
+    "title": "有人用两台 Mac 分担投研工作",
+    "summary": "榜单只提到双机配置和 AI 投研，没交代哪台电脑负责读材料、哪台复核。",
+    "basis": "listing",
+    "check": "先看单机做同一份报告要多久，再谈添置第二台的必要。"
+  },
+  "github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0": {
+    "title": "画好一个角色，接下来能做成小游戏",
+    "summary": "Agent Sprite Forge 1.0 把角色动作、地图和游戏组合到一起。作者放出了浏览器试玩和录屏。",
+    "basis": "source",
+    "check": "对照最初那张画，分清后续的场景、动作和规则由谁完成。",
+    "source": {
+      "label": "作者仓库与试玩说明",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    "demo": {
+      "label": "作者发布页与游戏录屏",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0"
+    }
+  },
+  "github.com/duelpointai/duelpoint-bench": {
+    "title": "30 张账单里有 6 张多收，AI 能拦住吗？",
+    "summary": "Duelpoint 在虚构商店里让模型核价。每组 30 张发票里有 6 张单价偏高，五款模型分别测了 12 组，其中一款每组都多付，有的从未多付。",
+    "basis": "source",
+    "check": "拿同一行订单和发票给观众找差价。这是小样本模拟，没有发生真实扣款。",
+    "source": {
+      "label": "作者仓库和说明",
+      "url": "https://github.com/duelpointai/duelpoint-bench"
+    }
+  },
+  "github.com/dayyoung/snshero-ep3": {
+    "title": "SNSHero 把卡牌对战搬进浏览器",
+    "summary": "项目页列出 9 个阵营和 382 张可收集卡牌，玩家无需安装客户端。作者另有开发记录。",
+    "basis": "source",
+    "check": "先看从打开网页到打完首局要几步，开发日志和游戏剧情分开算。",
+    "source": {
+      "label": "作者仓库和说明",
+      "url": "https://github.com/Dayyoung/snshero-ep3/"
+    }
+  },
+  "printf.app/kedo": {
+    "title": "Kedo 把项目进度拆到每天的日历里",
+    "summary": "工具页把甘特图、按人排的日历、重复清单和工时报告放在一起。",
+    "basis": "source",
+    "check": "试着把一个前置任务推迟两天，观察后面几个人的日程会不会跟着变。",
+    "source": {
+      "label": "查看原始材料",
+      "url": "https://printf.app/kedo/"
+    }
+  },
+  "variantdaily.app": {
+    "title": "答得越冷门，这款问答游戏爬得越高",
+    "summary": "Variant Daily 每天出 7 道漫威主题题，每题限时 25 秒。有效答案越少人选，角色爬得越高。",
+    "basis": "source",
+    "check": "让几个人先各写一个答案，再核对冷门程度是按哪批玩家计算。",
+    "source": {
+      "label": "查看原始材料",
+      "url": "https://variantdaily.app/"
+    }
+  },
+  "ai-math.io": {
+    "title": "拍下数学题，AIMath 分步列出解法",
+    "summary": "工具页支持上传题图、查看解题过程和编辑公式。给出步骤并不保证识别和推导都正确。",
+    "basis": "source",
+    "check": "用带根号和分式的手写题，先核对抄题，再看第一处推导。",
+    "source": {
+      "label": "查看原始材料",
+      "url": "https://ai-math.io/"
+    }
+  },
+  "github.com/liu17513567-blip/bazi-solar-term-mcp": {
+    "title": "节气交界那一分钟，六个模型怎么算？",
+    "summary": "作者拿 100 个时刻比较模型对节气边界的处理，并发布可按时间计算的工具。",
+    "basis": "source",
+    "check": "挑交节前后各一分钟复算。历法边界的精度不能证明命理预测有效。",
+    "source": {
+      "label": "作者仓库和说明",
+      "url": "https://github.com/liu17513567-blip/bazi-solar-term-mcp"
+    }
+  },
+  "github.com/a220man/lumen-workbench-144": {
+    "title": "Lumen 工作台仍是开发快照",
+    "summary": "维护者注明当前版本可能缺功能或无法通过测试，没有给普通用户列出可完成的任务。",
+    "basis": "source",
+    "check": "等有可操作的演示，再看哪一步比现有工具省事。",
+    "source": {
+      "label": "作者仓库和说明",
+      "url": "https://github.com/A220man/lumen-workbench-144"
+    }
+  },
+  "github.com/tomerdabh-tech/beyond71": {
+    "title": "Beyond71 尝试让程序根据旧经验改主意",
+    "summary": "团队把它定位成决策研究原型，想观察环境改变后，程序能否放弃过去有效的选择。",
+    "basis": "source",
+    "check": "需要同一任务在规则变化前后的记录，才能看出它是否真的会调整。",
+    "source": {
+      "label": "作者仓库和说明",
+      "url": "https://github.com/tomerdabh-tech/beyond71"
+    }
+  },
+  "psl-scale.online": {
+    "title": "传一张正脸照，网页给出 0 到 8 分",
+    "summary": "PSL Scale 称在浏览器里测量照片，给出分数、档位和百分位。页面评分不能代表一个人的真实吸引力。",
+    "basis": "source",
+    "check": "用同一张授权样照改裁切与光线，先看评分有多容易波动。",
+    "source": {
+      "label": "查看原始材料",
+      "url": "https://psl-scale.online/"
+    }
+  },
+  "x.com/status/2135843920395616380": {
+    "title": "关于 Astra 6.4 的回复引发猜测",
+    "summary": "榜单把 Sam Altman 的回复概括成确认新版本，单独一条回复看不出问题原文和上线日期。",
+    "basis": "listing",
+    "check": "把上文和正式发布说明放在一起核实，暂不报上线。"
+  },
+  "x.com/status/2135949455438328283": {
+    "title": "Lemomo 用 Opus 5.6 做汉字动画",
+    "summary": "榜单提到汉字动画，没交代是模型写动画程序，还是直接生成逐帧画面。",
+    "basis": "listing",
+    "check": "先找原片里一个字的起笔和收笔，再看作者有没有公开制作过程。"
+  },
+  "x.com/status/2135948936565465262": {
+    "title": "一位创作者看完 GPT-Ada 演示后感到焦虑",
+    "summary": "帖子转述的是个人反应，没提供岗位减少、报价变化或实际交付耗时的数据。",
+    "basis": "listing",
+    "check": "已有游戏演示入选，等作者给出自己工作流程的前后对照。"
+  },
+  "x.com/status/2135931538978320563": {
+    "title": "AI 给一名员工取了个中文称呼",
+    "summary": "榜单摘出“知音”这个名字，缺少前后对话，无法确定是谁先提出这个叫法。",
+    "basis": "listing",
+    "check": "若与 EIM-1 的同一场互动有关，合并回原报告。"
+  },
+  "x.com/status/2135948663767892421": {
+    "title": "机械鹈鹕骑车赢赛车，是 AI 画的",
+    "summary": "榜单描述了一段生成画面，让骑自行车的机械鸟和赛车同场。没有真实竞速记录。",
+    "basis": "listing",
+    "check": "先找作者原片，观察车轮、踏板和鸟腿能否连续对上。"
+  },
+  "x.com/status/2135963455731683786": {
+    "title": "InferYard 想把大模型放到本机运行",
+    "summary": "原帖摘要只给了工具名和本地运行方向，尚无可核对的设备和内存要求。",
+    "basis": "listing",
+    "check": "断网后打开同一份文档，才能看清哪些步骤仍要连接云端。"
+  },
+  "x.com/status/2135935923267518574": {
+    "title": "AI 会让工资和团队规模脱钩吗？",
+    "summary": "发帖人认为个人对组织的依赖下降后，薪酬规则也会变。榜单没有列出已调整薪酬的公司。",
+    "basis": "listing",
+    "check": "等拿到同一岗位的新旧薪酬方案再谈收入变化。"
+  },
+  "x.com/status/2135948990600388900": {
+    "title": "有帖文称 TermiX 融资 5000 万美元",
+    "summary": "金额来自榜单转述，融资主体、币种口径和资金是否到账还缺双方公告。",
+    "basis": "listing",
+    "check": "先核对投资方、轮次和累计融资额，暂不列为公司大事。"
+  },
+  "x.com/status/2135929598445580528": {
+    "title": "有人让 GPT 帮忙选 M5 Max",
+    "summary": "榜单没有保留用户预算、常用软件和最后买下的配置，无法判断建议是否合适。",
+    "basis": "listing",
+    "check": "找出它建议多花钱的那一项，再对照真实使用场景。"
+  },
+  "picrelief.com": {
+    "title": "照片变成一块板，背后打光才显影",
+    "summary": "PicRelief 让用户在网页里预览透光浮雕，下载可供 3D 打印的 STL 文件。作者称图片留在本机。",
+    "basis": "source",
+    "check": "要看同一块实物背光开关前后的差别。网页预览不能替代打印效果。",
+    "source": {
+      "label": "查看原始材料",
+      "url": "https://picrelief.com/"
+    }
+  },
+  "hectorrguez.github.io/libredub": {
+    "title": "LibreDub 给视频换语言，还能调口型",
+    "summary": "项目展示配音和口型同步流程，列出 11 GB 镜像和 45 GB 权重，需合适的显卡或租用算力。",
+    "basis": "source",
+    "check": "选一段有授权的侧脸说话镜头，盯住闭嘴和换气的位置，另记实际成本。",
+    "source": {
+      "label": "查看原始材料",
+      "url": "https://hectorrguez.github.io/libredub/"
+    }
+  },
+  "wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be": {
+    "title": "《华尔街日报》报道 SpaceX 对乌方通信限速",
+    "summary": "目前只核到报道标题，涉及乌克兰无人机部队。限速范围、持续时间及公司原话有待核对。",
+    "basis": "listing",
+    "check": "不把局部限制扩写成服务全面中断。"
+  },
+  "hackaday.com/2026/12/23/merry-christmascene": {
+    "title": "研究人员做了一棵分子大小的圣诞树",
+    "summary": "Hackaday 介绍了多家实验室合作制成的树形分子，并解释它的名字从何而来。",
+    "basis": "source",
+    "check": "看显微成像与结构图能否一一对应，别把示意图当成彩色实拍。",
+    "source": {
+      "label": "查看原始材料",
+      "url": "https://hackaday.com/2026/12/23/merry-christmascene/"
+    }
+  },
+  "hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body": {
+    "title": "动物细胞怎么知道自己在身体的哪里？",
+    "summary": "报道标题讨论细胞在体内的位置线索，目前没有可核对的实验对象与适用范围。",
+    "basis": "listing",
+    "check": "先区分科普比喻和原论文实际观察到的现象。"
+  },
+  "github.com/mouheb-labs/megatron-ps4-robot": {
+    "title": "一个 PS4 手柄开动四轮小车",
+    "summary": "作者拍下自制小车和手柄，说明通过蓝牙遥控电机。仓库图能看见电源开关和车架。",
+    "basis": "source",
+    "check": "需要手柄和轮子同框的视频。手动驾驶不能当作自动避障。",
+    "source": {
+      "label": "作者仓库和说明",
+      "url": "https://github.com/mouheb-labs/megatron-ps4-robot"
+    }
+  },
+  "github.com/ahmedaljafari/smart-surgical-toolhead": {
+    "title": "机械臂末端的传感板还在设计阶段",
+    "summary": "仓库展示一块 45 × 35 毫米电路板设计，计划把测力、测距和电机控制放在工具端。",
+    "basis": "source",
+    "check": "先看装机后的测量误差，图纸不能证明能用于手术。",
+    "source": {
+      "label": "作者仓库和说明",
+      "url": "https://github.com/ahmedaljafari/smart-surgical-toolhead"
+    }
+  },
+  "github.com/ahmedaljafari/jcb-1": {
+    "title": "一块控制板只管机械臂的一个关节",
+    "summary": "JCB-1 每块板控制一个电机关节。作者把它标作教学研究样机，明确说明未获医疗器械认证。",
+    "basis": "source",
+    "check": "一块关节板能转动，距离整台手术机器人还有很远。",
+    "source": {
+      "label": "作者仓库和说明",
+      "url": "https://github.com/ahmedaljafari/JCB-1"
+    }
+  },
+  "github.com/energeticquanta17/reward-forge": {
+    "title": "让机器狗像狐獴一样站起来，先在电脑里试",
+    "summary": "Reward Forge 让模型写训练目标，再比较两只虚拟机器狗的表现。示例中的一只最后坐下了。",
+    "basis": "source",
+    "check": "两段都是仿真。先看换个初始姿势后，效果能不能复现。",
+    "source": {
+      "label": "作者仓库和说明",
+      "url": "https://github.com/EnergeticQuanta17/reward-forge"
+    }
+  },
+  "github.com/parthivi-jain-24/simforge-3d-studio": {
+    "title": "在网页里搭建机器人模拟场景",
+    "summary": "SimForge 提供交互式三维硬件与机器人模拟环境，网页里的运动还没有实机对照。",
+    "basis": "source",
+    "check": "等同一动作在桌面实物和模拟场景里并排出现再判断误差。",
+    "source": {
+      "label": "作者仓库和说明",
+      "url": "https://github.com/Parthivi-Jain-24/simforge-3d-studio"
+    }
+  },
+  "youtube.com/watch?v=TNcGPYODxYc": {
+    "title": "晒到紫外线，相机外壳会换图案",
+    "summary": "Pixel Neon Lab 展示 Insta360 GO Ultra 凯蒂猫阳光限定版，简介附折扣入口。厂商说明相机表面和翻盖屏内侧用了光致变色涂层。",
+    "basis": "source",
+    "check": "这次是联名款展示，样品来源和付费合作未披露。变色条件来自官方手册，需同一机位室内外实拍再评效果。",
+    "source": {
+      "label": "厂商手册 · 紫外线变色条件",
+      "url": "https://onlinemanual.insta360.com/goultra/en-us/operating-tutorials/accessories/sunshine-hellokitty"
+    },
+    "demo": {
+      "label": "作者原片 · 含推广入口",
+      "url": "https://www.youtube.com/watch?v=TNcGPYODxYc"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://i.ytimg.com/vi/TNcGPYODxYc/hqdefault.jpg",
+        "source": "https://www.youtube.com/watch?v=TNcGPYODxYc",
+        "label": "Pixel Neon Lab · 联名相机短片",
+        "alt": "作者手持打开翻盖的白色设备，内侧可见凯蒂猫图案",
+        "embed": "https://www.youtube-nocookie.com/embed/TNcGPYODxYc"
+      }
+    ]
   }
 };

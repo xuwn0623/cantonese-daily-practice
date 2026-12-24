@@ -1,7 +1,7 @@
 window.VIEWPOINT_EDITIONS = [
   {
     "date": "2026-12-24",
-    "summary": "2 条常规观点和 1 条 AI 实用技巧。今天把 AI 攻击先找测试站、会议记录权限和桌面代理的首次测试动作讲清楚。",
+    "summary": "网站遇袭时别漏查测试站。用 AI 记会议前，先确认谁能看到记录和待办。",
     "items": [
       {
         "id": "viewpoint-1224-test-sites",

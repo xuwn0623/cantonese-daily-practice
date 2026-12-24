@@ -1,7 +1,7 @@
 window.COMPANY_EDITIONS = [
   {
     "date": "2026-12-24",
-    "summary": "人形机器人开始试做地板施工，Gausium 把清洁机器人铺进英国 1300 家便利店。",
+    "summary": "英国 1300 家 Tesco Express 门店计划引入清洁机器人。员工先带它走一遍过道，厂商尚未披露铺设进度。",
     "items": [
       {
         "id": "gausium-tesco-mira-1224",
