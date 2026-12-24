@@ -1,5 +1,48 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-24",
+    "summary": "2 条常规观点和 1 条 AI 实用技巧。今天把 AI 攻击先找测试站、会议记录权限和桌面代理的首次测试动作讲清楚。",
+    "items": [
+      {
+        "id": "viewpoint-1224-test-sites",
+        "title": "网站被打，先查测试站",
+        "category": "职场与创作",
+        "claim": "网站安全检查不能只盯正式主页，测试站、旧域名和公开 API 也要列入清单。",
+        "fact": "Cloudflare 称其事件响应团队自12月1日起接到的网络攻击响应电话增加3000%，并指出攻击者更常先找开发、测试、预发布和质量保证环境。这个数字是响应电话的公司口径，不是攻击数量。",
+        "angle": "第一镜打开域名清单，把 staging、test、preview 和旧子域名圈出来。接着给测试站加身份验证，再演示保留日志和撤销异常凭据。",
+        "limit": "Cloudflare 的数据来自自身事件响应团队，未公开基数和独立审计，不能据此计算所有网站的攻击增长率。",
+        "evidence": "Cloudflare 原始安全分析与 TechCrunch 报道",
+        "links": [
+          {
+            "label": "Cloudflare 原始文章",
+            "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+          },
+          {
+            "label": "TechCrunch 报道",
+            "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-1224-meeting-followup",
+        "title": "AI记住会议承诺，谁能看到记录？",
+        "category": "AI 实用技巧",
+        "claim": "会议 AI 的价值不只是生成摘要，还会把口头承诺变成后续任务。使用前要先确认录音、转写和任务记录的访问范围。",
+        "fact": "OpenAI 更新说明称，符合条件的 ChatGPT Business 和 Enterprise 用户可让 Dot 在获得所有人同意后跟进会议、转写并生成行动项，记录存入 ChatGPT Space，Enterprise 还需要管理员开启。",
+        "angle": "第一镜用一场明确征得同意的测试会议，说出一个具体承诺。会议结束后对照转写、行动项和 Space 的访问权限，拍清谁能看到。",
+        "limit": "功能正在向符合条件的企业用户推出，平台、管理员设置和地区会影响入口，不能当作普通个人账户默认能力。",
+        "evidence": "OpenAI Help Center 12月22日更新说明",
+        "links": [
+          {
+            "label": "ChatGPT Release Notes",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+          }
+        ],
+        "tryIt": "只在征得所有参会者同意的测试会议里使用。会后先看转写、行动项和 ChatGPT Space 的访问范围，再决定是否把它接入真实会议。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "summary": "3 条常规观点和 1 条 AI 实用技巧。新增材料集中在长文核验、浏览器反诈和 AI 技能权限，未重复昨天的两篇小红书历史图文。",
     "items": [

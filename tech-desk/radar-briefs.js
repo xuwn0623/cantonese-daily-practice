@@ -12628,5 +12628,427 @@ window.RADAR_BRIEFS = {
       "label": "项目仓库",
       "url": "https://github.com/scz0729/rua-tensile"
     }
+  },
+  "x.com/status/2135821781680509089": {
+    "title": "Claude Code 创作者公开工作流",
+    "summary": "原帖只显示 Claude Code 创作者分享新工作流，具体步骤和适用版本需回原帖核对。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "x.com/status/2135786915664404675": {
+    "title": "AI线索：塞娜·威廉姆斯称自己正开发AI智能体",
+    "summary": "公开候选标题为「塞娜·威廉姆斯称自己正开发AI智能体」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "x.com/status/2135655311566643666": {
+    "title": "AI线索：AI安全是人类首要问题",
+    "summary": "公开候选标题为「AI安全是人类首要问题」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "x.com/status/2135562065960137127": {
+    "title": "AI线索：马斯克称人类未完全控制Anthropic AI",
+    "summary": "公开候选标题为「马斯克称人类未完全控制Anthropic AI」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "x.com/status/2135793003688288338": {
+    "title": "GPT-Ada 开始展示可编辑的三维世界",
+    "summary": "OpenAI 的原帖展示 GPT-Ada 的动画与三维创作方向。详细画面和开放范围以 Animating worlds 官方页面为准。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://openai.com/index/animating-worlds/"
+    }
+  },
+  "x.com/status/2135794243004502515": {
+    "title": "AI线索：星舰43着陆捕获系人类制造",
+    "summary": "公开候选标题为「星舰43着陆捕获系人类制造」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "news.ycombinator.com/item?id=51020354": {
+    "title": "AI线索：Ask HN: Will \"AI Safety and Guardrails\" ul",
+    "summary": "公开候选标题为「Ask HN: Will \"AI Safety and Guardrails\" ul」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart": {
+    "title": "Kimi K3.2 Flash 开放接口说明",
+    "summary": "Kimi 官方文档介绍 K3.2 Flash 的调用入口。模型版本、价格和上下文限制仍需按文档当前页面核对。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+    }
+  },
+  "news.ycombinator.com/item?id=51025030": {
+    "title": "AI线索：Tell HN: Anthropic doesn't need you foreve",
+    "summary": "公开候选标题为「Tell HN: Anthropic doesn't need you foreve」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "news.ycombinator.com/item?id=51027707": {
+    "title": "AI线索：Tell HN: OpenAI is nerfing their models to",
+    "summary": "公开候选标题为「Tell HN: OpenAI is nerfing their models to」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "adriankrebs.ch/hn-lab-sentiment": {
+    "title": "AI线索：Show HN: Tracking HN sentiment on AI labs ",
+    "summary": "公开候选标题为「Show HN: Tracking HN sentiment on AI labs 」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "plicara.ai/essays/bitter-lesson-still-upon-us": {
+    "title": "AI线索：The bitter lesson is still upon us",
+    "summary": "公开候选标题为「The bitter lesson is still upon us」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "fortressofdoors.com/the-great-ai-freakout-is-coming": {
+    "title": "AI线索：The great AI freakout is coming",
+    "summary": "公开候选标题为「The great AI freakout is coming」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/erfanzar/inferrex": {
+    "title": "AI线索：Show HN: Inferrax – Rust and Metal 4.1 LLM",
+    "summary": "公开候选标题为「Show HN: Inferrax – Rust and Metal 4.1 LLM」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "metr.org/blog/2026-12-22-anthropic-control-assessment": {
+    "title": "METR 评估 Anthropic 智能体监控",
+    "summary": "METR 公布一份关于智能体控制与监控的独立评估。报告条件、任务数量和失败比例要回原文逐项核对。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    }
+  },
+  "theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": {
+    "title": "AI线索：Auditors Got a Peek Inside Anthropic. They",
+    "summary": "公开候选标题为「Auditors Got a Peek Inside Anthropic. They」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/comfy-org/comfyui/releases/tag/v0.50.0": {
+    "title": "AI线索：ComfyUI · v0.50.0",
+    "summary": "公开候选标题为「ComfyUI · v0.50.0」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "latent.space/p/openai-agentic-modes": {
+    "title": "AI线索：OpenAI Best Practices for Persistent Mode,",
+    "summary": "公开候选标题为「OpenAI Best Practices for Persistent Mode,」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "latent.space/p/ainews-openhands-micro1": {
+    "title": "AI线索：[AINews] The $100M market for your company",
+    "summary": "公开候选标题为「[AINews] The $100M market for your company」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/tech-side-quest/phantom": {
+    "title": "在本地分离重叠说话人的声音",
+    "summary": "Phantom 项目介绍本地音视频处理，目标是从多人重叠说话中分离指定发言者。需要实测噪声、语言和隐私条件。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://github.com/Tech-Side-Quest/phantom"
+    }
+  },
+  "github.com/amplifiedarchitect/sumobrowser": {
+    "title": "给 AI 助手用的私有 Chromium 浏览器",
+    "summary": "Sumo 项目提供面向 AI 助手的私有 Chromium 浏览器。权限、浏览历史和代理调用方式尚需查看代码与实际运行结果。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://github.com/amplifiedarchitect/SumoBrowser"
+    }
+  },
+  "github.com/dong-ziqi/pptbuddy": {
+    "title": "给演示文稿做逐页大纲和局部改图",
+    "summary": "PPTBuddy 项目介绍逐页大纲、自由画布和选区改图。当前只见仓库简介，导出稳定性和中文效果需要实测。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://github.com/dong-ziqi/pptbuddy"
+    }
+  },
+  "github.com/a220man/vector-console-148": {
+    "title": "AI线索：A220man/vector-console-148",
+    "summary": "公开候选标题为「A220man/vector-console-148」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "halflight.zindex.co.uk?from=hn": {
+    "title": "AI线索：Show HN: Halflight – a browser strategy ga",
+    "summary": "公开候选标题为「Show HN: Halflight – a browser strategy ga」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/scalerize/infinitegpu": {
+    "title": "AI线索：Show HN: InfiniteGPU splits a single LLM a",
+    "summary": "公开候选标题为「Show HN: InfiniteGPU splits a single LLM a」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "ai-model-frontier.pages.dev": {
+    "title": "AI线索：Show HN: 3D chart of AI model cost vs. tas",
+    "summary": "公开候选标题为「Show HN: 3D chart of AI model cost vs. tas」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "benefitpredict.org": {
+    "title": "把美国医疗价格谈判结果做成公开查询",
+    "summary": "项目称提供公开的美国医疗价格数据和查询工具。数据覆盖、更新时间与实际账单差异仍需对照。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/naqashafzal/ai-content-studio": {
+    "title": "AI线索：Show HN: AI Content Studio – open-source, ",
+    "summary": "公开候选标题为「Show HN: AI Content Studio – open-source, 」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "fuse.science/agents": {
+    "title": "AI线索：Show HN: An AI-run, indexable journal wher",
+    "summary": "公开候选标题为「Show HN: An AI-run, indexable journal wher」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "testflight.apple.com/join/bfpJ8c6R": {
+    "title": "AI线索：Show HN: Anyroll, vintage cameras as worki",
+    "summary": "公开候选标题为「Show HN: Anyroll, vintage cameras as worki」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "diting.aginx.net/blog/v0184-en.html": {
+    "title": "AI线索：Show HN: Diting – 7.1 MB Rust+V8 browser e",
+    "summary": "公开候选标题为「Show HN: Diting – 7.1 MB Rust+V8 browser e」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "huddloop.com": {
+    "title": "AI线索：Show HN: Huddloop – Browser video calls wi",
+    "summary": "公开候选标题为「Show HN: Huddloop – Browser video calls wi」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "x.com/status/2135713631870341146": {
+    "title": "AI线索：Anthropic Agent规模超METR",
+    "summary": "公开候选标题为「Anthropic Agent规模超METR」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "x.com/status/2135554079753711864": {
+    "title": "AI线索：Slop Sans检测AI",
+    "summary": "公开候选标题为「Slop Sans检测AI」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "x.com/status/2135852531658129689": {
+    "title": "AI线索：Qwen3.8蒸馏提效97%",
+    "summary": "公开候选标题为「Qwen3.8蒸馏提效97%」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/satya-ai-guru/inside-ai": {
+    "title": "AI线索：satya-ai-guru/inside-ai",
+    "summary": "公开候选标题为「satya-ai-guru/inside-ai」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/arjoghosh12/jarvis-your-personal-ai-development-assistant": {
+    "title": "AI线索：ArjoGhosh12/JARVIS-Your-Personal-AI-Develo",
+    "summary": "公开候选标题为「ArjoGhosh12/JARVIS-Your-Personal-AI-Develo」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/nikita-59/amd-xtts-v2": {
+    "title": "AI线索：Nikita-59/amd-xtts-v2",
+    "summary": "公开候选标题为「Nikita-59/amd-xtts-v2」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/liquidsilver2000/healthcare-ai-diagnostics": {
+    "title": "AI线索：Liquidsilver2000/healthcare-ai-diagnostics",
+    "summary": "公开候选标题为「Liquidsilver2000/healthcare-ai-diagnostics」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "spectrum.ieee.org/top-robots-stories-2026": {
+    "title": "硬件线索：The Top 5 Robotics Stories of 2026",
+    "summary": "公开候选标题为「The Top 5 Robotics Stories of 2026」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "science.org/doi/abs/10.1126/scirobotics.aej8964?af=R": {
+    "title": "硬件线索：Legged robots for the next decade: From lo",
+    "summary": "公开候选标题为「Legged robots for the next decade: From lo」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "science.org/doi/abs/10.1126/scirobotics.ael8602?af=R": {
+    "title": "硬件线索：Small drones: From agile flight to embodie",
+    "summary": "公开候选标题为「Small drones: From agile flight to embodie」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "x.com/status/2135715950850867289": {
+    "title": "机器人只用一个样本也能做操作吗",
+    "summary": "X 帖标题提到 sim2real 单样本机器人操作。当前未核对完整视频和成功条件，先留作原帖线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "science.org/doi/abs/10.1126/scirobotics.aeo3622?af=R": {
+    "title": "硬件线索：Reflecting on a decade of Science Robotics",
+    "summary": "公开候选标题为「Reflecting on a decade of Science Robotics」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "yle.fi/a/74-20263893": {
+    "title": "硬件线索：Air Force shoots down probable drone suspe",
+    "summary": "公开候选标题为「Air Force shoots down probable drone suspe」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends": {
+    "title": "硬件线索：Overengineering a Router to Show off to Fr",
+    "summary": "公开候选标题为「Overengineering a Router to Show off to Fr」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time": {
+    "title": "硬件线索：The Pregnancy Test Actually IS Positive fo",
+    "summary": "公开候选标题为「The Pregnancy Test Actually IS Positive fo」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "liliputing.com/steamos-gains-nvidia-support-lilygo-launches-a-blackberry-like-handheld-with-lora-and-an-e-ink-display-liliputing-news-roundup": {
+    "title": "硬件线索：SteamOS gains NVIDIA support, LILYGO launc",
+    "summary": "公开候选标题为「SteamOS gains NVIDIA support, LILYGO launc」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced": {
+    "title": "硬件线索：FLOSS Weekly Episode 886: You Got Bruced",
+    "summary": "公开候选标题为「FLOSS Weekly Episode 886: You Got Bruced」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science": {
+    "title": "硬件线索：2026 Supercon Talks: Thin Films for Scienc",
+    "summary": "公开候选标题为「2026 Supercon Talks: Thin Films for Scienc」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "cnx-software.com/2026/12/23/lilygo-t-deck-max-a-blackberry-like-handheld-with-esp32-s3-lora-e-paper-touchscreen-and-4g-lte-support": {
+    "title": "硬件线索：LILYGO T-Deck Max – A BlackBerry-like hand",
+    "summary": "公开候选标题为「LILYGO T-Deck Max – A BlackBerry-like hand」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker": {
+    "title": "硬件线索：Waveshare ESP32-P4-WIFI6-DB board gains du",
+    "summary": "公开候选标题为「Waveshare ESP32-P4-WIFI6-DB board gains du」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/abdumutalipabay0/itwalks": {
+    "title": "输入一句话，让机器人小车开始走",
+    "summary": "GitHub 项目根据描述生成小车所需舵机清单。仓库更像制作辅助工具，尚未证明能自动完成整车制造。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://github.com/abdumutalipabay0/itwalks"
+    }
+  },
+  "github.com/chencheng-debug/rdk-x5-ros2-slam-car": {
+    "title": "手机遥控小车，同时给房间建图",
+    "summary": "GitHub 项目把 Android 摇杆、蓝牙小车和 ROS 2 激光建图连在一起，还提供浏览器模拟遥控入口。实车效果和硬件成本仍需测试。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://github.com/chencheng-debug/RDK-X5-ROS2-SLAM-Car"
+    }
+  },
+  "github.com/alicearchivex/neuralcartridge": {
+    "title": "硬件线索：AliceArchiveX/NeuralCartridge",
+    "summary": "公开候选标题为「AliceArchiveX/NeuralCartridge」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "github.com/zhangyvchen99-art/engineering-autonomy": {
+    "title": "让 Codex 复用硬件工程的已有证据",
+    "summary": "GitHub 项目提出把固件、机器人和 PCB 调试记录交给 Codex 复用。当前是技能仓库，实际能否减少返工要用真实工程验证。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://github.com/zhangyvchen99-art/engineering-autonomy"
+    }
+  },
+  "github.com/mouheb-labs/maze-robot-ros2": {
+    "title": "一台迷宫机器人共用仿真和实机逻辑",
+    "summary": "GitHub 项目提供真实 CAD、Gazebo 仿真和 ESP32 固件。当前是开发仓库，实机通过迷宫的连续视频仍需核对。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://github.com/mouheb-labs/maze-robot-ros2"
+    }
+  },
+  "github.com/bjornhbengtsson/mahony-attitude-filter-maiden-flight": {
+    "title": "火箭首飞把姿态滤波器带上天",
+    "summary": "GitHub 项目公开 Mahony 姿态滤波器的嵌入式代码、飞行影片和日志。是否完成完整飞行任务要以记录为准。",
+    "basis": "source",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。",
+    "source": {
+      "label": "打开原始出处",
+      "url": "https://github.com/bjornhbengtsson/Mahony-Attitude-Filter-Maiden-Flight"
+    }
+  },
+  "x.com/status/2135841878721589325": {
+    "title": "公司线索：山姆奥特曼呼吁设立联邦AI监管机构",
+    "summary": "公开候选标题为「山姆奥特曼呼吁设立联邦AI监管机构」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT": {
+    "title": "公司线索：Clint Eastwood Dies at 96",
+    "summary": "公开候选标题为「Clint Eastwood Dies at 96」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "404media.co/beautiful-bird-photos-inside": {
+    "title": "公司线索：Beautiful bird photos inside",
+    "summary": "公开候选标题为「Beautiful bird photos inside」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3": {
+    "title": "公司线索：This Is Where Elon Musk Wants To Put the N",
+    "summary": "公开候选标题为「This Is Where Elon Musk Wants To Put the N」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
+  },
+  "newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026": {
+    "title": "公司线索：The Pragmatic Engineer in 2026",
+    "summary": "公开候选标题为「The Pragmatic Engineer in 2026」。目前只看到榜单、帖子或项目简介，尚未核对完整原文、演示条件和实际可用范围，先留作线索。",
+    "basis": "listing",
+    "check": "回原链接核对作者、日期、版本、演示条件和适用范围。"
   }
 };

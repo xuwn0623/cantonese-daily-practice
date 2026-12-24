@@ -1,5 +1,85 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-24",
+    "summary": "人形机器人开始试做地板施工，Gausium 把清洁机器人铺进英国 1300 家便利店。",
+    "items": [
+      {
+        "id": "gausium-tesco-mira-1224",
+        "company": "Gausium 与 ICE / Tesco Express",
+        "region": "海外",
+        "category": "经营与服务",
+        "foundDate": "2026-12-24",
+        "eventDate": "2026-12-21",
+        "title": "超市拖地，1300家店交给机器人",
+        "evidence": "Gausium 官方公告与产品图片",
+        "heat": "12月21日公布 · 英国最大规模清洁机器人部署",
+        "fact": "Gausium 宣布与英国供应商 ICE 合作，把 Mira 清洁机器人部署到英国 1300 家 Tesco Express 门店。官方称，员工先带机器人走一遍主通道，系统用 3D 激光雷达建立清洁区域，之后机器人按设定路线工作。",
+        "angle": "第一镜放在便利店过道，看机器人如何避开购物车和顾客，再切到员工第一次带它走主通道的步骤。不要把“部署到1300家”剪成每家已经长期无人值守。",
+        "analysis": "这类落地比展会上的人形表演更接近普通人的日常。关键变化是清洁工序被拆成“人先教一遍、机器重复跑”，门店管理者仍要负责现场条件和异常处理。",
+        "impact": "如果清洁机器人减少夜间重复劳动，门店可能把人手移到补货、服务和处理异常。清洁质量、维护和员工岗位变化，仍要看实际运行数据。",
+        "watch": "后续应追每店实际运行时长、人工干预次数、清洁效果和维护成本，而不是只看部署门店数量。",
+        "limit": "这是厂商和供应商的部署公告，未公布1300家门店的完成比例、每店采购或租赁成本，也没有独立清洁效果对照。",
+        "links": [
+          {
+            "label": "Gausium 官方公告",
+            "url": "https://gausium.com/news/gausium-mira-cleaning-robots-tesco-express/"
+          },
+          {
+            "label": "Tesco / ICE 合作图片",
+            "url": "https://gausium.com/wp-content/uploads/2026/12/Gausium-ICE-tesco.webp"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://gausium.com/wp-content/uploads/2026/12/tesco-news-cover-web.jpg",
+            "source": "https://gausium.com/news/gausium-mira-cleaning-robots-tesco-express/",
+            "label": "官方封面 · 门店部署现场",
+            "alt": "Gausium Mira 清洁机器人在 Tesco Express 相关部署图片"
+          },
+          {
+            "kind": "image",
+            "url": "https://gausium.com/wp-content/uploads/2026/12/Gausium-ICE-tesco.webp",
+            "source": "https://gausium.com/news/gausium-mira-cleaning-robots-tesco-express/",
+            "label": "合作现场图 · 看真人先带路",
+            "alt": "Gausium 与 ICE 在 Tesco 相关现场合影"
+          },
+          {
+            "kind": "image",
+            "url": "https://gausium.com/wp-content/uploads/2026/12/Gausium-Mira-Cleaning-Robots-Tesco-Express.webp",
+            "source": "https://gausium.com/news/gausium-mira-cleaning-robots-tesco-express/",
+            "label": "Mira 机身图 · 先看它怎么拖",
+            "alt": "Gausium Mira 清洁机器人产品图"
+          }
+        ],
+        "brief": {
+          "creator": "Gausium · ICE · Tesco Express",
+          "use": "看商店先把哪一种重复清洁交给机器",
+          "emotion": "不是发布会，而是你买东西的便利店过道开始出现清洁机器人",
+          "feature": "员工带机器人走一遍主通道，机器人用3D激光雷达记录环境并按区域清洁。",
+          "highlight": "部署规模是1300家 Tesco Express 门店，设置一座约3000平方米超市可低至20分钟，具体取决于现场条件。",
+          "reason": "普通人每天都可能经过超市。真正值得看的不是机器人长什么样，而是它能不能在购物车和行人之间稳定工作。",
+          "questions": [
+            "顾客高峰时它会不会频繁停下？",
+            "清洁效果由谁验收，返工算谁的时间？",
+            "门店员工少做拖地后，实际转去做什么？"
+          ],
+          "access": "企业部署，不提供普通消费者购买入口。官方未公布单店价格和长期运维成本。",
+          "comparison": [
+            [
+              "公告能确认",
+              "1300家门店部署计划和员工带路建图流程。"
+            ],
+            [
+              "仍需实测",
+              "完成比例、清洁效果、人工干预和维护费用。"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "summary": "一边是建筑公司把人形机器人拉进地板施工验证，一边是 Grok 直接进入 iMessage 群聊，普通人的工作现场和聊天入口都在变。",
     "items": [

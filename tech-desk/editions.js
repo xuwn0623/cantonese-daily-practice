@@ -1,5 +1,240 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-24",
+    "summary": "一只机械手脱离手臂后自己爬过14种地面，GPT-Ada把动画素材做成可探索的游戏世界，桌面代理则新增 Windows 入口。",
+    "items": [
+      {
+        "id": "ethz-walking-hand-1224",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "robotDemo": true,
+        "foundDate": "2026-12-24",
+        "eventDate": "2026-10-08 研究发布 · 12月24日回看原片",
+        "stage": "研究样机 · 真机与模拟对照",
+        "title": "五根手指，爬过14种地面",
+        "fact": "苏黎世联邦理工 Soft Robotics Lab 把一只商用机械手改成了自带电池和电脑的独立机器人。它不用轮子，靠五根手指支撑和迈步，在14种室内外表面上爬行，还能摔倒后自己翻回来。",
+        "angle": "第一镜放手指撑地往前爬，接着切到草地、金属格栅和石面。最后看它摔倒后重新站回指尖，再看它把方块推到目标。",
+        "limit": "研究团队提供的是实验室样机和公开演示。官方页面写明代码尚未公开，键盘操作需要人工对准，15次推方块演示使用了顶置相机，不能说它已经能在家里自主找路。",
+        "evidence": "ETH Zurich Soft Robotics Lab 原始项目页、2分38秒研究影片和实验数据",
+        "heat": "原始研究页持续可看 · 回看14种地面与21/25次自恢复",
+        "links": [
+          {
+            "label": "ETH Zurich 原始项目页",
+            "url": "https://srl-ethz.github.io/website-fingers-as-legs/"
+          },
+          {
+            "label": "2分38秒研究影片",
+            "url": "https://srl-ethz.github.io/website-fingers-as-legs/assets/research-film.mp4"
+          },
+          {
+            "label": "arXiv 论文",
+            "url": "https://arxiv.org/abs/2609.17172"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://srl-ethz.github.io/website-fingers-as-legs/assets/research-film.mp4",
+            "source": "https://srl-ethz.github.io/website-fingers-as-legs/",
+            "label": "研究影片 · 从第一步爬到推方块",
+            "alt": "一只脱离机械臂的机械手用手指在地面上移动",
+            "poster": "https://srl-ethz.github.io/website-fingers-as-legs/assets/research-film-poster.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://srl-ethz.github.io/website-fingers-as-legs/assets/recovery.mp4",
+            "source": "https://srl-ethz.github.io/website-fingers-as-legs/",
+            "label": "摔倒后恢复 · 21/25次成功",
+            "alt": "机械手倒下后重新翻回指尖站立",
+            "poster": "https://srl-ethz.github.io/website-fingers-as-legs/assets/recovery-poster.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://srl-ethz.github.io/website-fingers-as-legs/assets/pushing.mp4",
+            "source": "https://srl-ethz.github.io/website-fingers-as-legs/",
+            "label": "推方块 · 15次目标投递",
+            "alt": "机械手在顶置相机画面下把方块推向目标",
+            "poster": "https://srl-ethz.github.io/website-fingers-as-legs/assets/pushing-poster.jpg"
+          },
+          {
+            "kind": "image",
+            "url": "https://srl-ethz.github.io/website-fingers-as-legs/assets/hand-studio.jpg",
+            "source": "https://srl-ethz.github.io/website-fingers-as-legs/",
+            "label": "实物图 · 电池和电脑都在手背上",
+            "alt": "五指撑地的机械手，手背上装着电池与小型电脑"
+          }
+        ],
+        "brief": {
+          "creator": "ETH Zurich Soft Robotics Lab",
+          "use": "看机械手脱离手臂后，能不能自己进狭窄空间",
+          "emotion": "一只手没有胳膊，五根手指却轮流当腿往前爬",
+          "feature": "商用机械手加上电池、惯性传感器和树莓派 Zero，手指同时承担支撑、迈步和推物体三种工作。",
+          "highlight": "官方项目页给出14种演示表面，另有21/25次硬件自恢复和15次连续方块投递记录。",
+          "reason": "管道、缝隙和狭窄设备间里，完整机器人身体可能进不去。先看一只手能不能自己走到需要操作的地方。",
+          "questions": [
+            "换成楼梯或碎石，它还能保持方向吗？",
+            "顶置相机拿掉后，它怎么知道方块在哪里？",
+            "手指连续撑地会不会比抓东西更快磨损？"
+          ],
+          "access": "公开研究演示，代码未发布，暂无消费级产品、售价或购买入口。",
+          "comparison": [
+            [
+              "普通机械手",
+              "必须挂在机械臂末端，由整台机器人带到目标处。"
+            ],
+            [
+              "这只实验手",
+              "带着自己的电池和电脑，先爬过去，再用同一组手指操作。"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "openai-gptada-editable-worlds-1224",
+        "category": "AI前沿",
+        "topic": "AI创作",
+        "robotDemo": false,
+        "foundDate": "2026-12-24",
+        "eventDate": "2026-12-23 OpenAI 发布 Animating worlds",
+        "stage": "研究预览 · Voyager 合作者",
+        "title": "动画片还没上映，游戏先做出来了",
+        "fact": "OpenAI 展示 GPT-Ada 参与制作可编辑的 3D 世界。团队把未上映动画 CRITTERZ 的概念图和素材做成可探索的游戏原型，还从零做了 Bite Size Town。官方称两个游戏大约用两周完成，CRITTERZ 研究预览可下载到 Mac 和 Windows。",
+        "angle": "先放开场的动画片段，再切到同一世界可以走动、互动的游戏画面。最后打开官方页面里的下载链接，说明这是研究预览，不是普通聊天里人人都能调用的功能。",
+        "limit": "GPT-Ada 目前通过 OpenAI Voyager 向受邀公司和研究机构提供。项目由小团队、Unreal Engine 和 GPT-Ada 共同完成，不能说是一句提示词独立做完游戏，也不能外推为普通用户已经能用。",
+        "evidence": "OpenAI Animating worlds 与 Next generation of game development 官方页面",
+        "heat": "12月23日更新 · 先看开场影片，再看可编辑片段",
+        "links": [
+          {
+            "label": "Animating worlds 官方页面",
+            "url": "https://openai.com/index/animating-worlds/"
+          },
+          {
+            "label": "下一代游戏开发说明",
+            "url": "https://openai.com/index/next-generation-game-development/"
+          },
+          {
+            "label": "CRITTERZ 下载与项目说明",
+            "url": "https://openai.com/index/next-generation-game-development/#how-an-animated-film-comes-to-life"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://cdn.openai.com/ctf-cdn/a0e44e76-cbcd-4b89-8000-840b3b427d88/a0e44e76-cbcd-4b89-8000-840b3b427d88.mp4",
+            "source": "https://openai.com/index/animating-worlds/",
+            "label": "开场影片 · 先看完整世界",
+            "alt": "两分钟动画蒙太奇，开头出现两台机器人打羽毛球",
+            "poster": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/964d5bee-310c-4760-b542-23ac0481d87f.webp"
+          },
+          {
+            "kind": "video",
+            "url": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/a9a6b207-58c1-4ccb-8ed5-4f7398ee16d8.mp4",
+            "source": "https://openai.com/index/animating-worlds/",
+            "label": "A Summer in One Turn · 看同场景变化",
+            "alt": "同一动画场景的可编辑渲染片段",
+            "poster": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/3a1e2178-5f82-4a1b-98ce-776c5028645c.webp"
+          },
+          {
+            "kind": "video",
+            "url": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/0056207a-10f0-4167-83ef-6b15d141eb5f.mp4",
+            "source": "https://openai.com/index/animating-worlds/",
+            "label": "Again · 看画面如何继续改",
+            "alt": "另一段官方研究片段，适合对照修改前后",
+            "poster": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/f21155bf-0493-4d6f-be78-969571ff582c.webp"
+          },
+          {
+            "kind": "image",
+            "url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+            "source": "https://openai.com/index/animating-worlds/",
+            "label": "官方封面 · 可编辑动画世界",
+            "alt": "OpenAI Animating worlds 官方页面封面"
+          }
+        ],
+        "brief": {
+          "creator": "OpenAI Voyager · GPT-Ada",
+          "use": "看小团队怎样把动画素材快速试成游戏原型",
+          "emotion": "一部动画还没上映，观众已经可以走进它的世界里探索",
+          "feature": "模型写代码并调用 3D 工具生成角色、环境、镜头和物理效果，创作者仍可逐项修改。",
+          "highlight": "官方称 CRITTERZ 世界和原创游戏在约两周内完成，并提供研究预览下载。",
+          "reason": "对做动画、游戏和短片的人来说，最现实的问题不是“AI会不会画”，而是能不能让同一套素材多试几种玩法。",
+          "questions": [
+            "下载的研究预览和宣传片画面差多少？",
+            "改一个角色表情会不会把场景和动作一起弄坏？",
+            "两周里人工花了多少时间做筛选、修复和美术决定？"
+          ],
+          "access": "Voyager 只向受邀公司和研究机构开放。CRITTERZ 研究预览提供 Mac/Windows 下载，页面标明约1.8GB且设备性能可能不同。",
+          "comparison": [
+            [
+              "普通视频生成",
+              "生成一段画面，后续很难逐项改动。"
+            ],
+            [
+              "GPT-Ada 预览",
+              "角色、环境、动画和镜头可以继续编辑，但仍需专业工具与人工把关。"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "openai-skydive-first-release-dec14",
+        "category": "产品更新",
+        "topic": "AI助手",
+        "foundDate": "2026-12-24",
+        "eventDate": "2026-12-18 Windows 版开放 · 12月24日补充权限说明",
+        "stage": "桌面端功能 · 分批开放",
+        "title": "AI接管电脑前，先看它会点什么",
+        "fact": "Skydive 现在可在 ChatGPT 桌面端的 Mac 和 Windows 使用，能看屏幕、移动鼠标、输入文字并执行操作。官方帮助页提醒用户在发送消息或分享敏感信息前盯住它的动作，并可随时点 Stop 结束任务。",
+        "angle": "第一镜只让它打开计算器或切换深色模式，拍清屏幕权限、鼠标移动和停止按钮。不要从网银、公司后台或私人邮件开始测试。",
+        "limit": "可用地区、套餐和推广时长有限，屏幕录制、辅助功能和数据访问权限按系统设置决定。官方说明的是产品能力和安全提醒，不代表它能可靠处理所有桌面任务。",
+        "evidence": "OpenAI Meet Skydive 官方页与 Help Center 使用说明",
+        "heat": "12月18日加入 Windows · 12月24日回看权限边界",
+        "links": [
+          {
+            "label": "OpenAI Skydive 官方页",
+            "url": "https://openai.com/index/meet-skydive/"
+          },
+          {
+            "label": "Mac/Windows 使用说明",
+            "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=1080&q=90&fm=webp",
+            "source": "https://openai.com/index/meet-skydive/",
+            "label": "官方入口截图 · 先查是否有权限",
+            "alt": "ChatGPT 桌面端里的 Skydive 启动入口"
+          }
+        ],
+        "brief": {
+          "creator": "OpenAI · Skydive",
+          "use": "先用无害动作确认桌面代理的权限和停止方式",
+          "emotion": "你还在说下一步，它已经开始移动鼠标，快也意味着更容易错过确认",
+          "feature": "它能持续看桌面并用自己的光标点击、输入和切换应用，也能用语音或文字接收指令。",
+          "highlight": "官方帮助页把“盯住发送前动作”和“随时 Stop”写进使用说明，说明真正的门槛是权限与复核。",
+          "reason": "桌面上往往同时开着聊天、文件和账号。先用一个不会造成损失的小任务测试，能少一次误发和误删。",
+          "questions": [
+            "屏幕共享权限什么时候会被再次调用？",
+            "它开始发送邮件前能否稳定停在确认步骤？",
+            "不同账号和地区的推广时长是否一样？"
+          ],
+          "access": "需符合地区和套餐条件，并在系统中授予屏幕或辅助功能权限。假期推广和普通配额有时间限制。",
+          "comparison": [
+            [
+              "先测试",
+              "打开计算器、切换主题等可撤销动作。"
+            ],
+            [
+              "再交任务",
+              "涉及消息、文件、支付或账号时，先人工复核每一步。"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "summary": "400 台机器人一起练收碗，机器狗直立着给 Atlas 送礼。想看真人对战，点进气垫球原片的 14 分 20 秒。",
     "items": [
