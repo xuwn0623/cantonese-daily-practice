@@ -1,8 +1,202 @@
 window.EDITIONS = [
   {
     "date": "2026-12-25",
-    "summary": "机器鹅遇到孩子会摇头，遇到一地积木又能收拾。另看散落在两国的柏林墙怎么拼回原位。",
+    "summary": "一部旧手机有了两只手，一只机械臂忙着追被人挪走的积木。另看会摇头的机器鹅和散落两国的柏林墙。",
     "items": [
+      {
+        "id": "spark-phone-arms-1225",
+        "category": "硬科技",
+        "topic": "桌面机器人",
+        "stage": "作者实机 · 手机加双轮套件",
+        "robotDemo": true,
+        "foundDate": "2026-12-25",
+        "eventDate": "2026-12-25 北京时间 14:01 发布演示，14:12 发布应用和固件",
+        "title": "旧手机装上轮子，笑着举起双手",
+        "fact": "开发者 AYproject 把一部华为 nova 7 竖在两轮小车上。屏幕上两只眼睛弯成月牙，车两侧的红胳膊一起举高。几秒后眼睛一眯，变成两道红杠。",
+        "angle": "“抽屉里那部旧手机，现在一笑，连胳膊都举起来了。”从原片第 45 秒开场，等两只手举到屏幕两侧，再切到第 66 秒侧面，露出手机背后的支架和轮子。",
+        "limit": "84 秒作者实拍，有镜头切换，未说明是否变速。项目提供遥控和预设动作，未交代这一段由谁触发。手机呈现的是表情动画，不能据此判断它理解了人的情绪。",
+        "evidence": "AYproject 原片和发布记录、Seeed Studio 套件说明",
+        "heat": "12 月 25 日发布 · 有中文界面与实机侧拍",
+        "links": [
+          {
+            "label": "作者发布页 · 原片及截图",
+            "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/tag/v1.0.0-demo"
+          },
+          {
+            "label": "安装说明与支持机型",
+            "url": "https://github.com/AYproject/XIAO-Robot-Lab"
+          },
+          {
+            "label": "套件价格及包含的零件",
+            "url": "https://www.seeedstudio.com/XIAO-Robot-Kit-p-7054.html"
+          },
+          {
+            "label": "控制板和供电说明",
+            "url": "https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/spark-demo.mp4",
+            "poster": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/spark-demo.gif",
+            "source": "https://github.com/AYproject/XIAO-Robot-Lab/releases/tag/v1.0.0-demo",
+            "label": "实拍 · 第 45 秒看举手，第 66 秒看侧面",
+            "alt": "双轮车上竖着一部手机，屏幕露出笑眼，车两侧的手臂抬了起来"
+          },
+          {
+            "kind": "image",
+            "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/tap-to-pet.png",
+            "source": "https://github.com/AYproject/XIAO-Robot-Lab#screenshots",
+            "label": "摸摸它 · 手机上的笑脸",
+            "alt": "点按屏幕后出现的弯眼睛和笑脸"
+          },
+          {
+            "kind": "image",
+            "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/remote-dpad.png",
+            "source": "https://github.com/AYproject/XIAO-Robot-Lab#screenshots",
+            "label": "遥控界面 · 可以手动举手",
+            "alt": "中文控制页有移动方向键和动作按钮"
+          },
+          {
+            "kind": "image",
+            "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/xiao-robot-kit.jpg",
+            "source": "https://github.com/AYproject/XIAO-Robot-Lab",
+            "label": "拆开看 · 车轮和手臂从哪来",
+            "alt": "厂商套件包含电路板、轮子、电机等零件"
+          },
+          {
+            "kind": "image",
+            "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/intro-zh.png",
+            "source": "https://github.com/AYproject/XIAO-Robot-Lab#screenshots",
+            "label": "中文首页 · 手机负责什么",
+            "alt": "手机上的蓝色眼睛和语音对话入口"
+          }
+        ],
+        "brief": {
+          "creator": "AYproject · Spark，底盘套件来自 Seeed Studio",
+          "use": "给闲置安卓机找个新用途",
+          "emotion": "屏幕一笑，真胳膊举起来了",
+          "feature": "手机充当脸、相机和麦克风，通过蓝牙把动作交给控制板。底盘电机带动车轮，舵机带动手臂。",
+          "highlight": "45 秒左右，笑眼和举手一起出现。再看侧面就明白，竖在车上的整张脸是一部能拆下来的手机。",
+          "reason": "家里也有一部舍不得扔的旧手机？先看它笑着扭两下，再看还得买哪些零件。",
+          "questions": [
+            "换成更重的旧手机，急转弯会不会栽倒？",
+            "断开网络后，表情、跟随、语音还剩哪些？",
+            "一次充电能陪玩多久，手机和底盘要分别充吗？"
+          ],
+          "access": "项目写明支持安卓 8.0 及以上，演示用华为 nova 7。套件官网中国仓标价 59.90 美元，整机还需手机，支架、外壳和电池须另核清单。部分语音功能依赖云服务。GitHub 原片可能以下载方式打开。",
+          "comparison": [
+            [
+              "旧手机提供",
+              "屏幕、摄像头、麦克风和应用。"
+            ],
+            [
+              "另配硬件",
+              "控制板、电机、轮子、舵机、安装支架及供电配件。"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "intact-moving-block-1225",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "stage": "实验室实机 · 团队标注原速自主运行",
+        "robotDemo": true,
+        "foundDate": "2026-12-25",
+        "eventDate": "2026-12-23 项目公开，12 月 25 日回查演示和长录像",
+        "title": "人刚把积木挪走，机械臂又追上了",
+        "fact": "蓝色 J 刚挨到绿色 E，旁边一只手就把它推远了。夹爪跟着挪到新位置，重新夹起 J，放回那排字母前面。人又把它挪开，机械臂接着追。",
+        "angle": "“你盯住这个蓝色的 J，看这只手有多欠。”从干扰短片第 6 秒切入，等人推走字母，保留机械臂停顿、转向和再次夹起的过程。再切 41 秒正面片，看两只手怎么排好四个字母。",
+        "limit": "项目方称画面是 1 倍速自主操作、只在模拟环境训练。实验用固定桌面和特定道具，未单独披露供电配置。公开视频可核对动作，无法独立排除外部控制或验证训练数据和总体成功率。",
+        "evidence": "INTACT-Zero 项目页、32 秒干扰测试和 19 分 37 秒字母任务录像",
+        "heat": "12 月 23 日公开 · 侧面和正面两个角度",
+        "links": [
+          {
+            "label": "干扰演示 · 第 6 秒开始",
+            "url": "https://roboparty.github.io/INTACT-Zero/media/previews/jepa_tracking.mp4#t=6"
+          },
+          {
+            "label": "长录像 · 16 分 30 秒起看另一轮干扰",
+            "url": "https://roboparty.github.io/INTACT-Zero/media/rollouts/jepa_eval.mp4#t=990"
+          },
+          {
+            "label": "项目方原站及各项长录像",
+            "url": "https://roboparty.github.io/INTACT-Zero/#rollouts"
+          },
+          {
+            "label": "公开仓库和更新时间",
+            "url": "https://github.com/RoboParty/INTACT-Zero"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://roboparty.github.io/INTACT-Zero/media/previews/jepa_tracking.mp4",
+            "poster": "https://roboparty.github.io/INTACT-Zero/media/posters/jepa_tracking_poster.jpg",
+            "source": "https://roboparty.github.io/INTACT-Zero/#one-more-thing",
+            "label": "侧面 · 蓝色 J 被人推走",
+            "alt": "人手反复挪动蓝色 J，夹爪跟随并重新夹起"
+          },
+          {
+            "kind": "video",
+            "url": "https://roboparty.github.io/INTACT-Zero/media/previews/jepa_preview.mp4",
+            "poster": "https://roboparty.github.io/INTACT-Zero/media/posters/jepa_preview_poster.jpg",
+            "source": "https://roboparty.github.io/INTACT-Zero/#tasks",
+            "label": "正面 · 两只手把字母排成行",
+            "alt": "桌面上的四个彩色字母被两条机械臂重新排列"
+          },
+          {
+            "kind": "video",
+            "url": "https://roboparty.github.io/INTACT-Zero/media/previews/pen_preview.mp4",
+            "poster": "https://roboparty.github.io/INTACT-Zero/media/posters/pen_preview_poster.jpg",
+            "source": "https://roboparty.github.io/INTACT-Zero/#tasks",
+            "label": "同款机械臂 · 把两支笔插进杯子",
+            "alt": "机械臂把横躺的白板笔竖起来放进杯子"
+          },
+          {
+            "kind": "video",
+            "url": "https://roboparty.github.io/INTACT-Zero/media/previews/cube_oneshot.mp4",
+            "poster": "https://roboparty.github.io/INTACT-Zero/media/posters/cube_oneshot_poster.jpg",
+            "source": "https://roboparty.github.io/INTACT-Zero/#tasks",
+            "label": "换成魔方 · 两只夹爪拧一面",
+            "alt": "两只夹爪配合转动魔方的一面"
+          },
+          {
+            "kind": "video",
+            "url": "https://roboparty.github.io/INTACT-Zero/media/previews/airpods_preview.mp4?v=1",
+            "poster": "https://roboparty.github.io/INTACT-Zero/media/posters/airpods_preview_poster.jpg?v=1",
+            "source": "https://roboparty.github.io/INTACT-Zero/#tasks",
+            "label": "另一款机械臂 · 耳机放回盒里",
+            "alt": "蓝色台面上，白色机械臂操作耳机和充电盒"
+          }
+        ],
+        "brief": {
+          "creator": "孙俊涵等 · RoboParty 公开的 INTACT-Zero 项目",
+          "use": "看机器人碰上临时变化怎么反应",
+          "emotion": "刚摆好就有人来捣乱",
+          "feature": "两条机械臂把字母排成一行。有人移走蓝色 J 后，夹爪沿着桌面改变了方向。",
+          "highlight": "第 6 秒附近人手介入，约第 12 秒夹爪追到新位置。长片第 16 分 30 秒起，还能看到人把好几个字母分开摆。",
+          "reason": "把积木排成一行不稀奇。你刚放好，旁边就有人拿走一块，看它怎么收场才有意思。",
+          "questions": [
+            "把字母翻过来或者遮住一半，它还能找回来吗？",
+            "连续打乱十次，会漏掉几次，要人接手几次？",
+            "换成家里的小玩具，还能放回原处吗？"
+          ],
+          "access": "项目网页可直接看短片和长录像。前四段使用 Piper 双臂，耳机一段用 Luna V3。公开仓库能查看网页和视频，本轮未找到完整训练代码及对应权重。",
+          "comparison": [
+            [
+              "正常摆放",
+              "正面片能看清两只夹爪分头摆字母。"
+            ],
+            [
+              "中途挪走",
+              "侧面片保留手伸入、目标移位和夹爪改向。"
+            ]
+          ]
+        }
+      },
       {
         "id": "goose-toy-permission-1225",
         "category": "硬科技",

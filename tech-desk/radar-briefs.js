@@ -14039,5 +14039,351 @@ window.RADAR_BRIEFS = {
     "summary": "404 Media 在 12 月 24 日刊发一篇讨论自动生成内容的付费文章。",
     "check": "公开页只读到导语，未据此推断文章案例。",
     "basis": "listing"
+  },
+  "x.com/status/2136333259953053988": {
+    "title": "有人质疑AI写诗时取了巧",
+    "summary": "转帖引用维塔利克对一段 AI 诗歌创作的质疑。",
+    "check": "需要原题、规则和完整输出，先不认定作弊。",
+    "basis": "listing"
+  },
+  "x.com/status/2136233307503525904": {
+    "title": "有人发现编程工具的额度变了",
+    "summary": "用户讨论 Antigravity 何时重置使用额度。",
+    "check": "尚未核到套餐、地区及正式调整说明。",
+    "basis": "listing"
+  },
+  "x.com/status/2136191233961685476": {
+    "title": "三家实验室的进展传闻",
+    "summary": "作者汇总了有关三家 AI 实验室的说法，讨论通用人工智能的进度。",
+    "check": "缺机构确认和能重复的演示。",
+    "basis": "listing"
+  },
+  "github.com/ombrine/ombrine": {
+    "title": "从头写一个能看网页的浏览器",
+    "summary": "Ombrine 用 Go 编写自己的网页解析和排版程序，尝试把一段网页代码变成能浏览的页面。",
+    "check": "看常用页面是否错位、表单能否提交，比只展示首页更有说服力。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/ombrine/ombrine"
+    }
+  },
+  "theatlantic.com/technology/2026/12/ai-handover-coevolution/689797": {
+    "title": "哪些决定可以交给AI",
+    "summary": "《大西洋月刊》以硅谷对 AI 决策权的争论为题。",
+    "check": "目前只核到标题，未读到参与者的完整论据。",
+    "basis": "listing"
+  },
+  "x.com/status/2136314128528740462": {
+    "title": "归藏展示给虚拟人物装上骨架",
+    "summary": "榜单收录了归藏用 AI 制作人形模型并绑定骨架的演示。",
+    "check": "要看人物弯腰、握拳时的细节，还需分清手工修正占多少。",
+    "basis": "listing"
+  },
+  "github.com/jayadityavetsa/patchproof": {
+    "title": "AI写的测试，真能抓住原来的错吗",
+    "summary": "PatchProof 把同一份测试分别放到修复前后运行，让开发者比较出错位置和结果。",
+    "check": "如果两次都通过，先核对测试有没有碰到当初的问题。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/JayadityaVetsa/PatchProof"
+    }
+  },
+  "eim1verse.com": {
+    "title": "让造出虚拟世界的AI住进去",
+    "summary": "作者称自己邀请参与搭建虚拟场景的智能体进入其中生活。",
+    "check": "没有读到连续记录，无法判断角色在无人提示时会做什么。",
+    "basis": "listing"
+  },
+  "faderportarcade.com": {
+    "title": "录音台上的推杆成了游戏手柄",
+    "summary": "作者把一台带电动推杆的 FaderPort 8 接到浏览器，为它做了 20 款小游戏。网页介绍说推杆还会反向移动。",
+    "check": "需要对应实体设备。先找手推过去、推杆自己顶回来的连续近景。",
+    "basis": "source",
+    "source": {
+      "label": "查看出处",
+      "url": "https://faderportarcade.com/"
+    }
+  },
+  "printmytoy.app": {
+    "title": "先给机器人试穿盔甲，再打印出来",
+    "summary": "Danilo Campos 的网页能给玩具机器人摆姿势、换装甲，提供可下载的模型和图解拼装指南。",
+    "check": "下载文件和拿到实物是两步，耗材、打印机和组装时间另算。",
+    "basis": "source",
+    "source": {
+      "label": "查看出处",
+      "url": "https://printmytoy.app/"
+    },
+    "demo": {
+      "label": "试着给玩具换装",
+      "url": "https://printmytoy.app/"
+    }
+  },
+  "github.com/2501224066/yolo-ai": {
+    "title": "多款命令行助手的授权模式引发讨论",
+    "summary": "一款工具宣称能统一改变多种助手的权限确认方式。",
+    "check": "涉及操作授权，仅记录用途，不推荐关闭人工确认。",
+    "basis": "listing"
+  },
+  "github.com/connormatthewdouglas/agent-work-stack-deals": {
+    "title": "租显卡可以先查一张报价表",
+    "summary": "作者把云端显卡的租赁报价整理成可由软件读取的公开数据。",
+    "check": "同型号还要核地区、显存、可用时段和额外费用。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/connormatthewdouglas/agent-work-stack-deals"
+    }
+  },
+  "app.broadcastwell.com/named": {
+    "title": "问AI选软件，它会先提到谁",
+    "summary": "Broadcastwell 整理五个 AI 服务在 2026 年 9 月的回答，提供 286 家软件公司的提及情况及同现品牌。",
+    "check": "提到名字不等于推荐，更不代表市场份额。",
+    "basis": "source",
+    "source": {
+      "label": "查看出处",
+      "url": "https://app.broadcastwell.com/named"
+    }
+  },
+  "github.com/a220man/prism-observatory-145": {
+    "title": "新项目只发布了开发进度",
+    "summary": "prism-observatory-145 作者标注当前版本尚在制作，部分测试可能无法通过。",
+    "check": "等到有用户操作和实际结果再判断。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/A220man/prism-observatory-145"
+    }
+  },
+  "github.com/dipendra-creator/quarry": {
+    "title": "在电脑上看数据时多了个AI帮手",
+    "summary": "Quarry 将多种数据库连接和 AI 助手放在同一个 Windows 客户端里。",
+    "check": "在使用前先弄清提问会发送哪些表格内容。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/Dipendra-creator/quarry"
+    }
+  },
+  "x.com/status/2136195685477486879": {
+    "title": "有人拆解AI做物理模拟的过程",
+    "summary": "帖子介绍 GPT-Ada 物理模拟画面背后的制作过程。",
+    "check": "还需原始指令与过程录像，区分物理计算和视觉模仿。",
+    "basis": "listing"
+  },
+  "x.com/status/2136026353879134719": {
+    "title": "用新版模型讲艺术史",
+    "summary": "榜单收录了一条将 Opus 5.6 用在艺术史内容中的帖子。",
+    "check": "需原始作品、出处与年代对照，避免把解读写成史实。",
+    "basis": "listing"
+  },
+  "x.com/status/2135989199534702773": {
+    "title": "玩具短片的背景引发注意",
+    "summary": "榜单将一段带有神像背景的玩具视频与 Opus 5.6 联系起来。",
+    "check": "还不知道模型做了哪些部分，不能把整段都算作直接生成。",
+    "basis": "listing"
+  },
+  "x.com/status/2136167961358643335": {
+    "title": "有人唱衰AI投资热",
+    "summary": "一则转帖引述了对 AI 投资泡沫的悲观判断。",
+    "check": "缺时间范围、估值依据和可检验的预测条件。",
+    "basis": "listing"
+  },
+  "x.com/status/2136167335815975090": {
+    "title": "帖子称新版Gemini有医学评估报告",
+    "summary": "榜单提到一份关于 Gemini 4 医学能力的报告。",
+    "check": "需核任务和样本来源，答题表现不能代替临床验证。",
+    "basis": "listing"
+  },
+  "x.com/status/2136290332627120513": {
+    "title": "社区转发TermiX融资消息",
+    "summary": "帖子提到 TermiX 获得新资金。",
+    "check": "与同日另一则融资帖一并核对，不重复计为两轮。",
+    "basis": "listing"
+  },
+  "x.com/status/2136292094595707105": {
+    "title": "另一则转帖称融资处于早期",
+    "summary": "转帖将 TermiX 这笔资金称为 Pre-A 轮。",
+    "check": "轮次、金额和投资方还需对应公司公告。",
+    "basis": "listing"
+  },
+  "x.com/status/2136319127807807780": {
+    "title": "有人建议大学生关注AI与健康",
+    "summary": "作者把 AI 和健康列为值得投入的方向。",
+    "check": "尚无具体岗位和学习路径，只记录个人主张。",
+    "basis": "listing"
+  },
+  "x.com/status/2136305768932798628": {
+    "title": "有人介绍TermiX的智能体市场",
+    "summary": "帖子称平台提供了交易或选用 AI 智能体的入口。",
+    "check": "待核可用范围、收费及出现争议时由谁负责。",
+    "basis": "listing"
+  },
+  "x.com/status/2136302477087846454": {
+    "title": "帖子转发比特币跌幅说法",
+    "summary": "转帖提到一次超过四成的回落，榜单没有交代完整比较区间。",
+    "check": "需要核对起止时间和报价来源，不采用该数字判断行情。",
+    "basis": "listing"
+  },
+  "x.com/status/2136303442222076180": {
+    "title": "AI怎样接上现实任务",
+    "summary": "转帖引述 Adrian 对 AI 需要联系实际的看法。",
+    "check": "缺明确场景与做前做后的对照。",
+    "basis": "listing"
+  },
+  "punchline.softwaredesign.ing": {
+    "title": "聚会时在网页上比谁接梗更好笑",
+    "summary": "Punchline 让玩家根据题目写回答，再由大家投票。作者页面标明无需注册或下载。",
+    "check": "得实际试过多人同场，才知道中文输入和掉线重连是否顺畅。",
+    "basis": "source",
+    "source": {
+      "label": "查看出处",
+      "url": "https://punchline.softwaredesign.ing/"
+    }
+  },
+  "github.com/hunterkritik-byte/aether-ai": {
+    "title": "一个面向网络安全的研究项目",
+    "summary": "AETHER-AI 的仓库简介将其列为独立研究项目。",
+    "check": "只读到介绍，缺公开的防护效果评估。",
+    "basis": "listing"
+  },
+  "transcriptgenerator.app": {
+    "title": "拖进一段录音，导出带时间的字幕",
+    "summary": "Transcript Generator 支持导入音视频或直接录音，生成可编辑文字并导出多种字幕格式。",
+    "check": "页面宣称不留存，涉及私人录音仍应先核处理方式和保留期限。",
+    "basis": "source",
+    "source": {
+      "label": "查看出处",
+      "url": "https://transcriptgenerator.app/"
+    }
+  },
+  "github.com/adham-m-mosad/ai-sudoku-solver": {
+    "title": "同一道数独，三种填法谁先完成",
+    "summary": "这个开源应用提供出题和解题功能，可比较三种搜索方法在同一棋盘上的耗时。",
+    "check": "看哪一步减少了试错，不把单局速度当作普遍结果。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/adham-m-mosad/AI-Sudoku-Solver"
+    },
+    "demo": {
+      "label": "作者示例应用",
+      "url": "https://ai-sudoku-solver-adham.streamlit.app"
+    }
+  },
+  "x.com/status/2136299909469081789": {
+    "title": "博主自述客户网站日访问量上涨",
+    "summary": "发帖者把客户网站单日约 50 万访问归功于自己的 AI 项目。",
+    "check": "缺统计后台、独立访客口径、付费投放和原始基数。",
+    "basis": "listing"
+  },
+  "x.com/status/2136289738562941182": {
+    "title": "有人晒出AI整理的投行日报",
+    "summary": "榜单出现了齐博千展示 AI 汇总研究报告的帖子。",
+    "check": "要把摘要中的数字对回原报告页码和发布日期，尚未核到原件。",
+    "basis": "listing"
+  },
+  "bbc.co.uk/news/articles/cxyvv777r1rdo": {
+    "title": "星链确认曾在乌克兰限速",
+    "summary": "英国广播公司在 12 月 23 日报道、24 日更新，SpaceX 将限速与未经许可的无人机使用联系起来。",
+    "check": "与早间同一报道的另一域名对应，不重复计作新事件。",
+    "basis": "source",
+    "source": {
+      "label": "报道原文",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+    }
+  },
+  "hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade": {
+    "title": "给彩色老苹果电脑换一块新屏",
+    "summary": "一名爱好者想保留贝壳形 iBook G3 的外壳，替换原来的低分辨率屏幕。",
+    "check": "看同一张照片在两块屏上的细节，改装工时和零件成本另算。",
+    "basis": "source",
+    "source": {
+      "label": "查看出处",
+      "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/"
+    }
+  },
+  "hackaday.com/2026/12/24/extracting-time-from-broadcast-tv": {
+    "title": "电视信号里还藏着一只钟",
+    "summary": "作者从数字电视广播里读出时间信息，用于给设备校时，并公开了验证和实现记录。",
+    "check": "依赖当地的广播标准和接收条件。",
+    "basis": "source",
+    "source": {
+      "label": "查看出处",
+      "url": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/"
+    }
+  },
+  "github.com/ayproject/xiao-robot-lab": {
+    "title": "旧手机一笑，两只机械手也举起来了",
+    "summary": "作者把华为 nova 7 固定在双轮小车上。约第 45 秒屏幕上的眼睛弯起来，两侧红色手臂举高。",
+    "check": "手机之外还要另配控制板、车轮和舵机。项目有遥控界面，原片未交代每个动作的触发方式。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/AYproject/XIAO-Robot-Lab"
+    },
+    "demo": {
+      "label": "作者原片 · 84 秒",
+      "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/spark-demo.mp4"
+    },
+    "media": [
+      {
+        "kind": "video",
+        "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/spark-demo.mp4",
+        "poster": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/spark-demo.gif",
+        "source": "https://github.com/AYproject/XIAO-Robot-Lab/releases/tag/v1.0.0-demo",
+        "label": "实拍 · 第 45 秒看举手，第 66 秒看侧面",
+        "alt": "双轮车上竖着一部手机，屏幕露出笑眼，车两侧的手臂抬了起来"
+      },
+      {
+        "kind": "image",
+        "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/tap-to-pet.png",
+        "source": "https://github.com/AYproject/XIAO-Robot-Lab#screenshots",
+        "label": "摸摸它 · 手机上的笑脸",
+        "alt": "点按屏幕后出现的弯眼睛和笑脸"
+      },
+      {
+        "kind": "image",
+        "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/remote-dpad.png",
+        "source": "https://github.com/AYproject/XIAO-Robot-Lab#screenshots",
+        "label": "遥控界面 · 可以手动举手",
+        "alt": "中文控制页有移动方向键和动作按钮"
+      },
+      {
+        "kind": "image",
+        "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/xiao-robot-kit.jpg",
+        "source": "https://github.com/AYproject/XIAO-Robot-Lab",
+        "label": "拆开看 · 车轮和手臂从哪来",
+        "alt": "厂商套件包含电路板、轮子、电机等零件"
+      },
+      {
+        "kind": "image",
+        "url": "https://github.com/AYproject/XIAO-Robot-Lab/releases/download/v1.0.0-demo/intro-zh.png",
+        "source": "https://github.com/AYproject/XIAO-Robot-Lab#screenshots",
+        "label": "中文首页 · 手机负责什么",
+        "alt": "手机上的蓝色眼睛和语音对话入口"
+      }
+    ]
+  },
+  "github.com/russhughes/s3pad": {
+    "title": "用无线手柄控制小开发板",
+    "summary": "s3pad 让 ESP32-S3 通过低功耗蓝牙读取 Xbox 无线手柄的按键和摇杆输入。",
+    "check": "先核手柄型号和连接条件，不能默认兼容所有蓝牙手柄。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/russhughes/s3pad"
+    }
+  },
+  "github.com/fcl45277-855/embodied-policy-training": {
+    "title": "让机器人学新动作，先录哪几次",
+    "summary": "这个中文项目用一组指引帮开发者规划最初的动作示范，再拿同一批场景比较训练前后。",
+    "check": "目前是工作流程说明，还需具体实机结果。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/fcl45277-855/embodied-policy-training"
+    }
   }
 };
