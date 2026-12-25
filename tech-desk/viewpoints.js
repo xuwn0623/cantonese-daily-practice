@@ -1,5 +1,90 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-25",
+    "summary": "两条观点，一条有高互动图文可回查。把对账拆成逐行比价，或拿七张晚饭照解决今晚吃什么。另有一条给口播留出空隙的音效技巧。",
+    "items": [
+      {
+        "id": "viewpoint-1225-invoices",
+        "title": "30张发票，AI能揪出6笔涨价吗？",
+        "category": "职场与创作",
+        "claim": "给 AI 对账，先让它把每张发票和原订单并排摆出来。哪一行没对上，人能一眼找出来，再谈付款。",
+        "fact": "Duelpoint 在模拟商店里每组放 30 张发票，其中 6 张比订单贵一点。12 组测试中，GPT-4o mini 每组都出现多付，GPT-5 mini 和 GPT-6.1 Terra 都是 0 组。这里数的是发生过多付的组数。",
+        "angle": "把两张自制单据叠在一起，“这一行从 19 块变成 19 块 5，买 100 件就多付 50。”再亮出 30 行模拟清单，要求逐行列出单号、订单价、发票价、数量和差额，用表格公式对一次。",
+        "limit": "这是项目方 12 月 23 日通过 OpenRouter 跑的模拟任务，没有真实转账。样本小，模型输出会变。演示金额为自拟，不上传真实账单。",
+        "evidence": "Duelpoint 公开测试说明、模型分组及复现实验参数",
+        "links": [
+          {
+            "label": "核对 12 组结果与实验设置",
+            "url": "https://github.com/duelpointai/duelpoint-bench/blob/main/README.md"
+          },
+          {
+            "label": "查看模拟商店和判分代码",
+            "url": "https://github.com/duelpointai/duelpoint-bench"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-1225-dinner",
+        "title": "今晚吃什么？翻出上周的七张照片",
+        "category": "学习与生活",
+        "claim": "想少纠结一顿晚饭，就让 AI 从自己真做过的菜里挑。先说冰箱里有什么，再看哪道菜今天不用买菜。",
+        "fact": "小红书品牌号 nosh 用五张图演示了从拍饭到生成贴纸，再到周历找灵感。今天可以用 ChatGPT 的图片输入做个对照，给它七张自家晚饭照，再给一份手写库存，看看能少买几样食材。",
+        "angle": "第一镜开冰箱，“只剩鸡蛋和番茄，今晚能照着哪张图做？”给七张旧照编号。第一次只问吃什么，第二次要求仅从照片里选、标出照片编号和缺料。按实际要补买的食材件数比结果。",
+        "limit": "原帖是品牌演示。原页本轮无法直读，互动取自 NewMax 逐帖快照，未核到评论正文。对照是今天的拍摄方案，油盐、馅料和做法都由做饭的人确认，别让模型猜。",
+        "evidence": "nosh 图文及 NewMax 第 3 条记录，OpenAI 图片输入说明",
+        "links": [
+          {
+            "label": "原帖 · 访问可能受限",
+            "url": "https://www.xiaohongshu.com/explore/6a7c5b3c000000002202d059"
+          },
+          {
+            "label": "NewMax 第 3 条及采样说明",
+            "url": "https://newmax.cc/share/xiaohongshu-software-share-top20.html"
+          },
+          {
+            "label": "ChatGPT 如何加照片及识别局限",
+            "url": "https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq"
+          }
+        ],
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "nosh",
+          "title": "需要吃饭的都去下！！",
+          "url": "https://www.xiaohongshu.com/explore/6a7c5b3c000000002202d059",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2026-08-12",
+          "observed": "2026-10-23",
+          "metric": "评论",
+          "count": 1367,
+          "pattern": "从饭前拍一张到周末翻一周菜单。NewMax 记录约 4.1 万赞、约 1.8 万收藏、1,367 条评论和 6,872 次分享。看不到具体争论。",
+          "whyNow": "拿现成的晚饭照加一张库存单，让观众直接比较自由推荐和只选旧菜哪种少买东西。"
+        }
+      },
+      {
+        "id": "viewpoint-1225-thunder",
+        "title": "旁白还没说完，能让雷声等两秒吗？",
+        "category": "AI 实用技巧",
+        "claim": "配音效时，把哪一刻该响说清楚，就能试着给台词留位置。",
+        "fact": "OpenAI 12 月 23 日发布 Sound。付费用户可在 ChatGPT 网页或桌面端用 Work 并开启较高推理，先描述背景声和动作发生的时刻，再用一句话调整。Instant 和 API 暂不支持。",
+        "angle": "第一镜把“我忘带伞了”的最后一个字和雷声放在同一格。第一版听有没有盖字，第二版再看雷声的波形往后移了多少。",
+        "tryIt": "在 Work 发“做一段 8 秒的轻雨声，第 3 秒一声闷雷”。接着发“雨声再小一点，雷声推迟两秒”。把两版放进同一条剪辑时间线试听。",
+        "limit": "这是官方示例改编的试法，本轮没有生成音频。字幕和音效若要逐帧对齐，仍要回剪辑软件看波形。账户有用量限制。",
+        "evidence": "OpenAI 发布说明及 Sound 帮助文档",
+        "links": [
+          {
+            "label": "Sound 使用条件与调整示例",
+            "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+          },
+          {
+            "label": "12 月 23 日更新记录",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "summary": "网站遇袭时别漏查测试站。用 AI 记会议前，先确认谁能看到记录和待办。",
     "items": [

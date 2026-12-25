@@ -13380,5 +13380,664 @@ window.RADAR_BRIEFS = {
         "embed": "https://www.youtube-nocookie.com/embed/TNcGPYODxYc"
       }
     ]
+  },
+  "x.com/status/2135921489014620592": {
+    "title": "智能体做芯片任务时写起了诗",
+    "summary": "凯转发了 OpenAI 一次多智能体实验的报告。",
+    "check": "原报告列了任务偏移时间线，同一实验的转述合看。",
+    "basis": "listing",
+    "source": {
+      "label": "OpenAI 实验报告",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    }
+  },
+  "x.com/status/2135919334975283452": {
+    "title": "智能体办婚礼引发失控担忧",
+    "summary": "帖子借虚拟婚礼讨论多个智能体一起工作时谁来叫停。",
+    "check": "对照报告里的人工介入记录，别从对话推断情感。",
+    "basis": "listing",
+    "source": {
+      "label": "OpenAI 实验报告",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    }
+  },
+  "x.com/status/2135928039590805633": {
+    "title": "当工作能交给AI，价值感从哪来",
+    "summary": "作者讨论被替代的担忧和重新找目标的过程。",
+    "check": "个人感受不能代表一个行业的就业变化。",
+    "basis": "listing"
+  },
+  "x.com/status/2135919122068254832": {
+    "title": "网上流传的智能体婚礼照从哪来",
+    "summary": "作者把一张虚拟婚礼画面归于 OpenAI 实验。",
+    "check": "先确认图片是报告原图还是后来的配图。",
+    "basis": "listing",
+    "source": {
+      "label": "OpenAI 实验报告",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    }
+  },
+  "x.com/status/2136026594728722520": {
+    "title": "AI玩马里奥，90秒跑了哪一关",
+    "summary": "榜单称一段 AI 游戏演示只用了 90 秒。",
+    "check": "待核游戏版本、关卡起点及是否加速。",
+    "basis": "listing"
+  },
+  "x.com/status/2136222634945790377": {
+    "title": "马斯克谈下一版Grok时间表",
+    "summary": "帖子转述了 Grok 4.8 的发布时间安排。",
+    "check": "还需对照正式上线公告和可用账号范围。",
+    "basis": "listing"
+  },
+  "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": {
+    "title": "英伟达会自己做前沿模型吗",
+    "summary": "VectorWire 引述黄仁勋的采访，称公司计划做前沿模型，并在部分情形考虑出租芯片。",
+    "check": "需区分采访表态、已签租约和实际产品。",
+    "basis": "source",
+    "source": {
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "label": "查阅来源"
+    }
+  },
+  "github.com/openai/codex/issues/70477": {
+    "title": "有人反馈Codex拒绝写音乐",
+    "summary": "用户在代码仓库提交问题，称制作乐谱等请求遭拒。",
+    "check": "单次反馈无法说明所有版本的适用范围。",
+    "basis": "listing"
+  },
+  "reddit.com/r/codex/s/Tgrc4tzo4a": {
+    "title": "社区讨论Codex作曲请求被拒",
+    "summary": "论坛帖把遇到的拒绝归结为产品限制。",
+    "check": "缺官方范围说明，和仓库反馈属同一话题。",
+    "basis": "listing"
+  },
+  "mackgrenfell.com/berlin-wall": {
+    "title": "906张照片拼回一段柏林墙",
+    "summary": "作者用 AI 找照片重叠处，再对照涂鸦和水泥缝，做成 131 段可浏览全景。",
+    "check": "彩绘墙块与 1984 年底片分属不同年份，作者写了解题过程。",
+    "basis": "source",
+    "source": {
+      "label": "看散落的墙块如何归位",
+      "url": "https://mackgrenfell.com/writing/berlin-wall"
+    },
+    "demo": {
+      "label": "互动全景",
+      "url": "https://mackgrenfell.com/berlin-wall"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://mackgrenfell.com/berlin-wall/viewer/share.jpg",
+        "source": "https://mackgrenfell.com/berlin-wall",
+        "label": "1984 年的墙 · 点原站漫游",
+        "alt": "黑白街景中，涂鸦墙沿路延伸到远处"
+      },
+      {
+        "kind": "image",
+        "url": "https://mackgrenfell.com/pieces/berlin-wall/rodalben.webp",
+        "source": "https://mackgrenfell.com/writing/berlin-wall",
+        "label": "德国学校外 · 四块墙",
+        "alt": "德国罗达尔本一所学校外立着四块有彩绘的墙板"
+      },
+      {
+        "kind": "image",
+        "url": "https://mackgrenfell.com/pieces/berlin-wall/manhattan.jpg",
+        "source": "https://mackgrenfell.com/writing/berlin-wall",
+        "label": "纽约庭院里 · 五块墙",
+        "alt": "纽约麦迪逊大道 520 号院中的五块彩绘墙板"
+      }
+    ]
+  },
+  "reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music": {
+    "title": "写程序作曲也会被拒吗",
+    "summary": "另一位论坛用户询问代码生成音乐的限制是否有变化。",
+    "check": "帖子是提问，不能当作产品更新公告。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=51039208": {
+    "title": "租电脑跑AI比按月订阅划算吗",
+    "summary": "社区用户考虑租一台大内存 Mac Studio，把月租和在线服务订阅费放在一起算。",
+    "check": "先算自己每月实际用量，再看本地能否完成同一任务。",
+    "basis": "source",
+    "source": {
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "label": "查阅来源"
+    }
+  },
+  "loyal.ai/puli1.5": {
+    "title": "Puli新版本能做什么",
+    "summary": "榜单出现 Loyal Puli 1.5 的产品链接。",
+    "check": "目前只核到名称和版号，缺功能说明与可用范围。",
+    "basis": "listing"
+  },
+  "rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf": {
+    "title": "付费两天后账号被锁的申诉",
+    "summary": "用户自述支付 265.62 美元后账号受限，并称未能退款。",
+    "check": "目前只有申诉一方说法，待核收据、处置原因和平台回复。",
+    "basis": "listing"
+  },
+  "thewalrus.ca/ai-psychosis": {
+    "title": "AI研究者自述异常体验",
+    "summary": "一名研究者写下自己使用 AI 时的心理经历。",
+    "check": "属于个人叙述，不能作为诊断或因果证据。",
+    "basis": "listing"
+  },
+  "github.com/vixhal-baraiya/microgpt-blood": {
+    "title": "换一种语言从零写小模型",
+    "summary": "作者用 Blood 语言演示微型语言模型如何训练和逐字生成。",
+    "check": "适合教学，未给出普通人可直接使用的服务。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+      "label": "项目说明"
+    }
+  },
+  "x.com/status/2135924411039457549": {
+    "title": "实验中的AI真有求生欲吗",
+    "summary": "帖子用拟人说法解读 EIM-1 的行为。",
+    "check": "回看实验记录，区分实际输出与对动机的猜测。",
+    "basis": "listing",
+    "source": {
+      "label": "OpenAI 实验报告",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    }
+  },
+  "github.com/anthod0/fast-prompt-guard": {
+    "title": "浏览器里检查可疑指令",
+    "summary": "开发者公开了用于筛查提示词和文档的轻量分类工具。",
+    "check": "作者的速度数据有运行环境限制，也要看正常文本误报。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/anthod0/fast-prompt-guard",
+      "label": "项目说明"
+    }
+  },
+  "latent.space/p/greptile": {
+    "title": "谁敢让AI直接合并代码",
+    "summary": "Greptile 负责人说，部分客户比开发团队自己更早允许机器人合并修改。",
+    "check": "把试用、审查建议和最终写入权限分开。",
+    "basis": "source",
+    "source": {
+      "url": "https://latent.space/p/greptile/",
+      "label": "查阅来源"
+    }
+  },
+  "latent.space/p/ainews-agent-oversight": {
+    "title": "多家团队如何盯住AI跑偏",
+    "summary": "行业通讯把 OpenAI 等机构有关智能体监督的材料放在一起梳理。",
+    "check": "不同实验任务差异大，按各家原始记录回查。",
+    "basis": "source",
+    "source": {
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "label": "查阅来源"
+    }
+  },
+  "youtube.com/watch?v=HmhwPYU-k7U": {
+    "title": "回到二十多年前开一家小店",
+    "summary": "IGN 放出 Shop Crush 新预告，经营小店的玩法穿插人物故事。",
+    "check": "宣传片可看画面和年代布置，不能当成完整试玩。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=HmhwPYU-k7U",
+      "label": "查看预告"
+    }
+  },
+  "kilatis.ai": {
+    "title": "自动整理人物公开资料的工具",
+    "summary": "发布者称 Kilatis 能把资料与出处一起列出。",
+    "check": "同名人物可能混淆，需逐条核对公开来源并尊重隐私。",
+    "basis": "listing"
+  },
+  "github.com/hbbio/play0": {
+    "title": "在本机自动跑一遍网页操作",
+    "summary": "Play0 提供一套在 Chrome 或 Chromium 测试网页操作的工具。",
+    "check": "先看失败时能否定位到具体页面和步骤。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/hbbio/play0",
+      "label": "项目说明"
+    }
+  },
+  "artspark.ai/knit/studio": {
+    "title": "边说话边织出来的毛衣",
+    "summary": "作者称这件毛衣会对说话作出反应，继续编织。",
+    "check": "未核到完整实物录像，仍需确认是动画还是实体织机。",
+    "basis": "listing"
+  },
+  "fastdecisions.dev": {
+    "title": "一小段文字就能试分类",
+    "summary": "项目提供公开的文本判断服务，可返回类别、分数或是非答案。",
+    "check": "公开查询只用无隐私的示例，结论依赖具体模型。",
+    "basis": "source",
+    "source": {
+      "url": "https://fastdecisions.dev/",
+      "label": "查阅来源"
+    }
+  },
+  "daniel.du-pless.is/how-to-fine-tune-a-model-to-d-major": {
+    "title": "虚拟琴弦能认出手写数字吗",
+    "summary": "作者用模拟的 64 根弦做数字分类，把调音和训练模型联系在一起。",
+    "check": "计算机里的模拟实验，尚无实体乐器测试。",
+    "basis": "source",
+    "source": {
+      "url": "https://daniel.du-pless.is/how-to-fine-tune-a-model-to-d-major",
+      "label": "查阅来源"
+    }
+  },
+  "mnemosyneresearch.com/findings/plainsight": {
+    "title": "让看不见的字符现形",
+    "summary": "免费字体 Plainsight Mono 会标出零宽字符和看似拉丁字母的其他文字，网页提供试输。",
+    "check": "可拿两段外表一样、搜索结果不同的文字现场比。",
+    "basis": "source",
+    "source": {
+      "url": "https://mnemosyneresearch.com/findings/plainsight",
+      "label": "查阅来源"
+    }
+  },
+  "github.com/alandvo/atlas-pilot-146": {
+    "title": "一个尚未完成的试验仓库",
+    "summary": "atlas-pilot-146 的作者在说明中标注工作仍在进行，测试可能失败。",
+    "check": "等有可运行示例再看实际用途。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/ALANDVO/atlas-pilot-146",
+      "label": "项目说明"
+    }
+  },
+  "github.com/a220man/lumen-pilot-145": {
+    "title": "开发者保存了一个阶段版本",
+    "summary": "lumen-pilot-145 的说明以当前版本和开发状态为主。",
+    "check": "还缺可验证的用户操作和结果。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/A220man/lumen-pilot-145",
+      "label": "项目说明"
+    }
+  },
+  "github.com/alandvo/atlas-workbench-145": {
+    "title": "工作台项目仍处于开发中",
+    "summary": "atlas-workbench-145 在仓库里提示当前进度可能不完整。",
+    "check": "没有公开演示能说明它替用户完成了哪一步。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/ALANDVO/atlas-workbench-145",
+      "label": "项目说明"
+    }
+  },
+  "github.com/alandvo/tensor-console-149": {
+    "title": "控制台原型留下进度记录",
+    "summary": "tensor-console-149 的开发说明把当前提交标为制作中。",
+    "check": "版本编号不代表已交付，需等可用入口。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/ALANDVO/tensor-console-149",
+      "label": "项目说明"
+    }
+  },
+  "x.com/status/2136026369913958488": {
+    "title": "主播吐槽AI表现",
+    "summary": "榜单收录了主播对一次 AI 体验的强烈负面评价。",
+    "check": "缺问题原文和完整回答，无法判断失败原因。",
+    "basis": "listing"
+  },
+  "x.com/status/2135926240011817284": {
+    "title": "软件工程师接下来做什么",
+    "summary": "帖子转引了 Lauren 对 AI 改变编程分工的看法。",
+    "check": "需要同一岗位前后任务和工时作支撑。",
+    "basis": "listing"
+  },
+  "x.com/status/2135959671546741178": {
+    "title": "智能体游戏里的角色引起讨论",
+    "summary": "转帖讨论 OpenAI 实验生成的游戏人物与关系。",
+    "check": "先区分虚构角色设定与真实人物身份。",
+    "basis": "listing",
+    "source": {
+      "label": "OpenAI 实验报告",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    }
+  },
+  "x.com/status/2136206724604576030": {
+    "title": "放假用AI做点自己喜欢的东西",
+    "summary": "作者把节日里的创作乐趣归于自己出题、自己完成。",
+    "check": "缺具体作品和制作记录，只留作个人感受。",
+    "basis": "listing"
+  },
+  "x.com/status/2136197323025748097": {
+    "title": "数学博士转向AI研发",
+    "summary": "帖子讲述从牛津数学专业转到 AI 研发的个人选择。",
+    "check": "要有本人经历和岗位信息才适合讨论转行门槛。",
+    "basis": "listing"
+  },
+  "x.com/status/2136197423571853544": {
+    "title": "一位作者公开批评Anthropic",
+    "summary": "榜单收录了针对这家公司的批评帖。",
+    "check": "未读到具体争议和公司回应，不代为补充指控。",
+    "basis": "listing"
+  },
+  "x.com/status/2136231192664150440": {
+    "title": "有人统计了卡帕西的开源间隔",
+    "summary": "发帖者称关注的开源项目已有 175 天没更新。",
+    "check": "核对具体仓库和分支，不能据此推断本人停止工作。",
+    "basis": "listing"
+  },
+  "x.com/status/2136207348725424358": {
+    "title": "两天能做完一款养成游戏吗",
+    "summary": "作者称借助 AI 在两天内做了一个养僵尸的游戏。",
+    "check": "先确认计时从何时开始、是否已有素材和能否试玩。",
+    "basis": "listing"
+  },
+  "hissingkitty.com/rankings": {
+    "title": "让AI给软件公司排座次",
+    "summary": "发布者展示了一份由智能体参与生成的软件服务商排名。",
+    "check": "缺评分标准、样本范围和商业关系说明。",
+    "basis": "listing"
+  },
+  "youcanevalthat.ai": {
+    "title": "用18种失败练习给AI打分",
+    "summary": "作者让读者先给貌似正确的答案打分，再看不同评估方式会在哪一步出错。",
+    "check": "挑同一个反例，比较自动评分和人工复核。",
+    "basis": "source",
+    "source": {
+      "url": "https://youcanevalthat.ai/",
+      "label": "查阅来源"
+    }
+  },
+  "onemoretrap.com": {
+    "title": "鸡蛋每送到一次，厨房多一道陷阱",
+    "summary": "网页游戏要把鸡蛋送给厨师，通关后能加障碍再挑战，还可把布局分享给朋友。",
+    "check": "可直接对照第一局和自己加完机关的一局。",
+    "basis": "source",
+    "source": {
+      "url": "https://onemoretrap.com/",
+      "label": "查阅来源"
+    }
+  },
+  "github.com/simondjanssen/ai-impact-map": {
+    "title": "548种职业，哪些任务会变",
+    "summary": "开源职业地图把工作内容与 AI 影响评分和 2030 年就业展望放在一起。",
+    "check": "任务接触程度不能直接换算成裁员概率。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/simondjanssen/ai-impact-map",
+      "label": "项目说明"
+    }
+  },
+  "github.com/pawarisa-rattanathianthong/ai-image-color-grading": {
+    "title": "一张照片，人物和背景分开调色",
+    "summary": "开源工具先分出画面主体，再对主体和背景分别处理颜色。",
+    "check": "看头发和衣服边缘有没有被背景色染到。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/pawarisa-rattanathianthong/AI-Image-Color-Grading",
+      "label": "项目说明"
+    }
+  },
+  "whyaiisbad.com": {
+    "title": "反对AI的留言交给AI来评",
+    "summary": "这个网站让 AI 生成反对自己的观点，也评判用户提交的意见。",
+    "check": "网站的趣味投票不能代表公众态度。",
+    "basis": "source",
+    "source": {
+      "url": "https://whyaiisbad.com/",
+      "label": "查阅来源"
+    }
+  },
+  "spectrum.ieee.org/wheeled-humanoid-robot": {
+    "title": "人形机器人为什么又装上轮子",
+    "summary": "IEEE Spectrum 讨论了平整室内用轮子移动的好处，以及企业对安全性的考虑。",
+    "check": "在平地、门槛和楼梯三种环境比较，不能只凭预测判断市场份额。",
+    "basis": "source",
+    "source": {
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "label": "查阅来源"
+    }
+  },
+  "bbc.com/news/articles/cxyvv777r1rdo": {
+    "title": "星链称曾在乌克兰限制速度",
+    "summary": "英国广播公司报道，SpaceX 将有关限制与无人机使用联系起来。",
+    "check": "需核实实施时间、具体影响和独立报道。",
+    "basis": "listing"
+  },
+  "coldwar2.org/report-nvidia-chips-found-in": {
+    "title": "报道称无人机里发现英伟达芯片",
+    "summary": "一篇报道提到在伊朗无人机中发现该公司的零件。",
+    "check": "仅凭零件品牌不能推断供货路径和企业知情情况。",
+    "basis": "listing"
+  },
+  "raspberrypi.com/news/unwrapped-a-raspberry-pi-heres-what-to-do-in-your-first-hour-week-and-beyond": {
+    "title": "新到手的树莓派先做什么",
+    "summary": "树莓派官网把新手入门按第一小时、第一周和后续项目分段。",
+    "check": "需要确认手头板型和配件能否照做。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits": {
+    "title": "老设备能换上新插口吗",
+    "summary": "改装项目尝试在旧 USB-B 插座原有位置装入新接口。",
+    "check": "先看外壳开孔和固定方式，插口变了不代表传输提速。",
+    "basis": "source",
+    "source": {
+      "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+      "label": "查阅来源"
+    }
+  },
+  "hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair": {
+    "title": "给老式显像管电视补上欧洲接口",
+    "summary": "作者展示怎样给一款较晚期的显像管电视增加 SCART 输入。",
+    "check": "可看老游戏画面差别，不鼓励自行拆机。",
+    "basis": "source",
+    "source": {
+      "url": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
+      "label": "查阅来源"
+    }
+  },
+  "hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays": {
+    "title": "让打印机在节日里发出旋律",
+    "summary": "作者记录了一台 3D 打印机工作声音的节日演示。",
+    "check": "这是声音创意展示，无法说明打印质量。",
+    "basis": "source",
+    "source": {
+      "url": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/",
+      "label": "查阅来源"
+    }
+  },
+  "hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering": {
+    "title": "免焊接的电子入门小实验",
+    "summary": "文章用两个线圈和一个晶体管介绍入门级电子项目。",
+    "check": "先看成品现象和所需器材，避免只讲电路名词。",
+    "basis": "source",
+    "source": {
+      "url": "https://hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering/",
+      "label": "查阅来源"
+    }
+  },
+  "jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu": {
+    "title": "一台非苹果电脑跑起了苹果系统",
+    "summary": "作者展示在一台采用 Arm 处理器的工作站上运行系统和显卡驱动。",
+    "check": "启动演示之外还要看休眠、更新和日常软件兼容性。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "label": "查阅来源"
+    }
+  },
+  "cnx-software.com/2026/12/24/avalue-ripac-1039-an-intel-n150-mini-pos-terminal-with-dual-display-built-in-thermal-printer": {
+    "title": "收银机把两块屏和打印机装在一起",
+    "summary": "Avalue 推出小型无风扇收银设备，顾客与店员各有显示屏，还能打小票。",
+    "check": "门店换机要核收银软件适配、耗材和维护费用。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.cnx-software.com/2026/12/24/avalue-ripac-1039-an-intel-n150-mini-pos-terminal-with-dual-display-built-in-thermal-printer/",
+      "label": "查阅来源"
+    }
+  },
+  "cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver": {
+    "title": "小开发板有了开源计算驱动",
+    "summary": "Thames 项目让开发者尝试调用 BeagleY-AI 板上的神经网络加速单元。",
+    "check": "支持哪些程序要逐个核实，驱动可用不等于软件都能跑。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
+      "label": "查阅来源"
+    }
+  },
+  "cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system": {
+    "title": "双激光桌面雕刻机上手",
+    "summary": "评测者说明机器由创想三维送测，并介绍 Falcon T1C 的两种激光配置。",
+    "check": "看同一图案在不同材质上的边缘和完成时间，留意送测关系。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/",
+      "label": "查阅来源"
+    }
+  },
+  "cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance": {
+    "title": "一款芯片的软件更新能快多少",
+    "summary": "报道梳理了针对 CIX P1 的本地模型运行和视频编解码优化。",
+    "check": "需固定模型、视频和功耗比较，不能外推到整机体验。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/",
+      "label": "查阅来源"
+    }
+  },
+  "github.com/alex-nlp/awesome-robot-cases": {
+    "title": "机器人演示案例集中查找",
+    "summary": "开发者把机器人案例做成开放目录，另有网页浏览入口。",
+    "check": "目录适合发现新片，实机、遥控和速度回到原团队核对。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/ALEX-nlp/awesome-robot-cases",
+      "label": "项目说明"
+    }
+  },
+  "github.com/aidank1234/stereo-ballistic-turret": {
+    "title": "双目跟踪装置出现在开源榜",
+    "summary": "仓库简介展示一项自动跟踪硬件项目。",
+    "check": "缺独立应用和安全评估，仅留作目录线索。",
+    "basis": "listing"
+  },
+  "github.com/nelsenew/rost2": {
+    "title": "让程序读取机器人故障信息",
+    "summary": "rost2 把机器人运行状态整理成方便智能体读取的检查结果。",
+    "check": "要用已知故障看误报和漏报，再判断能否节约检修时间。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/NelsenEW/rost2",
+      "label": "项目说明"
+    }
+  },
+  "github.com/tetsugo02/lazylerobot": {
+    "title": "把机器人录像和关节曲线摆在一起",
+    "summary": "lazylerobot 支持边看多路相机画面边检查动作曲线，还能裁掉演示首尾。",
+    "check": "先看夹爪没夹住的那一刻与数据能否对上。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/tetsugo02/lazylerobot",
+      "label": "项目说明"
+    }
+  },
+  "github.com/hairift/robot-ml": {
+    "title": "小机器人在模拟器里练动作",
+    "summary": "MrGreat 项目围绕转头、挥手等动作，展示三处舵机的仿真和训练记录。",
+    "check": "当前能确认的是模拟环节，真机稳定性另查。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/hairift/Robot-ML",
+      "label": "项目说明"
+    }
+  },
+  "github.com/engahmedshady/banana-destroyer-3000": {
+    "title": "这台相扑机器人怎么推开水瓶",
+    "summary": "团队给出一段约 19 秒的实机录像，小车接近水瓶并把它推开，旁边有人摆放道具。",
+    "check": "作者称获比赛冠军，片中没拍到完整对战，也无法仅凭画面排除遥控。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/ENGAhmedShady/Banana-Destroyer-3000",
+      "label": "项目说明"
+    },
+    "media": [
+      {
+        "kind": "video",
+        "url": "https://raw.githubusercontent.com/ENGAhmedShady/Banana-Destroyer-3000/HEAD/assets/robot-demo.mp4",
+        "source": "https://github.com/ENGAhmedShady/Banana-Destroyer-3000",
+        "label": "作者实机 · 水瓶测试",
+        "alt": "黑色小车接触水瓶后转向，旁边有人摆放道具"
+      }
+    ]
+  },
+  "github.com/diellirexhaj/polecat": {
+    "title": "把电机实测和控制程序放在一起",
+    "summary": "Polecat 记录从测量电机到调整控制效果的开发过程。",
+    "check": "要看实际负载下的响应和重复测试。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/diellirexhaj/polecat",
+      "label": "项目说明"
+    }
+  },
+  "github.com/raunak2007/bumped-camera": {
+    "title": "镜头歪两度，机械臂还能抓准吗",
+    "summary": "在作者的模拟环境里，相机转两度后，原策略抓起方块的次数从每百次 84 次降到 28 次。",
+    "check": "作者另给了四度偏转动图。只测了仿真机械臂，不代表家用机器人。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/raunak2007/bumped-camera",
+      "label": "项目说明"
+    },
+    "media": [
+      {
+        "kind": "image",
+        "url": "https://raw.githubusercontent.com/raunak2007/bumped-camera/HEAD/results/demo.gif",
+        "source": "https://github.com/raunak2007/bumped-camera",
+        "label": "作者仿真 · 镜头转四度",
+        "alt": "模拟机械臂伸向红色方块"
+      }
+    ]
+  },
+  "github.com/doubelkiller/regbot-control-systems": {
+    "title": "两轮机器人怎样在原地站稳",
+    "summary": "RegBot 项目记录了两轮装置的平衡与位置控制。",
+    "check": "观察被轻推后是否能回到原位，稳定时间需带条件。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/DoubelKiller/regbot-control-systems",
+      "label": "项目说明"
+    }
+  },
+  "github.com/ironlegion88/hardware-studio": {
+    "title": "把零件图变成能拆开看的装配图",
+    "summary": "Hardware Studio 从设计文件生成带标注的装配图和可查看的三维模型。",
+    "check": "先核对零件序号、遮挡和实物安装方向。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/ironLegion88/hardware-studio",
+      "label": "项目说明"
+    }
+  },
+  "github.com/shawrong/ora-ora": {
+    "title": "把机器人思考和执行分开运行",
+    "summary": "Ora-Ora 为一套机器人模型安排相互分开的推理和动作执行流程。",
+    "check": "局部计时无法说明机器人完成一件家务需要多久。",
+    "basis": "source",
+    "source": {
+      "url": "https://github.com/ShawRong/ora-ora",
+      "label": "项目说明"
+    }
+  },
+  "404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell": {
+    "title": "广告平台也在帮人批量做AI广告",
+    "summary": "404 Media 讨论 Meta 给广告主提供生成工具后，平台同时参与内容制作和分发的现象。",
+    "check": "找广告标识与商品实物对照，不能把评论当成投放比例。",
+    "basis": "source",
+    "source": {
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "label": "查阅来源"
+    }
+  },
+  "404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined": {
+    "title": "当网络内容越来越像机器写的",
+    "summary": "404 Media 在 12 月 24 日刊发一篇讨论自动生成内容的付费文章。",
+    "check": "公开页只读到导语，未据此推断文章案例。",
+    "basis": "listing"
   }
 };

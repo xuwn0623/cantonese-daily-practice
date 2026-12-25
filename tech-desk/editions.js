@@ -1,5 +1,179 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-25",
+    "summary": "机器鹅遇到孩子会摇头，遇到一地积木又能收拾。另看散落在两国的柏林墙怎么拼回原位。",
+    "items": [
+      {
+        "id": "goose-toy-permission-1225",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "robotDemo": true,
+        "foundDate": "2026-12-25",
+        "eventDate": "2026 年 10 月 28 至 29 日旧金山展会，11 月 25 日团队公布统计。家庭短片未单独标日期。",
+        "stage": "展会实机 · 家庭情景演示",
+        "title": "孩子倒了一地玩具，机器鹅摇头不干了",
+        "fact": "孩子把玩具倒出来，指了指地板，Goose 摇头。换到旧金山的展会围栏里，同一款机器鹅却低头夹起玩具，送进收纳箱。团队记录了两天共 360 次放入成功。",
+        "angle": "从家庭片第 4 秒切入，“你花钱请它收玩具，它怎么还敢摇头？”先打上“权限演示”，立刻切蓝黄积木近景，再接标明加速的展会全景。",
+        "limit": "摇头是厂商用来介绍权限的情景演示，不能推断它会管教孩子。团队称展会收纳由机身自主运行、无人遥控，录像有加速。计数来自团队，未见完整失败录像或独立家庭长测。",
+        "evidence": "The Robot Works 原片、权限说明及展会逐项计数",
+        "heat": "旧片回看 · 两天的抓取与投放分开计数",
+        "links": [
+          {
+            "label": "团队的展会记录及失手次数",
+            "url": "https://www.therobotworks.ai/blog/two-days-at-one-way-summit"
+          },
+          {
+            "label": "权限设置与实机动作",
+            "url": "https://www.therobotworks.ai/technology"
+          },
+          {
+            "label": "家庭演示合集",
+            "url": "https://www.therobotworks.ai/"
+          },
+          {
+            "label": "美国预订条件",
+            "url": "https://www.therobotworks.ai/reserve"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://www.therobotworks.ai/goose/tech-permission.mp4",
+            "poster": "https://www.therobotworks.ai/goose/tech-permission.jpg",
+            "source": "https://www.therobotworks.ai/",
+            "label": "孩子一指，鹅摇头 · 第 4 秒起",
+            "alt": "孩子把一箱玩具倒在地上，机器鹅左右摆头"
+          },
+          {
+            "kind": "video",
+            "url": "https://www.therobotworks.ai/goose/putsback-1.mp4",
+            "poster": "https://www.therobotworks.ai/goose/putsback-1-whole.jpg",
+            "source": "https://www.therobotworks.ai/technology",
+            "label": "近看鹅嘴怎么夹积木",
+            "alt": "鹅嘴夹起蓝黄积木，随后换角度拍入箱"
+          },
+          {
+            "kind": "video",
+            "url": "https://www.therobotworks.ai/goose/build-timelapse.mp4",
+            "poster": "https://www.therobotworks.ai/goose/build-timelapse.jpg",
+            "source": "https://www.therobotworks.ai/blog/two-days-at-one-way-summit",
+            "label": "展会全景 · 已加速",
+            "alt": "展会围栏内，机器鹅在散落的玩具和收纳箱之间来回移动"
+          },
+          {
+            "kind": "video",
+            "url": "https://www.therobotworks.ai/goose/learn/giraffe-pick.mp4",
+            "poster": "https://www.therobotworks.ai/goose/learn/giraffe-pick.jpg",
+            "source": "https://www.therobotworks.ai/technology",
+            "label": "长颈鹿玩偶 · 约 10 秒夹起",
+            "alt": "工作间里，鹅嘴夹起长颈鹿玩偶，转向蓝箱"
+          },
+          {
+            "kind": "video",
+            "url": "https://www.therobotworks.ai/goose/home-cleaning.mp4",
+            "poster": "https://www.therobotworks.ai/goose/home-cleaning.jpg",
+            "source": "https://www.therobotworks.ai/",
+            "label": "家庭宣传片 · 拖鞋和积木",
+            "alt": "家中不同场景的收鞋和收玩具动作剪辑"
+          }
+        ],
+        "brief": {
+          "creator": "The Robot Works · Goose",
+          "use": "看清哪些收纳能交给它",
+          "emotion": "孩子使唤不动它",
+          "feature": "它靠轮子移动，长脖子把夹子送到地面，夹起积木和毛绒玩偶，再抬头松开。",
+          "highlight": "抓取试了 402 次，33 次没成功。投放另计 377 次，17 次没成功。两组分母不同，不能当成 360 件不同玩具的一次通过率。",
+          "reason": "孩子往地上一倒就想走，家长最想知道的可能是，这只鹅到底听谁的？",
+          "questions": [
+            "其他家人能分到哪些权限，能单独关闭孩子的指令吗？",
+            "玩具压在毯子下、卡在沙发旁，失手几次会放弃？",
+            "家里收一整箱要多久，中途要人帮几次？"
+          ],
+          "access": "美国 2026 年预订方案为 100 美元可退订金，确认订单后月费 99 美元，目标 2027 年 12 月交付。未见中国销售安排。",
+          "comparison": [
+            [
+              "家庭短片",
+              "看到拒绝的动作，没拍设置过程。"
+            ],
+            [
+              "展会实机",
+              "固定围栏里自主收纳，不能从加速片算速度。"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "berlin-wall-906-1225",
+        "category": "创意演示",
+        "foundDate": "2026-12-25",
+        "eventDate": "2026-12-20 作者发文，档案照片摄于 1984 年 6 月",
+        "title": "906张老照片，拼回5.3公里柏林墙",
+        "fact": "1984 年，两位摄影师沿西柏林一侧每隔几米拍一张。四十多年后，Mack Grenfell 用 AI 找出 906 张老照片的重叠部分，沿着涂鸦和水泥接缝核对，拼出 131 段全景。",
+        "angle": "“纽约院子里的这张脸，原来在柏林哪一段？”先并排放德国学校和纽约庭院的彩色墙块，点作者文中的拼回按钮，再切回 1984 年的黑白街景。",
+        "limit": "5.3 公里只覆盖西侧部分墙段。彩绘人脸画于 1985 年，定位还借助后来的街拍。网页重建含推断，图像版权随原摄影作品，转载另核。",
+        "heat": "作者开放网页漫游和档案编号",
+        "evidence": "Mack Grenfell 制作手记、互动地图与德国联邦档案馆照片索引",
+        "links": [
+          {
+            "label": "看散落的墙块如何归位",
+            "url": "https://mackgrenfell.com/writing/berlin-wall"
+          },
+          {
+            "label": "沿 5.3 公里墙面漫游",
+            "url": "https://mackgrenfell.com/berlin-wall"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://mackgrenfell.com/berlin-wall/viewer/share.jpg",
+            "source": "https://mackgrenfell.com/berlin-wall",
+            "label": "1984 年的墙 · 点原站漫游",
+            "alt": "黑白街景中，涂鸦墙沿路延伸到远处"
+          },
+          {
+            "kind": "image",
+            "url": "https://mackgrenfell.com/pieces/berlin-wall/rodalben.webp",
+            "source": "https://mackgrenfell.com/writing/berlin-wall",
+            "label": "德国学校外 · 四块墙",
+            "alt": "德国罗达尔本一所学校外立着四块有彩绘的墙板"
+          },
+          {
+            "kind": "image",
+            "url": "https://mackgrenfell.com/pieces/berlin-wall/manhattan.jpg",
+            "source": "https://mackgrenfell.com/writing/berlin-wall",
+            "label": "纽约庭院里 · 五块墙",
+            "alt": "纽约麦迪逊大道 520 号院中的五块彩绘墙板"
+          }
+        ],
+        "brief": {
+          "creator": "Mack Grenfell，档案摄影 Philipp J. Bösel、Burkhard Maus",
+          "use": "亲手把两张老照片对上",
+          "emotion": "隔着大西洋找到失散的邻居",
+          "feature": "在网页里顺着墙走，停下来选照片编号，就能回查这段街景的底片资料。",
+          "highlight": "德国学校外两块墙板本来隔着九块。作者找到了其中七块，五块远在纽约，另两块留在柏林。",
+          "reason": "像翻出一张旧合影，才发现站在一起的两个人中间，本来还站了九个人。",
+          "questions": [
+            "同一幅涂鸦在两张照片里怎么对齐？",
+            "晚一年才画上去的人脸，凭什么能找到原来的位置？",
+            "还缺的两块墙板现在在哪？"
+          ],
+          "access": "网页可以直接浏览。打开制作手记，先看墙块复位，再进入全景。",
+          "comparison": [
+            [
+              "找重叠",
+              "模型标出两张照片可能共有的区域。"
+            ],
+            [
+              "核位置",
+              "作者核对颜料线条、墙板缝隙和后来的街拍。"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "summary": "戴着手套抽出黑桃 K，另一只机械手用手指爬过 14 种地面。AI 前沿看动画变游戏和桌面助手的操作权限。",
     "items": [
