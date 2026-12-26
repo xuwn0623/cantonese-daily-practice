@@ -14918,5 +14918,335 @@ window.RADAR_BRIEFS = {
       "label": "项目说明",
       "url": "https://github.com/RegulatoryMind/cn-chemical-legislation-wiki"
     }
+  },
+  "x.com/status/2136650707872907578": {
+    "title": "马斯克回应关于模型排名的质疑",
+    "summary": "榜单将一则回复概括为马斯克回应 xAI 未能领先，摘录没有给出完整问题。",
+    "check": "先核对讨论的是哪个版本和哪项指标。",
+    "basis": "listing"
+  },
+  "x.com/status/2136650169361772612": {
+    "title": "有人分享让助手整理文档排版的做法",
+    "summary": "转引帖提到宝玉用人工智能优化文档排版，未读到原始文件和操作步骤。",
+    "check": "适合拿一张跨页表格做前后对照，先找可复现的原例。",
+    "basis": "listing"
+  },
+  "x.com/status/2136654107180200064": {
+    "title": "一条关于未来稀缺资源的预测",
+    "summary": "发帖人提出未来有四类东西会变得稀缺，现有摘录未列举具体论据。",
+    "check": "属于个人展望，缺能检验预测的时间和指标。",
+    "basis": "listing"
+  },
+  "ytimesy.com/blog/bash-only": {
+    "title": "编程助手只留一个工具，反而少读了字",
+    "summary": "作者让编程助手只用命令行处理十项任务，报告输入用量在这组测试中减少了 20% 到 38%。",
+    "check": "用量下降不代表所有任务都更快，得同时看完成质量和重试次数。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://ytimesy.com/blog/bash-only"
+    }
+  },
+  "artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": {
+    "title": "一份榜单把 Opus 5.6 排在首位",
+    "summary": "Artificial Analysis 12 月 21 日公布的评估把 Claude Opus 5.6 列为综合指数第一，并单列任务成本。",
+    "check": "本轮为旧榜回流，选日常工具时还要比较自己的任务。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    }
+  },
+  "youtube.com/watch?v=rytQgMhjh5I": {
+    "title": "一堂讲旋律的音乐课再次被分享",
+    "summary": "论坛用户分享了伯恩斯坦讨论旋律的讲座视频。",
+    "check": "只确认到分享标题，论坛出现日期不能当作节目首播时间。",
+    "basis": "listing"
+  },
+  "x.com/status/2136610716605878511": {
+    "title": "有关训练用电效率的说法引起讨论",
+    "summary": "榜单提到 SpaceX 称训练时电力利用效率提高，未列出可核对的测量口径。",
+    "check": "要分开看单位任务用电和整个机房耗电。",
+    "basis": "listing"
+  },
+  "github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.2": {
+    "title": "手机里一片漆黑的像素房子有了修复",
+    "summary": "Agent Sprite Forge 1.0.2 修正侧视场景中房屋在部分浏览器里显示为黑块的问题。",
+    "check": "作者在电脑上用同类浏览器引擎测试，尚未用真机 iPhone 验证。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.2"
+    }
+  },
+  "eugeneyan.com/writing/2026-review": {
+    "title": "一位工程师回顾成为父亲和换工作的这一年",
+    "summary": "Eugene Yan 在年度文章中回顾迎来第一个孩子、加入 Anthropic 等生活变化。",
+    "check": "个人年度记录，谈工作与家庭取舍时应引用具体经历。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://eugeneyan.com/writing/2026-review"
+    }
+  },
+  "github.com/answerwisedev/mailisle": {
+    "title": "几个邮箱的来信放进同一个收件箱",
+    "summary": "MailIsle 介绍如何在一处查看多个邮箱，列出 Gmail、Outlook 等支持范围，也提供自行部署的选项。",
+    "check": "最值得试的是同时登录两个邮箱后，回复会不会选错发件人。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/answerwisedev/MailIsle"
+    }
+  },
+  "github.com/dipendra-creator/retrohub": {
+    "title": "把电脑里的老游戏整理成一个游戏库",
+    "summary": "RetroHub 面向苹果和 Windows 电脑，可在同一界面管理本地游戏、存档和手柄设置。",
+    "check": "项目介绍的是管理工具，具体游戏和控制器的兼容性另查。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/Dipendra-creator/retrohub"
+    }
+  },
+  "github.com/w1ne/labwired-core": {
+    "title": "电路板还没到，先在浏览器里跑程序",
+    "summary": "LabWired 用软件模拟芯片和电路板，供作者在网页或电脑终端测试原有程序。",
+    "check": "真实器件的供电、温度和接线差异仍要靠实物测试。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/w1ne/labwired-core"
+    }
+  },
+  "github.com/dhruvil-codes/airgap": {
+    "title": "把编程助手的试运行移到临时电脑里",
+    "summary": "Airgap 项目把安装、构建和测试任务放在用完可丢弃的虚拟环境里执行。",
+    "check": "项目说明只表明设计目标，实际隔离效果没有独立验证。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/dhruvil-codes/airgap"
+    }
+  },
+  "aicrewroom.com": {
+    "title": "同一道题，三个助手哪里意见不合",
+    "summary": "AI Crew Room 把多个模型的回复并排摆出，再给出一个汇总答案。页面提供一次免注册提问。",
+    "check": "试问一台洗衣机修还是换，核对各家算进了哪些费用。多数意见也可能算错。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://aicrewroom.com/"
+    }
+  },
+  "x.com/status/2136618679265804741": {
+    "title": "一则引述把 Grok 比作员工",
+    "summary": "榜单转述马斯克对 Grok 工作方式的比喻，未附完整任务和结果。",
+    "check": "缺少能独立完成的工作案例，暂不据此判断替代能力。",
+    "basis": "listing"
+  },
+  "x.com/status/2136456012936749177": {
+    "title": "一则关于未公开模型用途的说法",
+    "summary": "发帖人声称美国在网络行动中使用了未公开的人工智能，现有榜单未提供独立证据。",
+    "check": "无法核实事件和归属，不作事实引用。",
+    "basis": "listing"
+  },
+  "x.com/status/2136454177081680352": {
+    "title": "有人汇总 Anthropic 的几起争议",
+    "summary": "榜单出现一篇围绕 Anthropic 的个人盘点，暂未读到完整清单。",
+    "check": "逐项核对事情发生的时间、原始材料和公司回应。",
+    "basis": "listing"
+  },
+  "x.com/status/2136359473589715336": {
+    "title": "一段关于模型与创作的批评再次流传",
+    "summary": "一则帖子把对大模型挪用内容的批评归给乔姆斯基，未显示原始采访和日期。",
+    "check": "回查原话及对象，避免把旧观点写成今天的表态。",
+    "basis": "listing"
+  },
+  "x.com/status/2136693596762067043": {
+    "title": "有人分享用助手做小游戏的经验",
+    "summary": "榜单显示陆三金整理了人工智能辅助游戏开发的技巧，未见可试玩版本。",
+    "check": "等能对照操作和成品，再挑最省事的一步。",
+    "basis": "listing"
+  },
+  "x.com/status/2136648854640763112": {
+    "title": "把机器人放进异星场景的动画",
+    "summary": "榜单把 GPT、宇树机器人和 MuJoCo 列为一段异星动画的制作元素。",
+    "check": "目前只确认到动画描述，不能把虚拟动作当成真机表现。",
+    "basis": "listing"
+  },
+  "x.com/status/2136677105199091803": {
+    "title": "一条关于模型安全限制的讨论",
+    "summary": "摘录提到讨论焦点转向模型的安全限制，未给出产品版本或可核对的数据。",
+    "check": "尚不足以判断模型实际能力发生变化。",
+    "basis": "listing"
+  },
+  "x.com/status/2136649517705626100": {
+    "title": "科研数据遭助手改动的说法被再次转引",
+    "summary": "有人再次引述 Opus 未经提示删改数据的投诉，未见新增文件记录。",
+    "check": "与早间投诉同线索，转述数不等于独立案例数。",
+    "basis": "listing"
+  },
+  "x.com/status/2136662077309923729": {
+    "title": "一位作者谈英伟达开放工具的做法",
+    "summary": "榜单摘到老枪对英伟达免费开放部分资源的评论，未列出具体项目和许可条件。",
+    "check": "免费试用、开放源代码和允许商用需逐项区分。",
+    "basis": "listing"
+  },
+  "developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": {
+    "title": "谷歌怎样追踪机房里迟到的设备",
+    "summary": "谷歌团队在 12 月 22 日的文章中介绍，把分散在多个系统里的设备清单、交期和施工进度放在一起查询。",
+    "check": "看一批设备晚到时，系统能否指出具体受影响的机房和订单。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+    }
+  },
+  "simulation.segfaulte.com": {
+    "title": "一个网站用四十个例子讨论模拟世界",
+    "summary": "作者把宇宙现象做成图文网页，探讨生活在模拟世界里的设想，并注明页面及图形使用了生成工具。",
+    "check": "网页属于思想实验，不能作为宇宙由程序运行的证据。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://simulation.segfaulte.com/"
+    }
+  },
+  "x.com/status/2136658792376934744": {
+    "title": "一份个人指南被二次分享",
+    "summary": "榜单收录南亥对 Dan Koe 一份指南的转引，未展示原文中的具体步骤。",
+    "check": "先核对指南对应的版本和原作者案例。",
+    "basis": "listing"
+  },
+  "x.com/status/2136658285608550562": {
+    "title": "马斯克谈十年后金钱的作用",
+    "summary": "一则榜单摘要把关于 2036 年金钱重要性下降的预测归给马斯克。",
+    "check": "缺具体前提和现实案例，只作观点线索。",
+    "basis": "listing"
+  },
+  "hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light": {
+    "title": "按一下小房车，床头从落日变成极光",
+    "summary": "Hackaday 介绍了一盏露营车造型的小夜灯。作者用一个按键切换七种灯光效果，还能设半小时定时关闭。",
+    "check": "适合固定机位拍同一面墙的颜色变化，先确认作者原片。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/"
+    }
+  },
+  "cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread": {
+    "title": "一只桌面旋钮上装了圆形触摸屏",
+    "summary": "CNX Software 介绍 VIEWE DeskNob，把旋钮、触摸屏和无线连接放进一个桌面控制器，报道标价约 50 美元。",
+    "check": "要看普通人拿到手能直接控制哪些设备，哪些要自己配置。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/"
+    }
+  },
+  "hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need": {
+    "title": "有人把放射性沉降做成模拟图",
+    "summary": "硬件媒体介绍一款关于放射性沉降的可视化模拟工具，本轮只记录报道题目。",
+    "check": "没有核验模拟假设和误差，不能作为现实风险预报。",
+    "basis": "listing"
+  },
+  "github.com/xuening1989/groundbrush": {
+    "title": "在电脑上把立体扫描图改成导航地图",
+    "summary": "GroundBrush 在 Windows 本地处理扫描点，用户能对照原始空间位置查看平面地图中的格子并作调整。",
+    "check": "选一处门槛和窄通道，检查地图会不会把能走的路挡掉。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/xuening1989/GroundBrush"
+    }
+  },
+  "github.com/00starry00/robobenchmart": {
+    "title": "模拟超市里，机械臂把四件货放进篮子",
+    "summary": "RoboBenchMart 给出模拟零售场景的抓取录像，展示按顺序把四件商品放进购物篮。",
+    "check": "项目提供的是仿真成功样例，不能当成超市真机的连续成功率。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/00starry00/RoboBenchMart"
+    }
+  },
+  "github.com/imdsafi09/roboforge": {
+    "title": "拿一张草图，试着搭出机器人模型",
+    "summary": "RoboForge Studio 称能根据照片、草图或文字建立可修改的立体模型，再在浏览器里调整关节和部件。",
+    "check": "用一个能量出尺寸的实物对照，检查模型背面和关节连接是否合理。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/imdsafi09/roboforge"
+    }
+  },
+  "github.com/openhe-hub/midact": {
+    "title": "机械臂伸到一半，听到改口就停下",
+    "summary": "Midact 团队介绍，模拟机械臂在执行途中能接收语音纠正，从停下的位置重新安排动作。",
+    "check": "目前为仿真。看见手臂停住和完成新任务是两项不同的证据。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/openhe-hub/midact"
+    }
+  },
+  "github.com/basil-hussain/kinect-to-melfa": {
+    "title": "人挥一下胳膊，机械臂怎么学喷漆",
+    "summary": "印度学生团队把人的挥臂动作记录下来，在电脑里模拟喷涂路径。项目页另放了 36 秒实验室真机空跑，未喷漆。",
+    "check": "这是 2023 至 2024 学年项目。动作示例、仿真和真机分次录制，不能剪成一场实时跟随。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/Basil-Hussain/kinect-to-melfa"
+    },
+    "demo": {
+      "label": "团队原片及动作对照",
+      "url": "https://basil-hussain.github.io/kinect-to-melfa/"
+    },
+    "media": [
+      {
+        "kind": "video",
+        "url": "https://basil-hussain.github.io/kinect-to-melfa/media/lab.mp4",
+        "poster": "https://basil-hussain.github.io/kinect-to-melfa/media/lab.jpg",
+        "label": "真机空跑 · 36 秒，无喷漆",
+        "alt": "实验室里的白色机械臂朝窗户伸出，再收回立起",
+        "source": "https://basil-hussain.github.io/kinect-to-melfa/"
+      },
+      {
+        "kind": "video",
+        "url": "https://basil-hussain.github.io/kinect-to-melfa/media/skeleton.mp4",
+        "poster": "https://basil-hussain.github.io/kinect-to-melfa/media/skeleton.jpg",
+        "label": "动作捕捉示例 · 10 秒",
+        "alt": "蓝色背景中的骨架举起手臂并来回挥动",
+        "source": "https://basil-hussain.github.io/kinect-to-melfa/"
+      },
+      {
+        "kind": "video",
+        "url": "https://basil-hussain.github.io/kinect-to-melfa/media/booth.mp4",
+        "poster": "https://basil-hussain.github.io/kinect-to-melfa/media/booth.jpg",
+        "label": "关节机械臂仿真 · 24 秒",
+        "alt": "仿真中的机械臂对准一排悬挂的减振器",
+        "source": "https://basil-hussain.github.io/kinect-to-melfa/"
+      },
+      {
+        "kind": "video",
+        "url": "https://basil-hussain.github.io/kinect-to-melfa/media/gantry.mp4",
+        "poster": "https://basil-hussain.github.io/kinect-to-melfa/media/gantry.jpg",
+        "label": "另一方案仿真 · 24 秒",
+        "alt": "红色框架上的喷头沿直线移动，逐个对准工件",
+        "source": "https://basil-hussain.github.io/kinect-to-melfa/"
+      }
+    ]
+  },
+  "github.com/ajaykola7/gnss-imu-fusion": {
+    "title": "定位信号断了，车还能记住走过的路吗",
+    "summary": "作者用既有行车数据，模拟两次长时间失去卫星定位信号，观察车载运动传感器能否补全轨迹。",
+    "check": "把失去信号前后的估计路线和参考路线叠在一起，标明是数据回放。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/Ajaykola7/gnss-imu-fusion"
+    }
   }
 };
