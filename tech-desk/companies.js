@@ -1,5 +1,93 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-26",
+    "summary": "美国受邀买家付了车款，为什么还得按月付钱才能用车？翻开特斯拉订阅协议的第一页。",
+    "items": [
+      {
+        "id": "cybercab-monthly-1226",
+        "company": "Tesla · Cybercab",
+        "region": "海外",
+        "category": "商业模式",
+        "foundDate": "2026-12-26",
+        "eventDate": "美国当地 2026-12-23 首位外部客户交付，12 月 24 日见中文报道",
+        "title": "车买下来了，每月还得交299美元",
+        "evidence": "特斯拉美国版自动驾驶订阅协议、路透交付报道及车主影像",
+        "heat": "美国受邀买家 · 购车款和订阅费分开",
+        "fact": "得州车主 Matt Holm 接到了一辆没有方向盘和踏板的 Cybercab。路透报道的受邀买家报价是 29,990 美元，自动驾驶另收每月 299 美元。特斯拉协议写明，没有有效订阅，车辆不能运行。",
+        "angle": "第一镜是车停在家门口。“这辆车你已经买了。下个月不续费，还能不能自己开？”第 5 秒放大协议第一页的订阅要求，镜头再切到 299 美元乘 12。",
+        "analysis": "购车后，车主还要持续购买运行服务，特斯拉控制开放区域。月费也含联网、远程支持、救援等服务，若要比较总成本，得把这些服务的价值和实际可用天数都算上。",
+        "impact": "按该月费不变算，一年另付 3,588 美元。个人购车协议限制商业接单，不能默认闲时跑网约车补回车费。",
+        "watch": "继续核对私人车主能否暂停后恢复订阅、搬出开放区域怎么处理，以及二手车转让时订阅如何衔接。",
+        "limit": "仅针对美国受邀买家的这一版 Cybercab 和相应协议。照片显示交付，不证明所有路况都可运行。报价来自报道，车主个人发票未公开。",
+        "links": [
+          {
+            "label": "美国订阅协议 · 第一页写明运行条件",
+            "url": "https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale#page=1"
+          },
+          {
+            "label": "路透 · 交付与受邀报价",
+            "url": "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723"
+          },
+          {
+            "label": "Motor1 · 车主提车过程",
+            "url": "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/"
+          },
+          {
+            "label": "IT之家 · 提车记录和车辆展示图",
+            "url": "https://www.ithome.com/1/046/610.htm"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://cdn.motor1.com/images/mgl/2N9xO4/s1/tesla-cybercab-first-autonomous-delivery.jpg",
+            "source": "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/",
+            "label": "Motor1 · 新车抵达路边",
+            "alt": "金色双座 Cybercab 停在住宅外的路边"
+          },
+          {
+            "kind": "image",
+            "url": "https://img.ithome.com/newsuploadfiles/2026/12/17d149b5-987a-4b91-a2e1-434b16ceeb09.png",
+            "source": "https://www.ithome.com/1/046/610.htm",
+            "label": "IT之家 · 车主发帖及交付画面截图",
+            "alt": "车主发布车辆抵达视频的帖子截图，非播放器"
+          },
+          {
+            "kind": "image",
+            "url": "https://img.ithome.com/newsuploadfiles/2026/10/1138b180-4747-4fb4-912e-851e863a744a.jpg",
+            "source": "https://www.ithome.com/1/046/610.htm",
+            "label": "车辆展示图 · 打开车门看座舱",
+            "alt": "金色 Cybercab 打开侧门展示座舱，非交付现场"
+          }
+        ],
+        "brief": {
+          "creator": "特斯拉美国协议、路透、Motor1、IT之家",
+          "use": "买车前把五年的固定月费算进去",
+          "emotion": "车在自家门口，能不能开还取决于订阅",
+          "feature": "交车和运行服务分开。私人车主用手机安排出行，还需有效订阅并在特斯拉开放的区域内使用。",
+          "highlight": "如果价格不变，五年订阅就是 17,940 美元，约为车价的六成。还没算保险、充电和停车。",
+          "reason": "手机会员到期，少看几部片子。这份汽车协议到期不续，留在车道里的车还能不能出门？",
+          "questions": [
+            "一年只用三个月，能不能只付三个月？",
+            "搬到暂未开放的城市，车还能怎么用？",
+            "车主想靠接单分摊月费，需要谁授权？"
+          ],
+          "access": "美国早期受邀交付案例，不能据此推断国内销售或定价。月费以购买时合同为准。",
+          "comparison": [
+            [
+              "一次性车价",
+              "报道报价 29,990 美元。"
+            ],
+            [
+              "持续使用",
+              "按每月 299 美元计，一年 3,588 美元，五年车价和订阅合计 47,930 美元。"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "summary": "深圳一家奶茶店让机器人当“店长”。从一杯做错的奶茶看清谁负责、谁接手。",
     "items": [

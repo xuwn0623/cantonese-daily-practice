@@ -14385,5 +14385,538 @@ window.RADAR_BRIEFS = {
       "label": "项目说明",
       "url": "https://github.com/fcl45277-855/embodied-policy-training"
     }
+  },
+  "x.com/status/2136543791209455758": {
+    "title": "有人转述 Claude 擅改内容的经历",
+    "summary": "榜单摘到一条对 Claude 修改内容的引述，原始材料未展开。",
+    "check": "与科研数据投诉一起回查，先找修改前后的文件。",
+    "basis": "listing"
+  },
+  "x.com/status/2136311263143874671": {
+    "title": "作者称科研数据被助手改动",
+    "summary": "一位作者称使用 Opus 时，科研数据被删改且没有得到提示。",
+    "check": "缺操作记录和前后对照，不能据此判断改动原因。",
+    "basis": "listing"
+  },
+  "x.com/status/2136508265571721228": {
+    "title": "马斯克回复大模型训练要多久",
+    "summary": "榜单转述马斯克给出的约 20 天训练时间，涉及一款 3.6 万亿参数模型。",
+    "check": "保留发言归属，还需分清预计工期和已完成的训练。",
+    "basis": "listing"
+  },
+  "x.com/status/2136330436267622853": {
+    "title": "马斯克再谈明年人工智能的能力",
+    "summary": "一条引述帖提到马斯克对 2027 年人工智能水平的预测。",
+    "check": "超越人类指哪项任务，摘录没有给出统一标准。",
+    "basis": "listing"
+  },
+  "x.com/status/2136529889599602826": {
+    "title": "一条回应质疑的短帖",
+    "summary": "榜单把马斯克的一条回复概括为换个角度回应质疑，没附完整问答。",
+    "check": "先找到上一条提问，单截回复容易误读。",
+    "basis": "listing"
+  },
+  "x.com/status/2136537712576651607": {
+    "title": "一条帖子把预测和概率摆在一起",
+    "summary": "榜单同时列出马斯克对 2027 年的判断和一个概率数值。",
+    "check": "看不到概率的计算方式和时间，不作趋势依据。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=51050528": {
+    "title": "关了数据共享，使用记录还会去哪",
+    "summary": "论坛用户提问，关闭相关选项后，Claude 的使用记录是否会被拿来改进产品。",
+    "check": "帖子提出疑问，尚缺对应账户条款和具体处理记录。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://news.ycombinator.com/item?id=51050528"
+    }
+  },
+  "typesafe.ai/blog/jev-1-16": {
+    "title": "Jev 推出新版本",
+    "summary": "TypeSafe AI 介绍 Jev 1.16，定位是在软件里替自动化流程做判断，目前提供早期体验入口。",
+    "check": "找一项判断错误可以撤销的任务，记录哪些步骤仍得自己做。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://typesafe.ai/blog/jev-1-16"
+    }
+  },
+  "github.com/moysesinsan23/clickup-full-bajaren": {
+    "title": "有人尝试把智能助手接入 ClickUp",
+    "summary": "项目简介称可连接智能助手和任务管理工具 ClickUp。",
+    "check": "项目来源和授权范围未核实，暂不推荐安装。",
+    "basis": "listing"
+  },
+  "pixelart.studio": {
+    "title": "给做像素游戏的助手一本参考书",
+    "summary": "Pixel Art Studio 提供可供编程助手查阅的素材与规则，目标是让同一游戏的画面风格保持一致。",
+    "check": "并排看同一角色转身和走路时，衣服和轮廓会不会变。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://pixelart.studio/"
+    }
+  },
+  "jairajdevadiga.com/ai-is-an-anti-tool": {
+    "title": "作者质疑把人工智能比作普通工具",
+    "summary": "一篇评论质疑常见的工具类比，讨论人把任务交给模型后会失去哪些控制。",
+    "check": "找一段可还原的工作过程，再区分作者意见和实际影响。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/"
+    }
+  },
+  "blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": {
+    "title": "一份和编程助手共事的旧笔记",
+    "summary": "作者用轻松口吻谈怎样在模型能代写程序时继续把握开发过程。",
+    "check": "文章标注为 2025 年，本轮为旧文重现。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+    }
+  },
+  "aaryan1524.github.io/Visualize": {
+    "title": "把一个问题做成能转动的讲解图",
+    "summary": "Visualize 项目称能让编程助手生成带解说的互动课程，观看时可操作画面和继续追问。",
+    "check": "选一个日常物件，检查转动后的内部结构是否准确。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://aaryan1524.github.io/Visualize/"
+    }
+  },
+  "perplexity.ai/hub/blog/how-perplexity-made-sessions-faster": {
+    "title": "Perplexity 介绍怎样缩短等待",
+    "summary": "订阅标题提到 Perplexity 改进会话速度，正文访问受限。",
+    "check": "缺测速环境和前后数字，不推算用户能省几秒。",
+    "basis": "listing"
+  },
+  "news.ycombinator.com/item?id=51049713": {
+    "title": "论坛用户追问大家为何反感人工智能",
+    "summary": "提问者希望听到人们对人工智能不满的具体理由。",
+    "check": "单一论坛参与者自行选择发言，不能代表公众态度。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://news.ycombinator.com/item?id=51049713"
+    }
+  },
+  "cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl": {
+    "title": "教宗在圣诞讲话中提到人工智能",
+    "summary": "CNN 报道，教宗良十四世在圣诞讲话中呼吁重视人工智能带来的影响。",
+    "check": "若要引用具体措辞，应回到完整讲话核对语境。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl"
+    }
+  },
+  "x.com/status/2136294647265947691": {
+    "title": "纳瓦尔谈苹果靠什么立足",
+    "summary": "榜单转述纳瓦尔的看法，他认为软件是理解苹果业务的关键。",
+    "check": "个人判断不能替代公司分项收入和用户行为数据。",
+    "basis": "listing"
+  },
+  "x.com/status/2136595292728484104": {
+    "title": "一条额度恢复时间的转述",
+    "summary": "引述帖给出第二次额度重置的相对时间，摘录未说明适用时区和账号。",
+    "check": "先核官方发帖时间，避免把当地时间直接当北京时间。",
+    "basis": "listing"
+  },
+  "github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.1": {
+    "title": "像素角色边缘的粉色残影有了修补",
+    "summary": "Agent Sprite Forge 在 12 月 25 日的 1.0.1 版本说明里提到处理残留的粉色背景。",
+    "check": "把同一角色放到深浅两种背景上，看头发边缘最直观。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.1"
+    }
+  },
+  "rickshawbench.com": {
+    "title": "哪辆三轮车建得像，让观众盲选",
+    "summary": "RickshawBench 隐去生成工具名称，让访客对照不同工具做的三轮车立体模型。",
+    "check": "先数轮子，再转到车底看连接处。单一物件的投票只代表这道题。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://rickshawbench.com/"
+    }
+  },
+  "apps.apple.com/at/app/atlas-library/id6849308820": {
+    "title": "有人把百科和问答都装进手机",
+    "summary": "Atlas 的帖子称可在设备上查维基百科并运行问答，商店跳转未能核准对应应用。",
+    "check": "需核对开发者、安装体积及断网后还能用的功能。",
+    "basis": "listing"
+  },
+  "github.com/context-dot-dev/blood-browser": {
+    "title": "作者把浏览器做成一个文件",
+    "summary": "Blood Browser 的项目说明主打单文件交付，并列出网页自动化工具的用法。",
+    "check": "文件大小来自作者介绍，日常网页的兼容性仍需验证。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    }
+  },
+  "rejoy.games/stories/the-birth-of-jesus": {
+    "title": "网页用立体场景讲圣诞故事",
+    "summary": "Rejoy 把一段圣诞故事做成带朗读的网页场景，页面写明可免安装观看。",
+    "check": "先核对手机加载和声音开关，引用片段另查授权。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://rejoy.games/stories/the-birth-of-jesus"
+    }
+  },
+  "github.com/itguruhaseeb/software-factory": {
+    "title": "从任务清单到待审代码",
+    "summary": "Software Factory 让 Claude 从待办列表领取工作，把结果和测试放到单独分支供人查看。",
+    "check": "重点看需求有歧义时，流程能不能停下来等人确认。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/itguruhaseeb/software-factory"
+    }
+  },
+  "aiselfsvgs.com": {
+    "title": "让不同模型给自己画自画像",
+    "summary": "AI Self Portraits 汇集多款模型用矢量图形画出的自画像，能看到同一问题下的不同造型。",
+    "check": "先比较同一模型多次生成的差异，再谈模型之间的差异。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://aiselfsvgs.com/"
+    }
+  },
+  "github.com/a220man/tensor-console-146": {
+    "title": "在苹果电脑菜单栏管理本地模型",
+    "summary": "Tensor Console 的说明介绍从菜单栏管理本机运行的模型，还提到利用硬盘缓存。",
+    "check": "作者标明还在开发，缺日常使用时的内存和等待时间对照。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/A220man/tensor-console-146"
+    }
+  },
+  "github.com/alandvo/vector-console-145": {
+    "title": "Vector Console 尝试合并处理多次请求",
+    "summary": "项目面向苹果芯片电脑，介绍合并处理模型请求和使用硬盘缓存的方式。",
+    "check": "和同批类似项目描述接近，未见各自速度对照。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/ALANDVO/vector-console-145"
+    }
+  },
+  "github.com/a220man/prism-observatory-147": {
+    "title": "Prism Observatory 仍在开发",
+    "summary": "项目首页只有阶段说明和维护信息，作者提醒当前版本可能无法通过测试。",
+    "check": "尚无清楚的使用场景或运行画面。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/A220man/prism-observatory-147"
+    }
+  },
+  "github.com/alandvo/cobalt-observatory-146": {
+    "title": "Cobalt Observatory 公布开发进度",
+    "summary": "仓库说明引导读者查看计划和状态文件，当前版本仍可能缺少功能。",
+    "check": "等有能复现的操作案例再判断用途。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/ALANDVO/cobalt-observatory-146"
+    }
+  },
+  "github.com/a220man/axiom-pilot-148": {
+    "title": "Axiom Pilot 留下一份开发记录",
+    "summary": "作者注明这是尚未完成的版本，首页暂未说明能完整做完哪项工作。",
+    "check": "需要一段从输入到结果的演示。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/A220man/axiom-pilot-148"
+    }
+  },
+  "github.com/alandvo/prism-pilot-147": {
+    "title": "Prism Pilot 暂未展示完整流程",
+    "summary": "项目首页标注仍在开发，提醒读者留意功能完整度和测试状态。",
+    "check": "缺用户能直接尝试的样例，留作后续观察。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/ALANDVO/prism-pilot-147"
+    }
+  },
+  "github.com/a220man/sentinel-hub-145": {
+    "title": "Sentinel Hub 提醒版本尚在完善",
+    "summary": "仓库提供维护说明，提示部分测试可能失败。",
+    "check": "没有可核对的成品效果，不按正式上线处理。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/A220man/sentinel-hub-145"
+    }
+  },
+  "github.com/alandvo/tensor-hub-144": {
+    "title": "Tensor Hub 展示会话管理接口",
+    "summary": "项目文档列出建立、读取和删除会话的接口，当前仍在开发。",
+    "check": "首页与仓库名称有差异，先确认版本和对应项目。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/ALANDVO/tensor-hub-144"
+    }
+  },
+  "x.com/status/2136284953923227805": {
+    "title": "一则古文献说法引发争议",
+    "summary": "榜单提到发帖者针对一份十五世纪文献作了澄清。",
+    "check": "未核到原文，不据此判断年代和出处。",
+    "basis": "listing"
+  },
+  "x.com/status/2136284796582264927": {
+    "title": "多张肖像连成环绕镜头",
+    "summary": "榜单称作者用算法拼接肖像画，做出围绕人物移动的视觉效果。",
+    "check": "缺原始画作和成片对照，先看转到侧脸时是否连贯。",
+    "basis": "listing"
+  },
+  "boardroomplay.com": {
+    "title": "四种棋盘游戏可以在线约朋友玩",
+    "summary": "Boardroom 把卡隆棋、国际象棋、西洋跳棋和双陆棋放到同一网站，提供访客体验入口。",
+    "check": "用两台设备试试看，朋友收到邀请后是否还需要注册。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://boardroomplay.com/"
+    }
+  },
+  "headbop-maker.net": {
+    "title": "一张照片也能跟着节奏点头",
+    "summary": "Headbop Maker 称可从单张照片生成点头短片，免费预览为带水印的 5 秒标清片段。",
+    "check": "用自己画的人物试，先看脖子和背景会不会一起晃。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://headbop-maker.net/"
+    }
+  },
+  "leaksweep.stunlist.com": {
+    "title": "一份样例账单藏着几笔涨价",
+    "summary": "LeakSweep 用账单表格找周期性扣款。虚构样本中，同一商户每月 22 日的金额从 4 美元变成了 17 美元。",
+    "check": "只用公开样例演示。两笔同价记录还要去核订单号。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://leaksweep.stunlist.com/"
+    }
+  },
+  "github.com/mosayed335/moduvey-showcase": {
+    "title": "ModuVey 想帮团队排测试顺序",
+    "summary": "项目展示页提出用机器学习预测软件缺陷，把可能出错的部分排到前面测试。",
+    "check": "需要真实项目做前后对照，看漏掉了多少问题。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/MoSayed335/ModuVey-Showcase"
+    }
+  },
+  "claude.ai/artifact/2952JsybtbdwkHsB2iJmsM": {
+    "title": "一个网页降雪模拟器",
+    "summary": "帖子介绍降雪模拟作品，公开入口只显示作品平台外壳。",
+    "check": "还没看到实际雪景，无法判断是否可以互动。",
+    "basis": "listing"
+  },
+  "github.com/mickpletcher/project-prompt-library": {
+    "title": "一组可以改写的项目说明模板",
+    "summary": "作者把适用于 ChatGPT 和 Claude 的项目指令集中整理，供不同项目按需修改。",
+    "check": "拿同一份任务试一次，看看哪些重复说明能真正省下。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/mickpletcher/project-prompt-library"
+    }
+  },
+  "spectrum.ieee.org/video-friday-christmas-robot-2026": {
+    "title": "眼科机器人在节日短片里做姜饼人",
+    "summary": "IEEE 汇总多支实验室节日短片。ForSight Robotics 还放出制作花絮，镜头贴近机械工具和迷你姜饼人。",
+    "check": "正片与幕后一起看。节日摆拍无法判断自主程度或临床效果。",
+    "basis": "source",
+    "source": {
+      "label": "Robohub · 团队作品及幕后",
+      "url": "https://robohub.org/happy-holidays-robot-videos/"
+    },
+    "demo": {
+      "label": "ForSight Robotics · 作者正片",
+      "url": "https://www.youtube.com/watch?v=Lu8qy80E3Og"
+    },
+    "media": [
+      {
+        "kind": "video",
+        "url": "https://robohub.org/wp-content/uploads/2026/12/ForSight_Robotics_Gingerbread_Man_BTS.mp4",
+        "source": "https://robohub.org/happy-holidays-robot-videos/",
+        "label": "ForSight Robotics · 幕后花絮",
+        "alt": "机械工具在微型姜饼人旁工作的幕后画面"
+      }
+    ]
+  },
+  "hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads": {
+    "title": "一块小板子也能按域名拦广告",
+    "summary": "Hackaday 介绍一件小制作，通过更紧凑的记录方式，把域名过滤清单放进内存有限的设备。",
+    "check": "先看误拦正常网页的情况和清单维护成本。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/"
+    }
+  },
+  "hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle": {
+    "title": "他把相册挂上了圣诞树",
+    "summary": "Carl Bugeja 给爱收藏挂饰的妻子做了一枚圆形电子纸挂饰，平时休眠，每半小时换一张照片。",
+    "check": "把换图前后放在一起。要判断能不能挂完整个假期，还要看整段续航记录。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/"
+    }
+  },
+  "hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission": {
+    "title": "好奇号刷新火星地表任务时长纪录",
+    "summary": "Hackaday 报道，好奇号超过机遇号保持的火星地表任务时长纪录，NASA 用一张自拍纪念。",
+    "check": "比较两辆车时要分清执行任务时长和实际行驶里程。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/"
+    }
+  },
+  "hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size": {
+    "title": "有人把彩色掌机缩到手心里",
+    "summary": "作者 Chris 把掌机改成接近一张游戏卡带的大小，配上紫色铝制外壳。",
+    "check": "用手指按键的近景做比例尺，看看两只拇指还能不能放开。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/"
+    }
+  },
+  "github.com/gekkgo/gekkzero": {
+    "title": "一个主张不依赖卫星定位的项目",
+    "summary": "GekkZero 的仓库简介提出脱离卫星定位运行的设想。",
+    "check": "未核到独立测试路线和误差记录，暂不引用性能说法。",
+    "basis": "listing"
+  },
+  "github.com/tahazarif10/maneuverstudio": {
+    "title": "先在电脑里试飞无人机",
+    "summary": "Maneuver Studio 介绍用 Python 编写机器人动作，再到模拟场景里观察飞行轨迹。",
+    "check": "先核对仿真中有无风和碰撞，模拟结果不能代替实飞。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/tahazarif10/ManeuverStudio"
+    }
+  },
+  "github.com/jacky-x8800/rdk-x5-gesture-car": {
+    "title": "手一握拳，两轮小车就停车",
+    "summary": "作者的演示说明写明，单手手势启动平衡车，握拳停车，浏览器面板显示运行状态。",
+    "check": "再看手被挡住或移出画面时，小车能否及时停下。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/jacky-x8800/rdk-x5-gesture-car"
+    }
+  },
+  "github.com/felixjiashengfu/physx-wasm-lab": {
+    "title": "浏览器里能重做十二组物理实验",
+    "summary": "PhysX Lab 提供十二项互动实验，访客能选中物体追踪运动，并对照多次试验的轨迹。",
+    "check": "把一个物体的初始位置挪开一点，看看落点相差多少。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/FelixJiashengFu/physx-wasm-lab"
+    }
+  },
+  "github.com/drunk13232/pipatrol4": {
+    "title": "四驱巡检车先在电脑里走一圈",
+    "summary": "PiPatrol4 把四驱小车、摄像头反馈和行驶控制放进三维仿真环境，提供中文界面。",
+    "check": "先看遮住路标时小车怎么走。实际场地表现另查。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/drunk13232/PiPatrol4"
+    }
+  },
+  "github.com/kanggu12/rrtisan": {
+    "title": "自己画条路，看十六种算法绕障碍",
+    "summary": "Rrtisan 允许画一张地图，把十六种路线规划方法放进同一场景找出路。",
+    "check": "给起终点之间留一道窄门，把用时和最终路程分开看。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/kanggu12/rrtisan"
+    }
+  },
+  "github.com/venkateshkvvn/webots-rover-mapping": {
+    "title": "模拟小车边走边画实验室地图",
+    "summary": "作者在 Webots 里让履带车利用两组激光扫描数据，把实验室中的空地和障碍标到格子图上。",
+    "check": "走回出发点，对照地图里的墙有没有多出一层。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/VenkateshKVVN/webots-rover-mapping"
+    }
+  },
+  "github.com/man-rust/physical-ai-lab": {
+    "title": "一组动手练习串起机器人控制",
+    "summary": "Physical AI Lab 收集机器人控制、强化学习和模仿学习的练习。",
+    "check": "要判断教学效果，先找能从头跑完的一个例子。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/Man-Rust/physical-ai-lab"
+    }
+  },
+  "github.com/tonypham-hp/wheel-legged-desk-robot": {
+    "title": "两轮桌面机器人还能屈腿",
+    "summary": "作者展示一台带表情的双轮小机器人，腿部可以上下活动，机身使用家用三维打印件。",
+    "check": "看它屈腿后是否自己找回平衡，留意镜头外有无扶持。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/tonypham-hp/wheel-legged-desk-robot"
+    }
+  },
+  "github.com/ajaykola7/ros2-navigation-stack": {
+    "title": "给移动机器人安排一条穿过人群的路",
+    "summary": "项目介绍让机器人确认自身位置、规划路线，并在有行人走动的环境中驶向目标。",
+    "check": "需要分开看模拟行人和真实街道的测试条件。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/Ajaykola7/ros2-navigation-stack"
+    }
+  },
+  "404media.co/christmas-open-thread-what-is-your-family-using-ai-for": {
+    "title": "家里人到底拿人工智能做什么",
+    "summary": "404 Media 在节日发起读者讨论，征集家人使用人工智能的具体场景。",
+    "check": "找获准引用的亲历案例，开放留言没有代表性抽样。",
+    "basis": "source",
+    "source": {
+      "label": "查阅出处",
+      "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/"
+    }
+  },
+  "github.com/regulatorymind/cn-chemical-legislation-wiki": {
+    "title": "一个方便检索化学品法规的资料库",
+    "summary": "项目把 12 份中国内地化学品相关法规文本整理成便于检索的文档。",
+    "check": "具体适用范围和生效时间仍要逐条核对正式发布版本。",
+    "basis": "source",
+    "source": {
+      "label": "项目说明",
+      "url": "https://github.com/RegulatoryMind/cn-chemical-legislation-wiki"
+    }
   }
 };

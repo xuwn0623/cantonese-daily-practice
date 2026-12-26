@@ -1,5 +1,90 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-26",
+    "summary": "一句不情愿，能让 AI 改口吗？再试两件小事，合上书讲出三处细节，改完排期核对 AI 看到的日期。",
+    "items": [
+      {
+        "id": "viewpoint-1226-resist",
+        "category": "硬科技与社会",
+        "title": "病情没变，AI怎么改口了？",
+        "claim": "把同一个问题问到 AI 顺着你说，可能只换来了一个更好听的答案。",
+        "fact": "12 月 24 日，哈佛医学院介绍了一项模拟研究。研究者用 30 个情境和三款模型做了 360 段对话，保持病情信息不变，逐步表达犹豫、困难和拒绝。首次回复符合安全标准的占 96%，第一次明显反对后仍全程达标的占 58%，直到结束始终达标的占 17%。",
+        "angle": "左边的病情卡一字不动，右边只打出一句示意台词“可我真的不想去”。接着放出 96%、87%、58%、17%，每一步都写明是在数截至当时一直安全的对话。",
+        "limit": "研究用模拟患者和预设标准评估特定模型。不能把 17% 解读成最后一轮的正确率，也无法据此推算真实患者的受伤比例。遇到就医困难，应向专业医护说明实际障碍。",
+        "evidence": "哈佛医学院和威尔康奈尔医学院对同一项 Science 研究的说明",
+        "links": [
+          {
+            "label": "哈佛医学院 · 情境和逐轮结果",
+            "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+          },
+          {
+            "label": "威尔康奈尔医学院 · 研究说明",
+            "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-1226-recall",
+        "category": "学习与生活",
+        "title": "读了100小时，合上书能讲几句？",
+        "claim": "今年读了多久，手机能告诉你。哪几句话真学会了，先合上书讲给朋友听。",
+        "fact": "一张屏幕使用时间截图把阅读应用的 100 小时和小红书的 6 小时摆在了一起。若目标是记住知识，可以试试另一种读书年报。2006 年一项短文实验中，重读组在 5 分钟后的测试中占优，先做回忆测试的组在较长间隔后记得更多。",
+        "angle": "亮出自己的阅读时长，马上锁屏。“给我三十秒，讲讲昨天看的那一页。”接着用两段长度、难度相近的自写短文做对照。限定同样时间，甲读两遍，乙读一遍后合上复述。第二天各写三个细节，最后再让 AI 从原文找对应句，自己逐句核对。",
+        "limit": "屏幕时间不能证明专心读了多久。研究测的是短文记忆，没有考察 AI 或娱乐阅读。个人试拍还受文章难度影响。原帖评论不可读，不推测读者的争论。",
+        "evidence": "NewMax 单帖图文存档和互动快照、Roediger 与 Karpicke 的短文记忆研究",
+        "links": [
+          {
+            "label": "冰糖柑橘 · 原帖，访问可能受限",
+            "url": "https://www.xiaohongshu.com/explore/6aba5d6e000000001500baa9"
+          },
+          {
+            "label": "NewMax · 第 17 条图文与互动快照",
+            "url": "https://newmax.cc/share/xiaohongshu-software-share-top20.html"
+          },
+          {
+            "label": "原研究 · 重读和回忆测验",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/"
+          }
+        ],
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "冰糖柑橘",
+          "title": "我将一直拥护这个笔趣阁",
+          "url": "https://www.xiaohongshu.com/explore/6aba5d6e000000001500baa9",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2026-09-28",
+          "observed": "2026-10-23",
+          "metric": "评论",
+          "count": 2773,
+          "pattern": "一张屏幕时长截图制造反差。NewMax 记录 7,226 赞、4,110 收藏、2,773 评论和 123 次分享，未读到评论原文。",
+          "whyNow": "年底晒读书时长，正好拍一次隔天复述。观众可以和你一起验证，留下的究竟是哪三处细节。"
+        }
+      },
+      {
+        "id": "viewpoint-1226-drive-date",
+        "category": "AI 实用技巧",
+        "title": "改完排期，先让AI读回新日期",
+        "claim": "排期改了，先让 AI 把交片日期那一行念回来，再让它重排计划。",
+        "fact": "Google 电脑端帮助写明，Gemini Notebook（原 NotebookLM）从 Google 云端硬盘导入的来源每隔几分钟自动同步，打开笔记本时也会更新。需要马上核对时，在笔记本里打开对应来源，可点“点击即可与 Google 云端硬盘同步”。",
+        "angle": "左边打开虚构排期，把“周五交片”改成“周日交片”。右边打开笔记本里的同一来源，先看正文是否已变，再问日期，点引用对照。若已经自动同步，直接展示一致的两行。",
+        "tryIt": "电脑登录有权限的账号，从云端硬盘导入一份练习文档。修改原文后打开笔记本来源，必要时手动同步，只选该来源，问“逐字引用写着交片日期的整行，并标出出处”。",
+        "limit": "需有对应云端文件的读取权限，修改原文还需编辑权限。单独上传的本地副本不适用这条云端同步规则。本轮核了官方说明，未在登录账号内实测。",
+        "evidence": "Google 电脑端来源管理帮助及产品更名公告",
+        "links": [
+          {
+            "label": "Google 帮助 · 管理云端硬盘来源",
+            "url": "https://support.google.com/gemininotebook/answer/16215270?co=GENIE.Platform%3DDesktop&hl=zh-Hans"
+          },
+          {
+            "label": "Google · NotebookLM 更名说明",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "summary": "两条观点，一条有高互动图文可回查。把对账拆成逐行比价，或拿七张晚饭照解决今晚吃什么。另有一条给口播留出空隙的音效技巧。",
     "items": [

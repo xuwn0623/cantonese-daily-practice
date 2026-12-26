@@ -1,5 +1,250 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-26",
+    "summary": "只让它摘一颗挂饰，整棵树都倒了。另有一克重的机器人翻身原片，和一份能练习查月费的虚构账单。",
+    "items": [
+      {
+        "id": "franka-tree-1226",
+        "category": "硬科技",
+        "topic": "机器人操作",
+        "robotDemo": true,
+        "foundDate": "2026-12-26",
+        "eventDate": "团队计分表最后一轮为 2026-12-22，Robohub 12 月 23 日刊出花絮，IEEE Spectrum 12 月 25 日收录",
+        "stage": "实验室实机 · 模型操控与人工遥控对照",
+        "title": "让机器人摘颗挂饰，它把树拽倒了",
+        "fact": "任务是把树上的一颗挂饰放进盒子。夹爪捏住了挂钩，往后一拉，桌上的小树也跟着倒了。换一轮，夹爪把挂饰送进盒里，树还站着。",
+        "angle": "“你只让它摘一颗，没让它连树一起收啊。”第一段从第 5 秒放起，下半屏盯夹爪，上半屏看树。接着切到第二段末尾，定格盒里的挂饰和站着的树。",
+        "limit": "失败集锦是剪辑，片尾的 17 次里倒了 13 次只按作者花絮口径引用。公开计分表另列 9 次模型操作与 1 次人工遥控，没有逐次标注倒树。两组不能合算。场地、摆位和道具有变化，未说明各片倍速或供电。",
+        "evidence": "Positronic Robotics 的 PhAIL 逐次录像、计分表及 Robohub 收录的团队花絮",
+        "heat": "同一项摘挂饰任务有成功、失败和人工遥控录像",
+        "links": [
+          {
+            "label": "实验室成绩表 · 点选任务和录像",
+            "url": "https://phail.ai/holidays"
+          },
+          {
+            "label": "Robohub 花絮及统计说明",
+            "url": "https://robohub.org/happy-holidays-robot-videos/"
+          },
+          {
+            "label": "35 秒倒树合集",
+            "url": "https://robohub.org/wp-content/uploads/2026/12/robot_holiday_bloopers.mp4"
+          },
+          {
+            "label": "IEEE Spectrum 假日机器人专题",
+            "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://phail.ai/api/episode/20372/video?v=c9280cf145f82984",
+            "source": "https://phail.ai/episode/f97a21c03e",
+            "label": "先看这轮 · 第 5 秒起，树跟着夹爪倒了",
+            "alt": "Runway Praxis-1 控制的机械臂拉住挂饰，分屏里能看到小树倒下"
+          },
+          {
+            "kind": "video",
+            "url": "https://phail.ai/api/episode/20369/video?v=8b8ea067afed936e",
+            "source": "https://phail.ai/episode/f14d6c4679",
+            "label": "成功对照 · 28 秒，树留在原地",
+            "alt": "NVIDIA Cosmos3 Nano 这一轮把挂饰成功放进盒中"
+          },
+          {
+            "kind": "video",
+            "url": "https://phail.ai/api/episode/20306/video?v=8010e28e9d449276",
+            "source": "https://phail.ai/episode/3aa13b992c",
+            "label": "人来操作同一项任务 · 遥控",
+            "alt": "人工遥控夹爪摘下挂饰，转向红边盒子"
+          },
+          {
+            "kind": "video",
+            "url": "https://phail.ai/api/episode/20305/video?v=4e0e10a6a53a608b",
+            "source": "https://phail.ai/episode/1d04bd3f31",
+            "label": "换一组摆位 · 43 秒成功放进盒子",
+            "alt": "另一轮模型操控，挂饰最终落进红边盒子"
+          },
+          {
+            "kind": "video",
+            "url": "https://robohub.org/wp-content/uploads/2026/12/robot_holiday_bloopers.mp4",
+            "source": "https://robohub.org/happy-holidays-robot-videos/",
+            "label": "团队失败集锦 · 剪辑，片尾有统计",
+            "alt": "Positronic Robotics 汇编的倒树片段和片尾计数"
+          }
+        ],
+        "brief": {
+          "creator": "Positronic Robotics · PhAIL 假日挑战",
+          "use": "学会对照整轮录像看机器人演示",
+          "emotion": "小挂饰没摘掉，树先倒了",
+          "feature": "同一台 Franka 机械臂做九项节日家务。视频同时给出桌面全景和夹爪视角，能看清它抓了哪里。",
+          "highlight": "单看近景，钩子已经抓住。抬眼看全景，树底座也动了。公开表中这项任务有 2 次模型操作记为成功，另有 1 次人工遥控成功。",
+          "reason": "收圣诞树最怕一拽带倒一串。把两次结局并排放，观众自己就能找出哪一步出了问题。",
+          "questions": [
+            "两次抓到的是挂钩、系带，还是树枝？",
+            "把树底座固定住，同样的动作能成功吗？",
+            "模型有没有在树刚倾斜时松开夹爪？"
+          ],
+          "access": "活动页可逐轮回放，团队写明将在 2027 年 1 月 7 日后关闭。若失效，可从 Robohub 打开花絮。",
+          "comparison": [
+            [
+              "活动计分表",
+              "摘挂饰共 10 条。模型成功 2 次、失败 7 次，另有人工遥控成功 1 次。"
+            ],
+            [
+              "花絮片尾",
+              "团队另报 17 次尝试中倒树 13 次，取样与计分表未逐条对应。"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "directhop-roll-1226",
+        "category": "硬科技",
+        "topic": "仿生机器人",
+        "robotDemo": true,
+        "foundDate": "2026-12-26",
+        "eventDate": "华盛顿大学 2026-09-23 公布，12 月 25 日中文索引再提及，旧片回看",
+        "stage": "实验室有线样机 · 跨台阶原速，翻身为慢放",
+        "title": "一克重的机器人，摔倒了还能翻身",
+        "fact": "不到手掌大的 DirectHop 能从桌面跳上一阶台阶。落地时要是摔歪了，里面的小电机往回一缩，外面的细丝笼子就帮它滚回脚底朝下的位置。",
+        "angle": "“小成这样，摔了谁扶它？”先放第一段原速跃上台阶，马上切到第二段侧翻慢镜头，标明画面只有原速的 5%。分别拍摄的两段分开标。",
+        "limit": "华盛顿大学的实验室样机用电线供电，研究人员控制测试。还不能自行定向或导航。翻身片和小跳片均为原速的 5%，跨台阶片标注原速。单次越障不能说明可以连续上楼。",
+        "evidence": "华盛顿大学团队原始视频、图片和研究说明",
+        "heat": "旧片回看 · 一段原速，两段慢放",
+        "links": [
+          {
+            "label": "学校原文、论文入口及实验条件",
+            "url": "https://www.washington.edu/news/2026/09/23/directhop-hopping-robot/"
+          },
+          {
+            "label": "原速跳台阶",
+            "url": "https://cdn.uw.edu/wp-content/uploads/sites/6/2026/09/18104103/stair.mp4"
+          },
+          {
+            "label": "侧翻后重新站稳 · 慢放",
+            "url": "https://cdn.uw.edu/wp-content/uploads/sites/6/2026/09/18104033/upright.mp4"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://cdn.uw.edu/wp-content/uploads/sites/6/2026/09/18104103/stair.mp4",
+            "source": "https://www.washington.edu/news/2026/09/23/directhop-hopping-robot/",
+            "label": "原速 · 一下跳上台阶",
+            "alt": "小机器人从台阶右下方跃起落在高处",
+            "poster": "https://cdn.uw.edu/wp-content/uploads/sites/6/2026/09/16151422/DirectHop1-scaled.jpg"
+          },
+          {
+            "kind": "video",
+            "url": "https://cdn.uw.edu/wp-content/uploads/sites/6/2026/09/18104033/upright.mp4",
+            "source": "https://www.washington.edu/news/2026/09/23/directhop-hopping-robot/",
+            "label": "翻身 · 原速的 5%",
+            "alt": "侧倒的机身在外笼支撑下翻正"
+          },
+          {
+            "kind": "video",
+            "url": "https://cdn.uw.edu/wp-content/uploads/sites/6/2026/09/18105254/slowhop2.mp4",
+            "source": "https://www.washington.edu/news/2026/09/23/directhop-hopping-robot/",
+            "label": "小跳 · 原速的 5%",
+            "alt": "近看三条折叠腿伸开时电机的位置"
+          },
+          {
+            "kind": "image",
+            "url": "https://cdn.uw.edu/wp-content/uploads/sites/6/2026/09/16151422/DirectHop1-scaled.jpg",
+            "source": "https://www.washington.edu/news/2026/09/23/directhop-hopping-robot/",
+            "label": "结构近照 · 看外面的弧线",
+            "alt": "黑色背景上的金色机身和外侧细丝支架"
+          },
+          {
+            "kind": "image",
+            "url": "https://cdn.uw.edu/wp-content/uploads/sites/6/2026/09/16152234/DirectHop2-scaled.jpg",
+            "source": "https://www.washington.edu/news/2026/09/23/directhop-hopping-robot/",
+            "label": "实验全景 · 对照人手看大小",
+            "alt": "研究者在桌旁控制机器人测试"
+          }
+        ],
+        "brief": {
+          "creator": "华盛顿大学 Hanquan Wang、Sawyer Fuller 团队，视频 Andre Quiles，照片 Mark Stone",
+          "use": "看清摔倒后重新起跳的条件",
+          "emotion": "才一克重，翻个身又能站稳",
+          "feature": "小电机卷起细线，沿中间的支架向上蹿，带动折叠腿伸开。改变电机的动作就能改变跳跃高度。",
+          "highlight": "外面的笼子像龟壳。电机回落时，重心跟着改变，侧躺的机器就翻了回来。团队报告约九成翻身成功，统计的是翻身。",
+          "reason": "小虫跳得高不稀奇。看它落地摔翻了，才明白身上那圈细丝有什么用。",
+          "questions": [
+            "背上电池后还能跳这么高吗？",
+            "落在地毯、砂石缝里，还能滚回来吗？",
+            "要怎么让它决定下一跳朝哪里？"
+          ],
+          "access": "研究样机，校方公开三段视频和论文入口。暂未查到消费版售价或发售安排。",
+          "comparison": [
+            [
+              "跳上去",
+              "原片标 100% 速度，约一秒已越过台阶。"
+            ],
+            [
+              "翻回来",
+              "画面标 5% 速度，适合看电机收回时外笼如何滚动。"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "leaksweep-monthly-1226",
+        "category": "工作实测",
+        "foundDate": "2026-12-26",
+        "eventDate": "北京时间 2026-12-26 06:11 提交到 Show HN，产品首发日未核实",
+        "title": "每月扣4美元，怎么变成了17美元？",
+        "fact": "LeakSweep 的虚构账单里，同一个商户在 1 月 22 日扣 4 美元，从 2 月到 6 月，每月 22 日都扣 17 美元。只搜相同金额，恰好会漏掉涨价前那一笔。",
+        "angle": "先放大示例账单的两行，遮住金额。“同一家，每月都是22号扣钱，你猜涨了多少？”揭开 4 和 17，再把另外两笔完全相同的扣款摆出来，请观众找订单号核对。",
+        "limit": "只逐行核对了网站提供的虚构 CSV。金额改变的原因要查订单或合同，不能推断真实平台调价。网站自称在浏览器内处理，隐私未独立审计，演示只用样例。",
+        "evidence": "LeakSweep 官网、公开样本文件和 Apple 官方购买记录说明",
+        "heat": "一份公开样本，可直接跟做",
+        "links": [
+          {
+            "label": "LeakSweep · 选 Try a sample statement",
+            "url": "https://leaksweep.stunlist.com/"
+          },
+          {
+            "label": "下载虚构示例账单 CSV",
+            "url": "https://leaksweep.stunlist.com/sample-statement.csv"
+          },
+          {
+            "label": "Apple · 查购买记录",
+            "url": "https://support.apple.com/zh-cn/118212"
+          },
+          {
+            "label": "Apple · 取消订阅",
+            "url": "https://support.apple.com/zh-cn/118428"
+          }
+        ],
+        "brief": {
+          "creator": "LeakSweep · 作者公开样本",
+          "use": "年终对账，找出涨价后仍在自动扣的钱",
+          "emotion": "金额变了，反倒漏查了",
+          "feature": "把同一商户的扣款按日期排好，先看每月哪天扣，再比较金额。用普通表格也能试。",
+          "highlight": "样本里有两种容易看反的情况。金额变了可能仍是同一份订阅，同日同价却可能是两笔订单。",
+          "reason": "多付的 13 美元一眼就能看懂。再给两笔同价外卖，让观众说说要看到什么才敢判断扣重了。",
+          "questions": [
+            "涨价前是不是有优惠到期？",
+            "两笔外卖能找到两个不同的订单号吗？",
+            "服务从哪儿订的，去哪里找取消入口？"
+          ],
+          "access": "示例和基础扫描可免费使用，年终报告包标价 9 美元。工具只提示可疑记录，退订要回到实际扣费平台。",
+          "comparison": [
+            [
+              "每月同一天，金额变了",
+              "示例 1 月 22 日扣 4 美元，2 月 22 日扣 17 美元。先查套餐和折扣。"
+            ],
+            [
+              "同一天，金额也相同",
+              "示例 1 月 14 日出现两笔 23.40 美元。拿订单号和入账状态再核一次。"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "summary": "一部旧手机有了两只手，一只机械臂忙着追被人挪走的积木。另看会摇头的机器鹅和散落两国的柏林墙。",
     "items": [
