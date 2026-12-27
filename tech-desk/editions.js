@@ -1,5 +1,193 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-27",
+    "summary": "今天最值得看的两条，一条是机器人连续做完一整套厨房家务，一条是把语音模型压进二维码。另有一个不联网也能把笔记变成闪卡的开源工具。",
+    "items": [
+      {
+        "id": "figure-helix02-dishwasher-1227",
+        "category": "硬科技",
+        "topic": "机器人",
+        "robotDemo": true,
+        "foundDate": "2026-12-27",
+        "eventDate": "2026-01-27 发布，2026-12-27 回查",
+        "stage": "厂商实机演示",
+        "title": "机器人把整台洗碗机做完了",
+        "fact": "Figure 官方视频展示一台人形机器人连续约 4 分钟完成一整套厨房流程。它走到洗碗机前卸下餐具，穿过房间把餐具放进柜子，再返回装回餐具并启动洗碗机。官方称视频全程自主、没有遥控。",
+        "angle": "第一镜放机器人打开洗碗机门。前 10 秒让观众看清它拿着餐具走过房间，再切到它用髋部关抽屉、用脚抬洗碗机门的动作。最后把四分钟连续片段的时间线压在画面下方，别剪成多个“看起来像完成”的短镜头。",
+        "limit": "这是 Figure 的官方演示页面，页面日期为 2026 年 1 月 27 日。没有家庭售价、交付时间或第三方连续测试，也不能据此判断它能处理易碎餐具、油污和不同厨房布局。",
+        "evidence": "Figure Helix 02 官方演示页及公开原片",
+        "heat": "一段连续 4 分钟的厨房自主演示",
+        "links": [
+          {
+            "label": "Figure · Helix 02 官方说明",
+            "url": "https://www.figure.ai/news/helix-02"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://videos.ctfassets.net/qx5k8y1u9drj/1cKhxhvotDvkyJx2rfq2IN/94f100629ab7a0bdb37d5b248f8f5760/Kitchen_Tidy_MP4_Compressed.mp4",
+            "source": "https://www.figure.ai/news/helix-02",
+            "label": "厨房连续任务 · 约4分钟",
+            "alt": "人形机器人在完整厨房里走动、取放餐具并操作洗碗机"
+          },
+          {
+            "kind": "video",
+            "url": "https://videos.ctfassets.net/qx5k8y1u9drj/7qSj4fZrRA81NXTPthJWMl/64cfead818c3f106ef28f115693ec839/Dexterity_4UP_Jan_26.mp4",
+            "source": "https://www.figure.ai/news/helix-02",
+            "label": "四格手部动作对照",
+            "alt": "四个画面并列展示机器人手部和身体协调动作"
+          },
+          {
+            "kind": "video",
+            "url": "https://videos.ctfassets.net/qx5k8y1u9drj/2b36iK1TCgsGHXcvfpWae2/d7ce9140db0aa32c83f671dc1c37dd90/SBS_Door_Kick_v2.mp4",
+            "source": "https://www.figure.ai/news/helix-02",
+            "label": "用脚抬门的动作细节",
+            "alt": "机器人用脚抬起洗碗机门，同时保持身体平衡"
+          },
+          {
+            "kind": "video",
+            "url": "https://videos.ctfassets.net/qx5k8y1u9drj/21mBdGqjGKhKNDFaj8Km9o/511c689af0765c49efea64a6f1c3b64d/W-WOUT_HAND_SENSING_Bottle_2.mp4",
+            "source": "https://www.figure.ai/news/helix-02",
+            "label": "不看手也能处理物体",
+            "alt": "机器人在缺少手部视觉反馈的演示中抓取瓶子"
+          }
+        ],
+        "brief": {
+          "creator": "Figure AI",
+          "use": "先判断机器人是否能把走路、拿东西和家务连成一段完整流程",
+          "emotion": "它不是站在桌前夹一个物件，而是端着碗穿过整间厨房",
+          "feature": "一套全身控制系统同时处理视觉、行走、双手和身体平衡。",
+          "highlight": "机器人手里拿着东西时还要走路，遇到抽屉和洗碗机门时会用髋部和脚辅助操作。",
+          "reason": "观众不用懂模型，只要看它能不能把一件家务从头做到尾。最容易引发争论的是，四分钟连续演示到底离真实家庭还有多远。",
+          "questions": [
+            "易碎碗和油腻餐具会不会处理失败？",
+            "厨房布局变了，是否还要重新训练？",
+            "官方说自主，是否所有尝试都成功？"
+          ],
+          "access": "官方公开视频，未公布家用产品售价和交付计划。",
+          "comparison": [
+            [
+              "官方演示",
+              "连续约4分钟，官方标注为全程自主、没有遥控。"
+            ],
+            [
+              "普通家庭",
+              "餐具大小、油污、地面和柜体高度每天都不同，尚无第三方家庭测试。"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "sanotts-qr-1227",
+        "category": "创意演示",
+        "topic": "AI语音",
+        "robotDemo": false,
+        "foundDate": "2026-12-27",
+        "eventDate": "2026-12-20 项目说明更新",
+        "stage": "公开演示",
+        "title": "一个二维码，装下整套语音",
+        "fact": "Ampixa 的 sanoTTS 项目把一个 8,979 参数的英文语音模型和 80 个合成阶段值压进单个二维码，文件大小为 2,795 字节。完整英文演示另外把发音规则放进第二个二维码，总大小 5.46KB，可在网页或小型芯片上运行。项目还列有中文语音版本，但当前单码演示不能直接证明中文也能用这一套。",
+        "angle": "第一镜先把二维码放满屏，扫码后输入一句话，让浏览器直接开口。随后把 2,795 字节和常见语音模型的体积并排放，最后明确“单个二维码是英文模型，完整英文演示是两个码”。",
+        "limit": "这是作者项目说明和公开演示，不是手机系统功能。语音质量、中文版本和实际硬件兼容性要按具体模型分别测试，项目把这项工作称为实验，不代表所有语言都能用同样大小运行。",
+        "evidence": "sanoTTS 项目 README、二维码海报和作者演示页",
+        "heat": "二维码可直接展开，画面反差清楚",
+        "links": [
+          {
+            "label": "sanoTTS · 项目说明",
+            "url": "https://github.com/Ampixa/sanoTTS"
+          },
+          {
+            "label": "作者演示 · 扫码运行",
+            "url": "https://ampixa.com/Q"
+          },
+          {
+            "label": "二维码海报原图",
+            "url": "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/qr/sanotts_9k_qr_poster.png"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/qr/sanotts_9k_qr_poster.png",
+            "source": "https://github.com/Ampixa/sanoTTS",
+            "label": "sanoTTS · 二维码海报",
+            "alt": "展示小型语音模型二维码和参数说明的项目海报"
+          }
+        ],
+        "brief": {
+          "creator": "Ampixa Labs · sanoTTS",
+          "use": "在没有云端服务的场景里做一个可离线运行的语音小实验",
+          "emotion": "一整套语音模型小到能变成一张二维码",
+          "feature": "模型参数可以在浏览器、Python 和约 3 美元的 ESP32-S3 上运行。",
+          "highlight": "单个二维码装下 2,795 字节的英文语音权重，完整英文演示还要再加一个发音规则二维码。",
+          "reason": "扫码、输入、开口，十秒内观众就能看到结果，不必先解释神经网络。",
+          "questions": [
+            "扫码页面是否依赖网络加载运行器？",
+            "中文语音模型的体积和效果是多少？",
+            "放进芯片后声音是否仍然清楚？"
+          ],
+          "access": "公开网页可试。项目说明列出不同语言和开源许可，具体语音模型需看对应文件。",
+          "comparison": [
+            [
+              "单个二维码",
+              "2,795 字节，装 8,979 个语音权重和 80 个合成阶段值。"
+            ],
+            [
+              "完整英文演示",
+              "两个二维码合计 5.46KB，另一个码存发音规则。"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "ai-study-companion-offline-1227",
+        "category": "工作实测",
+        "topic": "学习工具",
+        "robotDemo": false,
+        "foundDate": "2026-12-27",
+        "eventDate": "2026-12-26 雷达收录，仓库首发日未核实",
+        "stage": "开源项目",
+        "title": "没网，也能把笔记变成错题本",
+        "fact": "AI Study Companion 是一个 Python 3.11+ 项目。它不用账号、网络、API key 或第三方依赖，就能把笔记变成摘要、关键词、闪卡、选择题和学习计划；连接 OpenAI 兼容服务属于用户主动配置的可选项。",
+        "angle": "把一段自己的课程笔记保存成文本，先断网，再运行 demo。画面依次出现摘要、关键词、闪卡和选择题，最后把“可选 AI 接口”单独框出来，防止观众误以为项目必须联网。",
+        "limit": "这是开源项目的 README 和代码入口，未在本轮环境中替用户完整运行。抽取式摘要和固定题目生成不等于理解了知识，题目质量需要用自己的笔记逐题检查。",
+        "evidence": "项目 README 和公开命令行入口",
+        "heat": "不注册、不联网的学习工具",
+        "links": [
+          {
+            "label": "GitHub · AI Study Companion",
+            "url": "https://github.com/ebrahim-ch1334/ai-study-companion"
+          }
+        ],
+        "brief": {
+          "creator": "ebrahim-ch1334 · 开源项目",
+          "use": "把自己的课堂笔记先变成一轮可检查的复习材料",
+          "emotion": "没有账号和网，电脑也能先给你出一套题",
+          "feature": "标准 Python 库处理笔记，生成摘要、关键词、定义卡、完形卡、选择题和按主题安排的学习计划。",
+          "highlight": "联网 AI 只是可选适配器，默认路径不需要账号、网络或 API key。",
+          "reason": "它解决的是“资料在手里，但不知道怎么开始复习”这一步，适合把演示放在断网环境里。",
+          "questions": [
+            "中文长笔记的分句和关键词是否准确？",
+            "生成的答案有没有把原文改错？",
+            "可选接口打开后，密钥会不会写进项目文件？"
+          ],
+          "access": "需要 Python 3.11+，项目提供命令行和 HTTP API，未提供面向普通用户的一键安装包。",
+          "comparison": [
+            [
+              "默认模式",
+              "本地标准库处理，不要账号、网络和 API key。"
+            ],
+            [
+              "可选模式",
+              "用户自己配置 OpenAI 兼容服务来润色摘要。"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "summary": "只让它摘一颗挂饰，整棵树都倒了。另有一克重的机器人翻身原片，和一份能练习查月费的虚构账单。",
     "items": [

@@ -1,5 +1,66 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-27",
+    "summary": "今天补一条能马上试的学习功能，再推一个把 AI 做成陪伴角色的高互动图文样本。",
+    "items": [
+      {
+        "id": "viewpoint-1227-gemini-missed",
+        "category": "AI 实用技巧",
+        "title": "错题不用重做整套卡",
+        "claim": "做完 Gemini Notebook 的闪卡后，直接只练答错的卡，别每次从头再刷。",
+        "fact": "Google Gemini Notebook 官方帮助写明，闪卡练习可以选择“Only cards you missed”，只重新练习答错的卡，也可以选择同一套卡或全部卡。",
+        "angle": "先生成一组自己的课程闪卡，故意答错两张。结算页点“Only cards you missed”，画面只保留这两张，再让观众核对原文出处。",
+        "tryIt": "电脑或手机登录 Gemini Notebook，打开有权限的笔记本，生成 Flashcards。第一次练习时故意标记两张为“Missed it!”，结束后选择“Only cards you missed”，只重练这两张。",
+        "limit": "功能名称和入口会随产品版本、地区和账号变化。本轮核对的是 Google 官方帮助，没有在用户账号里实测。闪卡答案仍要回原文核对，不能把生成内容当成教材。",
+        "evidence": "Google Gemini Notebook 官方帮助",
+        "links": [
+          {
+            "label": "Google 帮助 · 生成抽认卡或测验",
+            "url": "https://support.google.com/gemininotebook/answer/16958963?hl=zh-Hans"
+          },
+          {
+            "label": "Google · 三项学习功能说明",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/three-new-study-features/"
+          }
+        ]
+      },
+      {
+        "id": "viewpoint-1227-desktop-pet",
+        "category": "学习与生活",
+        "title": "把AI做成桌宠，为什么更想点开？",
+        "claim": "同一个 AI 功能，装进一个会陪你工作的角色里，观众会先看见生活场景，再理解它能做什么。",
+        "fact": "小红书作者妮蔻三三在 2026 年 10 月 13 日发了一篇 6 张图的开发者图文，展示原创角色桌宠的桌面与锁屏效果、番茄钟陪伴、对话拆任务、卧室场景和服装商店。NewMax 在 2026 年 10 月 23 日采样记录了 7,343 赞、3,086 收藏、705 评论和 380 分享。",
+        "angle": "先放桌面上的角色，再一张张切换“番茄钟、拆任务、共享屏幕”三个画面。不要先讲模型，先让观众说出自己愿不愿意把今天的待办交给这个角色。",
+        "limit": "这是单篇图文的公开互动快照，不代表所有桌宠产品的用户需求。原帖评论没有逐条读取，不能补写评论里没有核实的争论。图文展示的是开发中产品，不能当成已经公开上线。",
+        "evidence": "小红书原帖和 NewMax 单帖图文快照",
+        "links": [
+          {
+            "label": "妮蔻三三 · 原帖，访问可能受限",
+            "url": "https://www.xiaohongshu.com/explore/6ace05e7000000000a01e018"
+          },
+          {
+            "label": "NewMax · 单帖数据与六张图结构",
+            "url": "https://newmax.cc/share/xiaohongshu-software-share-top20.html"
+          }
+        ],
+        "precedent": {
+          "platform": "小红书",
+          "format": "图文笔记",
+          "creator": "妮蔻三三",
+          "title": "做了一个可以把oc变成桌宠的软件！",
+          "url": "https://www.xiaohongshu.com/explore/6ace05e7000000000a01e018",
+          "metricsUrl": "https://newmax.cc/share/xiaohongshu-software-share-top20.html",
+          "published": "2026-10-13",
+          "observed": "2026-10-23",
+          "metric": "点赞",
+          "count": 7343,
+          "pattern": "6 张图按桌面效果、番茄钟、AI 拆任务、卧室和商店逐步展开。NewMax 采样记录 7,343 赞、3,086 收藏、705 评论、380 分享。",
+          "whyNow": "用今天手头的待办做一张角色陪伴卡，比较先亮功能列表和先亮生活场景哪种更容易让人继续看。"
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "summary": "一句不情愿，能让 AI 改口吗？再试两件小事，合上书讲出三处细节，改完排期核对 AI 看到的日期。",
     "items": [
