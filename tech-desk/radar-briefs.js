@@ -21875,5 +21875,311 @@ window.RADAR_BRIEFS = {
       "label": "线索",
       "url": "https://x.com/davidsacks/status/2137275693809676505"
     }
+  },
+  "x.com/status/2137375250337890705": {
+    "title": "Claude转售账号引争议",
+    "summary": "仅据条目。转帖称平台识别账号商，未见封禁依据。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/_forab/status/2137375250337890705"
+    }
+  },
+  "x.com/status/2137338478006243753": {
+    "title": "Claude如何识别转售",
+    "summary": "仅据条目。发帖人声称软件含检测组件，具体用途待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/luminabench/status/2137338478006243753"
+    }
+  },
+  "x.com/status/2137276318526148657": {
+    "title": "程序组件引争议",
+    "summary": "仅据条目。帖子将Claude内置组件称为木马，未获独立证实。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+    }
+  },
+  "news.ycombinator.com/item?id=51080871": {
+    "title": "论坛帖为何消失",
+    "summary": "仅据条目。用户质疑讨论遭干预，缺平台回应。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://news.ycombinator.com/item?id=51080871"
+    }
+  },
+  "kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934": {
+    "title": "员工发言的语境待查",
+    "summary": "仅据条目。引语涉及AI致命决策，不能当成公司政策。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
+    }
+  },
+  "zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes": {
+    "title": "谁能授权AI做致命决定",
+    "summary": "仅据条目。沿用早间争议线索，需完整发言。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes"
+    }
+  },
+  "x.com/status/2137338978378641753": {
+    "title": "定时预告缺少细节",
+    "summary": "仅据条目。Tibo预告下午活动，尚无具体成果。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/thsottiaux/status/2137338978378641753"
+    }
+  },
+  "chord.xerus.ai": {
+    "title": "多人协作开发工具",
+    "summary": "仅据条目。作者展示团队协作环境，效率未测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://chord.xerus.ai/"
+    }
+  },
+  "github.com/adamveld12/broland": {
+    "title": "浏览器里的行星模拟",
+    "summary": "仅据条目。Broland模拟行星运动，需找可操作的场景。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/adamveld12/broland"
+    }
+  },
+  "study1central.pages.dev": {
+    "title": "断网也能整理学习资料吗",
+    "summary": "仅据条目。作者称支持本地模型或自备密钥，离线边界待测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://study1central.pages.dev/"
+    }
+  },
+  "ankacloud.moelove.info": {
+    "title": "自建编程助手",
+    "summary": "仅据条目。AnkaCloud介绍记忆能力，存储范围待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://ankacloud.moelove.info/"
+    }
+  },
+  "github.com/poetsc/ats-resume-templates": {
+    "title": "AI改完简历，多了哪些数字",
+    "summary": "作者提供本地工具，对照原稿标出改写后新增的数字。可用虚构简历试加一条业绩，工具无法判断数字真假。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://github.com/poetsc/ats-resume-templates"
+    }
+  },
+  "github.com/alex0com/agentish": {
+    "title": "手机本地跑模型",
+    "summary": "仅据条目。作者介绍iOS端智能体，机型与耗电待测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/alex0com/AgentiSH"
+    }
+  },
+  "github.com/jeffsamjr4ever-source/samantha-brents": {
+    "title": "个人代码仓库上新",
+    "summary": "仅据条目。项目简介只有姓名，无法确认用途。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/jeffsamjr4ever-source/Samantha-Brents"
+    }
+  },
+  "x.com/status/2137253348294434837": {
+    "title": "模型胜负缺少题目",
+    "summary": "仅据条目。回帖称Grok胜出，评测条件未知。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/elonmusk/status/2137253348294434837"
+    }
+  },
+  "x.com/status/2137400819817619616": {
+    "title": "作者计划公开游戏代码",
+    "summary": "仅据条目。发帖人称年底开源，等实际仓库。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/happyjoejiang/status/2137400819817619616"
+    }
+  },
+  "x.com/status/2137408969660624961": {
+    "title": "监控测试引发质疑",
+    "summary": "仅据条目。转述Claude测试争议，与转售识别合看。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/fxtrader/status/2137408969660624961"
+    }
+  },
+  "x.com/status/2137407232233107804": {
+    "title": "AI决策权限争议",
+    "summary": "仅据条目。转引员工发言，未核完整限定条件。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/_forab/status/2137407232233107804"
+    }
+  },
+  "x.com/status/2137417769411055651": {
+    "title": "轻量模型横评谁领先",
+    "summary": "仅据条目。博主将Kimi排在首位，题集和评分待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/karminski3/status/2137417769411055651"
+    }
+  },
+  "x.com/status/2137408522828877838": {
+    "title": "交易工具限制权限",
+    "summary": "仅据条目。转帖讨论TermiX授权，缺实际拒绝操作演示。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/laoa_ai/status/2137408522828877838"
+    }
+  },
+  "x.com/status/2137390203027562704": {
+    "title": "六小时年度回顾",
+    "summary": "仅据条目。内容时长不能说明有新增事实。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/vista8/status/2137390203027562704"
+    }
+  },
+  "x.com/status/2137397947189141861": {
+    "title": "辛顿谈明年AI风险",
+    "summary": "仅据条目。危机类比来自转述，需查原访谈。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/capn_pirate/status/2137397947189141861"
+    }
+  },
+  "x.com/status/2137384483905282090": {
+    "title": "让AI帮忙画电路板",
+    "summary": "仅据条目。花叔分享制作过程，原帖受限，未核通电效果。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/alchainhust/status/2137384483905282090"
+    }
+  },
+  "x.com/status/2137374193184567379": {
+    "title": "员工观点再被转引",
+    "summary": "仅据条目。与致命决策争议同源，未见新增证据。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/panewscn/status/2137374193184567379"
+    }
+  },
+  "github.com/gabrielmsantos/gameeducationai": {
+    "title": "游戏教学项目",
+    "summary": "仅据条目。仓库尝试结合Unity与AI，效果待测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/gabrielmsantos/GameEducationAI"
+    }
+  },
+  "hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2": {
+    "title": "旧软盘接上新电脑",
+    "summary": "仅据条目。Floptini用微控制器制作USB软驱控制器，兼容性待测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/"
+    }
+  },
+  "cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard": {
+    "title": "给手机装上迷你键盘",
+    "summary": "CNX报道Ketibry把手机与64键蓝牙键盘组合成小笔记本。众筹页访问受限，未核交付。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard/"
+    }
+  },
+  "hackaday.com/2026/12/27/hackaday-links-december-27-2026": {
+    "title": "硬件周末选读",
+    "summary": "仅据条目。媒体汇总多个项目，需分开追原作者。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/"
+    }
+  },
+  "github.com/abhishek0093/robocheck": {
+    "title": "机器人动作标签检查",
+    "summary": "仅据条目。Robocheck整理训练集标签，没有新动作演示。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/abhishek0093/robocheck"
+    }
+  },
+  "github.com/kashyin0810/latenttinker": {
+    "title": "小型世界模型",
+    "summary": "仅据条目。仓库介绍轻量模型，暂无实机依据。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/kashyin0810/latenttinker"
+    }
+  },
+  "github.com/aravkaul20/whatif": {
+    "title": "机器人让路时人会怎么走",
+    "summary": "项目把行人反应纳入路线规划，同时披露未奏效的测试。未确认真实街道表现。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://github.com/AravKaul20/whatif"
+    }
+  },
+  "github.com/shivam-robotics/ros2-multi-drone-task-allocation": {
+    "title": "多架无人机分配任务",
+    "summary": "仅据条目。项目研究任务分工，待查实飞。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/shivam-robotics/ros2-multi-drone-task-allocation"
+    }
+  },
+  "github.com/shourya1290/shourya-robotics-portfolio": {
+    "title": "机器人作品集",
+    "summary": "仅据条目。个人展示页，需区分旧截图与新动作。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/shourya1290/shourya-robotics-portfolio"
+    }
+  },
+  "x.com/status/2137195195858858021": {
+    "title": "没用过AI能管好它吗",
+    "summary": "仅据条目。议员谈国会监管能力，待核完整采访。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/thechiefnerd/status/2137195195858858021"
+    }
   }
 };
