@@ -1,5 +1,28 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-28",
+    "summary": "把行程发给朋友之前，先看链接里有没有你们前面聊的预算。",
+    "items": [
+      {
+        "id": "viewpoint-1228-share-answer",
+        "category": "AI 实用技巧",
+        "title": "只想发攻略，别把预算也发出去",
+        "claim": "用个人版 ChatGPT 分享行程时，先试试单条回答的分享入口。",
+        "fact": "OpenAI 帮助中心说明，个人对话分享可包含分享前的聊天记录，单独分享一条回答时可以只包含这条回复。",
+        "angle": "第一句先写虚构预算，再让它生成不含金额的行程。并排打开两种分享预览，找同一个金额。",
+        "tryIt": "登录个人版 ChatGPT，用虚构资料试一次。在行程回答下找分享按钮，对照聊天顶部的分享预览。确认只剩行程再复制链接。若没有单条入口，直接复制需要的文字。",
+        "limit": "仅核对官方说明。回答本身也可能复述预算。工作区的权限和后续消息可见范围可能不同。",
+        "evidence": "OpenAI 帮助中心的分享范围说明",
+        "links": [
+          {
+            "label": "OpenAI · 分享对话和定时任务",
+            "url": "https://help.openai.com/en/articles/7925741-sharing-conversations-and-scheduled-tasks-in-chatgpt"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "summary": "今天补一条能马上试的学习功能，再推一个把 AI 做成陪伴角色的高互动图文样本。",
     "items": [

@@ -21371,5 +21371,509 @@ window.RADAR_BRIEFS = {
       "label": "查看线索",
       "url": "https://github.com/samuel-asefa/sbrobotics"
     }
+  },
+  "x.com/status/2137296185434239158": {
+    "title": "员工发言引争议",
+    "summary": "仅据条目。转引Anthropic员工言论，缺完整上下文。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/maxforai/status/2137296185434239158"
+    }
+  },
+  "x.com/status/2137267151421767708": {
+    "title": "桑德斯质问奥特曼",
+    "summary": "仅据条目。帖文谈到应急物资，金额和购买细节待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/berniesanders/status/2137267151421767708"
+    }
+  },
+  "x.com/status/2137211713187713495": {
+    "title": "纳德拉谈AI使用原则",
+    "summary": "仅据条目。个人主张，缺实际决策案例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/satyanadella/status/2137211713187713495"
+    }
+  },
+  "x.com/status/2137052839180681674": {
+    "title": "Grok改进了什么",
+    "summary": "仅据条目。马斯克回复称有改进，未提供同题对照。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/elonmusk/status/2137052839180681674"
+    }
+  },
+  "x.com/status/2137018234260144586": {
+    "title": "下载模型拟验身份",
+    "summary": "仅据条目。美国提案线索，与昨日同题合看，未证实生效。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/superalesha/status/2137018234260144586"
+    }
+  },
+  "x.com/status/2137083755848438014": {
+    "title": "数学资料库更新",
+    "summary": "仅据条目。团队整理数学仓库，未见可演示的新应用。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/danintheory/status/2137083755848438014"
+    }
+  },
+  "nippon.com/en/articles/-/58275": {
+    "title": "日本年度词里有AI抢饭碗",
+    "summary": "日本网将这个词列为年度词之一，不能据此推算失业规模。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://www.nippon.com/en/articles/-/58275"
+    }
+  },
+  "epoch.ai/data-insights/nvidia-euv-capacity-share": {
+    "title": "英伟达占多少光刻产能",
+    "summary": "仅据条目。条目估计占全球极紫外产能的6%至9%，统计口径待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    }
+  },
+  "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+    "title": "谷歌谈模型安全限制",
+    "summary": "仅据条目。Gemini介绍密码分析相关安全防护。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    }
+  },
+  "ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": {
+    "title": "AI债务保险变贵",
+    "summary": "仅据条目。报道指相关保险成本创高，合同范围待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    }
+  },
+  "intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": {
+    "title": "英特尔显卡适配新模型",
+    "summary": "仅据条目。D270软件支持更新，缺实际使用对比。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+    }
+  },
+  "arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027": {
+    "title": "明年AI还有哪些事做不到",
+    "summary": "仅据条目。作者列出2027年预测，尚无结果验证。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027"
+    }
+  },
+  "tianxingwu.github.io/pages/WorldFlow": {
+    "title": "文字生成视频的新路径",
+    "summary": "仅据条目。WorldFlow介绍视频生成研究，待看连续样片。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/"
+    }
+  },
+  "apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028": {
+    "title": "美国AI算力增长预测",
+    "summary": "仅据条目。条目预计2028年规模超五倍，需核基期和供电条件。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
+    }
+  },
+  "x.com/status/2137242152950452287": {
+    "title": "工程师谈Claude的权限",
+    "summary": "仅据条目。个人主张，未确认公司采纳。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20"
+    }
+  },
+  "x.com/status/2137079672521543840": {
+    "title": "给AI员工搭虚拟办公室",
+    "summary": "仅据条目。xQc尝试把开发过程搬进虚拟空间，待查直播原段。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/fearedbuck/status/2137079672521543840"
+    }
+  },
+  "x.com/status/2137042502645362727": {
+    "title": "辅助驾驶口碑变了吗",
+    "summary": "仅据条目。博主评价FSD，不能替代道路测试。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/mikepat711/status/2137042502645362727"
+    }
+  },
+  "opensurgery.com": {
+    "title": "浏览器里练腹腔镜",
+    "summary": "网站提供腹腔镜模拟入口，未实测，不能作为临床能力证明。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://www.opensurgery.com/"
+    }
+  },
+  "github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.2": {
+    "title": "动画工具列出模型分工",
+    "summary": "仅据条目。精灵动画项目更新模型说明和文档。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.2"
+    }
+  },
+  "github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.1": {
+    "title": "一个模型生成完整动作",
+    "summary": "仅据条目。动画工具称可单用Grok完成动作，待看连贯性。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.1"
+    }
+  },
+  "github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.0": {
+    "title": "用文字指挥角色转身",
+    "summary": "仅据条目。工具加入八方向动作与旋转，需看成片。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.0"
+    }
+  },
+  "github.com/alandvo/beacon-engine-145": {
+    "title": "信标引擎在建",
+    "summary": "仅据条目。Beacon项目仅标明正在开发。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/ALANDVO/beacon-engine-145"
+    }
+  },
+  "github.com/alandvo/axiom-foundry-145": {
+    "title": "公理工坊在建",
+    "summary": "仅据条目。Axiom项目没有可核实的交付说明。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/ALANDVO/axiom-foundry-145"
+    }
+  },
+  "github.com/a220man/atlas-engine-144": {
+    "title": "地图引擎在建",
+    "summary": "仅据条目。Atlas仓库尚处开发阶段。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/A220man/atlas-engine-144"
+    }
+  },
+  "github.com/alandvo/orbit-hub-147": {
+    "title": "轨道中心在建",
+    "summary": "仅据条目。Orbit尚未给出成品演示。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/ALANDVO/orbit-hub-147"
+    }
+  },
+  "github.com/a220man/prism-foundry-144": {
+    "title": "棱镜工坊在建",
+    "summary": "仅据条目。Prism项目用途仍不明确。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/A220man/prism-foundry-144"
+    }
+  },
+  "github.com/alandvo/lumen-console-147": {
+    "title": "光源控制台在建",
+    "summary": "仅据条目。Lumen仓库未列出使用场景。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/ALANDVO/lumen-console-147"
+    }
+  },
+  "github.com/a220man/nexus-hub-146": {
+    "title": "连接中心在建",
+    "summary": "仅据条目。Nexus仅有开发中标记。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/A220man/nexus-hub-146"
+    }
+  },
+  "github.com/shomec/netmettle": {
+    "title": "神经网络训练工具",
+    "summary": "仅据条目。Netmettle涵盖训练与测试，未见应用对照。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/shomec/Netmettle"
+    }
+  },
+  "github.com/ehsanshahbazii/the-hundred-page-ml-book-fa": {
+    "title": "机器学习读物波斯语版",
+    "summary": "仅据条目。译者发布学习资料，授权和完整性待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/EhsanShahbazii/the-hundred-page-ml-book-fa"
+    }
+  },
+  "github.com/ehsanshahbazii/messy-jobs-fa": {
+    "title": "职业读物波斯语版",
+    "summary": "仅据条目。仓库介绍一本职业主题译作，待核原书。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/EhsanShahbazii/messy-jobs-fa"
+    }
+  },
+  "x.com/status/2137193237752271202": {
+    "title": "学术造假比例从何而来",
+    "summary": "仅据条目。转述涉及哈佛和AI筛查，样本与误判率不明。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/drisaiahhankel/status/2137193237752271202"
+    }
+  },
+  "x.com/status/2136998498805625152": {
+    "title": "预测平台转述员工说法",
+    "summary": "仅据条目。Kalshi相关帖子引用争议言论，原话待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/kalshi/status/2136998498805625152"
+    }
+  },
+  "x.com/status/2137292314943082842": {
+    "title": "每天能免费生成多少图",
+    "summary": "仅据条目。博主称有95张额度，需查模型和计费条件。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/lcxxx_lee/status/2137292314943082842"
+    }
+  },
+  "x.com/status/2137312680671351013": {
+    "title": "用了五小时还剩多少额度",
+    "summary": "仅据条目。帖子称消耗15%，缺套餐和任务量。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/michaelzsguo/status/2137312680671351013"
+    }
+  },
+  "x.com/status/2137292687573131487": {
+    "title": "DeepSeek更新传闻",
+    "summary": "仅据条目。帖文猜测28日更新，需等官方发布。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/linxukieran/status/2137292687573131487"
+    }
+  },
+  "x.com/status/2137326661028774016": {
+    "title": "谷歌小范围测试传闻",
+    "summary": "仅据条目。博主推测Neon升级，未证实开放范围。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/aly12138/status/2137326661028774016"
+    }
+  },
+  "x.com/status/2137321140024664574": {
+    "title": "克隆声音配音要标注吗",
+    "summary": "仅据条目。涉及视频平台披露规则，需区分本人和他人声音。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/jesselaunz/status/2137321140024664574"
+    }
+  },
+  "x.com/status/2137296100226941058": {
+    "title": "智能体操作前该检查什么",
+    "summary": "仅据条目。作者反对部分前置检查，缺失败样本。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/strrlthedev/status/2137296100226941058"
+    }
+  },
+  "cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing": {
+    "title": "小型主板更新",
+    "summary": "仅据条目。嵌入式板卡采用新平台，整机用途待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/"
+    }
+  },
+  "hackaday.com/2026/12/27/watching-the-geminids-by-radio": {
+    "title": "用无线电听流星雨",
+    "summary": "仅据条目。文章讨论用无线电观测双子座流星雨，值得找录音。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/"
+    }
+  },
+  "hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings": {
+    "title": "摩托车传感器怕什么",
+    "summary": "仅据条目。自制装置记录运动噪声，需看路测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/"
+    }
+  },
+  "hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point": {
+    "title": "多张立体扫描如何拼齐",
+    "summary": "仅据条目。文章解释扫描对齐算法，缺大众案例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/"
+    }
+  },
+  "hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel": {
+    "title": "小车探洞回程被树枝卡住",
+    "summary": "作者章节写明距出口三米遇阻，详情见今日硬科技旧片回看。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://www.youtube.com/watch?v=5FAF1ir7-8M"
+    }
+  },
+  "github.com/ishu1519/qux-os": {
+    "title": "双芯片本地系统",
+    "summary": "仅据条目。QUX项目探索本地运算，待核设备演示。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/Ishu1519/QUX-OS"
+    }
+  },
+  "github.com/sameerkharel/simready-human-compiler": {
+    "title": "给模拟世界生成人体",
+    "summary": "仅据条目。项目生成参数化人体模型，属于仿真素材。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/sameerkharel/simready-human-compiler"
+    }
+  },
+  "github.com/xbotbeacon/acies-car-maze": {
+    "title": "小车自己走迷宫",
+    "summary": "仅据条目。Arduino项目介绍解迷宫小车，待查完整跑圈。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/XBotBeacon/ACIES-Car-Maze"
+    }
+  },
+  "github.com/xiao0o/mobile-robot-cinematography": {
+    "title": "让机器人当摄影师",
+    "summary": "仅据条目。项目涉及移动镜头控制，需看跟拍效果。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/XiaO0o/mobile-robot-cinematography"
+    }
+  },
+  "github.com/m-wzx-crypto/stridawn": {
+    "title": "本地机器人动作工具",
+    "summary": "仅据条目。步霄项目介绍动作相关工具，未确认实机。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/m-wzx-crypto/STRIDAWN"
+    }
+  },
+  "github.com/ishu1519/qux-rv1103-llm-boundary": {
+    "title": "边缘设备模型项目",
+    "summary": "仅据条目。仓库仅提供项目名，缺运行说明。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/Ishu1519/qux-rv1103-llm-boundary"
+    }
+  },
+  "github.com/peeyushkumarmisra/physics-aware-vlm-packing": {
+    "title": "让AI考虑物理限制来装箱",
+    "summary": "仅据条目。项目用视觉模型规划装箱，待核真实摆放。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/peeyushkumarmisra/Physics-Aware-VLM-Packing"
+    }
+  },
+  "github.com/roskuttan/roskuttan": {
+    "title": "机器人工程师主页",
+    "summary": "仅据条目。个人简介，缺新作品。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/roskuttan/roskuttan"
+    }
+  },
+  "github.com/nasslahsen/hospital-logistics-robot": {
+    "title": "医院配送机器人仿真",
+    "summary": "仅据条目。项目模拟院内物流，未证实医院部署。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/nasslahsen/hospital-logistics-robot"
+    }
+  },
+  "github.com/m-zeeshanbaitussalam/aerorf-swarm": {
+    "title": "飞行器降落停栖研究",
+    "summary": "仅据条目。仓库涉及飞行和停栖，需连续实拍。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/m-zeeshanbaitussalam/AeroRF-Swarm"
+    }
+  },
+  "github.com/boasvanjosep/vario": {
+    "title": "农田分区控制用量",
+    "summary": "仅据条目。项目研究变量农业作业，节省幅度待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/boasvanjosep/VARIO"
+    }
+  },
+  "x.com/status/2137275693809676505": {
+    "title": "萨克斯质疑AI监管",
+    "summary": "仅据条目。涉及Anthropic竞争利益，属个人指控。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/davidsacks/status/2137275693809676505"
+    }
   }
 };

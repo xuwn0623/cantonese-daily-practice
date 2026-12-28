@@ -1,5 +1,79 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-28",
+    "summary": "一台父亲为孩子造的探洞车，回程遇到意外。",
+    "items": [
+      {
+        "id": "jenot-tunnel-1228",
+        "category": "硬科技",
+        "topic": "机器人",
+        "robotDemo": true,
+        "foundDate": "2026-12-28",
+        "eventDate": "2026-12-17 作者发布（美西时间），12月27日媒体报道",
+        "stage": "个人实机回看",
+        "title": "探完百年隧道，小车栽在一根树枝上",
+        "fact": "父亲答应儿子看看旧隧道里有什么。他做了台履带车，拖着40米网线开到尽头，拍到顶上有钢梁的房间。回程离出口只剩3米，树枝卡住了车。",
+        "angle": "从4:01卡住开场，倒回2:11看小车入洞，再切4:56俯视重建。让观众猜，最后怎么把车拿回来？",
+        "limit": "依据作者说明与章节，未逐帧观看。手柄遥控、电池供电，网线用于通信，线长不等于行程。倍速未核实。洞体局部坍塌，请勿进入。",
+        "evidence": "Yaszczur’s Den 原片章节与 Hackaday 报道",
+        "heat": "旧作回看，12月27日获硬件媒体报道",
+        "links": [
+          {
+            "label": "父子约定与小车原片",
+            "url": "https://www.youtube.com/watch?v=5FAF1ir7-8M"
+          },
+          {
+            "label": "卡住的瞬间 · 4:01",
+            "url": "https://www.youtube.com/watch?v=5FAF1ir7-8M&t=241s"
+          },
+          {
+            "label": "俯视重建 · 4:56",
+            "url": "https://www.youtube.com/watch?v=5FAF1ir7-8M&t=296s"
+          },
+          {
+            "label": "Hackaday 报道",
+            "url": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://www.youtube.com/watch?v=5FAF1ir7-8M",
+            "poster": "https://i.ytimg.com/vi/5FAF1ir7-8M/hqdefault.jpg",
+            "embed": "https://www.youtube-nocookie.com/embed/5FAF1ir7-8M",
+            "source": "https://www.youtube.com/watch?v=5FAF1ir7-8M",
+            "label": "Jenot 探洞原片",
+            "alt": "履带小车进入部分坍塌的隧道"
+          }
+        ],
+        "brief": {
+          "creator": "Yaszczur’s Den",
+          "use": "人留在洞外，通过车载镜头看清深处。",
+          "emotion": "父亲兑现几年前的承诺，返程却差最后三米。",
+          "feature": "改装打印履带底盘，手柄操控，画面延迟约半秒。",
+          "highlight": "车能穿过碎石，履带却卷进了树枝。",
+          "reason": "先让孩子的问题牵着观众进洞，再用回收难题留住人。",
+          "questions": [
+            "树枝卡在哪里？",
+            "改无线后怎么把车拖回来？",
+            "重建画面漏掉了哪些盲区？"
+          ],
+          "access": "个人原型，作者未公布整机总价。",
+          "comparison": [
+            [
+              "实拍",
+              "有线遥控"
+            ],
+            [
+              "下版计划",
+              "无线通信、改履带"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "summary": "今天最值得看的两条，一条是机器人连续做完一整套厨房家务，一条是把语音模型压进二维码。另有一个不联网也能把笔记变成闪卡的开源工具。",
     "items": [
