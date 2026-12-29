@@ -1,5 +1,157 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-29",
+    "summary": "灵巧手转笔和半空变形的航模，分别看看数字和画面能证明什么。",
+    "items": [
+      {
+        "id": "dex5s-spin-1229",
+        "category": "硬科技",
+        "topic": "机器人",
+        "robotDemo": true,
+        "foundDate": "2026-12-29",
+        "eventDate": "2026-12-28 官方首发视频",
+        "stage": "实机演示",
+        "title": "机器人都能转笔了，成功率有多高？",
+        "fact": "宇树公开了灵巧手转笔的实物侧拍和仿真对照。官方报告的93.4%是常规仿真成功率，加入扰动后为86.3%。",
+        "angle": "先看实物侧拍，盯住笔尖绕过手指的瞬间，再并排放仿真画面，猜哪边做过成功率统计。",
+        "limit": "没有实机成功率。实机使用深度相机跟踪，另一个视觉遥操作项目不能当成转笔控制方式。两段素材均未核实倍速和供电。",
+        "evidence": "宇树科技 原片及官方代码库",
+        "heat": "实物与仿真可直接对照",
+        "links": [
+          {
+            "label": "宇树科技 原片",
+            "url": "https://www.youtube.com/watch?v=JhUED_pOjqc"
+          },
+          {
+            "label": "宇树转笔项目",
+            "url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://www.youtube.com/watch?v=JhUED_pOjqc",
+            "poster": "https://i.ytimg.com/vi/JhUED_pOjqc/hqdefault.jpg",
+            "embed": "https://www.youtube-nocookie.com/embed/JhUED_pOjqc",
+            "source": "https://www.youtube.com/watch?v=JhUED_pOjqc",
+            "label": "作者视频",
+            "alt": "宇树科技 演示"
+          },
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_dex5s_pen_spin/main/docs/side.webp",
+            "source": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+            "label": "实机侧拍",
+            "alt": "灵巧手转笔"
+          },
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_dex5s_pen_spin/main/docs/sim.webp",
+            "source": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+            "label": "仿真",
+            "alt": "灵巧手转笔"
+          }
+        ],
+        "brief": {
+          "creator": "宇树科技",
+          "use": "看到机器人成功率，先学会找测试环境。",
+          "emotion": "人上课走神的小动作，机械手也学会了。",
+          "feature": "五指配合，让笔在指间转动。",
+          "highlight": "画面是真机，数字却来自模拟环境。",
+          "reason": "先看实物侧拍，盯住笔尖绕过手指的瞬间，再并排放仿真画面，猜哪边做过成功率统计。",
+          "questions": [
+            "换一支笔还能转吗？",
+            "真机连续十次能成几次？"
+          ],
+          "access": "代码开放，复现实物需要灵巧手与相机。",
+          "comparison": [
+            [
+              "仿真",
+              "常规93.4%"
+            ],
+            [
+              "实物",
+              "无成功率统计"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "morph-vtol-1229",
+        "category": "硬科技",
+        "topic": "机器人",
+        "robotDemo": true,
+        "foundDate": "2026-12-29",
+        "eventDate": "2026-12-22 原片，12月28日报道",
+        "stage": "实机演示",
+        "title": "飞到半空，四个桨排成一条线",
+        "fact": "航模作者让四旋翼垂直起飞后转动机翼，从悬停切到向前飞。",
+        "angle": "先定格四个桨排成一直线，再倒回悬停时，看两片翼怎么转动。",
+        "limit": "Hackaday只记录一次成功的悬停转前飞。未证实能稳定切回悬停，原片含赞助。",
+        "evidence": "ieatgrass R/C 原片及Hackaday 报道",
+        "heat": "一周内旧片回看",
+        "links": [
+          {
+            "label": "ieatgrass R/C 原片",
+            "url": "https://www.youtube.com/watch?v=2xvBWgccIR8"
+          },
+          {
+            "label": "试飞报道",
+            "url": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://www.youtube.com/watch?v=2xvBWgccIR8",
+            "poster": "https://i.ytimg.com/vi/2xvBWgccIR8/hqdefault.jpg",
+            "embed": "https://www.youtube-nocookie.com/embed/2xvBWgccIR8",
+            "source": "https://www.youtube.com/watch?v=2xvBWgccIR8",
+            "label": "作者视频",
+            "alt": "ieatgrass R/C 演示"
+          },
+          {
+            "kind": "image",
+            "url": "https://hackaday.com/wp-content/uploads/2026/12/shape-changing_quadcopter_ieatgrass_rc_youtube.jpg?w=800",
+            "source": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
+            "label": "机翼结构",
+            "alt": "变形航模"
+          },
+          {
+            "kind": "image",
+            "url": "https://hackaday.com/wp-content/uploads/2026/12/shape-changing_quadcopter_flight_ieatgrass_rc_youtube.jpg?w=400",
+            "source": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
+            "label": "试飞",
+            "alt": "变形航模"
+          }
+        ],
+        "brief": {
+          "creator": "ieatgrass R/C",
+          "use": "想在狭小场地起飞，又想像固定翼那样巡航。",
+          "emotion": "起飞时是四旋翼，飞起来却换了外形。",
+          "feature": "左右翼分别绕中心轴旋转。",
+          "highlight": "改变布局的同时还要维持平衡。",
+          "reason": "先定格四个桨排成一直线，再倒回悬停时，看两片翼怎么转动。",
+          "questions": [
+            "能飞回来吗？",
+            "失败时卡在哪一步？"
+          ],
+          "access": "个人样机，成本未披露。",
+          "comparison": [
+            [
+              "起飞",
+              "悬停"
+            ],
+            [
+              "变形后",
+              "向前飞"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "summary": "一台父亲为孩子造的探洞车，回程遇到意外。",
     "items": [

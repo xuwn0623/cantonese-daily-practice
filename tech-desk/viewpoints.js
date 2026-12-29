@@ -1,5 +1,28 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-29",
+    "summary": "清理聊天记录时，别漏看单独保存的附件。",
+    "items": [
+      {
+        "id": "viewpoint-1229-library-file",
+        "category": "AI 实用技巧",
+        "title": "聊天删了，简历怎么还在？",
+        "claim": "在 ChatGPT 里删掉一段聊天，单独存进文件库的简历仍可能留着。",
+        "fact": "OpenAI 帮助中心说明，删除对话不会删除单独保存在 Library 中的文件。连接的 Google 云端硬盘原件还要回到原平台管理。",
+        "angle": "用空白文档写上虚构姓名，命名为测试简历。左边找不到测试对话，右边却能在文件库搜出同名文件。",
+        "tryIt": "在有 Library 的网页版账号中，用新建的测试对话上传一份无个人信息的样稿。先确认文件库单独保存了它，再只删除这条测试对话，回文件库搜索文件名。",
+        "limit": "仅核对官方说明，未操作个人账号。没有独立副本时不能复现。不要用真实简历或重要对话测试。",
+        "evidence": "OpenAI 帮助中心 · 文件库管理",
+        "links": [
+          {
+            "label": "OpenAI · 单独保存的文件如何管理",
+            "url": "https://help.openai.com/en/articles/20001052-using-library-to-manage-files-in-chatgpt"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "summary": "把行程发给朋友之前，先看链接里有没有你们前面聊的预算。",
     "items": [
