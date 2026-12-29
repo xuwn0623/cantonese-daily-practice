@@ -22784,5 +22784,374 @@ window.RADAR_BRIEFS = {
       "label": "线索",
       "url": "https://www.404media.co/how-we-made-a-riso-printed-zine/"
     }
+  },
+  "x.com/status/2137483917766901803": {
+    "title": "恰好赶上超级智能时代？",
+    "summary": "仅据条目。作者表达疑问，时间判断缺依据。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/sphynxmaine/status/2137483917766901803"
+    }
+  },
+  "x.com/status/2137657618319728735": {
+    "title": "Gemini额度重置消息",
+    "summary": "仅据条目。适用账号和地区待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/_mohansolo/status/2137657618319728735"
+    }
+  },
+  "emeraldbook.org/news/dec-2526-2": {
+    "title": "AI失控演示如何设计",
+    "summary": "仅据条目。作者质疑提示方式影响结果，不能推及所有案例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://emeraldbook.org/news/dec-2526-2/"
+    }
+  },
+  "news.ycombinator.com/item?id=51089986": {
+    "title": "悲观预言让人疲惫",
+    "summary": "仅据条目。个人感受，缺具体事例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://news.ycombinator.com/item?id=51089986"
+    }
+  },
+  "media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg": {
+    "title": "欧洲电子产业自主之路",
+    "summary": "仅据条目。文章讨论地区供应链，成本影响待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg"
+    }
+  },
+  "x.com/status/2137746240804954119": {
+    "title": "年轻人如何面对AI",
+    "summary": "仅据条目。作者谈就业和通缩预测，属于个人观点。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/bearlabcn/status/2137746240804954119"
+    }
+  },
+  "x.com/status/2137717905844519226": {
+    "title": "Claude移除测试代码的说法",
+    "summary": "仅据条目。需核对官方版本和实际范围。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/addyosmani/status/2137717905844519226"
+    }
+  },
+  "latent.space/p/ainews-declaude": {
+    "title": "开发者对Anthropic的看法",
+    "summary": "仅据条目。行业简报汇总讨论，未见代表性调查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://latent.space/p/ainews-declaude/"
+    }
+  },
+  "github.com/useoma/openmarketing.agency": {
+    "title": "营销任务自动化",
+    "summary": "仅据条目。项目尝试处理搜索优化与社交内容。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/useoma/openmarketing.agency"
+    }
+  },
+  "hledger.gru.fi": {
+    "title": "浏览器里记账",
+    "summary": "仅据条目。作者把命令行账本搬到网页，数据去向待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hledger.gru.fi/"
+    }
+  },
+  "github.com/pindash-io/jet.fish": {
+    "title": "终端工具引入显卡加速",
+    "summary": "仅据条目。Jet项目展示开发界面，缺使用对比。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/pindash-io/jet.fish"
+    }
+  },
+  "japanailist.com": {
+    "title": "日本AI项目目录",
+    "summary": "仅据条目。站点自动跟踪项目，更新覆盖待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.japanailist.com/"
+    }
+  },
+  "grabthegoose.com": {
+    "title": "用物理游戏分箱子",
+    "summary": "仅据条目。作者展示立体分拣玩法。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://grabthegoose.com/"
+    }
+  },
+  "melb.now": {
+    "title": "墨尔本公交跑进三维地图",
+    "summary": "页面列出电车、火车与公交线路，未实测定位延迟。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://melb.now/"
+    }
+  },
+  "teale.com": {
+    "title": "分布式模型运行实验",
+    "summary": "仅据条目。项目尝试多设备分担推理。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://teale.com/"
+    }
+  },
+  "github.com/spidertox-labs/antitox-vscode-extension": {
+    "title": "代码编辑器插件上线",
+    "summary": "仅据条目。开发者发布AntiTox扩展，缺效果对照。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension"
+    }
+  },
+  "the-climb-bench.ai": {
+    "title": "AI独立研究怎么测",
+    "summary": "仅据条目。项目提出新测试，尚需查看任务样本。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://the-climb-bench.ai/#/blog"
+    }
+  },
+  "leaklah.sg": {
+    "title": "新加坡事件追踪工具",
+    "summary": "仅据条目。项目整理公开记录，完整性待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://leaklah.sg/"
+    }
+  },
+  "x.com/status/2137602730143203703": {
+    "title": "永久失业预警",
+    "summary": "仅据条目。预测未提供具体岗位与时间证据。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/kalshi/status/2137602730143203703"
+    }
+  },
+  "x.com/status/2137609078973083983": {
+    "title": "开源工具引发专利争议",
+    "summary": "仅据条目。帖子质疑公司做法，需核对专利原文。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/choblin29/status/2137609078973083983"
+    }
+  },
+  "x.com/status/2137767227311243383": {
+    "title": "达利欧谈AI和善恶",
+    "summary": "仅据条目。价值判断，缺可复核案例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/sleepy0x13/status/2137767227311243383"
+    }
+  },
+  "x.com/status/2137776498790769072": {
+    "title": "通信方式需要改变吗",
+    "summary": "仅据条目。转引发言缺具体场景。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/chunxiangai/status/2137776498790769072"
+    }
+  },
+  "x.com/status/2137765845296435666": {
+    "title": "用户质疑Claude仍在追踪",
+    "summary": "仅据条目。争议与反欺诈测试同题，需不同版本对照。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/li9292/status/2137765845296435666"
+    }
+  },
+  "x.com/status/2137765937483014584": {
+    "title": "博主用AI预测金价",
+    "summary": "仅据条目。个人预测，不能当成真实行情。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/wolfyxbt/status/2137765937483014584"
+    }
+  },
+  "x.com/status/2137753421608522197": {
+    "title": "口播后期能省几步",
+    "summary": "仅据条目。转引自动剪辑工具，需原始素材与成片对照。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/laoa_ai/status/2137753421608522197"
+    }
+  },
+  "x.com/status/2137752206149607664": {
+    "title": "人物生成效果展示",
+    "summary": "仅据条目。帖子提及MuseMCP，未核生成过程。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/allenzhanai/status/2137752206149607664"
+    }
+  },
+  "x.com/status/2137758577599349205": {
+    "title": "手机预览应用进展",
+    "summary": "仅据条目。与早间Codex线索合看，适用条件待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/aigame_news/status/2137758577599349205"
+    }
+  },
+  "github.com/tinhenintowsilian-ai/berea-research-technology": {
+    "title": "研究技术项目在建",
+    "summary": "仅据条目。仓库简介未明确交付内容。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/tinhenintowsilian-ai/BEREA-Research-Technology"
+    }
+  },
+  "github.com/hearthcraft-dev/hearthcraft": {
+    "title": "游戏角色决策工具",
+    "summary": "仅据条目。项目尝试让角色按任务和收益选择动作。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/HearthCraft-Dev/hearthcraft"
+    }
+  },
+  "github.com/gabrielmacaroff/deteccao-fraude-cartao-credito": {
+    "title": "信用卡异常交易识别",
+    "summary": "仅据条目。项目演示欺诈检测，误报率待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/GabrielMacaroff/deteccao-fraude-cartao-credito"
+    }
+  },
+  "github.com/chanaunleashed/chanaunleashed.github.io": {
+    "title": "个人项目站上线",
+    "summary": "仅据条目。简介未见新作品。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/chanaunleashed/chanaunleashed.github.io"
+    }
+  },
+  "x.com/status/2137760371733877225": {
+    "title": "Flova工具线索",
+    "summary": "仅据条目。转帖只提及产品名，需查实际功能。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/zhanweic/status/2137760371733877225"
+    }
+  },
+  "x.com/status/2137753561647956386": {
+    "title": "自动剪口播效果如何",
+    "summary": "仅据条目。与口播后期工具合看，等完整样片。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/mizaza1997_/status/2137753561647956386"
+    }
+  },
+  "hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts": {
+    "title": "无人机干扰装置报道",
+    "summary": "仅据条目。涉及危险设备，缺安全使用场景。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/"
+    }
+  },
+  "cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485": {
+    "title": "智能家居面板更新",
+    "summary": "仅据条目。硬件媒体介绍墙面控制设备，兼容性待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/"
+    }
+  },
+  "hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter": {
+    "title": "微小位移如何测量",
+    "summary": "仅据条目。实验涉及纳米级测量，暂缺生活应用。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/"
+    }
+  },
+  "github.com/bherbruck/switchback": {
+    "title": "四足小车控制项目",
+    "summary": "仅据条目。项目控制十二个舵机，未核连续行走。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/bherbruck/switchback"
+    }
+  },
+  "github.com/sonnytaylor/kao": {
+    "title": "小机器人也能做口型",
+    "summary": "作者为小型机器人设计说话表情，提供模拟器，未核实机同步。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://github.com/SonnyTaylor/kao"
+    }
+  },
+  "github.com/ilniczak/will-it-vacuum": {
+    "title": "书架挪一点，扫地机能多扫哪儿",
+    "summary": "作者示例中书架挪开12厘米，模拟可达面积增加3.2平方米。尚无真机验证。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://github.com/Ilniczak/will-it-vacuum"
+    }
+  },
+  "fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act": {
+    "title": "开放模型如何保护",
+    "summary": "仅据条目。文章讨论企业责任，未见新政策。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/"
+    }
+  },
+  "new.life.com/stories-details/larry-david-golf": {
+    "title": "人物访谈线索",
+    "summary": "仅据条目。条目涉及拉里戴维，未见科技相关实质变化。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://new.life.com/stories-details/larry-david-golf"
+    }
   }
 };

@@ -1,7 +1,7 @@
 window.EDITIONS = [
   {
     "date": "2026-12-29",
-    "summary": "灵巧手转笔和半空变形的航模，分别看看数字和画面能证明什么。",
+    "summary": "灵巧手转笔和半空变形的航模，分别看看数字和画面能证明什么。 下午补充扫地机户型模拟。",
     "items": [
       {
         "id": "dex5s-spin-1229",
@@ -145,6 +145,88 @@ window.EDITIONS = [
             [
               "变形后",
               "向前飞"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "will-it-vacuum-1229",
+        "category": "硬科技",
+        "topic": "机器人",
+        "robotDemo": true,
+        "foundDate": "2026-12-29",
+        "eventDate": "2026-12-29 收录，首发日未核实",
+        "stage": "网页仿真，无实机测试",
+        "title": "书架挪12厘米，模拟多扫3.2平米",
+        "fact": "作者的示例户型里，书架旁只剩28厘米，模拟扫地机需要38厘米。把书架挪开12厘米后，多了3.2平方米可达区域。",
+        "angle": "开场用卷尺量书架旁的缝，切到作者的前后对照图。问观众，挪动一件家具，能不能让扫地机进到整片死角？",
+        "limit": "这是示例户型的几何模拟。作者明确说这套控制程序没有上过真机，动图加速播放。具体机型、门槛、地毯都会影响结果。",
+        "evidence": "Ilniczak 项目说明、示例图和网页版",
+        "heat": "可用自家尺寸复现的模拟案例",
+        "links": [
+          {
+            "label": "直接画户型",
+            "url": "https://ilniczak.github.io/will-it-vacuum/draw.html"
+          },
+          {
+            "label": "看模拟",
+            "url": "https://ilniczak.github.io/will-it-vacuum/"
+          },
+          {
+            "label": "项目说明",
+            "url": "https://github.com/Ilniczak/will-it-vacuum"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/Ilniczak/will-it-vacuum/main/docs/media/advice.png",
+            "source": "https://github.com/Ilniczak/will-it-vacuum",
+            "label": "书架挪动前后",
+            "alt": "书架旁的通道变宽"
+          },
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/Ilniczak/will-it-vacuum/main/docs/media/film.webp",
+            "source": "https://github.com/Ilniczak/will-it-vacuum",
+            "label": "加速模拟",
+            "alt": "小车模拟建图和回充"
+          },
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/Ilniczak/will-it-vacuum/main/docs/media/editor.png",
+            "source": "https://github.com/Ilniczak/will-it-vacuum",
+            "label": "户型编辑",
+            "alt": "家具间距提示"
+          },
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/Ilniczak/will-it-vacuum/main/docs/media/why.png",
+            "source": "https://github.com/Ilniczak/will-it-vacuum",
+            "label": "漏扫原因",
+            "alt": "按颜色区分未覆盖区域"
+          }
+        ],
+        "brief": {
+          "creator": "Ilniczak",
+          "use": "买扫地机前先量家里最窄的通道。",
+          "emotion": "看着整片房间扫不到，问题可能只在门口几厘米。",
+          "feature": "在浏览器里画房间、门和家具，模拟小车建图。",
+          "highlight": "工具还会建议移动哪件家具、挪多远。",
+          "reason": "用一张对照图就能看出小改动怎样影响一大片地面。",
+          "questions": [
+            "椅子拉开后还能通过吗？",
+            "实机和模拟差多少？"
+          ],
+          "access": "作者提供免安装网页。分享链接会包含户型，建议用虚构布局演示。",
+          "comparison": [
+            [
+              "原通道",
+              "28厘米"
+            ],
+            [
+              "移动书架后",
+              "40厘米"
             ]
           ]
         }
