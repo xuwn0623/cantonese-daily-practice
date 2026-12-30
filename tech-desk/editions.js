@@ -1,8 +1,95 @@
 window.EDITIONS = [
   {
     "date": "2026-12-30",
-    "summary": "从机器鸭跌倒后怎么起身，看双足机器人的平衡。",
+    "summary": "小米公开了五段衣物收纳相关演示。从机器鸭跌倒后怎么起身，看双足机器人的平衡。",
     "items": [
+      {
+        "id": "xiaomi-laundry-1230",
+        "category": "硬科技",
+        "topic": "机器人",
+        "robotDemo": true,
+        "foundDate": "2026-12-30",
+        "eventDate": "2026-12-30 小米官方发布",
+        "stage": "实验室分段演示",
+        "title": "小米机器人都能帮你收衣服了",
+        "fact": "小米公开了从衣架上取下衣服放到桌上、把衣物铺到衣架上、从洗衣机取衣等独立任务的视频。",
+        "angle": "第一镜直接从衣架取衣的原片开始。让观众盯住衣服脱离衣架的那一刻，再对照把衣服铺回衣架的另一条片子。",
+        "limit": "各段是不同任务，不能拼成连续洗晒流程。官方20小时数据来自工厂折料箱。未逐帧核对倍速、遥控介入或供电方式。",
+        "evidence": "小米机器人研究团队 Xiaomi-Robotics-2 官方演示墙",
+        "heat": "五段家务原片可分开查看",
+        "links": [
+          {
+            "label": "小米官方任务演示",
+            "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/wall/hd/Take-the-clothes-off-the-hanger-and-place-them-on-the-table-c85b5b48e1.mp4",
+            "poster": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/wall/Take-the-clothes-off-the-hanger-and-place-them-on-the-table-c85b5b48e1.webp",
+            "source": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+            "label": "从衣架取衣放到桌上",
+            "alt": "小米机器人从衣架取衣放到桌上"
+          },
+          {
+            "kind": "video",
+            "url": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/wall/hd/Flatten-the-clothes-and-place-it-neatly-on-the-hanger-a78865a7da.mp4",
+            "poster": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/wall/Flatten-the-clothes-and-place-it-neatly-on-the-hanger-a78865a7da.webp",
+            "source": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+            "label": "铺平衣物放上衣架",
+            "alt": "小米机器人铺平衣物放上衣架"
+          },
+          {
+            "kind": "video",
+            "url": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/wall/hd/Take-the-clothes-out-of-the-washing-machine-and-place-them-on-the-countertop-50d7f370e4.mp4",
+            "poster": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/wall/Take-the-clothes-out-of-the-washing-machine-and-place-them-on-the-countertop-50d7f370e4.webp",
+            "source": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+            "label": "从洗衣机取衣放上台面",
+            "alt": "小米机器人从洗衣机取衣放上台面"
+          },
+          {
+            "kind": "video",
+            "url": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/wall/hd/Take-the-clothes-out-of-the-laundry-basket-and-put-them-into-the-washing-machi-91a05e5d69.mp4",
+            "poster": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/wall/Take-the-clothes-out-of-the-laundry-basket-and-put-them-into-the-washing-machi-91a05e5d69.webp",
+            "source": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+            "label": "从衣篮装进洗衣机",
+            "alt": "小米机器人从衣篮装进洗衣机"
+          },
+          {
+            "kind": "video",
+            "url": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/wall/hd/Lift-both-ends-of-the-hanger-and-fold-it-for-storage-fb5f413ab9.mp4",
+            "poster": "https://robotics.xiaomi.com/robot-static-resource/media/xr2/wall/Lift-both-ends-of-the-hanger-and-fold-it-for-storage-fb5f413ab9.webp",
+            "source": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+            "label": "折起衣架收纳",
+            "alt": "小米机器人折起衣架收纳"
+          }
+        ],
+        "brief": {
+          "creator": "小米机器人研究团队",
+          "use": "把洗衣机和晾衣架之间的几件家务拆开看，判断哪一步已经能交给机器。",
+          "emotion": "机器能拿硬盒子不稀奇，软衣服一拉就变形，怎么从衣架上取下来？",
+          "feature": "双臂操作柔软衣物，任务涉及洗衣篮、滚筒和衣架。",
+          "highlight": "取衣和挂衣是两个相反动作，可以对照看抓取位置。",
+          "reason": "先让观众选最讨厌的家务，再放对应片段。",
+          "questions": [
+            "袖子缠住怎么办？",
+            "换成湿床单还能拿稳吗？",
+            "连续做十次能成几次？"
+          ],
+          "access": "官网可直接看分段演示，未确认家庭整机售价和交付时间。",
+          "comparison": [
+            [
+              "家庭场景",
+              "分段展示"
+            ],
+            [
+              "工厂折箱",
+              "官方报告连续20小时"
+            ]
+          ]
+        }
+      },
       {
         "id": "wonderduck-1230",
         "category": "硬科技",

@@ -23783,5 +23783,284 @@ window.RADAR_BRIEFS = {
       "label": "线索",
       "url": "https://www.404media.co/sure-looks-like-insider-trading/"
     }
+  },
+  "x.com/status/2138120583703646329": {
+    "title": "普通视频做混合现实特效",
+    "summary": "仅据条目。作者称用单个镜头即可制作，设备条件和后期步骤待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/op7418/status/2138120583703646329"
+    }
+  },
+  "x.com/status/2138131813012762733": {
+    "title": "Claude指纹争议再起",
+    "summary": "仅据条目。帖子提到Sift，实际启用版本待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/wildvariable01/status/2138131813012762733"
+    }
+  },
+  "x.com/status/2138119862228791347": {
+    "title": "模型被盗传闻延续",
+    "summary": "仅据条目。发帖人声称涉及Gemini，暂无官方确认。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/btcmos/status/2138119862228791347"
+    }
+  },
+  "media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal": {
+    "title": "隐私究竟保护什么",
+    "summary": "仅据条目。作者讨论隐私的用途，缺生活案例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+    }
+  },
+  "news.ycombinator.com/item?id=51108165": {
+    "title": "AI最终会走向哪里",
+    "summary": "仅据条目。社区开放讨论，尚无具体结果。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://news.ycombinator.com/item?id=51108165"
+    }
+  },
+  "github.com/amals367/amafloat": {
+    "title": "不压缩模型能运行吗",
+    "summary": "仅据条目。开发者分享运行千问的尝试，设备条件待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/AmaLS367/AmaFloat"
+    }
+  },
+  "github.com/fincept-corporation/finceptterminal": {
+    "title": "开源金融终端",
+    "summary": "仅据条目。Fincept介绍操作方式，数据来源待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/Fincept-Corporation/FinceptTerminal"
+    }
+  },
+  "craft.yxtk.click/tools/3mf-to-stl": {
+    "title": "浏览器拆分打印文件",
+    "summary": "仅据条目。作者称可在本地转换三维打印格式。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://craft.yxtk.click/tools/3mf-to-stl"
+    }
+  },
+  "github.com/a220man/lumen-foundry-146": {
+    "title": "开发工具仍在制作",
+    "summary": "仅据条目。Lumen工坊未列完成示例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/A220man/lumen-foundry-146"
+    }
+  },
+  "github.com/alandvo/lumen-console-145": {
+    "title": "控制台项目在建",
+    "summary": "仅据条目。Lumen仓库尚无明确用途。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/ALANDVO/lumen-console-145"
+    }
+  },
+  "github.com/a220man/axiom-console-144": {
+    "title": "控制台开发记录",
+    "summary": "仅据条目。Axiom暂未提供成品演示。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/A220man/axiom-console-144"
+    }
+  },
+  "github.com/alandvo/vector-workbench-145": {
+    "title": "向量工作台在建",
+    "summary": "仅据条目。仓库只有开发说明。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/ALANDVO/vector-workbench-145"
+    }
+  },
+  "github.com/a220man/signal-workbench-144": {
+    "title": "信号工作台开发中",
+    "summary": "仅据条目。用途与完成度待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/A220man/signal-workbench-144"
+    }
+  },
+  "bittorrented.com/free-music/seed": {
+    "title": "分享音乐换报酬？",
+    "summary": "仅据条目。作者提出分发奖励，版权和结算条件不明。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://bittorrented.com/free-music/seed"
+    }
+  },
+  "github.com/opencomets/velocity-skills": {
+    "title": "用日常英语写编程要求",
+    "summary": "仅据条目。工具把自然语言转换为编程助手指令。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/OpenComets/velocity-skills"
+    }
+  },
+  "github.com/allengeer/gpupipeline": {
+    "title": "本地模型怎样共用显卡",
+    "summary": "仅据条目。项目安排多个推理任务，速度未测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/allengeer/gpupipeline"
+    }
+  },
+  "x.com/status/2138031310996382004": {
+    "title": "创始人回应谈话争议",
+    "summary": "仅据条目。作者补充对话背景，需与完整录音对照。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/lmckinley/status/2138031310996382004"
+    }
+  },
+  "x.com/status/2137949486286811395": {
+    "title": "模型权重泄露传闻",
+    "summary": "仅据条目。转帖所称五TB规模未经证实。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/taker_of_whizz/status/2137949486286811395"
+    }
+  },
+  "x.com/status/2138111247434547460": {
+    "title": "百度产品近况",
+    "summary": "仅据条目。公司人员介绍文心等产品，开放范围待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/catherineqmlyt/status/2138111247434547460"
+    }
+  },
+  "x.com/status/2138140337721729136": {
+    "title": "小游戏一夜涨粉千人？",
+    "summary": "仅据条目。博主分享个人账号数据，无法确认增长归因。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/paigu7x/status/2138140337721729136"
+    }
+  },
+  "x.com/status/2138103041866006674": {
+    "title": "宗教主题戒指销售线索",
+    "summary": "仅据条目。帖子称两周售罄，未说明备货数量。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/lainfaye/status/2138103041866006674"
+    }
+  },
+  "x.com/status/2138123552616587356": {
+    "title": "把历史地图做成立体场景",
+    "summary": "仅据条目。作者展示生成效果，史料与地形需交叉核对。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/9hills/status/2138123552616587356"
+    }
+  },
+  "x.com/status/2138119407755010379": {
+    "title": "模型失窃引发资产讨论",
+    "summary": "仅据条目。评论以未核事件为前提，暂不采信。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/blankwonder/status/2138119407755010379"
+    }
+  },
+  "x.com/status/2138107154200744133": {
+    "title": "哪些测试超过人类",
+    "summary": "仅据条目。作者统计八项基准，样本与标准待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/theisaacwang/status/2138107154200744133"
+    }
+  },
+  "wikis.ai": {
+    "title": "同一个问题对比多个回答",
+    "summary": "仅据条目。工具介绍多模型并排查看，需测试引用准确性。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.wikis.ai/"
+    }
+  },
+  "pulseagent.io/leaderboard": {
+    "title": "AI读得懂你的网站吗",
+    "summary": "仅据条目。项目提供网页可读性检测，未核覆盖范围。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://pulseagent.io/leaderboard"
+    }
+  },
+  "github.com/uniteonline/ru-open-skydive": {
+    "title": "桌面智能体测试成绩",
+    "summary": "仅据条目。开发者报告基准分数，不代表日常任务成功率。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/uniteonline/ru-open-skydive"
+    }
+  },
+  "x.com/status/2138115602099425557": {
+    "title": "AI能想出新玩法吗",
+    "summary": "仅据条目。作者认为工具主要提高制作效率，缺玩家对照。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/yuanotes/status/2138115602099425557"
+    }
+  },
+  "hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs": {
+    "title": "用老式论坛读科技新闻",
+    "summary": "仅据条目。硬件媒体介绍复古阅读入口。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/"
+    }
+  },
+  "cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms": {
+    "title": "远距离无线固件更新",
+    "summary": "仅据条目。项目适配路由器，设备兼容性待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms/"
+    }
+  },
+  "hackaday.com/2026/12/29/analog-robot-tracks-gathers-light": {
+    "title": "小机器人追着光走",
+    "summary": "硬件文章介绍模拟电路追光和闪灯，未确认实际续航。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/"
+    }
   }
 };
