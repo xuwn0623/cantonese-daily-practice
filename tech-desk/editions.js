@@ -1,5 +1,102 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-30",
+    "summary": "从机器鸭跌倒后怎么起身，看双足机器人的平衡。",
+    "items": [
+      {
+        "id": "wonderduck-1230",
+        "category": "硬科技",
+        "topic": "机器人",
+        "robotDemo": true,
+        "foundDate": "2026-12-30",
+        "eventDate": "2026-11-24 厂商视频，12月29日媒体报道",
+        "stage": "厂商演示回看",
+        "title": "这只机器鸭摔倒了，还能自己站起来",
+        "fact": "Hiwonder做了一只双脚走路的机器鸭。公开动作图里有跌倒恢复、踢球和夹取物品，另有训练模拟画面。",
+        "angle": "先放跌倒恢复的那一格，问观众它靠哪里撑起来，再切到踢球。两段动作分开标注。",
+        "limit": "电池供电，支持手柄控制。未逐帧核实遥控、倍速和触发方式，不能推断连续自主完成，也没有不同地面的成功率。",
+        "evidence": "Hiwonder 发布片及 CNX Software 图文",
+        "heat": "旧片回看，新增动作对照和价格资料",
+        "links": [
+          {
+            "label": "厂商原片",
+            "url": "https://www.youtube.com/watch?v=tiY8MkiwefY"
+          },
+          {
+            "label": "产品页",
+            "url": "https://www.hiwonder.com/products/wonderduck"
+          },
+          {
+            "label": "动作与套装报道",
+            "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://www.youtube.com/watch?v=tiY8MkiwefY",
+            "poster": "https://i.ytimg.com/vi/tiY8MkiwefY/hqdefault.jpg",
+            "embed": "https://www.youtube-nocookie.com/embed/tiY8MkiwefY",
+            "source": "https://www.youtube.com/watch?v=tiY8MkiwefY",
+            "label": "厂商发布片",
+            "alt": "Hiwonder双足机器鸭"
+          },
+          {
+            "kind": "image",
+            "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/WonderDuck-demonstrating-walking-sitting-and-standing-self-balancing-fall-recovery-ball-kicking-and-object-grasping.webp",
+            "source": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+            "label": "起身与踢球",
+            "alt": "机器鸭动作对照"
+          },
+          {
+            "kind": "image",
+            "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/Hiwonder-WonderDuck-bipedal-robot-in-white-yellow-black-and-blue-720x480.jpg",
+            "source": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+            "label": "四种外观",
+            "alt": "四色机身"
+          },
+          {
+            "kind": "image",
+            "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/Hiwonder-WonderDuck-RK3566-controller-AT32-co-processor-coreless-servos-aluminum-alloy-frame-and-articulated-head-assembl-720x392.jpg",
+            "source": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+            "label": "关节结构",
+            "alt": "机身内部组件"
+          },
+          {
+            "kind": "image",
+            "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/WonderDuck-simulation-in-the-WonderRL-desktop-application-720x450.webp",
+            "source": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+            "label": "训练仿真",
+            "alt": "模拟训练界面"
+          }
+        ],
+        "brief": {
+          "creator": "Hiwonder",
+          "use": "给想入门双足机器人的人看清套件能练哪些动作。",
+          "emotion": "看起来像个摆件，摔了还能重新站稳。",
+          "feature": "双脚支撑，头部也能活动。",
+          "highlight": "起身时要重新找回平衡，踢球又要把重心移到单脚。",
+          "reason": "让观众先猜它怎样站起来，再揭晓动作。",
+          "questions": [
+            "趴倒和仰倒都能起来吗？",
+            "换成地毯会怎样？"
+          ],
+          "access": "CNX 12月29日报道标价599.99美元，未核国内到手价。",
+          "comparison": [
+            [
+              "实机",
+              "演示动作"
+            ],
+            [
+              "模拟器",
+              "训练环境"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "summary": "灵巧手转笔和半空变形的航模，分别看看数字和画面能证明什么。 下午补充扫地机户型模拟。",
     "items": [

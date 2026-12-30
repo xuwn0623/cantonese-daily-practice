@@ -1,5 +1,28 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-30",
+    "summary": "放假前检查一次自动任务。",
+    "items": [
+      {
+        "id": "viewpoint-1230-paused",
+        "category": "AI 实用技巧",
+        "title": "休假一周，怎么让AI日报也放假？",
+        "claim": "想暂时停掉一份日报，可以单独暂停那条定时任务。",
+        "fact": "OpenAI 的 ChatGPT 帮助页列出查看定时任务和暂停任务的入口。",
+        "angle": "画面先并排放两条测试任务，只暂停日报，保留另一条提醒。",
+        "tryIt": "在支持定时任务的 ChatGPT 账号中，打开对话里的任务面板，点更多选项，再选查看定时任务。找到测试任务，点暂停并核对状态。",
+        "limit": "仅核对帮助文档，未更改任何已有任务。入口随客户端而异，暂停不等于设置了自动恢复日期。",
+        "evidence": "OpenAI 帮助中心",
+        "links": [
+          {
+            "label": "定时任务管理说明",
+            "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "summary": "清理聊天记录时，别漏看单独保存的附件。",
     "items": [

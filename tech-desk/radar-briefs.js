@@ -23153,5 +23153,635 @@ window.RADAR_BRIEFS = {
       "label": "线索",
       "url": "https://new.life.com/stories-details/larry-david-golf"
     }
+  },
+  "x.com/status/2138054552997798119": {
+    "title": "小程序突破说法待核",
+    "summary": "仅据条目。转帖称仅用五千字节代码，缺测试条件。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/dotey/status/2138054552997798119"
+    }
+  },
+  "x.com/status/2137782466043654191": {
+    "title": "Claude暂停指纹测试",
+    "summary": "仅据条目。转引防欺诈组件调整，需核版本。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/addyosmani/status/2137782466043654191"
+    }
+  },
+  "x.com/status/2138013194719555652": {
+    "title": "明年AI十大预测",
+    "summary": "仅据条目。观点清单，尚无验证。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/tz_2022/status/2138013194719555652"
+    }
+  },
+  "x.com/status/2137919339248472220": {
+    "title": "谷歌模型代码泄露传闻",
+    "summary": "仅据条目。需核官方回应，勿扩散材料。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/synthwavedd/status/2137919339248472220"
+    }
+  },
+  "x.com/status/2137930633947291908": {
+    "title": "代码失窃原因待查",
+    "summary": "仅据条目。员工相关说法未经确认。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/andrewcurran_/status/2137930633947291908"
+    }
+  },
+  "notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html": {
+    "title": "玩游戏的数据能退出训练吗",
+    "summary": "仅据条目。报道涉及索尼隐私条款，需按地区核对。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    }
+  },
+  "osano.ai/words/anthropic-is-evil": {
+    "title": "用户批评Anthropic",
+    "summary": "仅据条目。评论文章缺少具体可核案例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://osano.ai/words/anthropic-is-evil"
+    }
+  },
+  "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
+    "title": "Claude撤下争议功能",
+    "summary": "仅据条目。报道涉及客户端数据采集，与此前测试合看。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    }
+  },
+  "github.com/simeronai/marlin": {
+    "title": "小模型挑战大模型",
+    "summary": "仅据条目。Marlin成绩需核测试集。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/simeronAI/marlin"
+    }
+  },
+  "unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html": {
+    "title": "自动生成的程序可靠吗",
+    "summary": "仅据条目。作者提醒项目质量问题，缺复现实例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html"
+    }
+  },
+  "kantiai.com": {
+    "title": "小体积语音合成",
+    "summary": "仅据条目。开发者称仅用处理器即可运行，音质待测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://kantiai.com/"
+    }
+  },
+  "media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch": {
+    "title": "小语言模型开发手记",
+    "summary": "仅据条目。作者分享搭建过程，应用待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+    }
+  },
+  "thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same": {
+    "title": "AI让文章越来越像吗",
+    "summary": "仅据条目。观点需对照改写前后样稿。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"
+    }
+  },
+  "garymarcus.substack.com/p/anthropic-has-lost-the-plot": {
+    "title": "用户不满模型公司",
+    "summary": "仅据条目。与同期批评合看，未见独立证据。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot"
+    }
+  },
+  "x.com/status/2137878322885329221": {
+    "title": "客户端组件争议延续",
+    "summary": "仅据条目。转述技术分析，未确认实际采集范围。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/symbolicsoft/status/2137878322885329221"
+    }
+  },
+  "x.com/status/2138041488231879045": {
+    "title": "作者回应AI争议",
+    "summary": "仅据条目。澄清帖缺上文。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/alexandr_wang/status/2138041488231879045"
+    }
+  },
+  "github.com/colombo-77/trapman": {
+    "title": "自动访问识别项目",
+    "summary": "仅据条目。作者介绍网站防护实验。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/colombo-77/trapman"
+    }
+  },
+  "github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.1": {
+    "title": "精灵动画工具升级",
+    "summary": "仅据条目。新版列出多项改进，缺效果对照。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.1"
+    }
+  },
+  "simonwillison.net/2026/Dec/29/advent-calendar-retrospective": {
+    "title": "视频日历制作复盘",
+    "summary": "仅据条目。Datasette作者回顾系列作品。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    }
+  },
+  "github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.0": {
+    "title": "动画人物工具更新",
+    "summary": "仅据条目。旧版功能与新版合并看。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.2.0"
+    }
+  },
+  "latent.space/p/dailygram": {
+    "title": "对话会取代菜单吗",
+    "summary": "仅据条目。作者讨论交互方式变化。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://latent.space/p/dailygram/"
+    }
+  },
+  "interconnects.ai/p/2026-interconnects-year-in-review": {
+    "title": "模型研究年度回顾",
+    "summary": "仅据条目。作者总结全年进展，需追原始案例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review"
+    }
+  },
+  "helike.io": {
+    "title": "浏览器里玩进化游戏",
+    "summary": "仅据条目。作者展示免费游戏，玩法待测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://helike.io/"
+    }
+  },
+  "proofsheet.cc": {
+    "title": "让助手参与视频剪辑",
+    "summary": "Proofsheet主页提供开源剪辑工具及演示，未实测成片质量。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://proofsheet.cc/"
+    }
+  },
+  "atlasoceani.com": {
+    "title": "立体海洋地图",
+    "summary": "仅据条目。项目展示三维海洋资料，数据出处待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://atlasoceani.com/"
+    }
+  },
+  "github.com/ameesme/fiche": {
+    "title": "自己保存AI聊天记录",
+    "summary": "仅据条目。自建归档项目，支持平台待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/ameesme/fiche"
+    }
+  },
+  "inzuapp.com/en": {
+    "title": "餐厅用上AI助手",
+    "summary": "仅据条目。项目介绍餐饮场景，节约时间未测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://inzuapp.com/en"
+    }
+  },
+  "github.com/ixway-labs/ixway": {
+    "title": "编程模型统一入口",
+    "summary": "仅据条目。网关连接多款助手，收费待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/Ixway-Labs/ixway"
+    }
+  },
+  "github.com/mishafyi/openfigma-mcp": {
+    "title": "让助手读取设计稿",
+    "summary": "仅据条目。项目连接设计软件，授权范围待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/mishafyi/OpenFigma-MCP"
+    }
+  },
+  "npmjs.com/package/@oconnectortech/mcp-gateway": {
+    "title": "助手操作留记录",
+    "summary": "仅据条目。项目介绍签名记录，缺实际案例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.npmjs.com/package/@oconnectortech/mcp-gateway"
+    }
+  },
+  "pinin.ai": {
+    "title": "旧照片补色和修复",
+    "summary": "仅据条目。工具介绍图像修复，需查是否改动人脸。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://pinin.ai/"
+    }
+  },
+  "x.com/status/2138014462221439191": {
+    "title": "模型公司高管录音争议",
+    "summary": "仅据条目。报道转述人类被替代的说法，需看当事人回应。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/matinastevis/status/2138014462221439191"
+    }
+  },
+  "x.com/status/2137987264319717741": {
+    "title": "永久失业预测",
+    "summary": "仅据条目。发帖人推测2028年就业变化，未给可靠依据。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/kalshi/status/2137987264319717741"
+    }
+  },
+  "x.com/status/2137927777341116632": {
+    "title": "谷歌代码事件再被转引",
+    "summary": "仅据条目。与失窃传闻同题，未见新证据。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/wallstengine/status/2137927777341116632"
+    }
+  },
+  "x.com/status/2138007642660585856": {
+    "title": "模型评分引讨论",
+    "summary": "仅据条目。帖子称MANTA拿到77分，榜单待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/folakebnb/status/2138007642660585856"
+    }
+  },
+  "x.com/status/2138008331927334947": {
+    "title": "模型访问范围待查",
+    "summary": "仅据条目。帖子称仅机构可用。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/bixiaochao/status/2138008331927334947"
+    }
+  },
+  "x.com/status/2138040840908136493": {
+    "title": "头像工具更新",
+    "summary": "仅据条目。Bloub发布第三版，需看真实样片。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/jskw3fi/status/2138040840908136493"
+    }
+  },
+  "x.com/status/2138047506789605683": {
+    "title": "写代码前先问清需求",
+    "summary": "仅据条目。作者归因于需求不清，仓库热度不能证明效果。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/c16888/status/2138047506789605683"
+    }
+  },
+  "x.com/status/2138017215437758865": {
+    "title": "跳槽加薪，时薪反而降了？",
+    "summary": "仅据条目。帖子讨论月薪与工时的差异，原帖正文受限。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/nobody04114/status/2138017215437758865"
+    }
+  },
+  "navii.dev": {
+    "title": "开源头像接口",
+    "summary": "仅据条目。开发者提供虚拟形象工具。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://navii.dev/"
+    }
+  },
+  "cursormesh.app": {
+    "title": "多个助手同屏工作",
+    "summary": "仅据条目。工具尝试展示编程分工，效率待测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://cursormesh.app/"
+    }
+  },
+  "kalamus.app/en": {
+    "title": "翻译电子书能保留排版吗",
+    "summary": "仅据条目。作者称可保留原格式，复杂图表待测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://kalamus.app/en"
+    }
+  },
+  "givemebackmydata.com": {
+    "title": "哪些平台能退出AI训练",
+    "summary": "仅据条目。工具汇总数据管理入口，不代表已删除训练数据。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://givemebackmydata.com/"
+    }
+  },
+  "cuebump.com/get-started.html": {
+    "title": "多款助手共用规则",
+    "summary": "仅据条目。项目尝试同步操作约定。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://cuebump.com/get-started.html"
+    }
+  },
+  "github.com/noumena-labs/lemon-pi": {
+    "title": "推理插件速度待核",
+    "summary": "仅据条目。作者宣传性能，缺统一对照。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/noumena-labs/lemon-pi"
+    }
+  },
+  "github.com/everloom-129/mujoco-robot-lab": {
+    "title": "模拟机器人实验室",
+    "summary": "仅据条目。项目在仿真环境测试接触动作。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/Everloom-129/mujoco-robot-lab"
+    }
+  },
+  "hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking": {
+    "title": "锁具知识讲座",
+    "summary": "仅据条目。大会内容仅保留索引。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/"
+    }
+  },
+  "hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably": {
+    "title": "爆米花快好了，能听出来吗",
+    "summary": "仅据条目。硬件文章探讨识别爆裂声，未核不同微波炉表现。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/"
+    }
+  },
+  "hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations": {
+    "title": "气象接收站软件升级",
+    "summary": "仅据条目。个人项目更新卫星数据工具。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/"
+    }
+  },
+  "hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace": {
+    "title": "安卓无线网卡适配",
+    "summary": "仅据条目。开发者介绍驱动工作。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/"
+    }
+  },
+  "cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning": {
+    "title": "机器鸭摔倒后能起身",
+    "summary": "媒体展示起身和踢球动作，厂商原片发布于11月，未核连续自主性。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/"
+    }
+  },
+  "cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server": {
+    "title": "开源检测设备报价",
+    "summary": "仅据条目。报道介绍99美元设备，配件另核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/"
+    }
+  },
+  "github.com/artificialzeng/kinetape": {
+    "title": "机器人轨迹研究",
+    "summary": "仅据条目。项目讨论反事实对照，实机效果待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/ArtificialZeng/KineTape"
+    }
+  },
+  "github.com/zenoska/karionoska-ce": {
+    "title": "汽车推理工具社区版",
+    "summary": "仅据条目。仓库发布实验项目，未核上车条件。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/ZenOska/KarionOska-CE"
+    }
+  },
+  "github.com/dhanishram/selene-lunar-rover": {
+    "title": "六轮月球车项目",
+    "summary": "仅据条目。作者展示设计，未证实真实任务。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/DhanishRam/selene-lunar-rover"
+    }
+  },
+  "github.com/shi-yang999/robotx": {
+    "title": "移动机器人平台",
+    "summary": "仅据条目。RobotX介绍移动控制工具。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/shi-yang999/RobotX"
+    }
+  },
+  "github.com/josubernal/light-se2": {
+    "title": "批量姿态计算",
+    "summary": "仅据条目。项目加速平面运动计算。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/josubernal/light-se2"
+    }
+  },
+  "github.com/xvirobotics/xvi-h2-wbc": {
+    "title": "人形机器人全身控制",
+    "summary": "仅据条目。项目发布控制代码，未见连续实拍。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/xvirobotics/xvi-h2-wbc"
+    }
+  },
+  "github.com/h-major/step-swarm": {
+    "title": "无人机群路径规划",
+    "summary": "仅据条目。项目研究陌生环境下的协同路线。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/H-Major/STEP-Swarm"
+    }
+  },
+  "github.com/matbckh22/protoharness": {
+    "title": "机器人模块化工具",
+    "summary": "仅据条目。作者介绍测试框架。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/MATBckh22/ProtoHarness"
+    }
+  },
+  "github.com/raphael-azerad/ares-swarm": {
+    "title": "三辆火星车要不要共享地图",
+    "summary": "仅据条目。模拟实验比较共享地图后的探索范围。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/Raphael-Azerad/ares-swarm"
+    }
+  },
+  "github.com/shubham-rasal/flash-rua-modal": {
+    "title": "机器人计算工具上新",
+    "summary": "仅据条目。仓库介绍模型运算，缺用户场景。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/Shubham-Rasal/flash-rua-modal"
+    }
+  },
+  "github.com/abdelhamid17thabet/piercing-robotic-arm": {
+    "title": "打印一台四轴机械臂",
+    "summary": "仅据条目。项目涵盖运动模拟和控制，实机精度待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/Abdelhamid17thabet/piercing-robotic-arm"
+    }
+  },
+  "github.com/aleeshaaphilip/ur5e-sorting-cell": {
+    "title": "机械臂按视觉分拣",
+    "summary": "仅据条目。项目使用仿真环境，未核真实产线。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/AleeshaAPhilip/ur5e-sorting-cell"
+    }
+  },
+  "x.com/status/2137942334503370810": {
+    "title": "高管谈明年AI监管",
+    "summary": "仅据条目。行业预测尚未形成政策。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+    }
+  },
+  "nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd": {
+    "title": "人类能力言论引争论",
+    "summary": "仅据条目。评论针对引语，需核完整上下文。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd"
+    }
+  },
+  "support.apple.com/guide/iphone/use-standby-iph878d77632/ios": {
+    "title": "待机界面顺序能改吗",
+    "summary": "仅据条目。作者反馈排列限制，系统版本待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios"
+    }
+  },
+  "mbbischoff.com/radars/FB26086302": {
+    "title": "锁屏页面难以排序",
+    "summary": "仅据条目。与待机界面反馈合看，入口不同。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://mbbischoff.com/radars/FB26086302/"
+    }
+  },
+  "mjtsai.com/blog/2026/12/28/1password-breach": {
+    "title": "密码管理器事件后续",
+    "summary": "仅据条目。作者跟进上月事件，范围待官方说明。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://mjtsai.com/blog/2026/12/28/1password-breach/"
+    }
+  },
+  "404media.co/sure-looks-like-insider-trading": {
+    "title": "交易异常质疑",
+    "summary": "仅据条目。作者猜测内幕交易，未见监管结论。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.404media.co/sure-looks-like-insider-trading/"
+    }
   }
 };
