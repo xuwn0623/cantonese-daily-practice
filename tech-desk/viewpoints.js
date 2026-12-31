@@ -1,5 +1,62 @@
 window.VIEWPOINT_EDITIONS = [
   {
+    "date": "2026-12-31",
+    "summary": "用四行账单试试，AI能否在交表前发现自己删错了记录。另附年底备份提醒。",
+    "items": [
+      {
+        "id": "viewpoint-1231-receipt",
+        "category": "职场与创作",
+        "title": "两笔都是80元，AI该删哪笔？",
+        "claim": "重复做的表格，先把最容易出错的例子留成一道固定考题，以后每次改表都自动重算。",
+        "fact": "Peter Steinberger建议把反复给编程助手下指令的过程做成循环。今天用虚构账单本地计算，四行直接加是220元，按金额去重剩60元，按订单号去重是140元。",
+        "angle": "镜头先遮住订单号，只露出80、80、80、负20。揭开左边的A、B、A、C，解释A重复导入，B是另一笔消费，C是退款。让助手改表后重跑这四行，答案不是140就停下来列出差异。",
+        "limit": "本地验证了三种算法，没有测试哪款AI更容易算错。例子约定每个订单号只有一条有效记录，分期或多次退款需另定规则。未读取原帖评论全文。",
+        "evidence": "作者文字帖、单帖互动快照和本地合成账单对照",
+        "links": [
+          {
+            "label": "Peter Steinberger 原帖",
+            "url": "https://x.com/steipete/status/2063697162748260627"
+          },
+          {
+            "label": "单帖互动快照",
+            "url": "https://api.fxtwitter.com/status/2063697162748260627"
+          }
+        ],
+        "precedent": {
+          "platform": "X",
+          "format": "文字观点",
+          "creator": "Peter Steinberger",
+          "title": "还要不要反复给编程助手写提示词？",
+          "url": "https://x.com/steipete/status/2063697162748260627",
+          "metricsUrl": "https://api.fxtwitter.com/status/2063697162748260627",
+          "published": "2026-06-07",
+          "observed": "2026-12-31",
+          "metric": "评论",
+          "count": 1776,
+          "pattern": "让重复追问变成可以反复跑的检查步骤。",
+          "whyNow": "年末对账，用重复订单、同价消费和退款做一次能现场复算的对照。"
+        }
+      },
+      {
+        "id": "viewpoint-1231-export",
+        "category": "AI 实用技巧",
+        "title": "聊天备份邮件，别等假期后再点",
+        "claim": "个人账号从ChatGPT设置申请导出，收到邮件后要在24小时内下载。",
+        "fact": "OpenAI说明导出最多可能等7天，下载链接有效期从收到邮件起算。",
+        "angle": "画两条时间线，申请到收到邮件最长7天，收到到下载只有24小时。",
+        "tryIt": "在个人账号设置的数据控制中找到导出数据。收到邮件后及时下载到自己的设备并确认压缩包能打开。",
+        "limit": "仅核对官方帮助，没有操作你的账号。导出副本不等于恢复聊天列表。",
+        "evidence": "OpenAI 导出说明",
+        "links": [
+          {
+            "label": "OpenAI · 备份聊天记录",
+            "url": "https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "summary": "放假前检查一次自动任务。",
     "items": [

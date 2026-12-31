@@ -1,5 +1,86 @@
 window.COMPANY_EDITIONS = [
   {
+    "date": "2026-12-31",
+    "summary": "家用机器人开始交货，先给员工亲友",
+    "items": [
+      {
+        "id": "neo-delivery-1231",
+        "company": "1X",
+        "region": "美国湾区",
+        "category": "产品交付",
+        "foundDate": "2026-12-31",
+        "eventDate": "2026-12-29 官方交付更新",
+        "title": "家用机器人开始交货，先给员工亲友",
+        "fact": "1X确认NEO在旧金山湾区开始交付，首批面向已预订的团队亲友。开发者计划2027年起接收，普通家庭没有明确日期。",
+        "angle": "先展示官网的三个交付阶段，放大普通家庭那一栏的待定时间。",
+        "evidence": "1X 官方交付说明",
+        "heat": "预订人关心自己排在哪一批",
+        "analysis": "1X把距离服务中心的远近列在阶段内排序的首位。先在近处交付有利于收集反馈，也可能反映售后覆盖有限，不能据此断言产能不足。",
+        "impact": "普通预订者即使下单早，也要看地区和阶段资格。",
+        "watch": "看洛杉矶服务中心是否按计划开设，以及普通家庭何时拿到排期。",
+        "limit": "没有公开首批数量或普遍交付日期。配图是官方宣传素材。",
+        "links": [
+          {
+            "label": "1X 交付顺序与地区",
+            "url": "https://www.1x.tech/discover/1x-delivery-update"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://cdn.sanity.io/images/qka6yvsc/production/4d0fef7e87534417a6c2ee1267efb23a6293d511-2560x1440.png",
+            "source": "https://www.1x.tech/discover/1x-delivery-update",
+            "label": "NEO 官方画面",
+            "alt": "1X交付公告配图"
+          },
+          {
+            "kind": "image",
+            "url": "https://image.mux.com/r9xgsbOPjjRtfuSuuabnaGZUnoskiiNjuZMIvYxarnU/thumbnail.webp?width=1920&height=1080&time=0",
+            "source": "https://www.1x.tech/discover/1x-delivery-update",
+            "label": "发布片封面",
+            "alt": "1X交付公告配图"
+          },
+          {
+            "kind": "image",
+            "url": "https://cdn.sanity.io/images/qka6yvsc/production/369b8ca37748923fa7857f15573bcafb46537e48-2040x1054.jpg",
+            "source": "https://www.1x.tech/discover/1x-delivery-update",
+            "label": "公司财务负责人",
+            "alt": "1X交付公告配图"
+          }
+        ],
+        "brief": {
+          "creator": "1X",
+          "use": "预订前先确认所在地区的服务覆盖。",
+          "emotion": "看见开始发货，点进去才发现自己还没有排期。",
+          "feature": "按人群分三阶段交付。",
+          "highlight": "同阶段先看离服务中心有多近。",
+          "reason": "把发货消息换算成自己能不能收到。",
+          "questions": [
+            "首批交付多少？",
+            "普通家庭何时能收到？"
+          ],
+          "access": "普通家庭交付时间待定。",
+          "comparison": [
+            [
+              "亲友",
+              "已启动"
+            ],
+            [
+              "开发者",
+              "计划2027年起"
+            ],
+            [
+              "普通家庭",
+              "未定"
+            ]
+          ]
+        },
+        "topic": "机器人",
+        "stage": "首批交付"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "summary": "卡普空把 AI 放在查错等效率环节，却明确不让 AI 生成素材进入游戏商品。",
     "items": [

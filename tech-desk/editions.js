@@ -1,5 +1,82 @@
 window.EDITIONS = [
   {
+    "date": "2026-12-31",
+    "summary": "一堆火柴盒，居然能学会下棋",
+    "items": [
+      {
+        "id": "menace-1231",
+        "category": "AI",
+        "topic": "人工智能",
+        "foundDate": "2026-12-31",
+        "eventDate": "2017-11-14 原片，2026-12-30 Hackaday 回顾",
+        "stage": "经典实验回看",
+        "title": "一堆火柴盒，居然能学会下棋",
+        "fact": "MENACE用一盒盒彩珠记录井字棋局面。摸出哪种颜色就走对应的一格，赛后按输赢改变珠子数量，下次摸到某步的概率就变了。",
+        "angle": "把一盒珠子倒在桌上，让观众挑一个颜色。输棋后少放回一颗，再问下一局摸到它的机会是不是变小了。",
+        "limit": "有限棋盘上的策略学习。原片是复现实验，不能据此推断聊天模型会在每次对话中更新权重。",
+        "evidence": "Stand-up Maths 原片与 Hackaday 回顾",
+        "heat": "用实物看懂机器怎样从输赢中学习",
+        "links": [
+          {
+            "label": "原作者实验",
+            "url": "https://www.youtube.com/watch?v=R9c-_neaxeU"
+          },
+          {
+            "label": "次日策略变化",
+            "url": "https://youtu.be/KcmjOtkULi4"
+          },
+          {
+            "label": "12月30日回顾",
+            "url": "https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/"
+          }
+        ],
+        "media": [
+          {
+            "kind": "video",
+            "url": "https://www.youtube.com/watch?v=R9c-_neaxeU",
+            "poster": "https://i.ytimg.com/vi/R9c-_neaxeU/hqdefault.jpg",
+            "embed": "https://www.youtube-nocookie.com/embed/R9c-_neaxeU",
+            "source": "https://www.youtube.com/watch?v=R9c-_neaxeU",
+            "label": "火柴盒下井字棋",
+            "alt": "火柴盒学习实验"
+          },
+          {
+            "kind": "video",
+            "url": "https://www.youtube.com/watch?v=KcmjOtkULi4",
+            "poster": "https://i.ytimg.com/vi/KcmjOtkULi4/hqdefault.jpg",
+            "embed": "https://www.youtube-nocookie.com/embed/KcmjOtkULi4",
+            "source": "https://www.youtube.com/watch?v=R9c-_neaxeU",
+            "label": "次日实验",
+            "alt": "火柴盒学习实验"
+          }
+        ],
+        "brief": {
+          "creator": "Stand-up Maths 与 Matt Scroggs",
+          "use": "用纸盒和彩珠给孩子解释反馈怎样改变选择。",
+          "emotion": "没有屏幕，输过一局却能改变下一步。",
+          "feature": "棋盘局面对应盒子，颜色对应落子位置。",
+          "highlight": "改变珠子的比例就能改变走法。",
+          "reason": "让观众先押一格，再用珠子展示输棋的代价。",
+          "questions": [
+            "一直输会摸空吗？",
+            "换一个对手还管用吗？"
+          ],
+          "access": "原片公开，用一个盒子就能演示概率变化。",
+          "comparison": [
+            [
+              "一局前",
+              "按颜色抽取"
+            ],
+            [
+              "一局后",
+              "按输赢调整"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "summary": "小米公开了五段衣物收纳相关演示。从机器鸭跌倒后怎么起身，看双足机器人的平衡。",
     "items": [
