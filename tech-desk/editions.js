@@ -1,7 +1,7 @@
 window.EDITIONS = [
   {
     "date": "2026-12-31",
-    "summary": "一堆火柴盒，居然能学会下棋",
+    "summary": "一堆火柴盒，居然能学会下棋 下午新增双足与四足机器人的仿真对照。",
     "items": [
       {
         "id": "menace-1231",
@@ -70,6 +70,77 @@ window.EDITIONS = [
             [
               "一局后",
               "按输赢调整"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "robot-walk-1231",
+        "category": "硬科技",
+        "topic": "机器人",
+        "robotDemo": true,
+        "foundDate": "2026-12-31",
+        "eventDate": "2026-12-31 收录，原始动图首发时间未核实",
+        "stage": "仿真演示",
+        "title": "两条腿四条腿，竟能共用一套走法",
+        "fact": "作者展示12个机器人模型共用同一份行走程序。只在前6个上调过参数，后6个直接沿用。模拟器会告诉程序各自的重量和腿部结构。",
+        "angle": "开场把双足和四足画面并排，先问换成四条腿要不要重写程序，再揭晓它们读的是同一份代码。",
+        "limit": "全是MuJoCo仿真，无实机供电或遥控结论。动图倍速未核。977字节仅指控制代码，不含模拟器。另两张图出自独立项目，分任务用不同程序。",
+        "evidence": "Optimax14 项目说明及原始动图，另附 tantansir 的独立实验",
+        "heat": "作者报告1040次仿真测试通过919次",
+        "links": [
+          {
+            "label": "行走实验及测试结果",
+            "url": "https://github.com/Optimax14/robotics-in-977-bytes"
+          },
+          {
+            "label": "另一个实验：每个动作单独写程序",
+            "url": "https://github.com/tantansir/policy-golf"
+          }
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/Optimax14/robotics-in-977-bytes/main/demo.gif",
+            "source": "https://github.com/Optimax14/robotics-in-977-bytes",
+            "label": "12个模型共用行走程序",
+            "alt": "模拟机器人步态对照"
+          },
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/tantansir/policy-golf/main/assets/wall.gif",
+            "source": "https://github.com/tantansir/policy-golf",
+            "label": "独立对照 · 26种任务",
+            "alt": "多个仿真任务同屏"
+          },
+          {
+            "kind": "image",
+            "url": "https://raw.githubusercontent.com/tantansir/policy-golf/main/assets/pusht.gif",
+            "source": "https://github.com/tantansir/policy-golf",
+            "label": "独立对照 · 推动方块",
+            "alt": "两种输入推动方块"
+          }
+        ],
+        "brief": {
+          "creator": "Optimax14，另附 tantansir 的对照材料",
+          "use": "看懂机器人换了身体，哪些东西还能沿用。",
+          "emotion": "双足和四足看上去走法不同，背后竟然用同一份程序。",
+          "feature": "模拟器提供身体数据，程序计算关节和脚怎么用力。",
+          "highlight": "后六个模型没有单独调整参数。",
+          "reason": "先猜哪几台没参加调试，再对照实验结果。",
+          "questions": [
+            "被推一下还能走稳吗？",
+            "拿到真机能不能复现？"
+          ],
+          "access": "可直接看动图，复现实验需安装模拟器和模型。",
+          "comparison": [
+            [
+              "行走项目",
+              "多种身体共用一套程序"
+            ],
+            [
+              "独立对照",
+              "不同任务分别写程序"
             ]
           ]
         }

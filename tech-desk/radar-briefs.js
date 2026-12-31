@@ -24692,5 +24692,320 @@ window.RADAR_BRIEFS = {
       "label": "线索",
       "url": "https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/"
     }
+  },
+  "x.com/status/2138440381725319215": {
+    "title": "马斯克评价新模型",
+    "summary": "仅据条目。自家产品评价缺独立测试。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/elonmusk/status/2138440381725319215"
+    }
+  },
+  "x.com/status/2138418069097906601": {
+    "title": "模型公司谈安全投入",
+    "summary": "仅据条目。与早间表态同题，待看具体措施。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/darioamodei/status/2138418069097906601"
+    }
+  },
+  "x.com/status/2138488687654748540": {
+    "title": "开发者回应密集更新",
+    "summary": "仅据条目。帖子提及手动调整额度，适用账号待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540"
+    }
+  },
+  "x.com/status/2138461878494081223": {
+    "title": "投资项目泡沫争论",
+    "summary": "仅据条目。作者列出十二个案例，判断标准待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/thmuqiu/status/2138461878494081223"
+    }
+  },
+  "reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another": {
+    "title": "客户端隐私争议延续",
+    "summary": "仅据条目。帖子指称替换组件，实际用途未经确认。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+    }
+  },
+  "fredgao.com/p/black-myth-wukongs-creator-just-wrote": {
+    "title": "AI普及后还要问什么",
+    "summary": "仅据条目。作者讨论未来社会，缺具体案例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote"
+    }
+  },
+  "x.com/status/2138230239595503641": {
+    "title": "支付页面风险报道",
+    "summary": "仅据条目。报道涉及隐藏的支付信息窃取工具，影响范围待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641"
+    }
+  },
+  "x.com/status/2138376522587087070": {
+    "title": "限制前沿模型的呼声",
+    "summary": "仅据条目。转帖引用政策观点，未见正式决定。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/rokhanna/status/2138376522587087070"
+    }
+  },
+  "github.com/zubair13411/ecosphere-ai-": {
+    "title": "环境分析项目",
+    "summary": "仅据条目。作者介绍AI辅助环境研究，精度未核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/zubair13411/EcoSphere-AI-"
+    }
+  },
+  "github.com/eliyastein/prometheus.md": {
+    "title": "智能体行为设定",
+    "summary": "仅据条目。开发者借用心理学框架设计角色。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/eliyastein/prometheus.md"
+    }
+  },
+  "sgyal.ai": {
+    "title": "本地助手与扫描工具",
+    "summary": "仅据条目。项目面向苹果电脑和Linux，数据处理范围待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://sgyal.ai/"
+    }
+  },
+  "github.com/kevmo314/gpusc": {
+    "title": "图形编译工具",
+    "summary": "仅据条目。作者尝试用显卡编译着色器。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/kevmo314/gpusc"
+    }
+  },
+  "github.com/krishbharadwaj5678/humanvision": {
+    "title": "人员检测项目",
+    "summary": "仅据条目。仓库展示视觉检测，误报率待测。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/KrishBharadwaj5678/HumanVision"
+    }
+  },
+  "instrumental-maker.com": {
+    "title": "浏览器人声分离",
+    "summary": "仅据条目。作者称可本地处理音频，未实测效果。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://instrumental-maker.com/"
+    }
+  },
+  "github.com/goldendev1001/safety-09": {
+    "title": "代码安全检查设想",
+    "summary": "仅据条目。作者介绍辅助检查功能，缺验证结果。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/GoldenDev1001/Safety-09"
+    }
+  },
+  "x.com/status/2138186642624331930": {
+    "title": "模型数据保留规则传闻",
+    "summary": "仅据条目。需核官方合同及适用产品。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/choblin29/status/2138186642624331930"
+    }
+  },
+  "x.com/status/2138473442848411762": {
+    "title": "短期胜负如何解释",
+    "summary": "仅据条目。个人分析缺完整实验上下文。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/xleaps/status/2138473442848411762"
+    }
+  },
+  "x.com/status/2138483403771240897": {
+    "title": "AI年终预测",
+    "summary": "仅据条目。作者强调行动，缺可检验案例。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/khazix0918/status/2138483403771240897"
+    }
+  },
+  "x.com/status/2138479644995440928": {
+    "title": "口播后期工具整合",
+    "summary": "仅据条目。转引Koda功能，需原片对照。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/pvyyu42928466/status/2138479644995440928"
+    }
+  },
+  "x.com/status/2138470916376199205": {
+    "title": "个人年终复盘",
+    "summary": "仅据条目。作者讨论AI使用和交易感受。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/7777chu/status/2138470916376199205"
+    }
+  },
+  "x.com/status/2138491208376729678": {
+    "title": "编程额度重置预告",
+    "summary": "仅据条目。转帖提及次日重置，待查官方条件。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/dotey/status/2138491208376729678"
+    }
+  },
+  "x.com/status/2138485117563891716": {
+    "title": "饭局里测试AI表现",
+    "summary": "仅据条目。作者用对话和转账承诺测试模型，不能推断实际支付能力。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/misstang1102/status/2138485117563891716"
+    }
+  },
+  "x.com/status/2138476217112146296": {
+    "title": "用户吐槽产品同质化",
+    "summary": "仅据条目。个人体验缺具体任务。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/corndogjpn2/status/2138476217112146296"
+    }
+  },
+  "tellawynn.com": {
+    "title": "浏览器探索三维星球",
+    "summary": "仅据条目。作者展示虚拟世界，交互范围待查。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://tellawynn.com/"
+    }
+  },
+  "chromewebstore.google.com/detail/website-locker-site-block/hngbkmjophpbjgfkpcjnelkmmlinbhmg": {
+    "title": "浏览器记录注意力",
+    "summary": "仅据条目。项目尝试本地统计访问行为，权限待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://chromewebstore.google.com/detail/website-locker-site-block/hngbkmjophpbjgfkpcjnelkmmlinbhmg"
+    }
+  },
+  "realdetector.ai/agents": {
+    "title": "助手输入检查工具",
+    "summary": "仅据条目。作者介绍内容筛查机制，误判率未知。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://realdetector.ai/agents"
+    }
+  },
+  "x.com/status/2138484289377620448": {
+    "title": "显卡租金合约线索",
+    "summary": "仅据条目。帖子介绍新合约，未核交易条件。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/lllddd8888/status/2138484289377620448"
+    }
+  },
+  "x.com/status/2138460865817129026": {
+    "title": "插件整理AI开支",
+    "summary": "仅据条目。作者分享账单报销工具，需核票据格式。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://x.com/kubai087/status/2138460865817129026"
+    }
+  },
+  "hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983": {
+    "title": "封存四十多年的电脑能开机吗",
+    "summary": "硬件媒体报道开箱一台1983年的DOT电脑，原片详情未读全。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/"
+    }
+  },
+  "cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485": {
+    "title": "智能导轨继电器",
+    "summary": "仅据条目。报道介绍单路控制设备，应用条件待核。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://www.cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485/"
+    }
+  },
+  "hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard": {
+    "title": "开源播客更新",
+    "summary": "仅据条目。节目讨论白板工具，未核具体改进。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/"
+    }
+  },
+  "github.com/optimax14/robotics-in-977-bytes": {
+    "title": "十二台模拟机器人共用走路程序",
+    "summary": "作者在六个模型上调参，另外六个沿用代码。需要模拟器提供身体数据。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://github.com/Optimax14/robotics-in-977-bytes"
+    }
+  },
+  "github.com/tantansir/policy-golf": {
+    "title": "二十六个动作各用一段程序",
+    "summary": "作者展示控制与操作仿真，每项任务有独立程序。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://github.com/tantansir/policy-golf"
+    }
+  },
+  "github.com/obekt/living-microduck": {
+    "title": "给机器鸭装本地助手",
+    "summary": "项目称可在本地电脑运行对话系统，未核实机原片。",
+    "basis": "source",
+    "source": {
+      "label": "原文",
+      "url": "https://github.com/obekt/living-microduck"
+    }
+  },
+  "github.com/grizlizora/sim2real-core": {
+    "title": "仿真控制基础工具",
+    "summary": "仅据条目。仓库关注运行效率，缺实机效果。",
+    "basis": "listing",
+    "source": {
+      "label": "线索",
+      "url": "https://github.com/grizlizora/sim2real-core"
+    }
   }
 };
